@@ -29,7 +29,9 @@ import { CASE_STUDIES } from "@/content/case-studies";
       )!;
       expect(figure.textContent).toContain(client.fullText || client.text);
       if (client.imageSrc) {
-        expect(figure.querySelector(`img[alt="Profile picture of ${client.name}"]`)).not.toBeNull();
+        // Decorative: the name sits in the figcaption, so an empty alt keeps a
+        // screen reader from announcing it twice.
+        expect(figure.querySelector(`img[alt=""]`)).not.toBeNull();
       } else {
         // No portrait yet: an initials avatar renders instead of an <img>.
         expect(figure.querySelector("img")).toBeNull();

@@ -245,7 +245,7 @@ export default function AuditIntakeForm() {
           value={values.role}
           onChange={(e) => setField("role", e.target.value)}
           aria-invalid={!!errors.role}
-          className="flex w-full rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed md:text-sm"
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed md:text-sm"
         />
       </Field>
 
@@ -351,7 +351,7 @@ export default function AuditIntakeForm() {
           value={values.weekEaters}
           onChange={(e) => setField("weekEaters", e.target.value)}
           aria-invalid={!!errors.weekEaters}
-          className="flex w-full rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
         />
       </Field>
 

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import { TESTIMONIALS } from '@/content/testimonials';
 import { BlurFade } from '@/components/ui/blur-fade';
+import { ClientAvatar } from '@/components/ui/ClientAvatar';
 
 const siteUrl = 'https://thearmchairfuturist.com';
 
@@ -21,23 +21,15 @@ export const metadata: Metadata = {
   },
 };
 
-function initialsOf(name: string) {
-  return name
-    .split(/\s+/)
-    .map((part) => part[0])
-    .filter(Boolean)
-    .slice(0, 2)
-    .join('')
-    .toUpperCase();
-}
-
 /** /testimonials, the long-form proof, one card per client. */
 export default function TestimonialsPage() {
   return (
     <main id="main-content" className="flex flex-col bg-background">
       <section className="bg-ink py-16 md:py-24">
         <div className="container mx-auto max-w-5xl px-4 md:px-6">
-          <p className="mb-3 font-mono text-sm  text-hp-electric">
+          {/* hp-soft, not hp-electric: on the ink slab the brand blue measures
+              3.2:1, and this kicker is 14px text that needs 4.5:1. */}
+          <p className="mb-3 font-mono text-sm text-hp-soft">
             In their words
           </p>
           <h1 className="max-w-[24ch] font-display text-4xl font-medium text-white md:text-5xl">
@@ -55,27 +47,12 @@ export default function TestimonialsPage() {
           <div className="grid gap-6 md:grid-cols-2">
             {TESTIMONIALS.map((client, i) => (
               <BlurFade inView key={client.name} delay={(i % 2) * 0.08}>
-                <figure className="flex h-full flex-col rounded-2xl border border-border/60 bg-card p-6 md:p-8">
-                  <blockquote className="flex-1 text-[15px] leading-relaxed text-foreground/85">
+                <figure className="flex h-full flex-col rounded-hp-xl border border-border/60 bg-card p-6 md:p-8">
+                  <blockquote className="flex-1 text-base leading-relaxed text-foreground/85">
                     <p>{client.fullText ?? client.text}</p>
                   </blockquote>
                   <figcaption className="mt-6 flex items-center gap-3 border-t border-border/60 pt-5">
-                    {client.imageSrc ? (
-                      <Image
-                        src={client.imageSrc}
-                        alt={`Portrait of ${client.name}`}
-                        width={48}
-                        height={48}
-                        className="h-12 w-12 shrink-0 rounded-full object-cover"
-                      />
-                    ) : (
-                      <span
-                        aria-hidden="true"
-                        className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-hp-electric/10 font-display text-sm font-medium text-hp-electric"
-                      >
-                        {initialsOf(client.name)}
-                      </span>
-                    )}
+                    <ClientAvatar client={client} size={48} />
                     <span>
                       <span className="block font-display text-base font-medium text-ink">
                         {client.name}

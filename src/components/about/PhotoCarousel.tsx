@@ -56,9 +56,9 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
       tabIndex={0}
       onFocus={() => setFocused(true)}
       onBlur={() => setFocused(false)}
-      className="rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 focus-visible:ring-offset-[#f3f3f3]"
+      className="rounded-hp-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 focus-visible:ring-offset-[#f3f3f3]"
     >
-      <div className="relative overflow-hidden rounded-2xl border border-border/60 bg-ink">
+      <div className="relative overflow-hidden rounded-hp-xl border border-border/60 bg-ink">
         <motion.div
           className="flex"
           drag={reduced ? false : "x"}

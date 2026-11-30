@@ -181,7 +181,7 @@ export default function ServicesSection() {
         </BlurFade>
 
         <BlurFade inView>
-          <div className="mt-16 space-y-4 text-center">
+          <div className="mx-auto mt-16 max-w-2xl space-y-4 text-center">
             <p className="text-sm text-graphite font-sans">
               If you need the systems built for you,
               start with the{" "}

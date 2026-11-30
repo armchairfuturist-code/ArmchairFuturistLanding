@@ -121,7 +121,7 @@ function Wash({ children }: { children: React.ReactNode }) {
     <span className="relative inline-block">
       <motion.span
         aria-hidden="true"
-        className="absolute inset-0 origin-left rounded-sm bg-hp-electric opacity-25"
+        className="absolute inset-0 origin-left rounded-hp-xs bg-hp-electric opacity-25"
         initial={reduce ? { scaleX: 1 } : { scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true, amount: 0.8 }}
@@ -137,7 +137,7 @@ export default function LastMileSection() {
   useFieldParallax(fieldRef);
 
   return (
-    <section className="relative py-16 md:py-24 bg-background scroll-mt-20">
+    <section className="relative py-16 md:py-20 bg-background scroll-mt-20">
       <div
         ref={fieldRef}
         aria-hidden="true"

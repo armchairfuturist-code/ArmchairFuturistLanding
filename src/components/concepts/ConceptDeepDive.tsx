@@ -15,7 +15,7 @@ export default function ConceptDeepDive({ depth }: ConceptDeepDiveProps) {
   return (
     <>
       {depth.worked && (
-        <div className="mt-12 rounded-xl border border-border/60 bg-card p-6 md:p-8">
+        <div className="mt-12 rounded-hp-xl border border-border/60 bg-card p-6 md:p-8">
           <span className="text-xs text-muted-foreground font-mono ">
             Worked example
           </span>
@@ -38,7 +38,12 @@ export default function ConceptDeepDive({ depth }: ConceptDeepDiveProps) {
           {depth.table.intro && (
             <p className="text-foreground/80 leading-relaxed mb-6">{depth.table.intro}</p>
           )}
-          <div className="overflow-x-auto">
+          <div
+            role="region"
+            aria-label={depth.table.heading}
+            tabIndex={0}
+            className="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric"
+          >
             <table className="w-full text-left text-sm border-collapse">
               <thead>
                 <tr className="border-b border-border/60">
@@ -64,7 +69,7 @@ export default function ConceptDeepDive({ depth }: ConceptDeepDiveProps) {
       )}
 
       {depth.method && (
-        <div className="mt-12 rounded-xl border border-border/60 bg-card p-6 md:p-8">
+        <div className="mt-12 rounded-hp-xl border border-border/60 bg-card p-6 md:p-8">
           <h2 className="font-heading text-2xl font-bold text-primary mb-5">
             {depth.method.heading}
           </h2>

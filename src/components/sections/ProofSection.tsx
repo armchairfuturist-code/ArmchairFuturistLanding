@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { ClientAvatar } from "@/components/ui/ClientAvatar";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { OpenOnHash } from "@/components/ui/open-on-hash";
 import { TESTIMONIALS, type Testimonial } from "@/content/testimonials";
@@ -32,31 +32,9 @@ const clientExamples = [
 ];
 
 function ClientIdentity({ client }: { client: Testimonial }) {
-  const initials = client.name
-    .split(/\s+/)
-    .map((part) => part[0])
-    .filter(Boolean)
-    .slice(0, 2)
-    .join("")
-    .toUpperCase();
   return (
     <figcaption className="mt-6 flex items-center gap-3">
-      {client.imageSrc ? (
-        <Image
-          src={client.imageSrc}
-          alt={`Profile picture of ${client.name}`}
-          width={56}
-          height={56}
-          className="h-14 w-14 shrink-0 rounded-full object-cover"
-        />
-      ) : (
-        <span
-          aria-hidden="true"
-          className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-hp-electric/10 font-display text-lg font-medium text-hp-electric"
-        >
-          {initials || ", "}
-        </span>
-      )}
+      <ClientAvatar client={client} />
       <div>
         <p className="font-semibold text-ink">{client.name}</p>
         {client.title ? <p className="text-sm text-graphite">{client.title}</p> : null}
@@ -95,7 +73,7 @@ export default function ProofSection() {
               </figure>
             ))}
           </div>
-          <p className="mt-4 text-sm text-graphite">Excerpts from client reviews. Individual results and timelines vary.</p>
+          <p className="mt-4 max-w-prose text-sm text-graphite">Excerpts from client reviews. Individual results and timelines vary.</p>
           <OpenOnHash id="full-testimonials" />
           <details id="full-testimonials" className="mt-4 scroll-mt-20 border-b border-hairline pb-2">
             <summary className={disclosureClass}>Read more client reviews ({TESTIMONIALS.length} full reviews)</summary>

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function HowIWorkPage() {
   return (
-    <main id="main-content" className="max-w-3xl mx-auto px-6 py-16">
+    <main id="main-content" className="max-w-2xl mx-auto px-6 py-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -164,7 +164,7 @@ export default function HowIWorkPage() {
         </div>
       </section>
 
-      <div className="p-6 bg-gray-50 rounded-lg">
+      <div className="p-6 bg-gray-50 rounded-hp-xl">
         <p className="text-sm text-gray-600">
           Questions? Reach me at <strong>armchairfuturist@gmail.com</strong> or on <a href="https://www.linkedin.com/in/alex-myers-34572a10/" className="text-blue-600 underline">LinkedIn</a>.
         </p>

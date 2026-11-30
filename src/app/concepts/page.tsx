@@ -104,11 +104,11 @@ export default function ConceptsIndexPage() {
                 <BlurFade inView key={concept.href} delay={index * 0.1}>
                   <ViewTransitionLink
                     href={concept.href}
-                    className="type-card group block p-6 rounded-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
+                    className="type-card group block p-6 rounded-hp-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
                     style={{ viewTransitionName: `concept-${concept.slug}` }}
                   >
                     <div className="flex items-start gap-4 mb-4">
-                      <div className="p-2 rounded-lg bg-primary/10">
+                      <div className="p-2 rounded-hp-xl bg-primary/10">
                         <Icon className="w-5 h-5 text-primary" />
                       </div>
                       <div>
@@ -147,7 +147,7 @@ export default function ConceptsIndexPage() {
             </p>
             <Link
               href="/#services"
-              className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-3 text-sm font-bold text-primary-foreground hover:bg-primary/90 transition-colors"
+              className="inline-flex items-center justify-center rounded-hp-md bg-primary px-8 py-3 text-sm font-bold text-primary-foreground hover:bg-primary/90 transition-colors"
             >
               Explore Services
             </Link>

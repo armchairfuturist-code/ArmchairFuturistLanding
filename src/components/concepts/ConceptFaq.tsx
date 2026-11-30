@@ -18,7 +18,7 @@ interface ConceptFaqProps {
 export default function ConceptFaq({ items, heading = "Frequently asked questions" }: ConceptFaqProps) {
   return (
     <section className="bg-cloud py-12 md:py-16" aria-labelledby="concept-faq-heading">
-      <div className="container mx-auto max-w-3xl px-4 md:px-6">
+      <div className="container mx-auto max-w-2xl px-4 md:px-6">
         <h2 id="concept-faq-heading" className="font-display text-2xl md:text-3xl font-medium text-ink mb-6">
           {heading}
         </h2>

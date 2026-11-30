@@ -78,7 +78,9 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           <h2 className="font-heading text-xl md:text-2xl font-bold mb-2">
             Your next step
           </h2>
-          <p className="text-sm md:text-base text-white/80 font-sans leading-relaxed mb-6 max-w-xl">
+          {/* text-white/90, not /80: at 80% white on HP electric the copy
+              measures 4.37:1, just under the 4.5:1 floor for body text. */}
+          <p className="text-sm md:text-base text-white/90 font-sans leading-relaxed mb-6 max-w-xl">
             Based on your profile, here is what I recommend. Most clients book a
             15-minute call to turn this diagnosis into a concrete next move.
           </p>
@@ -164,7 +166,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               </p>
             )}
 
-          <p className="mt-4 text-sm text-white/80 font-sans">
+          <p className="mt-4 text-sm text-white/90 font-sans">
             15 minutes. No pitch. Just clarity on your next step.
           </p>
         </div>

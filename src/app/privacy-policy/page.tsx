@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <main id="main-content" className="container mx-auto py-12 px-4 md:px-6">
-      <Card className="max-w-3xl mx-auto shadow-lg">
+      <Card className="max-w-xl mx-auto shadow-lg">
         <CardHeader>
           <CardTitle className="text-3xl font-bold text-primary">
             <h1>Privacy Policy</h1>

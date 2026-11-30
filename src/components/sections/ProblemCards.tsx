@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { ClientAvatar } from "@/components/ui/ClientAvatar";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { TESTIMONIALS, type Testimonial } from "@/content/testimonials";
 import { WHATSAPP_URL } from "@/lib/constants";
@@ -98,33 +98,12 @@ const CARDS: readonly ProblemCard[] = [
     client: byName("Shannon Myers"),
     excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
   },
-];function Client({ client }: { client: Testimonial }) {
-  const initials = client.name
-    .split(/\s+/)
-    .map((part) => part[0])
-    .filter(Boolean)
-    .slice(0, 2)
-    .join("")
-    .toUpperCase();
+];
 
+function Client({ client }: { client: Testimonial }) {
   return (
     <div className="mt-5 flex items-center gap-3">
-      {client.imageSrc ? (
-        <Image
-          src={client.imageSrc}
-          alt={`Profile picture of ${client.name}`}
-          width={40}
-          height={40}
-          className="h-10 w-10 shrink-0 rounded-full object-cover"
-        />
-      ) : (
-        <span
-          aria-hidden="true"
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-hp-electric/10 font-display text-sm font-medium text-hp-electric"
-        >
-          {initials}
-        </span>
-      )}
+      <ClientAvatar client={client} size={40} />
       <div className="min-w-0">
         <p className="font-semibold text-ink">{client.name}</p>
         {client.title ? (

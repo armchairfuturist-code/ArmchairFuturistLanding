@@ -136,7 +136,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <BlurFade inView>
               <div className="relative">
-                <div className="relative w-full max-w-md mx-auto aspect-square rounded-2xl overflow-hidden shadow-2xl border border-primary/20">
+                <div className="relative w-full max-w-md mx-auto aspect-square rounded-hp-xl overflow-hidden shadow-2xl border border-primary/20">
                   <Image
                     src="/alexheadshot-nobg.png"
                     alt="Alex Myers - AI Guide"
@@ -193,7 +193,7 @@ export default function AboutPage() {
               { value: "4.9/5", label: "Client Rating" },
             ].map((stat, i) => (
               <BlurFade inView key={stat.label} delay={i * 0.1}>
-                <div className="text-center p-6 rounded-xl bg-card border border-border/60">
+                <div className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
                   <p className="type-value text-primary mb-2">{stat.value}</p>
                   <p className="text-sm text-muted-foreground font-medium">{stat.label}</p>
                 </div>
@@ -252,7 +252,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
             {expertiseAreas.map((area, i) => (
               <BlurFade inView key={area} delay={i * 0.05}>
-                <div className="flex items-center gap-2 p-4 rounded-lg bg-card border border-border/60 min-w-0">
+                <div className="flex items-center gap-2 p-4 rounded-hp-xl bg-card border border-border/60 min-w-0">
                   <CheckCircle2 className="w-4 h-4 text-green-500 shrink-0" />
                   <span className="text-sm font-medium text-foreground break-words min-w-0">{area}</span>
                 </div>
@@ -304,7 +304,7 @@ export default function AboutPage() {
                   href={LINKEDIN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-start gap-4 rounded-2xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
+                  className="group flex items-start gap-4 rounded-hp-xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
                 >
                   <Linkedin className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
                   <span>
@@ -324,7 +324,7 @@ export default function AboutPage() {
 
                 <a
                   href="/testimonials"
-                  className="group flex items-start gap-4 rounded-2xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
+                  className="group flex items-start gap-4 rounded-hp-xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
                 >
                   <MessageSquareQuote className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
                   <span>

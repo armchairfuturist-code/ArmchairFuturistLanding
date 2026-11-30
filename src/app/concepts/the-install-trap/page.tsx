@@ -110,7 +110,7 @@ export default function TheInstallTrapPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-16 bg-cloud">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
               <span className="text-xs text-graphite/70 font-mono ">
@@ -150,7 +150,7 @@ export default function TheInstallTrapPage() {
 
       {/* Key Statistics */}
       <section className="py-12 bg-canvas">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {statistics.map((stat) => (
               <div key={stat.label} className="text-center p-6 rounded-hp-lg bg-cloud border border-hairline">
@@ -164,8 +164,8 @@ export default function TheInstallTrapPage() {
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <div className="grid grid-cols-1 gap-8">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="grid max-w-xl grid-cols-1 gap-8">
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
                 <article className="p-6 rounded-hp-lg border border-hairline bg-canvas">

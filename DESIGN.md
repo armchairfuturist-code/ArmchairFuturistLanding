@@ -475,6 +475,14 @@ The typography system uses two geometric sans faces — **Space Grotesk** for di
 
 **The radius system has two anchors:** buttons and inputs are tight (4px) — controlled, engineering-precision. Cards and photos are soft (16px) — welcoming, photo-friendly. Never mix.
 
+**Only the named Tailwind tokens exist for radius.** `rounded-sm`, `rounded-md`,
+`rounded-lg`, `rounded-xl` and `rounded-2xl` are the old shadcn scale (2, 6, 8,
+12 and 16px) and resolve to values this system does not use: `rounded-md` is
+6px, not the 4px a button needs, and `rounded-xl` is 12px, not the 16px a card
+needs. The 2026-11 polish pass replaced all 71 uses across 23 files with
+`rounded-hp-md` (4px), `rounded-hp-xl` (16px) and `rounded-hp-xs` (2px) for
+hairline micro-UI. A new `rounded-lg` is a defect, not a shortcut.
+
 ## Components
 
 ### Buttons (Three Grammars Only)
@@ -579,6 +587,7 @@ shows the scribble, not the blank-hero side effect it used to be.
 - **Font loading:** Space Grotesk (display) and Manrope (body/UI) are loaded via `next/font/google` in `src/app/layout.tsx` and exposed as `--font-display` and `--font-body` CSS variables. Weights match the token table above.
 - **Button shape is non-negotiable.** 14px, 600 weight, sentence case, 4px radius. All buttons in the system follow this signature.
 - **Color discipline:** Electric Blue is the primary site signal. Bloom Coral is reserved for commerce urgency. Storm blues are reserved for photo frames. Organism Scribble Gray and Organism Warm belong only to the hero organism.
+- **Measure.** Body prose holds 68 to 84 characters per line at 1280px. Long-form columns cap at `max-w-xl` (576px) for cards, legal pages, blog and research bodies, and at `max-w-2xl` (672px) for FAQ accordions and prose inside a section that also carries a grid. A `max-w-4xl` (896px) column with 16px body text measures 90 to 106 characters, which is past the readable band and reads as a wall. The 2026-11 polish pass narrowed 21 such routes; header and hero copy may stay wider because it is set large.
 
 ## Permanent Sections (No Removal)
 
@@ -596,7 +605,17 @@ Deletion policy: motion may be trimmed to the system's rules, but section presen
 - No decorative borders that don't carry semantic meaning.
 - No warm accent colors outside the hero organism and commerce urgency.
 - No text-transform: uppercase on body copy.
-- No letter-spacing overrides below 0 (no negative tracking).
+- No letter-spacing overrides below 0 (no negative tracking), with one
+  sanctioned exception: optical tracking on display sizes only. The hero h1
+  carries `-0.045em` (mobile `-0.04em`) and card headings `-0.01em`. At 96px a
+  uniform 0 tracking reads loose, so large type tightens; body and UI stay at 0.
+  Documented 2026-11-30 (code was ahead of this file).
+
+- No `rounded-md`, `rounded-lg`, `rounded-xl` or `rounded-2xl`: those are the
+  shadcn scale (6, 8, 12, 16px). Use `rounded-hp-md` (4px) and `rounded-hp-xl`
+  (16px), or `rounded-hp-xs` (2px) for hairline micro-UI. Documented 2026-11-30.
+- No body paragraph past 84 characters per line: cap long-form columns at
+  `max-w-xl` or `max-w-2xl`. Documented 2026-11-30.
 - No `rounded-full` on anything except avatars and pill tabs.
 - No mixing button shapes — primary and outline are both 4px radius; pill is 9999px and reserved for category tabs.
 - No card without a 16px radius. Ever.

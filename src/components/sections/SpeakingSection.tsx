@@ -128,7 +128,7 @@ export function HostBio({ className = "" }: { className?: string }) {
       <p className="font-mono text-sm text-hp-electric mb-3">
         For podcast &amp; event hosts
       </p>
-      <p className="text-charcoal text-sm md:text-base leading-relaxed max-w-3xl">
+      <p className="text-charcoal text-sm md:text-base leading-relaxed max-w-xl">
         Alex Myers is a consultant in AI Technical Literacy and Workflow
         Strategy, and the founder of The Armchair Futurist. He has deployed
         40+ AI systems since 2022 and helps professionals build AI skills

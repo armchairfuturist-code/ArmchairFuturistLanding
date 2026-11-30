@@ -49,8 +49,11 @@ export function OrganismHero() {
       <OrganismCanvas className="organism-canvas" />
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
+        {/* The space before the break keeps the accessible text, the search
+            snippet, and a copied headline reading "Your Last AI Consultant.";
+            without it the <br /> glues the two words into "LastAI". */}
         <h1>
-          Your Last
+          Your Last{" "}
           <br />
           <em>AI Consultant.</em>
         </h1>

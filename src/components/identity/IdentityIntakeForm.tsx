@@ -92,7 +92,7 @@ export default function IdentityIntakeForm() {
     );
   }
 
-  const inputCls = "flex w-full min-h-[44px] rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm";
+  const inputCls = "flex w-full min-h-[44px] rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm";
 
   return (
     <form

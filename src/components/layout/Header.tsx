@@ -36,8 +36,8 @@ export default function Header() {
           {/* Logo, left-aligned (USVC-style) */}
           <Link href="/" className="flex min-h-[44px] items-center space-x-3">
             <Image
-              src="/img.jpg"
-              alt="Alex Myers"
+              src="/img-64.webp"
+              alt=""
               width={32}
               height={32}
               className="rounded-full object-cover outline outline-1 -outline-offset-1 outline-white/10"
@@ -55,7 +55,7 @@ export default function Header() {
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="text-sm font-[400] text-white/80 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                  className="inline-flex min-h-[44px] items-center text-sm font-[400] text-white/80 hover:text-hp-bright transition-colors duration-150 underline-animate"
                 >
                   {item.label}
                 </Link>
@@ -121,8 +121,8 @@ export default function Header() {
                   <Link href="/" className="flex items-center space-y-3 mb-6">
                     <div className="flex items-center space-x-3">
                       <Image
-                        src="/img.jpg"
-                        alt="Alex Myers"
+                        src="/img-64.webp"
+                        alt=""
                         width={32}
                         height={32}
                         className="rounded-full object-cover outline outline-1 -outline-offset-1 outline-white/10"
@@ -136,14 +136,14 @@ export default function Header() {
                       <Link
                         key={item.label}
                         href={item.href}
-                        className="inline-flex items-center gap-2 text-sm font-[400] text-white/80 hover:text-hp-bright transition-colors"
+                        className="inline-flex min-h-[44px] items-center gap-2 text-sm font-[400] text-white/80 hover:text-hp-bright transition-colors"
                       >
                         {item.label}
                       </Link>
                   ))}
                   <Link
                     href="/assessment"
-                    className="inline-flex items-center gap-2 text-sm font-medium text-hp-bright hover:text-white transition-colors mt-2"
+                    className="inline-flex min-h-[44px] items-center gap-2 text-sm font-medium text-hp-bright hover:text-white transition-colors mt-2"
                   >
                     Take the Free Assessment
                   </Link>
@@ -151,7 +151,7 @@ export default function Header() {
                     href={WHATSAPP_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm text-white/70 hover:text-hp-bright transition-colors"
+                    className="inline-flex min-h-[44px] items-center gap-2 text-sm text-white/70 hover:text-hp-bright transition-colors"
                   >
                     <WhatsAppGlyph className="h-4 w-4" />
                     WhatsApp

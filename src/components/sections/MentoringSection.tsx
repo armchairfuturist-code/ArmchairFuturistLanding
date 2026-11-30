@@ -132,12 +132,6 @@ export default function MentoringSection() {
           className="absolute left-0 top-0 bottom-0 w-1.5 md:w-2 bg-hp-electric"
           aria-hidden="true"
         />
-        <div
-          className="absolute -right-8 top-1/2 -translate-y-1/2 font-display font-bold text-white/[0.04] text-[min(40vw,14rem)] leading-none select-none pointer-events-none"
-          aria-hidden="true"
-        >
-          1:1
-        </div>
 
         <div className="container max-w-5xl mx-auto relative z-10">
           <h2 className="font-display text-display-lg font-medium text-white max-w-[16ch] mb-6">
@@ -232,7 +226,7 @@ export default function MentoringSection() {
           </motion.div>
 
           <div className="mb-8">
-            <p className="text-sm text-charcoal mb-3">
+            <p className="max-w-prose text-sm text-charcoal mb-3">
               Stop whenever the work stops being useful. If you would rather talk it through first, book a free strategy call and we will pick the size together.
             </p>
             <BookCallButton

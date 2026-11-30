@@ -210,7 +210,7 @@ export default function CaseStudiesPage() {
                         <div className="flex flex-wrap items-center gap-2 mb-3">
                           <span className="text-xs text-muted-foreground font-mono">{cs.industry}</span>
                           {cs.featured && (
-                            <span className="text-xs bg-primary/10 text-primary px-2 py-0.5 rounded-md font-semibold">
+                            <span className="text-xs bg-primary/10 text-primary px-2 py-0.5 rounded-hp-md font-semibold">
                               Featured
                             </span>
                           )}
@@ -226,7 +226,7 @@ export default function CaseStudiesPage() {
                         </p>
                         <div className="flex flex-wrap gap-2">
                           {cs.tags.map((tag) => (
-                            <span key={tag} className="text-xs bg-muted px-2.5 py-1 rounded-md">
+                            <span key={tag} className="text-xs bg-muted px-2.5 py-1 rounded-hp-md">
                               {tag}
                             </span>
                           ))}
@@ -237,7 +237,7 @@ export default function CaseStudiesPage() {
                       <div className="md:w-64 shrink-0">
                         <div className="grid grid-cols-2 gap-3">
                           {cs.results.map((result) => (
-                            <div key={result.label} className="text-center p-3 rounded-lg bg-muted/50">
+                            <div key={result.label} className="text-center p-3 rounded-hp-xl bg-muted/50">
                               <p className="text-xl md:text-2xl font-black text-primary">{result.metric}</p>
                               <p className="text-xs text-muted-foreground">{result.label}</p>
                             </div>
@@ -289,35 +289,35 @@ export default function CaseStudiesPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             <Link
               href="/concepts/accountability-gap"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Accountability Gap</h4>
               <p className="text-sm text-muted-foreground">Where AI outputs fail to become business results</p>
             </Link>
             <Link
               href="/concepts/psychology-led-adoption"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Psychology-Led Adoption</h4>
               <p className="text-sm text-muted-foreground">Address human barriers before technical ones</p>
             </Link>
             <Link
               href="/concepts/results-thinkers"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Results Thinkers</h4>
               <p className="text-sm text-muted-foreground">The 5% who drive disproportionate success</p>
             </Link>
             <Link
               href="/concepts/human-architect"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Human Architect</h4>
               <p className="text-sm text-muted-foreground">The role that bridges AI output and business outcome</p>
             </Link>
             <Link
               href="/concepts/pilot-itis"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Pilot-itis</h4>
               <p className="text-sm text-muted-foreground">Why 67% of AI pilots never scale to production</p>

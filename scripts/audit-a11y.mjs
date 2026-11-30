@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import puppeteer from 'puppeteer-core';
 
 /**
@@ -29,7 +30,23 @@ import puppeteer from 'puppeteer-core';
  * sentence or block of text are exempt, which is why inline prose links are
  * expected here and only standalone controls are worth acting on.
  */
-const CHROME = '/home/alex/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome';
+const CHROME = process.env.PUPPETEER_EXECUTABLE_PATH ?? findChrome();
+
+/** The bundled browser path changes on every Playwright upgrade: probe instead. */
+function findChrome() {
+  const cache = process.env.HOME + '/.cache/ms-playwright';
+  const bundled = fs.existsSync(cache)
+    ? fs.readdirSync(cache)
+        .filter((d) => d.startsWith('chromium-'))
+        .sort()
+        .reverse()
+        .map((d) => cache + '/' + d + '/chrome-linux64/chrome')
+    : [];
+  const found = ['/usr/bin/google-chrome-stable', '/usr/bin/chromium', ...bundled]
+    .find((c) => fs.existsSync(c));
+  if (!found) throw new Error('No Chrome found. Set PUPPETEER_EXECUTABLE_PATH.');
+  return found;
+}
 const BASE = process.env.A11Y_BASE ?? 'http://localhost:9055';
 const PAGES = [
   '/', '/services', '/about', '/concepts', '/concepts/the-last-mile',
@@ -133,6 +150,14 @@ const probe = async (browser, width, height) => {
           if (overlaps) { canvasBacked = true; break; }
         }
 
+        // SC 2.5.8 exempts targets "in a sentence or block of text": a link
+        // that flows inline inside prose is not a standalone target. Without
+        // this, every citation and cross-reference in a paragraph is reported
+        // and the real 24px failures drown in noise.
+        const inlineInProse =
+          cs.display === 'inline' &&
+          !!el.parentElement?.closest('p, li, td, blockquote, figcaption');
+
         const fgRaw = window.__resolve(cs.color);
         const fg = fgRaw.a < 1 ? window.__over(fgRaw, bg) : fgRaw;
 
@@ -144,7 +169,8 @@ const probe = async (browser, width, height) => {
           h: Math.round(rect.height),
           w: Math.round(rect.width),
           // WCAG 2.2 SC 2.5.8 asks for 24x24 CSS px.
-          small: rect.height < 24 || rect.width < 24,
+          small: (rect.height < 24 || rect.width < 24) && !inlineInProse,
+          inlineInProse,
           canvasBacked,
         });
       }
@@ -172,8 +198,12 @@ for (const [path, items] of Object.entries(desktop)) {
 lowText.sort((a, c) => a.cr - c.cr);
 
 const smallTargets = [];
+let inlineExempt = 0;
 for (const [path, items] of Object.entries(mobile)) {
-  for (const it of items) if (it.small) smallTargets.push({ path, ...it });
+  for (const it of items) {
+    if (it.small) smallTargets.push({ path, ...it });
+    else if (it.inlineInProse && (it.h < 24 || it.w < 24)) inlineExempt += 1;
+  }
 }
 
 console.log(`=== text contrast below 4.5:1 on a CSS background (desktop): ${lowText.length} ===`);
@@ -187,6 +217,7 @@ const cb = new Set();
 for (const x of canvasBacked) cb.add(`${x.path} "${x.text}"`);
 
 console.log(`\n=== controls under 24x24 on mobile (WCAG 2.2 AA): ${smallTargets.length} ===`);
+console.log(`    exempt: ${inlineExempt} links inline in prose (SC 2.5.8 "inline")`);
 const seen = new Set();
 for (const x of smallTargets) {
   const k = x.text + x.h + x.w;

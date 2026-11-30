@@ -80,7 +80,10 @@ export default function ServicesHubPage() {
           <p className="text-sm text-foreground/80 font-sans leading-relaxed">
             <strong className="text-foreground">{SERVICE_HUB_STATS.proof}</strong> {SERVICE_HUB_STATS.result}
           </p>
-          <Link href="/case-studies" className="text-sm font-semibold text-primary hover:underline shrink-0">
+          <Link
+            href="/case-studies"
+            className="inline-flex min-h-[44px] shrink-0 items-center text-sm font-semibold text-primary hover:underline"
+          >
             See the cases
           </Link>
         </div>
@@ -93,7 +96,7 @@ export default function ServicesHubPage() {
               <div key={system.href}>
                 <Link
                   href={system.href}
-                  className="type-card group block p-6 rounded-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
+                  className="type-card group block p-6 rounded-hp-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
                 >
                   <h2 className="type-card-title text-foreground group-hover:underline mb-2">
                     {system.label}
@@ -108,7 +111,7 @@ export default function ServicesHubPage() {
             ))}
           </div>
 
-          <div className="type-card mt-8 p-6 rounded-xl border border-border/60 bg-card">
+          <div className="type-card mt-8 p-6 rounded-hp-xl border border-border/60 bg-card">
             <h2 className="type-card-title text-foreground mb-2">
               {SERVICE_HUB_TRAINING.title}
             </h2>
@@ -127,7 +130,7 @@ export default function ServicesHubPage() {
           <h2 className="font-heading text-2xl font-bold text-foreground mb-6">How we start</h2>
           <ol className="grid gap-4 md:grid-cols-3">
             {SERVICE_HUB_STEPS.map((step) => (
-              <li key={step.title} className="type-card p-5 rounded-xl border border-border/60 bg-card">
+              <li key={step.title} className="type-card p-5 rounded-hp-xl border border-border/60 bg-card">
                 <h3 className="font-heading font-bold text-foreground mb-1">{step.title}</h3>
                 <p className="text-sm text-foreground/80 leading-relaxed">{step.description}</p>
               </li>

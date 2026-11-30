@@ -63,7 +63,7 @@ export default function ConnectSection() {
 
   return (
     <section
-      className="py-20 md:py-24 bg-hp-electric text-primary-foreground scroll-mt-20"
+      className="py-16 md:py-20 bg-hp-electric text-primary-foreground scroll-mt-20"
     >
       <motion.div
         className="container mx-auto px-4 md:px-6 text-center"

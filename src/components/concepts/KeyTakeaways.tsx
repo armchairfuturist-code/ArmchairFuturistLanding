@@ -14,7 +14,7 @@ export default function KeyTakeaways({ items, heading = "Key takeaways" }: KeyTa
   return (
     <section className="bg-background pb-4" aria-labelledby="key-takeaways-heading">
       <div className="container mx-auto max-w-4xl px-4 md:px-6">
-        <div className="rounded-xl border border-border/60 bg-card p-6 md:p-8">
+        <div className="rounded-hp-xl border border-border/60 bg-card p-6 md:p-8">
           <h2 id="key-takeaways-heading" className="font-heading text-lg font-bold text-primary mb-4">
             {heading}
           </h2>
