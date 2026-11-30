@@ -30,6 +30,7 @@
 
 ## Project Info
 - Link preview: `public/og-card.png` (1200x630), named by `src/app/layout.tsx` and guarded by `src/app/__tests__/og-card.test.ts`; regenerate with `npm run og:card` (see `scripts/og-card/README.md`). `/opengraph-image` 308s to it.
+- Client portraits and the header mark ship pre-scaled WebP beside the originals (`public/<name>-80.webp`, `-112.webp`, `img-64.webp`). Next.js runs with `images.unoptimized` on Workers, so a new portrait must be added to `scripts/gen-images.mjs` and regenerated with `node scripts/gen-images.mjs`; `src/lib/__tests__/portraits.test.ts` fails if a variant is missing. Render them through `src/components/ui/ClientAvatar.tsx`, never a bare `<img>`.
 - Framework: Next.js 16 with App Router
 - Build command: npm run build
 - Dev server: npm run dev (port 9002)

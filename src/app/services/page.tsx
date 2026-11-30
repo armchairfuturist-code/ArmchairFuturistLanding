@@ -118,7 +118,10 @@ export default function ServicesHubPage() {
             <p className="text-foreground/80 text-sm leading-relaxed mb-3">
               {SERVICE_HUB_TRAINING.description}
             </p>
-            <Link href={SERVICE_HUB_TRAINING.href} className="text-sm font-semibold text-primary hover:underline">
+            <Link
+              href={SERVICE_HUB_TRAINING.href}
+              className="inline-flex min-h-[44px] items-center text-sm font-semibold text-primary hover:underline"
+            >
               {SERVICE_HUB_TRAINING.linkLabel}
             </Link>
           </div>
