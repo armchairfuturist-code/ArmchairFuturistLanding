@@ -123,7 +123,7 @@ export default function ProofSection() {
                   <h3 className="font-display text-2xl leading-tight font-medium text-ink">{study.title}</h3>
                   <p className="mt-2 text-sm text-graphite">{study.client} · {study.timeline}</p>
                 </div>
-                <div className="space-y-4 text-base leading-relaxed text-charcoal md:col-span-2">
+                <div className="max-w-2xl space-y-4 text-base leading-relaxed text-charcoal md:col-span-2">
                   <p>{study.problem}</p>
                   <p>{study.solution}</p>
                   <ul className="list-disc space-y-2 pl-5">{study.patterns.map((pattern) => <li key={pattern}>{pattern}</li>)}</ul>

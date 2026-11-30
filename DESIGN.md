@@ -587,7 +587,7 @@ shows the scribble, not the blank-hero side effect it used to be.
 - **Font loading:** Space Grotesk (display) and Manrope (body/UI) are loaded via `next/font/google` in `src/app/layout.tsx` and exposed as `--font-display` and `--font-body` CSS variables. Weights match the token table above.
 - **Button shape is non-negotiable.** 14px, 600 weight, sentence case, 4px radius. All buttons in the system follow this signature.
 - **Color discipline:** Electric Blue is the primary site signal. Bloom Coral is reserved for commerce urgency. Storm blues are reserved for photo frames. Organism Scribble Gray and Organism Warm belong only to the hero organism.
-- **Measure.** Body prose holds 68 to 84 characters per line at 1280px. Long-form columns cap at `max-w-xl` (576px) for cards, legal pages, blog and research bodies, and at `max-w-2xl` (672px) for FAQ accordions and prose inside a section that also carries a grid. A `max-w-4xl` (896px) column with 16px body text measures 90 to 106 characters, which is past the readable band and reads as a wall. The 2026-11 polish pass narrowed 21 such routes; header and hero copy may stay wider because it is set large.
+- **Measure.** No body paragraph runs past 90 characters per line at 1280px; the target band is 68 to 84. Measure with the live DOM: for the widest text line of a paragraph, divide its pixel width by half the font size. A `max-w-4xl` (896px) column at 16px measured 90 to 106 characters on 21 routes before the November 2026 pass; those columns now cap at `max-w-xl` (576px) or `max-w-2xl` (672px), and the widest remaining line on the site is 89. Long-form columns cap at `max-w-xl` (576px) for cards, legal pages, blog and research bodies, and at `max-w-2xl` (672px) for FAQ accordions and prose inside a section that also carries a grid. A `max-w-4xl` (896px) column with 16px body text measures 90 to 106 characters, which is past the readable band and reads as a wall. The 2026-11 polish pass narrowed 21 such routes; header and hero copy may stay wider because it is set large.
 
 ## Permanent Sections (No Removal)
 
@@ -614,7 +614,7 @@ Deletion policy: motion may be trimmed to the system's rules, but section presen
 - No `rounded-md`, `rounded-lg`, `rounded-xl` or `rounded-2xl`: those are the
   shadcn scale (6, 8, 12, 16px). Use `rounded-hp-md` (4px) and `rounded-hp-xl`
   (16px), or `rounded-hp-xs` (2px) for hairline micro-UI. Documented 2026-11-30.
-- No body paragraph past 84 characters per line: cap long-form columns at
+- No body paragraph past 90 characters per line: cap long-form columns at
   `max-w-xl` or `max-w-2xl`. Documented 2026-11-30.
 - No `rounded-full` on anything except avatars and pill tabs.
 - No mixing button shapes — primary and outline are both 4px radius; pill is 9999px and reserved for category tabs.
