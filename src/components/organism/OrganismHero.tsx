@@ -49,24 +49,14 @@ export function OrganismHero() {
       <OrganismCanvas className="organism-canvas" />
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
-        {/* The space before the break keeps the accessible text, the search
-            snippet, and a copied headline reading "Your Last AI Consultant.";
-            without it the <br /> glues the two words into "LastAI". */}
-        <h1>
-          Your Last{" "}
-          <br />
-          <em>AI Consultant.</em>
-        </h1>
-        {/* The deck states the problem the visitor arrived with, in the
-            order they hit it: something looked powerful, they tried it, it
-            did not click, and the missing piece was never them. The old deck
-            sold the method ("coaching", "systems you built yourself"); this
-            one names the failure first and the method second. See
-            plans/homepage-10-second-copy.md. */}
+        <h1>Show me where you got <em>stuck with AI.</em></h1>
         <p className="organism-deck">
-          You hear what AI can do. You try it. It doesn&rsquo;t click. The
-          missing piece is mental models, not you. I connect the dots with you,
-          on your own work, one to one.
+          What were you trying to do? Maybe you gave AI the details and still got an answer you couldn’t use.
+          Maybe you’re doing the same job by hand and wondering whether AI would help.
+        </p>
+        <p className="organism-deck">
+          Tell me about the task. I’ll tell you whether I can help.
+          You don’t need to know which tool to use or what service to ask for.
         </p>
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
@@ -84,10 +74,11 @@ export function OrganismHero() {
               className="organism-hero__whatsapp-icon"
               tone="inherit"
             />
-            Text me on WhatsApp. Free to ask.{" "}
+            Message Alex on WhatsApp{" "}
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
+        <p className="mt-2 text-sm">Free to ask. No call to book.</p>
       </div>
     </motion.section>
   );
