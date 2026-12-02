@@ -51,12 +51,7 @@ export function OrganismHero() {
       <div className="organism-hero__copy">
         <h1>Show me where you got <em>stuck with AI.</em></h1>
         <p className="organism-deck">
-          What were you trying to do? Maybe you gave AI the details and still got an answer you couldn’t use.
-          Maybe you’re doing the same job by hand and wondering whether AI would help.
-        </p>
-        <p className="organism-deck">
-          Tell me about the task. I’ll tell you whether I can help.
-          You don’t need to know which tool to use or what service to ask for.
+          Tell me the task. I’ll tell you whether I can help. You don’t need to know which tool to ask for.
         </p>
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
