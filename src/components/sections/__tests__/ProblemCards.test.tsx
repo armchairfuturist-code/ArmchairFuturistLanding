@@ -30,14 +30,14 @@ describe("ProblemCards", () => {
     }
   });
 
-  it("names all three problems and how each one is fixed", () => {
+  it("names all three problems in the approved headings", () => {
     render(<ProblemCards />);
     expect(
       screen.getByRole("heading", { name: /does this happen to you\?/i }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/nothing about your business/i)).toBeInTheDocument();
-    expect(screen.getByText(/replies are wrong/i)).toBeInTheDocument();
-    expect(screen.getByText(/one prompt ate it/i)).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /doesn’t fit my business/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /explaining my project again/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /do I need both/i })).toBeInTheDocument();
   });
 
   it("offers the WhatsApp path from each card", () => {

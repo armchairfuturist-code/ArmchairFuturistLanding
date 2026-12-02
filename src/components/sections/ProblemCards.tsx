@@ -40,10 +40,7 @@ interface ProblemCard {
   /** The problem, stated as the client hit it. */
   problem: string;
   message: string;
-  /** What it looks like once fixed. No adjectives. */
-  fixed: string;
-  /** Three to five steps, one short clause each. */
-  steps: readonly string[];
+  approach: string;
   /** Time and cost, built from the pricing seam. */
   terms: string;
   client: Testimonial;
@@ -55,15 +52,8 @@ const CARDS: readonly ProblemCard[] = [
   {
     id: "memory",
     message: "Hi Alex, I’ve tried AI for my work, but I keep getting stuck.",
-    problem: "You hear what AI can do. You try it, get stuck, and give up. The model knows the world, but nothing about your business.",
-    fixed: "It clicks. Your context, memory, and automations load before you type. The work that took hours takes minutes.",
-    steps: [
-      "Show me where you got stuck.",
-      "I load your files into the AI's memory.",
-      "We wire the connector or automation the job needs.",
-      "We try it on a question from your work.",
-      "You check the answer.",
-    ],
+    problem: "The answer sounds fine. It just doesn’t fit my business.",
+    approach: "Show me what you asked and the answer you got. What would someone on your team know that the AI missed? We’ll add that detail and try again. You decide whether the new answer is one you’d use.",
     terms: `${SINGLE_SESSION_LABEL} for one session. Packs of five to twenty: ${GUIDANCE_RANGE_LABEL}. Eight-week build program: ${PROGRAM_PRICE_LABEL}.`,
     client: byName("Brenda Fonseca"),
     excerpt:
@@ -72,15 +62,8 @@ const CARDS: readonly ProblemCard[] = [
   {
     id: "configs",
     message: "Hi Alex, my AI keeps forgetting my project or giving me different answers. Is that something you can help me figure out?",
-    problem: "You changed a setting somewhere. Now the replies are wrong, or the AI forgets your project.",
-    fixed: "You find the stale instruction and fix it. The replies come back right, and they stay right.",
-    steps: [
-      "Send me what changed.",
-      "I find the stale instruction.",
-      "We rewrite it for the job it owns.",
-      "Your replies come back right.",
-      "It stays right, and you know why.",
-    ],
+    problem: "It worked yesterday. Why am I explaining my project again?",
+    approach: "Bring an answer that worked and one that didn’t. We’ll compare them and check which instructions and files the tool could see. You don’t need to work out what changed before you ask.",
     terms: `Fix and model map: one session, ${SINGLE_SESSION_LABEL}. Written setup doc: ${AUDIT_PRICE_LABEL}. A build with the right model wired in: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
     client: byName("Maria Fonseca"),
     excerpt:
@@ -89,15 +72,8 @@ const CARDS: readonly ProblemCard[] = [
   {
     id: "usage",
     message: "Hi Alex, I’m paying for several AI tools and don’t know which ones I need.",
-    problem: "Two subscriptions, one job. Or your month's allowance gone by Wednesday, and one prompt ate it.",
-    fixed: "Each ask gets the tool and depth it needs. The bill drops. The work doesn't change.",
-    steps: [
-      "Send me your last two AI bills.",
-      "I map each task to the tool it needs.",
-      "We set the depth to match the ask.",
-      "We cancel the overlap.",
-      "The bill drops. The work doesn't.",
-    ],
+    problem: "I’m paying for two AI tools. Do I need both?",
+    approach: "Pick one job you use both tools for. We’ll try it in each and compare the results. If the cheaper tool does the job, that’s a reason to cancel the other one. If it misses something, you can decide whether that difference is worth paying for.",
     terms: `The list is one session: ${SINGLE_SESSION_LABEL}. Written roadmap: ${AUDIT_PRICE_LABEL}. Full build: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
     client: byName("Shannon Myers"),
     excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
@@ -140,23 +116,8 @@ export default function ProblemCards() {
                 </h3>
 
                 <p className="mt-4 text-base leading-relaxed text-charcoal">
-                  <span className="font-semibold text-ink">Fixed: </span>
-                  {card.fixed}
+                  {card.approach}
                 </p>
-
-                <ol className="mt-4 space-y-1 text-base leading-relaxed text-charcoal">
-                  {card.steps.map((step, i) => (
-                    <li key={step} className="flex gap-3">
-                      <span
-                        aria-hidden="true"
-                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-hp-soft text-xs font-semibold text-hp-deep"
-                      >
-                        {i + 1}
-                      </span>
-                      <span>{step}</span>
-                    </li>
-                  ))}
-                </ol>
 
                 <p className="mt-4 text-sm leading-relaxed text-graphite">{card.terms}</p>
 
