@@ -4,7 +4,7 @@
  * from their source of truth:
  *   public/robots.txt       removed; src/app/robots.ts is the single source
  *   public/llms-full.txt    removed; src/app/llms-full.txt/route.ts generates it
- *   public/sitemap-ai.xml   <- src/app/sitemap.ts + service-catalog.ts + assessment/archetypes.ts
+ *   /sitemap-ai.xml         rewrites to the canonical sitemap
  *   booking URL             <- src/lib/constants.ts (StructuredData + llms.txt)
  * Run: node scripts/check-geo-maps.mjs   (exit 0 fresh, exit 1 drift)
  */
@@ -16,10 +16,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(join(root, p), 'utf8');
 
 const robotsTs = read('src/app/robots.ts');
-const sitemapTs = read('src/app/sitemap.ts');
 const serviceCatalog = read('src/content/service-catalog.ts');
-const sitemapAi = read('public/sitemap-ai.xml');
-const archetypes = read('src/lib/assessment/archetypes.ts');
+const nextConfig = read('next.config.ts');
 const constants = read('src/lib/constants.ts');
 const structuredData = read('src/components/seo/StructuredData.tsx');
 const llms = read('public/llms.txt');
@@ -80,32 +78,11 @@ ok(
   !existsSync(join(root, 'public/llms-full.txt')),
 );
 
-// --- sitemap.ts -> sitemap-ai.xml --------------------------------------
+// Both crawler URLs serve one sitemap, including every archived article.
 console.log('sitemap-ai:');
-const paths = new Set();
-// sitemap.ts routes every page through page('<path>', ...); '' is the home page.
-for (const m of sitemapTs.matchAll(/\bpage\(\s*'([^']*)'/g)) {
-  paths.add(m[1] || '/');
-}
-for (const m of sitemapTs.matchAll(/`\$\{baseUrl\}([^`]*)`/g)) {
-  if (!m[1].includes('${')) paths.add(m[1] || '/');
-}
-if (/\burl:\s*baseUrl\b/.test(sitemapTs)) paths.add('/');
-for (const m of serviceCatalog.matchAll(/href:\s*['"](\/services\/[^'"]+)/g)) {
-  paths.add(m[1]);
-}
-const slugs = [...archetypes.matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1]);
-for (const m of sitemapTs.matchAll(/`\$\{baseUrl\}([^`]*\$\{slug\}[^`]*)`/g)) {
-  for (const s of slugs) paths.add(m[1].replace('${slug}', s));
-}
-const aiPaths = new Set(
-  [...sitemapAi.matchAll(/<loc>https:\/\/thearmchairfuturist\.com([^<]*)/g)].map((m) => m[1] || '/'),
-);
-const onlyTs = [...paths].filter((p) => !aiPaths.has(p)).sort();
-const onlyAi = [...aiPaths].filter((p) => !paths.has(p)).sort();
-ok('no URLs missing from sitemap-ai.xml', onlyTs.length === 0, `(missing: ${onlyTs.join(', ')})`);
-ok('no stale URLs in sitemap-ai.xml', onlyAi.length === 0, `(stale: ${onlyAi.join(', ')})`);
-ok('archetype slugs found', slugs.length > 0, '(archetypes.ts parse yielded 0)');
+ok('sitemap alias serves the canonical sitemap',
+  !existsSync(join(root, 'public/sitemap-ai.xml')) &&
+  /source: "\/sitemap-ai\.xml", destination: "\/sitemap\.xml"/.test(nextConfig));
 const servicePaths = [...serviceCatalog.matchAll(/href:\s*['"](\/services\/[^'"]+)/g)].map((m) => m[1]);
 ok('service catalog paths found', servicePaths.length > 0, '(service-catalog.ts parse yielded 0)');
 for (const path of servicePaths) {

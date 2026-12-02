@@ -345,7 +345,7 @@ Primary page: https://thearmchairfuturist.com/how-i-work
 - **/assessment/result/[slug]** - Personalized assessment results by archetype
 - **/about** - Alex Myers bio, credentials, expertise areas, timeline
 - **/how-i-work** - Agent infrastructure & methodology (Hermes, DeepSeek V4, cron automation, guardrails)
-- **/blog** - Daily AI Digest and Substack posts
+- **/blog** - Permanent writing archive by Alex Myers, with local articles and attributed original-source links
 
 - **/concepts** - Core concept deep-dives
 - **/case-studies** - Client transformation stories

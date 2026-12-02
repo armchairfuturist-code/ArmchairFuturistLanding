@@ -70,7 +70,7 @@ const MAP = {
     'src/components/sections/CommunityAnchor.tsx',
   ],
   '/how-i-work': page('how-i-work'),
-  '/blog': [...page('blog'), 'src/components/sections/SubstackSection.tsx'],
+  '/blog': [...page('blog'), 'src/content/writing-index.json'],
 };
 
 const out = { ...prev };

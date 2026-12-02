@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   // output file tracer then copies that single file into
   // .next/standalone/public/, and the Worker serves that directory as the
   // static root — which hides every other file in public/ (images, favicon,
-  // sitemap-ai.xml). The route is force-static, so nothing needs it at
+  // fonts). The route is force-static, so nothing needs it at
   // runtime. Keep public/ out of the trace so the real public/ is served.
   outputFileTracingExcludes: {
     "*": ["./public/**/*"],
@@ -56,6 +56,9 @@ const nextConfig: NextConfig = {
         pathname: "/**",
       },
     ],
+  },
+  async rewrites() {
+    return [{ source: "/sitemap-ai.xml", destination: "/sitemap.xml" }];
   },
   async redirects() {
     return [

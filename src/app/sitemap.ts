@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { ARCHETYPE_SLUGS } from '@/lib/assessment/archetypes';
 import { SERVICE_SYSTEMS } from '@/content/service-catalog';
+import writing from '@/content/writing-index.json';
 import lastmodData from '@/content/lastmod.generated.json';
 
 /**
@@ -82,6 +83,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Content
     page('/blog', '2026-08-21', 'monthly', 0.6),
+
+    ...writing.filter(entry => entry.kind === 'article').map(entry => ({
+      url: `${baseUrl}${entry.href}`,
+    })),
 
     // Intake (linked from service catalog and assessment archetypes)
     page('/intake/digital-identity', '2026-09-04', 'monthly', 0.5),

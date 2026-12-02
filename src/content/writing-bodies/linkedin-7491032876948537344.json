@@ -1,0 +1,6 @@
+{
+  "html": "<p>Deepseek api prices going up soon. </p>\n<p>No reports on why, yet - but it&#x27;s been heavily subsidized for several months now, but the compute/memory costs to train have continued to skyrocket. </p>\n<p>Example: I could sell my gaming laptop today for the same price I bought it for 2 years ago: we have unprecedented demand with insufficient supply. </p>\n<p>What&#x27;s more interesting is how I think Deepseek will pivot: the HARNESS. The harness tells the model how to act, use tools, interpret the prompt etc. </p>\n<p>Will deepseek likely still be 4-5x cheaper on cost/task (benchmark relative)?  Sure. </p>\n<p>...But do you ALSO want 3-4x more token efficiency? Use their harness.  </p>\n<p>Why? Deepseek&#x27;s custom harness will act as a wayt to expand its &#x27;training&#x27; base for its models going forward, to design custom chips within China.  This is pure speculation on my part - but it might be par for the course for any model providers with sufficient capital and hardware partners. </p>\n<p>Care to speculate?</p>",
+  "sources": [
+    "https://www.linkedin.com/posts/alex-myers-34572a10_deepseek-api-prices-going-up-soon-no-reports-activity-7491032876948537344-3rql"
+  ]
+}
