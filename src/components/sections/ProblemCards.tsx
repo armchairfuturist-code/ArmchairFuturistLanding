@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import { ClientAvatar } from "@/components/ui/ClientAvatar";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { TESTIMONIALS, type Testimonial } from "@/content/testimonials";
-import { WHATSAPP_URL } from "@/lib/constants";
+import { buildWhatsAppHref } from "@/lib/constants";
 import {
   AUDIT_PRICE_LABEL,
   CUSTOM_PROVISIONING_RANGE_LABEL,
@@ -39,6 +39,7 @@ interface ProblemCard {
   id: string;
   /** The problem, stated as the client hit it. */
   problem: string;
+  message: string;
   /** What it looks like once fixed. No adjectives. */
   fixed: string;
   /** Three to five steps, one short clause each. */
@@ -53,6 +54,7 @@ interface ProblemCard {
 const CARDS: readonly ProblemCard[] = [
   {
     id: "memory",
+    message: "Hi Alex, I’ve tried AI for my work, but I keep getting stuck.",
     problem: "You hear what AI can do. You try it, get stuck, and give up. The model knows the world, but nothing about your business.",
     fixed: "It clicks. Your context, memory, and automations load before you type. The work that took hours takes minutes.",
     steps: [
@@ -69,6 +71,7 @@ const CARDS: readonly ProblemCard[] = [
   },
   {
     id: "configs",
+    message: "Hi Alex, my AI keeps forgetting my project or giving me different answers. Is that something you can help me figure out?",
     problem: "You changed a setting somewhere. Now the replies are wrong, or the AI forgets your project.",
     fixed: "You find the stale instruction and fix it. The replies come back right, and they stay right.",
     steps: [
@@ -85,6 +88,7 @@ const CARDS: readonly ProblemCard[] = [
   },
   {
     id: "usage",
+    message: "Hi Alex, I’m paying for several AI tools and don’t know which ones I need.",
     problem: "Two subscriptions, one job. Or your month's allowance gone by Wednesday, and one prompt ate it.",
     fixed: "Each ask gets the tool and depth it needs. The bill drops. The work doesn't change.",
     steps: [
@@ -162,7 +166,7 @@ export default function ProblemCards() {
                 </blockquote>
 
                 <a
-                  href={WHATSAPP_URL}
+                  href={buildWhatsAppHref(card.message)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-6 inline-flex min-h-11 items-center gap-2 self-start font-semibold text-hp-electric underline-offset-4 hover:underline"
