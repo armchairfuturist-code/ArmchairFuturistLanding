@@ -51,10 +51,10 @@ interface ProblemCard {
 const CARDS: readonly ProblemCard[] = [
   {
     id: "memory",
-    message: "Hi Alex, I’ve tried AI for my work, but I keep getting stuck.",
+    message: "Hi Alex, I got an AI answer that sounds fine but doesn’t fit my business. Can I show you what I asked?",
     problem: "The answer sounds fine. It just doesn’t fit my business.",
     approach: "Show me what you asked and the answer you got. What would someone on your team know that the AI missed? We’ll add that detail and try again. You decide whether the new answer is one you’d use.",
-    terms: `${SINGLE_SESSION_LABEL} for one session. Packs of five to twenty: ${GUIDANCE_RANGE_LABEL}. Eight-week build program: ${PROGRAM_PRICE_LABEL}.`,
+    terms: `Try this with me in one session: ${SINGLE_SESSION_LABEL}. Five to twenty sessions: ${GUIDANCE_RANGE_LABEL}. Eight-week build program: ${PROGRAM_PRICE_LABEL}.`,
     client: byName("Brenda Fonseca"),
     excerpt:
       "When I first reached out to him, I wasn't even sure what type of training to ask for. … Now I have a foundational understanding of what AI actually is and how I can use it.",
@@ -64,7 +64,7 @@ const CARDS: readonly ProblemCard[] = [
     message: "Hi Alex, my AI keeps forgetting my project or giving me different answers. Is that something you can help me figure out?",
     problem: "It worked yesterday. Why am I explaining my project again?",
     approach: "Bring an answer that worked and one that didn’t. We’ll compare them and check which instructions and files the tool could see. You don’t need to work out what changed before you ask.",
-    terms: `Fix and model map: one session, ${SINGLE_SESSION_LABEL}. Written setup doc: ${AUDIT_PRICE_LABEL}. A build with the right model wired in: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
+    terms: `Check your setup and choose a model in one session: ${SINGLE_SESSION_LABEL}. A written guide to your setup: ${AUDIT_PRICE_LABEL}. A custom build: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
     client: byName("Maria Fonseca"),
     excerpt:
       "…he was able to explain all this new concepts and tools in a way that even I, a neophyte, could follow … Alex has been very organized and obliging us to focus just on what we really needed.",
@@ -74,7 +74,7 @@ const CARDS: readonly ProblemCard[] = [
     message: "Hi Alex, I’m paying for several AI tools and don’t know which ones I need.",
     problem: "I’m paying for two AI tools. Do I need both?",
     approach: "Pick one job you use both tools for. We’ll try it in each and compare the results. If the cheaper tool does the job, that’s a reason to cancel the other one. If it misses something, you can decide whether that difference is worth paying for.",
-    terms: `The list is one session: ${SINGLE_SESSION_LABEL}. Written roadmap: ${AUDIT_PRICE_LABEL}. Full build: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
+    terms: `Compare your tools in one session: ${SINGLE_SESSION_LABEL}. A written plan for what to keep or cancel: ${AUDIT_PRICE_LABEL}. A custom build: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
     client: byName("Shannon Myers"),
     excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
   },

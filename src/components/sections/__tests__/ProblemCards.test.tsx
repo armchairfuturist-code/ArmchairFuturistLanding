@@ -44,7 +44,7 @@ describe("ProblemCards", () => {
     render(<ProblemCards />);
     const links = screen.getAllByRole("link", { name: /ask me about this/i });
     expect(links).toHaveLength(3);
-    const topics = [/getting stuck/, /forgetting my project/, /paying for several AI tools/];
+    const topics = [/doesn’t fit my business/, /forgetting my project/, /paying for several AI tools/];
     links.forEach((link, i) => {
       const url = new URL(link.getAttribute("href")!);
       expect(url.hostname).toBe("wa.me");
