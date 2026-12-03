@@ -11,7 +11,7 @@ const bodies = `${content}writing-bodies/`;
 // New editions start as references. Add their IDs after reviewing authorship, rights and body suitability.
 const reviewed = new Set([222392060, 224437673, 224589273, 224737515, 224872914, 225023034,
   225174232, 225782684, 225913856, 226175362, 226334643, 226642231, 227011413,
-  227176498, 227177589, 227373553, 227373704, 227502523]);
+  227176498, 227177589, 227373553, 227373704, 227502523, 227660361]);
 
 export function sanitize(html) {
   const doc = JSDOM.fragment(html);
@@ -119,7 +119,11 @@ async function run() {
   }
   for (const {row, html} of imported) {
     if (!html) {
-      assert(!bySource.has(row.source), `A saved article needs access review: ${row.source}`);
+      // An edition that has become gated keeps the body already saved; report it, do not halt.
+      if (bySource.has(row.source)) {
+        console.warn(`Access review: kept the saved article for ${row.source}`);
+        continue;
+      }
       remaining.set(row.source, row);
     } else {
       const key = createHash('sha256').update(JSON.stringify([row.title, html])).digest('hex');
