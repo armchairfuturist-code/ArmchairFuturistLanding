@@ -16,7 +16,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 CONTENT = Path(__file__).resolve().parents[1] / 'src/content'
-SOURCE = re.compile(r'https://(?:www\.linkedin\.com/(?:posts/alex-myers-34572a10_[\w-]*activity-\d+-[\w-]+|pulse/[\w-]+)|paragraph\.com/@alex-myers/[\w-]+|(?:farcaster\.xyz|warpcast\.com)/armchairfuturist\.eth/0x[0-9a-f]{8,40}|x\.com/alexmyers83/status/\d+)/?', re.ASCII)
+SOURCE = re.compile(r'https://(?:www\.linkedin\.com/(?:posts/alex-myers-34572a10_[\w-]*(?:activity|share)-\d+-[\w-]+|pulse/[\w-]+)|paragraph\.com/@alex-myers/[\w-]+|(?:farcaster\.xyz|warpcast\.com)/armchairfuturist\.eth/0x[0-9a-f]{8,40}|x\.com/alexmyers83/status/\d+)/?', re.ASCII)
 GUEST = re.compile(r'https://benmcdougal\.com/(?:organizational-shift|incentivized-reality)/?')
 URL = re.compile(r'https?://[^\s<>"\x00-\x1f]+')
 
@@ -124,7 +124,7 @@ def merge(files, refs, content=CONTENT):
                     entry['title'] = title[:120].rsplit(' ', 1)[0].rstrip('.,;:') + '…'
                 source = urlsplit(url); tail = source.path.rstrip('/').split('/')[-1]
                 if source.path.startswith('/posts/'):
-                    slug = 'linkedin-' + re.search(r'activity-(\d+)-', tail)[1]
+                    slug = 'linkedin-' + re.search(r'(?:activity|share)-(\d+)-', tail)[1]
                 else:
                     prefix = {'www.linkedin.com':'linkedin', 'paragraph.com':'paragraph', 'x.com':'x'}.get(source.netloc, 'farcaster')
                     slug = prefix + '-' + tail
