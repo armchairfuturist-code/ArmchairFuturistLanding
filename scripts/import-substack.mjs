@@ -11,7 +11,7 @@ const bodies = `${content}writing-bodies/`;
 // New editions start as references. Add their IDs after reviewing authorship, rights and body suitability.
 const reviewed = new Set([222392060, 224437673, 224589273, 224737515, 224872914, 225023034,
   225174232, 225782684, 225913856, 226175362, 226334643, 226642231, 227011413,
-  227176498, 227177589, 227373553, 227373704, 227502523, 227660361, 227824379, 227961296]);
+  227176498, 227177589, 227373553, 227373704, 227502523, 227660361, 227824379, 227961296, 228084944, 228233906]);
 
 export function sanitize(html) {
   const doc = JSDOM.fragment(html);
@@ -81,6 +81,13 @@ async function archive() {
     assert(cursor === null || (typeof cursor === 'string' && cursor.length && !cursors.has(cursor)), 'Bad pagination cursor');
     cursors.add(cursor);
   } while (cursor);
+  // The public archive indexes a new edition minutes late; a slug named on the command line is read directly.
+  for (const slug of process.argv.slice(2)) {
+    assert(/^[\da-z]+(?:-[\da-z]+)*$/.test(slug), `Invalid slug: ${slug}`);
+    const post = await json(`/api/v1/posts/${slug}`);
+    assert(post.canonical_url === `${publication}/p/${slug}`, `Post changed: ${slug}`);
+    rows.set(post.id, post);
+  }
   assert(rows.size, 'Empty archive');
   return [...rows.values()];
 }
