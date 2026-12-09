@@ -1,6 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
 import { ClientAvatar } from "@/components/ui/ClientAvatar";
-import { NumberTicker } from "@/components/ui/number-ticker";
 import { OpenOnHash } from "@/components/ui/open-on-hash";
 import { TESTIMONIALS, type Testimonial } from "@/content/testimonials";
 import { CASE_STUDIES } from "@/content/case-studies";
@@ -89,21 +88,14 @@ export default function ProofSection() {
         </div>
 
         <div id="stats" className="mt-10 scroll-mt-20 rounded-hp-xl bg-hp-electric p-6 text-white md:p-8">
-          {/* Was a ScrambleText. A heading is read, not admired, scrambling
-              the characters makes it unreadable on first pass, which is the
-              opposite of what a section title is for. The NumberTicker
-              count-ups below are explanation and stay. */}
+          {/* Stats render as plain text, not count-ups: a ticker's initial
+              render is 0, which is what crawlers and no-JS visitors saw. */}
           <h3 className="font-display text-2xl leading-tight font-medium">Across the work</h3>
-          <dl className="mt-6 grid gap-6 md:grid-cols-3 md:gap-8">
+          <dl className="mt-6 grid gap-6 md:grid-cols-2 md:gap-8">
             <div>
               <dt className="text-sm text-white/90">AI systems deployed</dt>
-              <dd className="mt-2 font-display text-[32px] leading-tight font-medium tabular-nums"><NumberTicker value={40} suffix="+" className="text-white" /></dd>
+              <dd className="mt-2 font-display text-[32px] leading-tight font-medium tabular-nums">40+</dd>
               <dd className="mt-2 text-sm leading-relaxed text-white/85">From response pipelines to meeting-to-action workflows.</dd>
-            </div>
-            <div>
-              <dt className="text-sm text-white/90">Weekly hours saved</dt>
-              <dd className="mt-2 font-display text-[32px] leading-tight font-medium tabular-nums"><NumberTicker value={5} suffix="+ hours" className="text-white" /></dd>
-              <dd className="mt-2 text-sm leading-relaxed text-white/85">Measured on implementation clients after handoff.</dd>
             </div>
             <div>
               <dt className="text-sm text-white/90">Time to self-sufficiency</dt>
