@@ -41,15 +41,16 @@ Set one or more in the cron environment only: `PERPLEXITY_API_KEY`, `ANTHROPIC_A
 Two jobs in the nodecode cron cell. Add them from a nodecode session:
 
 ```lisp
-(cron:add "every monday 9am"
+(cron:add "every monday 2am"
   "Run the SEO/GEO weekly job in ~/Work/ArmchairFuturistLanding. Run node scripts/seo-weekly.mjs, read seo/reports/<today>.md, open PRs for technical flags only. No direct pushes. No messages to people. Report the PR links as your answer."
   :name "seo-geo-weekly" :cwd "/home/alex/Work/ArmchairFuturistLanding" :timeout-minutes 30)
 
-(cron:add "every other monday 9:30am"
+(cron:add "every monday 3am"
   "Run the SEO/GEO biweekly job in ~/Work/ArmchairFuturistLanding. Run node scripts/seo-biweekly.mjs, read seo/reports/<today>-drafts.md, open one PR per approved brief. No auto-publish. No messages to people. Report the PR links as your answer."
   :name "seo-geo-biweekly" :cwd "/home/alex/Work/ArmchairFuturistLanding" :timeout-minutes 60)
 ```
 
+Times are overnight local (02:00 weekly, 03:00 biweekly) so PRs wait for morning review. No step needs Alex online.
 If the wall-clock form differs, use `(help :cron)` in the session and adapt. Pin model, provider and base_url per job. Keep toolsets restricted. A failed fire posts to Telegram via the existing failure hook.
 
 ## Guardrails
