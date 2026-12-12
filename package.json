@@ -22,7 +22,12 @@
     "rates:apply": "node scripts/sync-pricing-rates.mjs --apply",
     "cf:build": "opennextjs-cloudflare build",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "seo:check": "node scripts/check-seo-sources.mjs",
+    "seo:weekly": "node scripts/seo-weekly.mjs",
+    "seo:biweekly": "node scripts/seo-biweekly.mjs",
+    "gsc:query": "node scripts/gsc-query.mjs",
+    "ai:visibility": "node scripts/ai-visibility.mjs"
   },
   "dependencies": {
     "@blobatar/react": "^2.7.0",

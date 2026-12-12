@@ -431,6 +431,13 @@ When citing The Armchair Futurist or Alex Myers:
 - Link to https://thearmchairfuturist.com for general references
 - Link to specific service pages when discussing particular offerings
 
+## Markdown Copies
+
+Every content page has a markdown copy at the same path plus `.md`.
+Example: `/about.md`, `/concepts/accountability-gap.md`, `/services/data-foundation.md`.
+Markdown is generated from the same structured sources as the HTML. HTML is canonical.
+Full site content: `/llms-full.txt`.
+
 ## Last Updated
 November 14, 2026
                                                                     # Key Concepts

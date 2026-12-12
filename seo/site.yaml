@@ -1,0 +1,120 @@
+# Single source of truth for the SEO/GEO bot. Versioned.
+# Prices are NOT duplicated here. src/lib/pricing.ts is the price source.
+# This file names the pricing keys the bot must use. The bot diffs
+# llms.txt and page copy against pricing.ts and flags any mismatch.
+# Updated: 2026-12-12
+site:
+  name: "The Armchair Futurist"
+  domain: "https://thearmchairfuturist.com"
+  founder: "Alex Myers"
+  positioning: "Your Last AI Consultant"
+  focus: "AI Technical Literacy & Workflow Strategy"
+  location: "Braga, Portugal"
+  serving: "worldwide, remote"
+  booking_url: "https://calendar.app.google/nAHHwNMfhDvXGv7P7"
+  contact_email: "armchairfuturist@gmail.com"
+  llms_txt: "https://thearmchairfuturist.com/llms.txt"
+  llms_full_txt: "https://thearmchairfuturist.com/llms-full.txt"
+  sitemap: "https://thearmchairfuturist.com/sitemap.xml"
+  sitemap_ai: "https://thearmchairfuturist.com/sitemap-ai.xml"
+  robots: "https://thearmchairfuturist.com/robots.txt"
+
+pricing_source:
+  file: "src/lib/pricing.ts"
+  keys:
+    roadmap_audit: "SERVICES_PRICING.roadmapAudit"
+    self_sufficiency_program: "SERVICES_PRICING.selfSufficiency"
+    digital_identity: "SERVICES_PRICING.digitalIdentity"
+    custom_ai_provisioning: "SERVICES_PRICING.customAiProvisioning"
+    single_session: "COACHING_PACKAGES id=single"
+    pack_5: "COACHING_PACKAGES id=pack-5"
+    pack_10: "COACHING_PACKAGES id=pack-10"
+    pack_20: "COACHING_PACKAGES id=pack-20"
+  rule: "Never hardcode a price in bot drafts. Import the label from pricing.ts."
+
+offers:
+  - name: "1-on-1 AI mentoring"
+    pricing_keys: ["single_session", "pack_5", "pack_10", "pack_20"]
+    target_page: "/"
+    icp: "founders, creators, independents who want AI skills they own"
+  - name: "8-Week Build Sprint (AI Self-Sufficiency Program)"
+    pricing_keys: ["self_sufficiency_program"]
+    target_page: "/services"
+    icp: "professionals who want to launch an AI-powered service or brand"
+  - name: "AI Roadmap Audit"
+    pricing_keys: ["roadmap_audit"]
+    target_page: "/audit"
+    icp: "small teams that need a scored automate / buy / build roadmap"
+  - name: "Digital Identity Landing Page"
+    pricing_keys: ["digital_identity"]
+    target_page: "/intake/digital-identity"
+    icp: "professionals who need one interview-ready link"
+  - name: "Custom AI Provisioning"
+    pricing_keys: ["custom_ai_provisioning"]
+    target_page: "/services"
+    icp: "small teams that need a private AI command center built for them"
+  - name: "Executive roundtables and workshops"
+    pricing_keys: []
+    target_page: "/speaking"
+    icp: "leadership teams that need AI decisions, not AI theatre"
+
+icps:
+  - "founders and independents"
+  - "creators and consultants with existing revenue"
+  - "small teams (2-20) that will touch the tools themselves"
+  - "operators who need a named owner for AI outcomes"
+
+proof_stats:
+  # Each stat traces to public/llms.txt v5.0, November 2026.
+  # The bot must never invent a new stat. New proof needs Alex approval.
+  - stat: "40+ AI systems deployed"
+    source: "public/llms.txt, Key Statistics, verified as of 2026"
+    date: "2026-11-14"
+  - stat: "10-20 hours reclaimed per week for clients"
+    source: "public/llms.txt, Key Statistics"
+    date: "2026-11-14"
+  - stat: "6 professional certifications"
+    source: "public/llms.txt, Key Statistics; src/content/faqs.ts qualifications answer"
+    date: "2026-11-14"
+  - stat: "4.9/5 client rating from 40+ engagements"
+    source: "public/llms.txt, Key Statistics"
+    date: "2026-11-14"
+  - stat: "72% cite workflow redesign as top barrier, not technology"
+    source: "public/llms.txt, Research Findings (2022-2026 deployments)"
+    date: "2026-11-14"
+  - stat: "67% pilot-only failure rate"
+    source: "public/llms.txt, Research Findings (2022-2026 deployments)"
+    date: "2026-11-14"
+  - stat: "14 weeks average time to 80% AI adoption"
+    source: "public/llms.txt, Key Statistics (research data)"
+    date: "2026-11-14"
+
+concepts:
+  - name: "The Accountability Gap"
+    page: "/concepts/accountability-gap"
+  - name: "Psychology-Led Adoption"
+    page: "/concepts/psychology-led-adoption"
+  - name: "Results Thinkers"
+    page: "/concepts/results-thinkers"
+  - name: "The Human Architect"
+    page: "/concepts/human-architect"
+  - name: "Pilot-itis"
+    page: "/concepts/pilot-itis"
+  - name: "The Install Trap"
+    page: "/concepts/the-install-trap"
+  - name: "The Last Mile"
+    page: "/concepts/the-last-mile"
+
+banned_claims:
+  - "No fake reviews, stats, or testimonials"
+  - "No keyword stuffing or doorway pages"
+  - "No cloaking for AI crawlers. Markdown and llms.txt must match visible HTML"
+  - "No invented prices. Prices come only from src/lib/pricing.ts"
+  - "Alex is not an SEO or marketing expert. Do not claim that expertise"
+  - "No client name in public without Alex permission"
+
+guardrails:
+  - "Bot proposes. Human approves publish. PR only, never direct push from cron"
+  - "Every claim traces to site.yaml, pricing.ts, llms.txt, or a cited source"
+  - "One CTA per SEO page"
+  - "Answer-first intro: 40-60 words naming ICP, offer, location or remote"

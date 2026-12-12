@@ -1,0 +1,29 @@
+url,primary_query,icp,last_updated,schema_types,internal_links_in,internal_links_out,priority,status
+/,Who can help a small team actually adopt AI agents?,founders and independents,2026-12-09,WebSite;Organization;Person;ProfessionalService;FAQPage,0,7,1.0,live
+/about,AI consultant for founders in Portugal or remote worldwide?,founders and independents,2026-11-30,Person;Organization,150,5,0.9,live
+/research,What does the research say about AI adoption?,founders and independents,2026-11-18,Article,2,3,0.8,live
+/blog/ai-consultant-vs-ai-agency,How is an AI consultant different from an AI agency?,founders and independents,2026-11-18,Article,0,3,0.8,live
+/assessment,What is the best first step before buying AI tools?,small teams,2026-11-25,WebPage,15,0,0.8,live
+/audit,What does an AI Roadmap Audit include?,small teams,2026-11-25,Service,11,0,0.7,live
+/concepts,What concepts explain why AI adoption stalls?,founders and independents,2026-11-30,CollectionPage,4,8,0.7,live
+/concepts/accountability-gap,What is the Accountability Gap in AI adoption?,operators,2026-11-30,Article;FAQPage,10,10,0.6,live
+/concepts/the-install-trap,What is the Install Trap with AI agents?,operators,2026-11-30,Article;FAQPage,3,10,0.6,live
+/concepts/psychology-led-adoption,What is Psychology-Led Adoption for AI teams?,small teams,2026-11-30,Article;FAQPage,8,11,0.6,live
+/concepts/results-thinkers,What are Results Thinkers in AI adoption?,small teams,2026-11-30,Article;FAQPage,6,11,0.6,live
+/concepts/human-architect,What is the Human Architect role in AI adoption?,operators,2026-11-30,Article;FAQPage,4,10,0.6,live
+/concepts/pilot-itis,Why do AI pilots fail to reach production?,operators,2026-11-30,Article;FAQPage,6,10,0.6,live
+/concepts/the-last-mile,What is the Last Mile problem with AI agents?,founders and independents,2026-11-30,Article;FAQPage,3,5,0.6,live
+/case-studies,How much time can AI workflow automation reclaim per week?,founders and independents,2026-11-30,CollectionPage,3,7,0.7,live
+/testimonials,What results do clients get from AI mentoring?,founders and independents,2026-11-30,CollectionPage,2,0,0.7,live
+/services,Who can help a small team actually adopt AI agents?,small teams,2026-11-30,Service;OfferCatalog,14,8,0.8,live
+/services/data-foundation,What should a small team automate first with AI?,small teams,2026-11-30,Service,4,9,0.7,live
+/services/revenue-operations,How do I fix handoffs between sale and renewal with AI?,small teams,2026-11-30,Service,4,11,0.7,live
+/services/visibility,How do I see performance workload and margin in one place?,small teams,2026-11-30,Service,4,8,0.7,live
+/services/frontline-help,How do I handle repeat intake and support with AI?,small teams,2026-11-30,Service,4,9,0.7,live
+/speaking,Who can facilitate an AI strategy workshop for leaders?,leadership teams,2026-11-30,Service,2,1,0.6,live
+/how-i-work,How do I get my team to actually use AI tools daily?,small teams,2026-11-30,Article,1,4,0.7,live
+/glossary,What do AI adoption terms mean?,founders and independents,2026-11-30,DefinedTermSet,2,0,0.7,live
+/blog,What does Alex write about AI adoption?,founders and independents,2026-11-30,Blog,2,0,0.6,live
+/intake/digital-identity,What does a Digital Identity landing page cost?,professionals,2026-11-30,Service,0,0,0.5,live
+/privacy-policy,How does the site handle privacy?,all visitors,2026-11-30,WebPage,0,0,0.3,live
+/terms-of-service,What are the terms of service?,all visitors,2026-11-30,WebPage,0,0,0.3,live

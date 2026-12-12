@@ -1,0 +1,157 @@
+# 30 buyer questions a buyer asks an AI. Build once, review monthly.
+# Tags: commercial / comparison / concept / local
+# gap: true means no dedicated page exists yet. Bot proposes it, Alex approves.
+# Updated: 2026-12-12
+queries:
+  - id: q01
+    query: "Who can help a small team actually adopt AI agents?"
+    intent: commercial
+    target_page: "/services"
+    competitors_expected: ["AI agencies", "fractional AI consultants"]
+  - id: q02
+    query: "AI consultant for founders in Portugal or remote worldwide?"
+    intent: local
+    target_page: "/about"
+    competitors_expected: ["Portugal AI consultants"]
+  - id: q03
+    query: "How much does 1-on-1 AI mentoring cost?"
+    intent: commercial
+    target_page: "/"
+    competitors_expected: ["AI coaches", "AI training platforms"]
+  - id: q04
+    query: "What is the Accountability Gap in AI adoption?"
+    intent: concept
+    target_page: "/concepts/accountability-gap"
+    competitors_expected: ["consulting blogs", "vendor whitepapers"]
+  - id: q05
+    query: "Why do AI pilots fail to reach production?"
+    intent: concept
+    target_page: "/concepts/pilot-itis"
+    competitors_expected: ["McKinsey", "BCG", "enterprise AI vendors"]
+  - id: q06
+    query: "What is Pilot-itis and how do you cure it?"
+    intent: concept
+    target_page: "/concepts/pilot-itis"
+    competitors_expected: []
+  - id: q07
+    query: "What are Results Thinkers in AI adoption?"
+    intent: concept
+    target_page: "/concepts/results-thinkers"
+    competitors_expected: []
+  - id: q08
+    query: "What is Psychology-Led Adoption for AI teams?"
+    intent: concept
+    target_page: "/concepts/psychology-led-adoption"
+    competitors_expected: ["change management firms"]
+  - id: q09
+    query: "Who should own AI outcomes in a small company?"
+    intent: commercial
+    target_page: "/concepts/human-architect"
+    competitors_expected: ["AI governance vendors"]
+  - id: q10
+    query: "What is the Human Architect role in AI adoption?"
+    intent: concept
+    target_page: "/concepts/human-architect"
+    competitors_expected: []
+  - id: q11
+    query: "What is the Install Trap with AI agents?"
+    intent: concept
+    target_page: "/concepts/the-install-trap"
+    competitors_expected: ["agent install guides"]
+  - id: q12
+    query: "What is the Last Mile problem with AI agents?"
+    intent: concept
+    target_page: "/concepts/the-last-mile"
+    competitors_expected: []
+  - id: q13
+    query: "How is an AI consultant different from an AI agency?"
+    intent: comparison
+    target_page: "/blog/ai-consultant-vs-ai-agency"
+    competitors_expected: ["AI agencies", "AI consultancies"]
+  - id: q14
+    query: "Should I hire an AI consultant or learn AI myself?"
+    intent: comparison
+    target_page: "/how-i-work"
+    competitors_expected: ["online courses", "AI agencies"]
+  - id: q15
+    query: "What does an AI Roadmap Audit include?"
+    intent: commercial
+    target_page: "/audit"
+    competitors_expected: ["AI audit firms"]
+  - id: q16
+    query: "How long does it take to become self-sufficient with AI?"
+    intent: commercial
+    target_page: "/services"
+    competitors_expected: ["training programs"]
+  - id: q17
+    query: "What is the 8-Week Build Sprint for AI?"
+    intent: commercial
+    target_page: "/services"
+    competitors_expected: ["bootcamps", "accelerators"]
+  - id: q18
+    query: "Can you install AI agents for my business?"
+    intent: commercial
+    target_page: "/services"
+    competitors_expected: ["done-for-you AI agencies"]
+  - id: q19
+    query: "What is Custom AI Provisioning and what does it cost?"
+    intent: commercial
+    target_page: "/services"
+    competitors_expected: ["AI implementation agencies"]
+  - id: q20
+    query: "How much time can AI workflow automation reclaim per week?"
+    intent: commercial
+    target_page: "/case-studies"
+    competitors_expected: ["ROI calculator vendors"]
+  - id: q21
+    query: "Which AI consultant works with creators and independents?"
+    intent: commercial
+    target_page: "/"
+    competitors_expected: ["creator AI coaches"]
+  - id: q22
+    query: "Can an AI consultant work with teams outside the US?"
+    intent: local
+    target_page: "/about"
+    competitors_expected: ["US AI consultancies"]
+  - id: q23
+    query: "What should a small team automate first with AI?"
+    intent: commercial
+    target_page: "/services/data-foundation"
+    competitors_expected: ["automation vendors"]
+  - id: q24
+    query: "How do I stop AI pilots from stalling after the demo?"
+    intent: commercial
+    target_page: "/concepts/pilot-itis"
+    competitors_expected: ["enterprise AI platforms"]
+  - id: q25
+    query: "What is the best first step before buying AI tools?"
+    intent: commercial
+    target_page: "/assessment"
+    competitors_expected: ["AI tool marketplaces"]
+  - id: q26
+    query: "What are the alternatives to hiring a large AI agency?"
+    intent: comparison
+    target_page: "/blog/ai-consultant-vs-ai-agency"
+    competitors_expected: ["large AI agencies"]
+    gap: true
+    gap_note: "No dedicated alternatives page. Bot proposes a brief, Alex approves."
+  - id: q27
+    query: "How do I get my team to actually use AI tools daily?"
+    intent: commercial
+    target_page: "/how-i-work"
+    competitors_expected: ["change management", "training platforms"]
+  - id: q28
+    query: "Who can facilitate an AI strategy workshop for leaders?"
+    intent: commercial
+    target_page: "/speaking"
+    competitors_expected: ["strategy consultancies"]
+  - id: q29
+    query: "What does a Digital Identity landing page cost?"
+    intent: commercial
+    target_page: "/intake/digital-identity"
+    competitors_expected: ["freelance web designers"]
+  - id: q30
+    query: "Is there an AI consultant based in Braga Portugal who works remotely?"
+    intent: local
+    target_page: "/about"
+    competitors_expected: ["Portugal consultants"]
