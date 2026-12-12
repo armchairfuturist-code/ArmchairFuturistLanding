@@ -15,7 +15,7 @@ export default function CommunityAnchor() {
           src="/braga-ai-builders-preview.jpg"
           alt=""
           fill
-          className="object-cover object-top opacity-20"
+          className="h-full w-full object-cover object-top opacity-20"
           sizes="100vw"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/90 to-ink/70" />

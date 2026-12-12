@@ -249,20 +249,20 @@ export function formatServicePrice(
 
 /**
  * Canonical dual-label price strings. Policy (2026-08-31 critique): every
- * price on every surface shows both currencies, "$297 · €247", so no
+ * price on every surface shows both currencies, "$297 (€247)", so no
  * surface depends on a toggle and no visitor sees a currency they didn't
  * choose. Format helpers here are the single source of truth for UI,
  * emails, FAQs, and schema.
  */
 export function formatDualPrice(amountUSD: number, amountEUR: number): string {
-  return `$${amountUSD.toLocaleString('en-US')} · €${amountEUR.toLocaleString('en-US')}`;
+  return `$${amountUSD.toLocaleString('en-US')} (€${amountEUR.toLocaleString('en-US')})`;
 }
 
-/** Dual-label range: "$1,000–$5,000 · €850–€4,250". */
+/** Dual-label range: "$1,000–$5,000 (€850–€4,250)". */
 export function formatDualRange(
   minUSD: number, maxUSD: number, minEUR: number, maxEUR: number,
 ): string {
-  return `$${minUSD.toLocaleString('en-US')}–$${maxUSD.toLocaleString('en-US')} · €${minEUR.toLocaleString('en-US')}–€${maxEUR.toLocaleString('en-US')}`;
+  return `$${minUSD.toLocaleString('en-US')}–$${maxUSD.toLocaleString('en-US')} (€${minEUR.toLocaleString('en-US')}–€${maxEUR.toLocaleString('en-US')})`;
 }
 
 /** Roadmap Audit launch price, dual label. */

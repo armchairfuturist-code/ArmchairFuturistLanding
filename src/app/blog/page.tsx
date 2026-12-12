@@ -18,6 +18,11 @@ const monthName = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numer
 const months = Map.groupBy(writing, (entry) => entry.date.slice(0, 7));
 const earliest = writing.at(-1);
 
+/** Feed titles arrive as published; strip leading emoji so links stay plain text. */
+function stripTitleDecor(title: string): string {
+  return title.replace(/^[\s\u2190-\u2BFF\uFE0F\u200D\uD800-\uDFFF]+/, '').trim();
+}
+
 export default function BlogPage() {
   return (
     <main id="main-content" className="bg-canvas px-4 py-16 md:px-6 md:py-24">
@@ -36,10 +41,10 @@ export default function BlogPage() {
         <section className="mt-10" aria-labelledby="projects-heading">
           <h2 id="projects-heading" className="font-heading text-2xl font-medium">Selected public projects</h2>
           <ul className="mt-3 space-y-2 text-charcoal">
-            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/novel-writer-harness">StoryForge</a> — a novel-writing system that starts with a single premise.</li>
-            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/github-fingerprint">GitHub Fingerprint</a> — a skill profile built from public contributions.</li>
-            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/Investment-Research-System">Atlas</a> — investment research that compares competing views of a market.</li>
-            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/Market-Immune-System">Market Immune System</a> — a dashboard for signals of financial stress.</li>
+            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/novel-writer-harness">StoryForge</a>: a novel-writing system that starts with a single premise.</li>
+            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/github-fingerprint">GitHub Fingerprint</a>: a skill profile built from public contributions.</li>
+            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/Investment-Research-System">Atlas</a>: investment research that compares competing views of a market.</li>
+            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/Market-Immune-System">Market Immune System</a>: a dashboard for signals of financial stress.</li>
           </ul>
         </section>
         <section className="mt-12" aria-labelledby="archive-heading">
@@ -60,9 +65,9 @@ export default function BlogPage() {
                   {entries.map((entry) => (
                     <li key={entry.href}>
                       <a href={entry.href} className="group block py-3">
-                        <span className={`font-medium ${linkClass}`}>{entry.title}</span>
+                        <span className={`font-medium ${linkClass}`}>{stripTitleDecor(entry.title)}</span>
                         <span className="block text-sm text-graphite">
-                          <time dateTime={entry.date}>{entry.date.slice(0, 10)}</time> · {entry.kind === 'article' ? 'Read here' : 'Original only'}
+                          <time dateTime={entry.date}>{entry.date.slice(0, 10)}</time> – {entry.kind === 'article' ? 'Read here' : 'Original only'}
                         </span>
                       </a>
                     </li>

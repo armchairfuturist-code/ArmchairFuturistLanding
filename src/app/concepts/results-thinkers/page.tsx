@@ -224,11 +224,11 @@ export default function ResultsThinkersPage() {
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It\'s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A personality type or permanent trait: it\'s observable behavior in context</li>
-                <li>• An excuse to ignore everyone else: Process Guardians need structural roles</li>
-                <li>• Only for technical people: it\'s about orientation to uncertainty, not tools</li>
-                <li>• A hiring criterion: you find them inside your organization</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A personality type or permanent trait: it\'s observable behavior in context</li>
+                <li>An excuse to ignore everyone else: Process Guardians need structural roles</li>
+                <li>Only for technical people: it\'s about orientation to uncertainty, not tools</li>
+                <li>A hiring criterion: you find them inside your organization</li>
               </ul>
             </div>
           </BlurFade>

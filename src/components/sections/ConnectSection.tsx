@@ -157,7 +157,7 @@ export default function ConnectSection() {
                   Message received.
                 </p>
                 <p className="mt-1.5 text-sm text-white/80">A reply from me, with no pitch attached to it.</p>
-                <p className="mt-4 font-mono text-sm  text-white/80">Received · I reply to every note</p>
+                <p className="mt-4 font-mono text-sm  text-white/80">Received. I reply to every note.</p>
               </motion.div>
             ) : (
               <motion.form

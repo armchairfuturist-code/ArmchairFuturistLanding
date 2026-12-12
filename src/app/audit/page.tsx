@@ -28,9 +28,8 @@ export default function AuditPage() {
           to buy, and what to build. In that order.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          <span className="font-bold text-ink">{AUDIT_PRICE_LABEL}</span>{" "}
-          launch pricing (normally {AUDIT_LIST_LABEL}) while the format is
-          new. If the audit doesn&apos;t map at least three concrete, ranked
+          Launch price <span className="font-bold text-ink">{AUDIT_PRICE_LABEL}</span>,
+          normally {AUDIT_LIST_LABEL}, while the format is new. If the audit doesn&apos;t map at least three concrete, ranked
           actions for your business, you don&apos;t pay.
         </p>
 

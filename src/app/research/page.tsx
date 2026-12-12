@@ -66,7 +66,7 @@ export default function ResearchPage() {
 
         <header className="mt-6 mb-10">
           <p className="font-mono text-sm  text-hp-electric mb-3">
-            Original Research · 2022–2026
+            Original research, 2022–2026
           </p>
           <h1 className="font-heading text-display font-medium text-ink mb-4">
             AI Adoption Benchmarks: Why 67% of Pilots Stall and How Teams Reach 80% Adoption

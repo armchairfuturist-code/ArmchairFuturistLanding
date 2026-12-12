@@ -84,7 +84,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
                 fill
                 draggable={false}
                 priority={i === 0}
-                className="select-none object-cover"
+                className="h-full w-full select-none object-cover"
                 sizes="(max-width: 768px) 100vw, 1024px"
               />
             </div>
@@ -144,7 +144,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
         </div>
         <p className="font-mono text-sm  text-charcoal">
           <span aria-live="polite">
-            {String(index + 1).padStart(2, "0")} / {String(photos.length).padStart(2, "0")}
+            {index + 1} / {photos.length}
           </span>
         </p>
       </div>

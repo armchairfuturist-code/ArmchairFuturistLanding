@@ -162,7 +162,7 @@ export function buildLeadProspectEmail(data: LeadProspectData): string {
     headerTitle: `Thanks for signing up, ${displayNameHtml}`,
     bodyHtml,
     footerHtml: `
-      <p style="margin:0;font-size:12px;color:#9ca3af;">Alex Myers · The Armchair Futurist · <a href="https://thearmchairfuturist.com" style="color:${EMAIL_BRAND.accentColor};text-decoration:none;">thearmchairfuturist.com</a></p>
+      <p style="margin:0;font-size:12px;color:#9ca3af;">Alex Myers, The Armchair Futurist, <a href="https://thearmchairfuturist.com" style="color:${EMAIL_BRAND.accentColor};text-decoration:none;">thearmchairfuturist.com</a></p>
       <p style="margin:4px 0 0;font-size:11px;color:#9ca3af;">If you didn't sign up for this, you can safely ignore this email.</p>`,
   });
 }

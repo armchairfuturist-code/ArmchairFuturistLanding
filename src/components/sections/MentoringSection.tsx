@@ -57,17 +57,17 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
             ${usd.total.toLocaleString()}
           </span>
           <span className="text-lg text-graphite tabular-nums">
-            · €{eur.total.toLocaleString()}
+            or €{eur.total.toLocaleString()}
           </span>
           <span className="text-sm text-graphite tabular-nums">
             {pkg.sessions > 1
-              ? ` ($${usd.perSession.toLocaleString()} · €${eur.perSession}/session)`
-              : `/session`}
+              ? `($${usd.perSession.toLocaleString()} or €${eur.perSession} a session)`
+              : "a session"}
           </span>
         </div>
 
         <p className="text-xs text-graphite mb-3 tabular-nums font-mono ">
-          {pkg.sessions} {pkg.sessions === 1 ? "session" : "sessions"} · 60 min
+          {pkg.sessions} {pkg.sessions === 1 ? "session" : "sessions"}, 60 min
           each
         </p>
 
@@ -164,20 +164,16 @@ export default function MentoringSection() {
               viewport={{ once: true }}
               className="grid md:grid-cols-3 gap-8 md:gap-6 relative"
             >
-              {pillars.map((pillar, index) => (
+              {pillars.map((pillar) => (
                 <motion.div
                   key={pillar.title}
                   variants={staggerItem}
                   className="relative"
                 >
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="inline-flex items-center justify-center h-10 w-10 rounded-hp-lg font-display text-lg font-bold bg-hp-electric text-white">
-                      {String(index + 1).padStart(2, "0")}
+                    <span className="inline-flex items-center justify-center h-10 w-10 rounded-hp-lg bg-hp-electric text-white">
+                      <pillar.icon className="h-5 w-5" aria-hidden="true" />
                     </span>
-                    <pillar.icon
-                      className="h-5 w-5 text-hp-electric"
-                      aria-hidden="true"
-                    />
                   </div>
                   <h3 className="text-xl font-display font-medium text-ink mb-2 leading-snug">
                     {pillar.title}

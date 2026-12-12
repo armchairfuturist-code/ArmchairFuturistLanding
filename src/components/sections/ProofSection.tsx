@@ -113,7 +113,7 @@ export default function ProofSection() {
               <article key={study.index} className="grid gap-4 py-6 md:grid-cols-3 md:gap-8">
                 <div>
                   <h3 className="font-display text-2xl leading-tight font-medium text-ink">{study.title}</h3>
-                  <p className="mt-2 text-sm text-graphite">{study.client} · {study.timeline}</p>
+                  <p className="mt-2 text-sm text-graphite">{study.client}, {study.timeline}</p>
                 </div>
                 <div className="max-w-2xl space-y-4 text-base leading-relaxed text-charcoal md:col-span-2">
                   <p>{study.problem}</p>

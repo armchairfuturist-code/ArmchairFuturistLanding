@@ -62,7 +62,7 @@ export const SERVICE_PATHS: ServicePath[] = [
       {
         name: "1-on-1 AI Guidance",
         priceKey: "guidanceRange",
-        tag: "5 · 10 · 20 Packs",
+        tag: "5, 10 and 20 packs",
         description:
           "Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room; most clients get there in eight to ten weeks. Most people start with five and scale up once they know what the work asks.",
         features: [
@@ -223,12 +223,12 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Data Consolidation",
         content:
-          "Pipelines pull scattered sheets and inbox threads into one system you can query. Nightly sync. Dedupe rules you can read. We map your existing Drive folders and Sheets so nothing is migrated — only connected.",
+          "Pipelines pull scattered sheets and inbox threads into one system you can query. Nightly sync. Dedupe rules you can read. We map your existing Drive folders and Sheets so nothing is migrated, only connected.",
       },
       {
         title: "Company Rollout",
         content:
-          "Once the foundation is live, we connect it to your CRM, shared drives, and internal SOPs so every team member works from the same source. Staff stop putting client data into personal accounts because the company account has what they need and the guardrails to keep it safe. This is where most companies stall: they build a great pilot but can't get their team to adopt it consistently. We handle both — the tech and the change management.",
+          "Once the foundation is live, we connect it to your CRM, shared drives, and internal SOPs so every team member works from the same source. Staff stop putting client data into personal accounts because the company account has what they need and the guardrails to keep it safe. This is where most companies stall: they build a great pilot but can't get their team to adopt it consistently. We handle both: the tech and the change management.",
       },
       {
         title: "Internal Knowledge Base",
@@ -261,7 +261,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "One source of truth for the workflows your team and AI share.",
     hubDescription:
       "One place for data, SOPs, and workflows. Pipelines pull scattered sheets and inbox threads into one system you can query. AI answers from your SOPs and cites the source.",
-    covers: "Context Layer · Data Consolidation · Company Rollout · Internal Knowledge Base",
+    covers: "Context Layer, Data Consolidation, Company Rollout, Internal Knowledge Base",
   },
   {
     slug: "revenue-operations",
@@ -298,7 +298,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Client Portal",
         content:
-          "One login where clients see project status, files, invoices, and reports instead of emailing the team for updates. They get what they need without interrupting your staff. The portal pulls from your CRM, project tools, and accounting system — no manual updates required.",
+          "One login where clients see project status, files, invoices, and reports instead of emailing the team for updates. They get what they need without interrupting your staff. The portal pulls from your CRM, project tools, and accounting system, no manual updates required.",
       },
       {
         title: "Automated Reporting",
@@ -333,7 +333,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "The handoffs, documents, and reporting between sale and renewal.",
     hubDescription:
       "Onboarding, pipeline, documents, reporting, and billing that run without copy-paste. Deals get touched. Reports build themselves. Invoices match the work.",
-    covers: "Onboarding · Pipeline · Quoting · Client Portal · Reporting · Billing",
+    covers: "Onboarding, Pipeline, Quoting, Client Portal, Reporting, Billing",
   },
   {
     slug: "visibility",
@@ -365,7 +365,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "ROI Observability",
         content:
-          "Baselines measured before the build, live dashboard after. Leadership sees what each AI dollar returns with source-traced numbers from CRM, ERP, and accounting. No guesswork — just proof that travels up the org chart.",
+          "Baselines measured before the build, live dashboard after. Leadership sees what each AI dollar returns with source-traced numbers from CRM, ERP, and accounting. No guesswork, just proof that travels up the org chart.",
       },
     ],
     keep:
@@ -391,7 +391,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "The source-traceable view of performance, workload, and margin.",
     hubDescription:
       "Dashboards and capacity views pull from CRM, ad platforms, and books. You see who holds too much and what pays before month end.",
-    covers: "Automated Reporting · Capacity Tracking · ROI Observability",
+    covers: "Automated Reporting, Capacity Tracking, ROI Observability",
   },
   {
     slug: "frontline-help",
@@ -453,7 +453,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "Repeat intake and support with a clean human handoff.",
     hubDescription:
       "Agents take scheduling, intake, and repeat support questions. Overlapping seats go. Model spend drops while output holds.",
-    covers: "Inbound Voice & Chat Agents · Ops Agents · SaaS Consolidation · Cost Reduction",
+    covers: "Inbound Voice & Chat Agents, Ops Agents, SaaS Consolidation, Cost Reduction",
   },
 ] as const;
 

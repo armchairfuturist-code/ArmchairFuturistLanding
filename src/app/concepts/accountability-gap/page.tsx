@@ -203,11 +203,11 @@ export default function AccountabilityGapPage() {
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It\'s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A technology problem that better AI tools can solve</li>
-                <li>• A training problem that more workshops can fix</li>
-                <li>• A communication problem that better documentation addresses</li>
-                <li>• Temporary: it requires structural change, not band-aids</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A technology problem that better AI tools can solve</li>
+                <li>A training problem that more workshops can fix</li>
+                <li>A communication problem that better documentation addresses</li>
+                <li>Temporary: it requires structural change, not band-aids</li>
               </ul>
             </div>
           </BlurFade>

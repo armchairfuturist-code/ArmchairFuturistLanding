@@ -101,6 +101,23 @@ export default function RootLayout({
         className={`${spaceGrotesk.variable} ${manrope.variable}`}
       >
         <body>
+        {/*
+          Critical base rules, inlined so every page carries them: tabular
+          numerals everywhere numbers appear, and one global reduced-motion
+          backstop instead of per-component diligence. globals.css keeps the
+          targeted blocks; this guarantees the baseline.
+        */}
+        <style>{`
+          :root { font-variant-numeric: tabular-nums; }
+          @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+              animation-duration: 0.01ms !important;
+              animation-iteration-count: 1 !important;
+              transition-duration: 0.01ms !important;
+              scroll-behavior: auto !important;
+            }
+          }
+        `}</style>
         <ErrorBoundary>
           <SmoothScrollProvider>
             <MotionProvider>

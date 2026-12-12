@@ -45,37 +45,31 @@ const certifications = [
     name: "Certified Futurist & Long-Term Analyst (FLTA)",
     issuer: "Futures Institute",
     description: "Futures thinking, scenario planning, and long-term strategic analysis",
-    icon: "🔮"
   },
   {
     name: "Certified Change Management Professional (CCMP)",
     issuer: "ACMP",
     description: "Organizational change management methodology and implementation",
-    icon: "🔄"
   },
   {
     name: "GenAI Academy Expert",
     issuer: "GenAI Academy",
     description: "Generative AI implementation and AI-powered service design",
-    icon: "🤖"
   },
   {
     name: "Certified Enterprise Blockchain Professional (CEBP)",
     issuer: "Blockchain Council",
     description: "Distributed systems architecture and blockchain strategy",
-    icon: "⛓️"
   },
   {
     name: "Professional Scrum Master (PSM)",
     issuer: "Scrum.org",
     description: "Agile methodology and Scrum framework expertise",
-    icon: "📋"
   },
   {
     name: "Professional Agile Leadership (PAL)",
     issuer: "Scrum.org",
     description: "Organizational agility and adaptive leadership",
-    icon: "🎯"
   },
 ];
 
@@ -141,7 +135,7 @@ export default function AboutPage() {
                     src="/alexheadshot-nobg.png"
                     alt="Alex Myers - AI Guide"
                     fill
-                    className="object-cover"
+                    className="h-full w-full object-cover"
                     priority
                   />
                 </div>
@@ -222,13 +216,10 @@ export default function AboutPage() {
               <BlurFade inView key={cert.name} delay={i * 0.1}>
                 <Card className="border-border/60 hover:border-primary/30 transition-colors">
                   <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <span className="text-3xl">{cert.icon}</span>
-                      <div>
-                        <h3 className="font-heading font-bold text-foreground mb-1">{cert.name}</h3>
-                        <p className="text-xs text-muted-foreground font-mono mb-2">{cert.issuer}</p>
-                        <p className="text-sm text-foreground/80">{cert.description}</p>
-                      </div>
+                    <div>
+                      <h3 className="font-heading font-bold text-foreground mb-1">{cert.name}</h3>
+                      <p className="text-xs text-muted-foreground font-mono mb-2">{cert.issuer}</p>
+                      <p className="text-sm text-foreground/80">{cert.description}</p>
                     </div>
                   </CardContent>
                 </Card>
