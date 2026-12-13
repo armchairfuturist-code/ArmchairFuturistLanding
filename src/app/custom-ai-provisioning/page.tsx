@@ -109,7 +109,7 @@ export default function CustomAiProvisioningPage() {
           href={buildWhatsAppHref('Hi Alex, I want to request a build. Here is what I need it to do:')}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block bg-ink text-canvas font-sans font-bold px-6 py-3 rounded-lg"
+          className="inline-block bg-ink text-canvas font-sans font-bold px-6 py-3 rounded-hp-lg"
         >
           Request a build
         </a>

@@ -60,7 +60,7 @@ export default function AiMentoringPage() {
 
         <div className="space-y-4 mb-10">
           {COACHING_PACKAGES.map((pkg) => (
-            <section key={pkg.id} className="border border-ink/15 rounded-lg p-5">
+            <section key={pkg.id} className="border border-ink/15 rounded-hp-lg p-5">
               <h2 className="font-display text-xl font-medium text-ink mb-1">
                 {pkg.name} — {packLabel(pkg.id)}
               </h2>
@@ -95,7 +95,7 @@ export default function AiMentoringPage() {
           href={CALENDAR_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block bg-ink text-canvas font-sans font-bold px-6 py-3 rounded-lg"
+          className="inline-block bg-ink text-canvas font-sans font-bold px-6 py-3 rounded-hp-lg"
         >
           Book a free 15-minute strategy call
         </a>
