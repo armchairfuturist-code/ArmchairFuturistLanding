@@ -216,6 +216,8 @@ const CURATED: Curated[] = [
     title: s.heroTitle,
     description: s.heroDescription,
   })),
+  { slug: 'ai-mentoring', title: '1-on-1 AI Mentoring Cost', description: 'What 1-on-1 AI mentoring costs: single session and 5, 10, and 20-session packs, remote worldwide from Portugal.' },
+  { slug: 'custom-ai-provisioning', title: 'Custom AI Provisioning', description: 'Done-for-you AI agent installation and private command center builds, priced by scope, owned by the client.' },
   { slug: 'speaking', title: 'Speaking, Roundtables and Workshops', description: 'Facilitated AI strategy sessions for leadership teams. Move from AI discussion to AI decisions.' },
   { slug: 'how-i-work', title: 'How I Work', description: 'The method: psychology-led adoption, human-first execution, and ownership of outcomes.' },
   { slug: 'glossary', title: 'Glossary', description: 'Plain-English definitions of AI adoption terms used on this site.' },

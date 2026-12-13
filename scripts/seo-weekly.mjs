@@ -117,7 +117,7 @@ for (const path of ['/about.md', '/concepts/accountability-gap.md', '/services.m
 
 // geo:check = npm run geo:check: llms freshness AND geo maps (robots, sitemap
 // alias, booking URL, service catalog). Run both; name the one that failed.
-for (const [check, script] of [['llmsFreshness', 'scripts/check-llms-freshness.mjs'], ['geoMaps', 'scripts/check-geo-maps.mjs']]) {
+for (const [check, script] of [['llmsFreshness', 'scripts/check-llms-freshness.mjs'], ['geoMaps', 'scripts/check-geo-maps.mjs'], ['claims', 'scripts/check-claims.mjs']]) {
   try {
     const outTxt = execFileSync(process.execPath, [script], { cwd: root, encoding: 'utf8' });
     snapshot.geoChecks = { ...(snapshot.geoChecks || {}), [check]: 'pass' };
@@ -142,6 +142,28 @@ try {
 // Paid visibility probes are manual. Weekly reports never call them.
 snapshot.aiVisibility = { configured: false, status: 'not_checked', reason: 'paid citation probes are manual' };
 
+// Data-source readiness: env-based, graceful when missing. A missing source
+// is reported as unavailable with its setup step, never as zero data.
+// Setup steps live in docs/seo/RUNBOOK.md ("Data sources").
+const aiKeyNames = ['PERPLEXITY_API_KEY', 'ANTHROPIC_API_KEY', 'GEMINI_API_KEY', 'OPENAI_API_KEY'];
+snapshot.dataSources = {
+  gsc: snapshot.gscTotals.configured && !snapshot.gscTotals.unavailable
+    ? { configured: true, status: 'ok' }
+    : { configured: Boolean(snapshot.gscTotals.configured), status: 'unavailable', step: 'Grant GSC read-only access (RUNBOOK: Google Search Console)' },
+  bing: process.env.BING_WEBMASTER_KEY
+    ? { configured: true, status: 'key_present', step: 'Bing query pull not wired yet; verify property and sitemap in Bing Webmaster Tools' }
+    : { configured: false, status: 'unavailable', step: 'Add site in Bing Webmaster Tools, create API key, set BING_WEBMASTER_KEY in cron env (RUNBOOK: Bing Webmaster)' },
+  aiVisibility: {
+    configured: aiKeyNames.some((name) => process.env[name]),
+    providers: aiKeyNames.filter((name) => process.env[name]).map((name) => name.replace('_API_KEY', '').toLowerCase()),
+    status: 'not_checked',
+    step: 'Monthly manual ai-search sampling; keys in cron env only, spend needs Alex approval (RUNBOOK: AI visibility)',
+  },
+  ga4: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+    ? { configured: true, status: 'id_present_in_env' }
+    : { configured: false, status: 'unavailable', step: 'Set repo variable NEXT_PUBLIC_GA_MEASUREMENT_ID and redeploy (RUNBOOK: GA4)' },
+};
+
 // Previous snapshot for diff: the newest one with the SAME base URL and an
 // EARLIER date. A second run in one day must not diff against itself, and a
 // run against a preview URL must not diff against production.
@@ -160,6 +182,20 @@ if (prev) snapshot.priorDate = prev.date;
 const reportDir = process.env.SEO_REPORT_DIR || join(root, 'seo/reports');
 mkdirSync(reportDir, { recursive: true });
 writeFileSync(join(snapDir, `${today}.json`), JSON.stringify(snapshot, null, 2));
+
+// Ranked actions derived from this run's flags and missing data sources,
+// highest expected impact first. Report-only: a human approves any PR.
+function rankedActions(snap) {
+  const actions = [];
+  if (snap.flags.length) actions.push(`Fix ${snap.flags.length} technical flag(s) above with a PR. No direct pushes from cron.`);
+  if (snap.geoCheck !== 'pass') actions.push('Fix the failing geo/claim check first: llms.txt or schema copy drifted from pricing.ts / site.yaml.');
+  if (snap.dataSources.gsc.status !== 'ok') actions.push('Connect GSC read-only access to unlock question and long-query mining.');
+  if (!snap.dataSources.bing.configured) actions.push('Verify the Bing Webmaster property and set BING_WEBMASTER_KEY; Bing feeds AI search answers.');
+  if (!snap.dataSources.ga4.configured) actions.push('Set the NEXT_PUBLIC_GA_MEASUREMENT_ID repo variable and redeploy so GA4 records sessions.');
+  actions.push('Review seo/query-coverage.md gaps against GSC queries; propose at most 2 pages, truthful from existing offers.');
+  actions.push('Monthly: run the ai-search + competitive-intel checklist in docs/seo/RUNBOOK.md.');
+  return actions.map((action, i) => `${i + 1}. ${action}`);
+}
 
 const failing = snapshot.pages.filter((p) => p.status !== 200);
 const report = [
@@ -188,10 +224,14 @@ const report = [
   prev ? `- Previous: ${prev.date} (${prev.sitemapCount} URLs, ${prev.flags.length} flags)` : '- First snapshot. No previous run to diff against.',
   failing.length ? `- Failing pages: ${failing.map((p) => p.path).join(', ')}` : '- No failing core pages.',
   '',
+  '## Data sources',
+  '',
+  ...Object.entries(snapshot.dataSources).map(([name, source]) =>
+    `- ${name}: ${source.status}${source.status === 'ok' ? '' : ` — next step: ${source.step}`}`),
+  '',
   '## Recommended actions (ranked by expected impact)',
   '',
-  '1. Fix any technical flags above with a PR. No direct pushes from cron.',
-  '2. Grant GSC read-only access to unlock question and long-query mining.',
+  ...rankedActions(snapshot),
   '',
   'Bot proposes. Human approves publish.',
   '',

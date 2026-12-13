@@ -2,7 +2,7 @@
 # Prices are NOT duplicated here. src/lib/pricing.ts is the price source.
 # This file names the pricing keys the bot must use. The bot diffs
 # llms.txt and page copy against pricing.ts and flags any mismatch.
-# Updated: 2026-12-12
+# Updated: 2026-12-13
 site:
   name: "The Armchair Futurist"
   domain: "https://thearmchairfuturist.com"
@@ -35,7 +35,7 @@ pricing_source:
 offers:
   - name: "1-on-1 AI mentoring"
     pricing_keys: ["single_session", "pack_5", "pack_10", "pack_20"]
-    target_page: "/"
+    target_page: "/ai-mentoring"
     icp: "founders, creators, independents who want AI skills they own"
   - name: "8-Week Build Sprint (AI Self-Sufficiency Program)"
     pricing_keys: ["self_sufficiency_program"]
@@ -51,7 +51,7 @@ offers:
     icp: "professionals who need one interview-ready link"
   - name: "Custom AI Provisioning"
     pricing_keys: ["custom_ai_provisioning"]
-    target_page: "/services"
+    target_page: "/custom-ai-provisioning"
     icp: "small teams that need a private AI command center built for them"
   - name: "Executive roundtables and workshops"
     pricing_keys: []
@@ -65,29 +65,19 @@ icps:
   - "operators who need a named owner for AI outcomes"
 
 proof_stats:
-  # Each stat traces to public/llms.txt v5.0, November 2026.
-  # The bot must never invent a new stat. New proof needs Alex approval.
+  # Each stat traces to a visible page. The bot must never invent a new stat.
+  # New proof needs Alex approval. Removed 2026-12-13 (audit finding 1):
+  # aggregate hours, rating, and research percentages that traced only to
+  # llms.txt itself. Re-add only with a named source and date.
   - stat: "40+ AI systems deployed"
-    source: "public/llms.txt, Key Statistics, verified as of 2026"
-    date: "2026-11-14"
-  - stat: "10-20 hours reclaimed per week for clients"
-    source: "public/llms.txt, Key Statistics"
-    date: "2026-11-14"
+    source: "/about and homepage; src/content/faqs.ts qualifications answer"
+    date: "2026-12-13"
   - stat: "6 professional certifications"
-    source: "public/llms.txt, Key Statistics; src/content/faqs.ts qualifications answer"
-    date: "2026-11-14"
-  - stat: "4.9/5 client rating from 40+ engagements"
-    source: "public/llms.txt, Key Statistics"
-    date: "2026-11-14"
-  - stat: "72% cite workflow redesign as top barrier, not technology"
-    source: "public/llms.txt, Research Findings (2022-2026 deployments)"
-    date: "2026-11-14"
-  - stat: "67% pilot-only failure rate"
-    source: "public/llms.txt, Research Findings (2022-2026 deployments)"
-    date: "2026-11-14"
-  - stat: "14 weeks average time to 80% AI adoption"
-    source: "public/llms.txt, Key Statistics (research data)"
-    date: "2026-11-14"
+    source: "/about; src/content/faqs.ts qualifications answer"
+    date: "2026-12-13"
+  - stat: "Shannon Myers reports 10-20 hours a week returned"
+    source: "homepage Results section (src/components/sections/ProofSection.tsx); named client, her reported result, never generalize to clients as a class"
+    date: "2026-12-13"
 
 concepts:
   - name: "The Accountability Gap"
@@ -118,3 +108,23 @@ guardrails:
   - "Every claim traces to site.yaml, pricing.ts, llms.txt, or a cited source"
   - "One CTA per SEO page"
   - "Answer-first intro: 40-60 words naming ICP, offer, location or remote"
+
+# Literal phrases scripts/check-claims.mjs bans from llms.txt, the generated
+# llms source, schema, FAQ, service catalog, and pricing descriptions.
+# To retire a ban, first make the claim true and sourced on a visible page.
+claim_linter_banned:
+  - "4.9/5"
+  - "40+ engagements"
+  - "5+ hours/week guaranteed"
+  - "72%"
+  - "67%"
+  - "14 weeks"
+  - "3x faster adoption"
+  - "$10,625"
+  - "$12,000"
+  - "Managed Agent Operations"
+  - "AI Independence Incubator"
+  - "/services/governance"
+  - "10-20 hours reclaimed per week for clients"
+  - "Clients typically reclaim"
+  - "Clients reclaim 10"

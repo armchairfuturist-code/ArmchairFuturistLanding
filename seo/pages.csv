@@ -27,3 +27,5 @@ url,primary_query,icp,last_updated,schema_types,internal_links_in,internal_links
 /intake/digital-identity,What does a Digital Identity landing page cost?,professionals,2026-11-30,Service,0,0,0.5,live
 /privacy-policy,How does the site handle privacy?,all visitors,2026-11-30,WebPage,0,0,0.3,live
 /terms-of-service,What are the terms of service?,all visitors,2026-11-30,WebPage,0,0,0.3,live
+/ai-mentoring,How much does 1-on-1 AI mentoring cost?,founders and independents,2026-12-13,FAQPage,2,4,0.8,live
+/custom-ai-provisioning,What is Custom AI Provisioning and what does it cost?,small teams,2026-12-13,FAQPage,2,6,0.8,live

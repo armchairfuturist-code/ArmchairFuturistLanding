@@ -1,7 +1,8 @@
 # 30 buyer questions a buyer asks an AI. Build once, review monthly.
 # Tags: commercial / comparison / concept / local
 # gap: true means no dedicated page exists yet. Bot proposes it, Alex approves.
-# Updated: 2026-12-12
+# Updated: 2026-12-13
+# Coverage map and gap briefs: seo/query-coverage.md
 queries:
   - id: q01
     query: "Who can help a small team actually adopt AI agents?"
@@ -16,7 +17,7 @@ queries:
   - id: q03
     query: "How much does 1-on-1 AI mentoring cost?"
     intent: commercial
-    target_page: "/"
+    target_page: "/ai-mentoring"
     competitors_expected: ["AI coaches", "AI training platforms"]
   - id: q04
     query: "What is the Accountability Gap in AI adoption?"
@@ -91,12 +92,12 @@ queries:
   - id: q18
     query: "Can you install AI agents for my business?"
     intent: commercial
-    target_page: "/services"
+    target_page: "/custom-ai-provisioning"
     competitors_expected: ["done-for-you AI agencies"]
   - id: q19
     query: "What is Custom AI Provisioning and what does it cost?"
     intent: commercial
-    target_page: "/services"
+    target_page: "/custom-ai-provisioning"
     competitors_expected: ["AI implementation agencies"]
   - id: q20
     query: "How much time can AI workflow automation reclaim per week?"

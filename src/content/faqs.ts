@@ -59,7 +59,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What results can clients expect?",
     answer:
-      "Clients typically reclaim 10–20 hours a week. Session clients stop asking whether a tool is safe and start deciding what it should own. By the end of the Program, most have launched an AI-powered service or built a brand around the work.",
+      "Results vary by workflow; one named client, Shannon Myers, reports 10–20 hours a week returned. Session clients stop asking whether a tool is safe and start deciding what it should own. By the end of the Program, most have launched an AI-powered service or built a brand around the work.",
   },
   {
     question: "How are you different from other AI consultants?",
