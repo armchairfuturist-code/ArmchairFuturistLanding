@@ -94,8 +94,15 @@ copy to drift.
 ### GA4
 
 `NEXT_PUBLIC_GA_MEASUREMENT_ID` is a public measurement ID (it ships in page
-source), so it is a repo variable, not a secret. The deploy workflow passes
-it into the build; without it GA4 never loads.
+source), so it is a repo variable, not a secret. Without it GA4 never loads.
+One-time wiring still needed in `.github/workflows/deploy-cloudflare.yml`
+(the GitHub App used for the 2026-12-13 audit fixes lacks `workflows`
+permission, so this could not be pushed automatically): add to the top-level
+`env:` block, next to `CLOUDFLARE_ACCOUNT_ID`:
+
+```yaml
+  NEXT_PUBLIC_GA_MEASUREMENT_ID: ${{ vars.NEXT_PUBLIC_GA_MEASUREMENT_ID }}
+```
 
 1. In GA4, copy the Measurement ID (`G-...`) for thearmchairfuturist.com.
 2. GitHub repo > Settings > Secrets and variables > Actions > Variables >
