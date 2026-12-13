@@ -131,7 +131,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "customAiProvisioning",
         tag: "1–2 Weeks",
         description:
-          "A private AI command center, delivered: custom workflows, agent installs (OpenClaw, Hermes), API, calendar, and email integrations, on secure infrastructure. Clients reclaim 10 to 20 hours a week. Open standard, so nothing locks you in.",
+          "A private AI command center, delivered: custom workflows, agent installs (OpenClaw, Hermes), API, calendar, and email integrations, on secure infrastructure. Open standard, so nothing locks you in.",
         features: [
           "Custom business workflows",
           "Agent installation (OpenClaw, Hermes)",
@@ -492,7 +492,7 @@ export const SERVICE_HUB_HERO = {
 
 export const SERVICE_HUB_STATS = {
   proof: "40+ AI systems deployed.",
-  result: "10–20 hours a week handed back. Rated 4.9/5 across 40+ engagements.",
+  result: "Shannon Myers reports 10–20 hours a week handed back.",
 } as const;
 
 export const SERVICE_HUB_TRAINING = {

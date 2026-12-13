@@ -288,7 +288,7 @@ export default function PsychologyLedAdoptionPage() {
               Ready to Find Your Results Thinkers?
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Adoption Strategy ($10,625) identifies the 5% who will lead change in your organization 
+              Psychology-led adoption work identifies the 5% who will lead change in your organization 
               and provides coaching for leaders to manage uncertainty.
             </p>
             <Button asChild size="lg" className="font-bold">

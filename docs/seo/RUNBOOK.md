@@ -76,4 +76,72 @@ not zero. Technical findings and drafts still require separate review.
 - `public/llms.txt` must carry no NUL bytes. It did once (68 of them, and the served copy had them too). `npm run geo:check` checks the file, `scripts/gen-llms-source.mjs` refuses to generate from a file with NULs, and the weekly run checks the live bytes.
 - Markdown and llms.txt must match visible HTML. Markdown is generated from structured sources in `src/content/markdown-pages.ts`.
 - Competitor alternatives discovery is automated. Submissions and outreach are Alex only.
-- IndexNow: run `node scripts/indexnow-submit.mjs` after each deploy that changes pages.
+- IndexNow: wired into `.github/workflows/deploy-cloudflare.yml` as a non-blocking post-deploy step (`node scripts/indexnow-submit.mjs || warning`), so every merge to main pings IndexNow with the sitemap URLs. Manual run still works for a one-off.
+
+## Claim governance
+
+`seo/site.yaml` (offers, proof stats, banned claims) plus `src/lib/pricing.ts`
+(prices) are the sources of truth. `scripts/check-claims.mjs` lints
+`public/llms.txt`, the generated llms source, schema, FAQ, service catalog,
+and pricing descriptions against them; it runs inside `npm run geo:check`,
+so CI and the deploy workflow both gate on it. `public/llms.txt` is the
+concise map; `/llms-full.txt` is generated from it plus the full FAQ
+(`scripts/gen-llms-source.mjs` at prebuild) — there is no second hand-kept
+copy to drift.
+
+## Data sources
+
+### GA4
+
+`NEXT_PUBLIC_GA_MEASUREMENT_ID` is a public measurement ID (it ships in page
+source), so it is a repo variable, not a secret. Without it GA4 never loads.
+One-time wiring still needed in `.github/workflows/deploy-cloudflare.yml`
+(the GitHub App used for the 2026-12-13 audit fixes lacks `workflows`
+permission, so this could not be pushed automatically): add to the top-level
+`env:` block, next to `CLOUDFLARE_ACCOUNT_ID`:
+
+```yaml
+  NEXT_PUBLIC_GA_MEASUREMENT_ID: ${{ vars.NEXT_PUBLIC_GA_MEASUREMENT_ID }}
+```
+
+1. In GA4, copy the Measurement ID (`G-...`) for thearmchairfuturist.com.
+2. GitHub repo > Settings > Secrets and variables > Actions > Variables >
+   New repository variable: name `NEXT_PUBLIC_GA_MEASUREMENT_ID`, value the
+   `G-...` ID.
+3. Redeploy (merge to main or run the Deploy workflow manually).
+4. Verify: view page source on the homepage and confirm `gtag/js?id=G-...`
+   is present, then check GA4 Realtime.
+
+### Bing Webmaster
+
+1. Add thearmchairfuturist.com in Bing Webmaster Tools and verify ownership
+   (import from Search Console is the fast path).
+2. Submit `https://thearmchairfuturist.com/sitemap.xml`.
+3. Create an API access key and store it as `BING_WEBMASTER_KEY` in the cron
+   environment only. Never commit it.
+4. The weekly report shows `bing: key_present` once set. IndexNow already
+   pings Bing on every deploy; the key is for reading query data back.
+
+### AI visibility (monthly, manual)
+
+Weekly runs never call a paid AI API. Once a month, with Alex approval for
+spend, sample the `seo/queries.yaml` buyer questions in ChatGPT, Perplexity,
+Claude, and Gemini (keys, if used, live in the cron environment only:
+`PERPLEXITY_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`,
+`OPENAI_API_KEY`; `node scripts/ai-visibility.mjs` reports
+`configured: false` and exits 0 when none are set).
+
+Monthly ai-search + competitive-intel checklist:
+
+1. For each commercial/comparison query in `seo/queries.yaml`, record which
+   sites the AI answers cite and whether thearmchairfuturist.com is named.
+2. Note who is recommended instead (agencies, fractional consultants,
+   training platforms) and what claim or page earned the citation.
+3. Check cited facts about Alex against `seo/site.yaml`; fix drift at the
+   source page and llms.txt, never by adding unsourced claims.
+4. Compare with GSC long queries and Bing query data; update
+   `seo/query-coverage.md` gaps.
+5. Propose at most 2 page upgrades or new pages, truthful from existing
+   offers and proof, one CTA each. Alex approves before any PR.
+6. Log the month's citation rate and competitors in `seo/reports/` so the
+   trend is visible quarter to quarter.

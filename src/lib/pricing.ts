@@ -61,7 +61,7 @@ export const SERVICES_PRICING = {
     maxPriceEUR: 4250,
     currency: "USD" as const,
     description:
-      "Done-for-you private AI command center with API integrations, workflow automation, and secure infrastructure. Reclaim 10–20 hours per week.",
+      "Done-for-you private AI command center with API integrations, workflow automation, and secure infrastructure, owned by the client.",
   },
   speakingFacilitation: {
     name: "Executive Roundtables & Workshops",
