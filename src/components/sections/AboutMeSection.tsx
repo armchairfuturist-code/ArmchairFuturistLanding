@@ -2,7 +2,8 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Linkedin } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import LinkedinGlyph from "@/components/ui/LinkedinGlyph";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { VideoFacade } from "@/components/ui/VideoFacade";
 import { SITE_URL } from "@/lib/constants";
@@ -47,7 +48,7 @@ export default function AboutMeSection() {
               className="-m-2 inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center p-2 text-lc-ink/80 transition-colors hover:text-on-dark-link"
               aria-label="Alex Myers LinkedIn Profile"
             >
-              <Linkedin className="h-5 w-5" />
+              <LinkedinGlyph className="h-5 w-5" />
             </a>
           </div>
         </BlurFade>
