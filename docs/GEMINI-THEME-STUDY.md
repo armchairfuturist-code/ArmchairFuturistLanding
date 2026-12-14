@@ -27,3 +27,9 @@
 - `impeccable detect` on the live rendered homepage (`1440x900`) reported `0 anti-patterns found`.
 - Contrast ratios: `#f2faff` on `#030710` (`19.10:1`), `#cce9ff` on `#030710` (`16.00:1`), `#7fc8ff` on `#030710` (`11.14:1`), `#030710` on `#f2faff` (`19.10:1`), `#0062c7` (`--lc-azure-aa`) on `#f2faff` (`5.57:1`).
 - Preview is tailnet-only (`https://alex-asus-rogzephyrus.tail2aa58c.ts.net:8448/`) with `X-Robots-Tag: noindex, nofollow`. Production (`https://thearmchairfuturist.com/`) is untouched.
+
+## Production release: organism hero restored
+
+- Alex approved pushing this design to production with the original 3D hero kept. The WebGL organism (`OrganismHero`, dynamic `OrganismCanvas`, static SVG fallback) replaces the handoff study on the homepage; the engine and its sprite colors are unchanged.
+- The hero shell now uses the LangChain canvas, ice headline (weight 200), sky accent on "stuck with AI", and the ice WhatsApp button. The hero price line stays removed so pricing lives behind Services & Pricing.
+- Verified before push: `tsc`, 294 unit tests, `geo:check`, 268 browser checks (11 widths, 12 routes, WebGL context live, reduced-motion SVG fallback, no-JS headline and CTA), axe clean on 6 scanned pages and states.

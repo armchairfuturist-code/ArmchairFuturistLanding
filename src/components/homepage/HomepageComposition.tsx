@@ -1,4 +1,4 @@
-import { MotionStudyHero } from "@/components/homepage/motion-study/MotionStudyHero";
+import { OrganismHero } from "@/components/organism/OrganismHero";
 import SubstackSection from "@/components/sections/SubstackSection";
 import { getHomepageSections, SECTION_IDS } from "@/lib/homepage-sections";
 import { fetchSubstackPosts } from "@/lib/substack-feed";
@@ -12,7 +12,7 @@ export async function HomepageComposition() {
     <>
       {getHomepageSections().map((section) => {
         if (section.id === SECTION_IDS.hero) {
-          return <MotionStudyHero key={section.id} />;
+          return <OrganismHero key={section.id} />;
         }
         if (section.id === SECTION_IDS.substack) {
           return (

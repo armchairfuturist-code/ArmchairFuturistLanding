@@ -90,6 +90,60 @@
   @media (hover: hover) { ::-webkit-scrollbar-thumb:hover { background: var(--lc-sky); } }
 }
 
+/* Hero organism: the WebGL particle field ("3D sprites") on the LangChain canvas.
+   The engine paints its own sprite colors; only the shell is themed here. */
+.organism-hero { position: relative; min-height: 92svh; isolation: isolate; display: flex; flex-direction: column; justify-content: center; padding: 88px 4vw 32px; overflow: hidden; color: var(--lc-light); font-family: var(--lc-font-sans); -webkit-tap-highlight-color: transparent; }
+.organism-hero__wash { position: absolute; z-index: -3; inset: 0; background: radial-gradient(circle at 74% 36%, rgba(0, 109, 221, .28), transparent 28%), radial-gradient(circle at 18% 82%, rgba(13, 19, 34, .55), transparent 28%), linear-gradient(120deg, #030710, #0d1322 60%, #030710); }
+.organism-canvas { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; mix-blend-mode: screen; opacity: 1; cursor: crosshair; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.organism-fallback { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; transition: opacity .45s ease; }
+.organism-fallback.is-visible { opacity: .9; }
+.organism-noise { position: absolute; z-index: -1; inset: 0; pointer-events: none; opacity: .08; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E"); }
+.organism-hero__copy { position: relative; max-width: 1120px; margin: 8vh 0 0 8vw; }
+
+@media (min-width: 801px) {
+  .organism-hero { min-height: 82svh; justify-content: center; }
+  .organism-hero__copy { margin: 0 0 0 8vw; }
+}
+.organism-hero__copy::before { content: ""; position: absolute; z-index: -1; inset: -56px -72px -72px -8vw; pointer-events: none; background: radial-gradient(ellipse 130% 100% at 22% 40%, rgba(3, 7, 16, .88) 30%, rgba(3, 7, 16, .55) 58%, transparent 78%); }
+/* The copy paints with the HTML and rises in CSS. The H1 keeps full opacity
+   from the first frame (LCP is measured on it); only the lines under it fade. */
+@keyframes hero-rise { from { opacity: .001; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes hero-rise-solid { from { transform: translateY(16px); } to { transform: none; } }
+.organism-hero__copy > * { animation: hero-rise .42s cubic-bezier(.22, 1, .36, 1) both; }
+.organism-hero__copy > :first-child { animation-name: hero-rise-solid; }
+.organism-hero__copy > :nth-child(2) { animation-delay: .06s; }
+.organism-hero__copy > :nth-child(3) { animation-delay: .12s; }
+.organism-hero__copy > :not(:first-child) { animation-delay: calc((sibling-index() - 1) * .06s); }
+@media (prefers-reduced-motion: reduce) { .organism-hero__copy > * { animation: none; } }
+
+.organism-hero h1 { max-width: 1000px; margin: 0; font-size: clamp(2.75rem, 6.2vw, 5.75rem); font-weight: 200; letter-spacing: -.03em; line-height: 1.04; color: var(--lc-light); text-wrap: balance; }
+.organism-hero h1 em { color: var(--lc-sky); font-style: normal; }
+.organism-deck { max-width: 46ch; margin: 20px 0 0; color: var(--lc-ink); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.45; text-wrap: balance; }
+.organism-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.organism-hero__whatsapp-icon { width: 16px; height: 16px; flex-shrink: 0; }
+.organism-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 13.5px 27px; border: 1px solid transparent; border-radius: 6.75px; font-family: var(--lc-font-mono); font-size: 1rem; font-weight: 400; letter-spacing: 0; cursor: pointer; transition: transform var(--duration-press) var(--ease-out), background-color var(--duration-small) var(--ease-out), border-color var(--duration-small) var(--ease-out), color var(--duration-small) var(--ease-out); }
+/* Ice button, the one bright fill on the dark band. Night label on primary is 17.97:1. */
+.organism-button--primary { color: var(--lc-canvas); background: var(--lc-primary); }
+.organism-button--quiet { color: var(--lc-ink); border-color: var(--lc-hairline-steel); background: transparent; }
+.organism-button--text { min-height: 44px; padding: 0 8px; color: var(--lc-ink-muted); font-family: var(--lc-font-mono); font-size: 1rem; letter-spacing: 0; background: none; }
+.organism-button:active { transform: scale(0.97); }
+@media (hover: hover) and (pointer: fine) {
+  .organism-button:hover { transform: translateY(-1px); }
+  .organism-button--primary:hover { background: var(--lc-primary-hover); }
+  .organism-button--quiet:hover { color: var(--lc-light); border-color: var(--lc-sky); background: var(--lc-tint-dark); }
+  .organism-button--text:hover { color: var(--lc-light); }
+  .organism-button:hover:active { transform: translateY(-1px) scale(0.97); }
+}
+.organism-hint-copy { margin: 10px 0 0; color: var(--lc-ink-muted); font-size: 1rem; }
+
+@media (max-width: 800px) {
+  .organism-hero { padding: 76px 6vw 24px; }
+  .organism-actions .organism-button { flex: 1 1 180px; }
+  .organism-hero__copy { margin-left: 0; margin-top: 10vh; }
+  .organism-hero h1 { font-size: clamp(2.25rem, 10vw, 5rem); }
+  .organism-deck { font-size: 1rem; line-height: 1.5; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
