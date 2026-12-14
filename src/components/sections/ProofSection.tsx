@@ -11,7 +11,7 @@ const byName = (name: string): Testimonial => {
   return client;
 };
 
-const clientExamples = [
+export const FEATURED_EXAMPLES = [
   {
     client: byName("Brenda Fonseca"),
     path: "Build with me",
@@ -58,7 +58,7 @@ export default function ProofSection() {
         </h2>
 
         <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-8">
-          {clientExamples.map((example) => (
+          {FEATURED_EXAMPLES.map((example) => (
             <article key={example.client.name} className="border-t border-lc-stroke/30 pt-6">
               <h3 className="font-display leading-tight font-light text-lc-sky">{example.title}</h3>
               <p className="mt-4 max-w-prose text-base leading-relaxed text-lc-ink/85">{example.description}</p>
@@ -68,7 +68,7 @@ export default function ProofSection() {
 
         <div id="testimonials" className="mt-10 scroll-mt-20">
           <div className="grid gap-8 md:grid-cols-3 md:gap-8">
-            {clientExamples.map(({ client, excerpt }) => (
+            {FEATURED_EXAMPLES.map(({ client, excerpt }) => (
               <figure key={client.name} className="type-card m-0 lc-dark-frame p-6 md:p-8">
                 <blockquote className="text-lc-light">
                   <p>&ldquo;{excerpt}&rdquo;</p>

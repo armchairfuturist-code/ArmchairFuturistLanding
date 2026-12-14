@@ -49,12 +49,15 @@ jobs:
       # PR previews: each PR gets its own Worker version backed by a throwaway
       # D1 database (armchair-futurist-preview), never the production one.
       # Fork PRs have no secrets, so they skip the preview and only run checks.
+      # Dependabot PRs are same-repo branches but their workflow runs get no
+      # secrets either (CLOUDFLARE_API_TOKEN is empty), so they must skip the
+      # preview too — otherwise `wrangler` fails after every check has passed.
       - name: Apply preview D1 migrations
-        if: github.event.pull_request.head.repo.full_name == github.repository
+        if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
         run: npx wrangler d1 migrations apply armchair-futurist-preview --remote --env preview
 
       - name: Upload preview version
-        if: github.event.pull_request.head.repo.full_name == github.repository
+        if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
         id: preview
         run: |
           set -o pipefail
@@ -64,7 +67,7 @@ jobs:
           test -n "$URL"
 
       - name: Comment preview URL
-        if: github.event.pull_request.head.repo.full_name == github.repository && steps.preview.outputs.url != ''
+        if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]' && steps.preview.outputs.url != ''
         uses: actions/github-script@60a0d83039c74a4aee543508d2ffcb1c3799cdea # v7
         env:
           PREVIEW_URL: ${{ steps.preview.outputs.url }}
