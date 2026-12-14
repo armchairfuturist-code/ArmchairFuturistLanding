@@ -72,6 +72,12 @@ ok(
   `(ts: ${normList(tsR.sitemaps)})`,
 );
 
+console.log('text integrity:');
+// A NUL byte reached public/llms.txt once and both the file and the served copy
+// carried all 68 of them. A text file must carry none.
+const nulls = [...readFileSync(join(root, 'public/llms.txt'))].filter((b) => b === 0).length;
+ok('public/llms.txt carries no NUL bytes', nulls === 0, `(${nulls} found)`);
+
 console.log('single source:');
 ok(
   'public/llms-full.txt absent (route src/app/llms-full.txt/route.ts generates it)',
