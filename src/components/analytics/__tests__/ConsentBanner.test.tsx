@@ -35,6 +35,11 @@ describe("ConsentBanner", () => {
     expect(window.localStorage.getItem(CONSENT_STORAGE_KEY)).toBe("declined");
   });
 
+  it("stays hidden when analytics disabled", () => {
+    render(<ConsentBanner enabled={false} />);
+    expect(screen.queryByRole("region", { name: /cookie consent/i })).toBeNull();
+  });
+
   it("stays hidden when choice already stored", () => {
     window.localStorage.setItem(CONSENT_STORAGE_KEY, "declined");
     render(<ConsentBanner />);
