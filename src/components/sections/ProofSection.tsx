@@ -26,6 +26,13 @@ const clientExamples = [
     description: "Shannon reports more than $10,000 a year saved and 10–20 hours a week returned. Alex found what was actually blocking her, updated her technology training, and built a website that gets seen. These are her reported results.",
     excerpt: "He found what was blocking me, got me the technology training I was missing, and built a website that gets seen. He has saved me over $10,000 a year.",
   },
+  {
+    client: byName("Manny Toribio"),
+    path: "Build with me",
+    title: "Hundreds of companies into HubSpot, outreach approved from his phone",
+    description: "Manny had chatted with AI for over a year. A few sessions in, his Claude setup, cloud storage, and skills were handling repetitive work, and his HubSpot outreach ran in his own voice.",
+    excerpt: "The best part: Alex teaches you to run and understand the tools yourself instead of depending on him. Worth every penny.",
+  },
 ];
 
 function ClientIdentity({ client }: { client: Testimonial }) {
@@ -50,7 +57,7 @@ export default function ProofSection() {
           What clients build and get back
         </h2>
 
-        <div className="mt-10 grid gap-8 md:grid-cols-2 md:gap-12">
+        <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-8">
           {clientExamples.map((example) => (
             <article key={example.client.name} className="border-t border-lc-stroke/30 pt-6">
               <h3 className="font-display leading-tight font-light text-lc-sky">{example.title}</h3>
@@ -60,7 +67,7 @@ export default function ProofSection() {
         </div>
 
         <div id="testimonials" className="mt-10 scroll-mt-20">
-          <div className="grid gap-8 md:grid-cols-2 md:gap-12">
+          <div className="grid gap-8 md:grid-cols-3 md:gap-8">
             {clientExamples.map(({ client, excerpt }) => (
               <figure key={client.name} className="type-card m-0 lc-dark-frame p-6 md:p-8">
                 <blockquote className="text-lc-light">

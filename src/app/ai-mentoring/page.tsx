@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
+import TestimonialProofBlock from '@/components/sections/TestimonialProofBlock';
 import { CALENDAR_URL } from '@/lib/constants';
 import { COACHING_PACKAGES, packLabel, SINGLE_SESSION_LABEL } from '@/lib/pricing';
 
@@ -90,6 +91,35 @@ export default function AiMentoringPage() {
           </Link>
           .
         </p>
+
+
+        <TestimonialProofBlock
+          heading="What clients report"
+          context="1-on-1 mentoring clients, in their words."
+          quotes={[
+            {
+              quote:
+                "A few sessions into my training package with Alex and I'm already working differently. I'd been 'chatting' with AI for over a year - and only now have I fully connected the dots on what I was missing.",
+              name: 'Manny Toribio',
+              title: 'MPA, VP of Business Development',
+              slug: 'manny-toribio',
+            },
+            {
+              quote:
+                "When I first reached out to him, I wasn't even sure what type of training to ask for. Now I have a foundational understanding of what AI actually is and how I can use it as a tool in my daily productivity for both work and personal.",
+              name: 'Brenda Fonseca',
+              title: 'PhD',
+              slug: 'brenda-fonseca',
+            },
+            {
+              quote:
+                'Alex kept us focused on what we really needed and taught us to run the tools ourselves. He is helping us not to depend on him in the future.',
+              name: 'Maria Fonseca',
+              title: 'Braga',
+              slug: 'maria-fonseca',
+            },
+          ]}
+        />
 
         <a
           href={CALENDAR_URL}

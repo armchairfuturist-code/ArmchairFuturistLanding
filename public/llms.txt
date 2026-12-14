@@ -86,8 +86,25 @@ reporting dashboards, and ROI observability. Each capability is described on
 its system page above; there is no separate route or price for them.
 
 ## Proof
+Named client reports (full text: /testimonials):
+- Manny Toribio, MPA, VP of Business Development: a few sessions into a
+  training package, Claude set up with history from his other chatbots,
+  cloud storage and skills connected, hundreds of companies and
+  thousands of contacts cleaned and imported into HubSpot, outreach in
+  his own voice approved from his phone.
+- Brenda Fonseca, PhD: from unsure what training to ask for to using AI
+  daily for work and personal tasks, including coding her own
+  productivity skills.
+- Shannon Myers, Founder of The Integrative Practitioner: reports over
+  $10,000 a year saved and 10-20 hours a week returned after workflow,
+  training, and website work. Her reported result, not typical/guaranteed.
+- Maria Fonseca (Braga): classes with her husband after a Braga AI
+  builders meeting; taught to run the tools themselves.
+- Stephan Kerby, Co-Founder, Mindscape Psychedelic Institute: website
+  redesign made "effortless".
+- Leadership/change references from Aragon, Culminate Strategy Group,
+  Launch by NTT Data and others: /testimonials.
 - Case studies: /case-studies
-- Testimonials: /testimonials
 - Research and benchmarks: /research
 - Qualifications: Certified Futurist & Long-Term Analyst (FLTA), Certified
   Change Management Professional (CCMP), GenAI Academy Expert, Certified
