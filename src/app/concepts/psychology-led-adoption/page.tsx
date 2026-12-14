@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: '/concepts/psychology-led-adoption',
   },
   openGraph: {
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     title: 'Psychology-Led AI Adoption Strategy',
     description: 'Address human barriers to AI adoption before technical ones. Find the 5% who lead change.',
     url: '/concepts/psychology-led-adoption',
@@ -105,7 +105,7 @@ const faqItems = [
 
 export default function PsychologyLedAdoptionPage() {
   return (
-    <div className="min-h-[100dvh] bg-background">
+    <main id="main-content" className="min-h-[100dvh] bg-background">
       <LastUpdated date="2026-03-29" />
       <AuthorByline published="2026-03-29" />
       {/* Navigation */}
@@ -125,10 +125,10 @@ export default function PsychologyLedAdoptionPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-16 bg-secondary">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-muted-foreground/60 font-mono uppercase tracking-widest">
+              <span className="text-xs text-muted-foreground font-mono ">
                 Core Concept
               </span>
             </div>
@@ -144,7 +144,7 @@ export default function PsychologyLedAdoptionPage() {
                 <Link href="/services">Find Your 5%</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link href="/assessment">Take Free Assessment</Link>
+                <Link href="/assessment">Take the Free Assessment</Link>
               </Button>
             </div>
           </BlurFade>
@@ -167,10 +167,10 @@ export default function PsychologyLedAdoptionPage() {
 
       {/* Key Statistics */}
       <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-xl bg-card border border-border/60">
+              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
                 <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
               </div>
@@ -181,12 +181,17 @@ export default function PsychologyLedAdoptionPage() {
 
       {/* Psychological Profiles Table */}
       <section className="py-8 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <h2 className="font-heading text-2xl font-bold text-primary mb-6">
               Psychological Profiles in AI Adoption
             </h2>
-            <div className="overflow-x-auto">
+            <div
+              role="region"
+              aria-label="Psychological profiles in AI adoption"
+              tabIndex={0}
+              className="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric"
+            >
               <table className="w-full border-collapse">
                 <thead>
                   <tr className="border-b border-border">
@@ -214,11 +219,11 @@ export default function PsychologyLedAdoptionPage() {
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <div className="grid grid-cols-1 gap-8">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="grid max-w-xl grid-cols-1 gap-8">
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
-                <article className="p-6 rounded-xl border border-border/60 bg-card">
+                <article className="p-6 rounded-hp-xl border border-border/60 bg-card">
                   <h2 className="font-heading text-xl font-bold text-primary mb-3">
                     {point.title}
                   </h2>
@@ -232,15 +237,15 @@ export default function PsychologyLedAdoptionPage() {
 
           {/* What It's Not */}
           <BlurFade inView className="mt-8">
-            <div className="p-6 rounded-xl border border-primary/20 bg-primary/5">
+            <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It\'s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• Change management consulting with a psychology veneer</li>
-                <li>• A training program to make everyone comfortable with AI</li>
-                <li>• Personality testing for hiring decisions</li>
-                <li>• A way to identify and remove "resistant" employees</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>Change management consulting with a psychology veneer</li>
+                <li>A training program to make everyone comfortable with AI</li>
+                <li>Personality testing for hiring decisions</li>
+                <li>A way to identify and remove "resistant" employees</li>
               </ul>
             </div>
           </BlurFade>
@@ -257,7 +262,7 @@ export default function PsychologyLedAdoptionPage() {
                 <Link
                   key={concept.href}
                   href={concept.href}
-                  className="group p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+                  className="group p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
                 >
                   <div className="flex items-center justify-between">
                     <div>
@@ -283,7 +288,7 @@ export default function PsychologyLedAdoptionPage() {
               Ready to Find Your Results Thinkers?
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Adoption Strategy ($10,625) identifies the 5% who will lead change in your organization 
+              Psychology-led adoption work identifies the 5% who will lead change in your organization 
               and provides coaching for leaders to manage uncertainty.
             </p>
             <Button asChild size="lg" className="font-bold">
@@ -303,7 +308,7 @@ export default function PsychologyLedAdoptionPage() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Psychology-Led AI Adoption Strategy",
-            "image": "https://thearmchairfuturist.com/opengraph-image",
+            "image": "https://thearmchairfuturist.com/og-card.png",
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
@@ -320,6 +325,6 @@ export default function PsychologyLedAdoptionPage() {
       />
       {/* FAQPage Schema - answer-first citation block */}
       <ConceptFaq items={faqItems} />
-    </div>
+    </main>
   );
 }

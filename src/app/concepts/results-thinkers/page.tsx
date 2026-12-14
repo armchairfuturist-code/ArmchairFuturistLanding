@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     canonical: '/concepts/results-thinkers',
   },
   openGraph: {
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     title: 'Results Thinkers: The 5% Who Lead AI Change',
-    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Your highest-leverage asset for change.',
+    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Your highest-impact asset for change.',
     url: '/concepts/results-thinkers',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Results Thinkers: The 5% Who Lead AI Change',
-    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Your highest-leverage asset for change.',
+    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Your highest-impact asset for change.',
   },
 };
 
@@ -77,7 +77,7 @@ const faqItems = [
     "name": "Who are Results Thinkers?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Results Thinkers are the top 5% of AI adopters in an organization. They reclaim 15–20 hours per week with AI and drive disproportionate adoption success. Identifying and empowering them is the highest-leverage move in any rollout."
+      "text": "Results Thinkers are the top 5% of AI adopters in an organization. They reclaim 15–20 hours per week with AI and drive disproportionate adoption success. Finding them and giving them room to work is the highest-impact move in any rollout."
     }
   },
   {
@@ -92,7 +92,7 @@ const faqItems = [
 
 export default function ResultsThinkersPage() {
   return (
-    <div className="min-h-[100dvh] bg-background">
+    <main id="main-content" className="min-h-[100dvh] bg-background">
       <LastUpdated date="2026-03-29" />
       <AuthorByline published="2026-03-29" />
       {/* Navigation */}
@@ -112,10 +112,10 @@ export default function ResultsThinkersPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-16 bg-secondary">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-muted-foreground/60 font-mono uppercase tracking-widest">
+              <span className="text-xs text-muted-foreground font-mono ">
                 Core Concept
               </span>
             </div>
@@ -124,11 +124,11 @@ export default function ResultsThinkersPage() {
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
               The top 5% of your organization who naturally embrace uncertainty.
-              Your highest-leverage asset for driving AI adoption, because they don't wait for permission.
+              Your highest-impact asset for driving AI adoption, because they don't wait for permission.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg">
-                <Link href="/assessment">Am I a Results Thinker?</Link>
+                <Link href="/assessment">Take the Free Assessment</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
                 <Link href="/services">Find Yours</Link>
@@ -154,10 +154,10 @@ export default function ResultsThinkersPage() {
 
       {/* Key Statistics */}
       <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-xl bg-card border border-border/60">
+              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
                 <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
               </div>
@@ -168,12 +168,17 @@ export default function ResultsThinkersPage() {
 
       {/* Traits Table */}
       <section className="py-8 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <h2 className="font-heading text-2xl font-bold text-primary mb-6">
               Results Thinker Traits
             </h2>
-            <div className="overflow-x-auto">
+            <div
+              role="region"
+              aria-label="Results Thinker traits"
+              tabIndex={0}
+              className="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric"
+            >
               <table className="w-full border-collapse">
                 <thead>
                   <tr className="border-b border-border">
@@ -197,11 +202,11 @@ export default function ResultsThinkersPage() {
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <div className="grid grid-cols-1 gap-8">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="grid max-w-xl grid-cols-1 gap-8">
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
-                <article className="p-6 rounded-xl border border-border/60 bg-card">
+                <article className="p-6 rounded-hp-xl border border-border/60 bg-card">
                   <h2 className="font-heading text-xl font-bold text-primary mb-3">
                     {point.title}
                   </h2>
@@ -215,22 +220,22 @@ export default function ResultsThinkersPage() {
 
           {/* What It's Not */}
           <BlurFade inView className="mt-8">
-            <div className="p-6 rounded-xl border border-primary/20 bg-primary/5">
+            <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It\'s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A personality type or permanent trait: it\'s observable behavior in context</li>
-                <li>• An excuse to ignore everyone else: Process Guardians need structural roles</li>
-                <li>• Only for technical people: it\'s about orientation to uncertainty, not tools</li>
-                <li>• A hiring criterion: you find them inside your organization</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A personality type or permanent trait: it\'s observable behavior in context</li>
+                <li>An excuse to ignore everyone else: Process Guardians need structural roles</li>
+                <li>Only for technical people: it\'s about orientation to uncertainty, not tools</li>
+                <li>A hiring criterion: you find them inside your organization</li>
               </ul>
             </div>
           </BlurFade>
 
           {/* Take the Assessment CTA */}
           <BlurFade inView className="mt-12">
-            <div className="p-8 rounded-xl bg-primary text-primary-foreground text-center">
+            <div className="p-8 rounded-hp-xl bg-primary text-primary-foreground text-center">
               <h3 className="font-heading text-2xl font-bold mb-3">
                 Are You a Results Thinker?
               </h3>
@@ -256,7 +261,7 @@ export default function ResultsThinkersPage() {
                 <Link
                   key={concept.href}
                   href={concept.href}
-                  className="group p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+                  className="group p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
                 >
                   <div className="flex items-center justify-between">
                     <div>
@@ -282,7 +287,7 @@ export default function ResultsThinkersPage() {
               Find Your Results Thinkers
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Adoption Strategy ($10,625) identifies the 5% who will lead change in your organization 
+              Psychology-led adoption work identifies the 5% who will lead change in your organization 
               and builds a plan to equip them.
             </p>
             <Button asChild size="lg" className="font-bold">
@@ -302,7 +307,7 @@ export default function ResultsThinkersPage() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Results Thinkers: The 5% Who Lead AI Change",
-            "image": "https://thearmchairfuturist.com/opengraph-image",
+            "image": "https://thearmchairfuturist.com/og-card.png",
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
@@ -319,6 +324,6 @@ export default function ResultsThinkersPage() {
       />
       {/* FAQPage Schema - answer-first citation block */}
       <ConceptFaq items={faqItems} />
-    </div>
+    </main>
   );
 }

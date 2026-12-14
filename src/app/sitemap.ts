@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { ARCHETYPE_SLUGS } from '@/lib/assessment/archetypes';
 import { SERVICE_SYSTEMS } from '@/content/service-catalog';
+import writing from '@/content/writing-index.json';
 import lastmodData from '@/content/lastmod.generated.json';
 
 /**
@@ -73,6 +74,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     page('/speaking', '2026-08-24', 'monthly', 0.6),
+    page('/ai-mentoring', '2026-12-13', 'monthly', 0.8),
+    page('/custom-ai-provisioning', '2026-12-13', 'monthly', 0.8),
 
     // Methodology (E-E-A-T)
     page('/how-i-work', '2026-06-19', 'monthly', 0.7),
@@ -82,6 +85,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Content
     page('/blog', '2026-08-21', 'monthly', 0.6),
+
+    ...writing.filter(entry => entry.kind === 'article').map(entry => ({
+      url: `${baseUrl}${entry.href}`,
+    })),
 
     // Intake (linked from service catalog and assessment archetypes)
     page('/intake/digital-identity', '2026-09-04', 'monthly', 0.5),

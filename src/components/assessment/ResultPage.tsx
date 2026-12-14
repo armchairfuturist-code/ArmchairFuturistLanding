@@ -37,7 +37,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           <h1
             /* Reached by a client-side route change from the email gate, so
                nothing announces it and focus sits on <body>. This is the
-               payoff the visitor worked through ten questions for — put
+               payoff the visitor worked through ten questions for, put
                focus on it so a screen reader reads the archetype name. */
             ref={(el) => { el?.focus(); }}
             tabIndex={-1}
@@ -65,7 +65,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
         </div>
       </BlurFade>
 
-      {/* CTAs — moved above the diagnosis so the highest-intent action
+      {/* CTAs, moved above the diagnosis so the highest-intent action
           appears right after the score chart. The card uses the brand
           HP Electric Blue so it reads as "the next step is a call" rather
           than a soft suggestion. The Calendar icon replaces the previous
@@ -74,16 +74,18 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           ("15 minutes. No pitch. Just clarity.") so visitors get a single,
           consistent promise of what the call is. */}
       <BlurFade inView delay={0.3}>
-        <div className="bg-hp-electric text-white rounded-hp-xl p-6 md:p-8 mb-10">
+        <div className="bg-lc-navy text-lc-ink border border-lc-stroke/40 rounded-hp-xl lc-dark p-6 md:p-8 mb-10">
           <h2 className="font-heading text-xl md:text-2xl font-bold mb-2">
             Your next step
           </h2>
-          <p className="text-sm md:text-base text-white/80 font-sans leading-relaxed mb-6 max-w-xl">
+          {/* text-lc-ink/90, not /80: at 80% white on HP electric the copy
+              measures 4.37:1, just under the 4.5:1 floor for body text. */}
+          <p className="text-sm md:text-base text-lc-ink/90 font-sans leading-relaxed mb-6 max-w-xl">
             Based on your profile, here is what I recommend. Most clients book a
             15-minute call to turn this diagnosis into a concrete next move.
           </p>
 
-          <div className="flex flex-col lg:flex-row gap-3">
+          <div className="flex flex-col xl:flex-row gap-3">
             {archetype.primaryCta.external ? (
               <a
                 href={archetype.primaryCta.href}
@@ -94,7 +96,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               >
                 <Button
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.primaryCta.label}
                   <CalendarDays className="ml-2 h-5 w-5" aria-hidden="true" />
@@ -107,7 +109,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               >
                 <Button
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.primaryCta.label}
                   <ArrowRight className="ml-2 h-5 w-5" aria-hidden="true" />
@@ -125,7 +127,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.secondaryCta.label}
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
@@ -139,7 +141,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.secondaryCta.label}
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
@@ -148,7 +150,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
             )}
           </div>
           {/* Booking fallback: archetypes whose recommended next step isn't a call
-            still get one visible way to book — this is the highest-intent
+            still get one visible way to book, this is the highest-intent
             moment on the site (user just completed the assessment). */}
           {archetype.primaryCta.href !== CALENDAR_URL &&
             archetype.secondaryCta.href !== CALENDAR_URL && (
@@ -164,13 +166,13 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               </p>
             )}
 
-          <p className="mt-4 text-sm text-white/80 font-sans">
+          <p className="mt-4 text-sm text-lc-ink/90 font-sans">
             15 minutes. No pitch. Just clarity on your next step.
           </p>
         </div>
       </BlurFade>
 
-      {/* AI Roadmap Audit offer — the paid rung between this free result and
+      {/* AI Roadmap Audit offer, the paid rung between this free result and
           the Self-Sufficiency Program. Sits after the primary CTA block so it
           never competes with the highest-intent action. No countdown, no fake
           urgency (design principle 4): the price is honest launch pricing with
@@ -182,7 +184,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               <Compass className="h-5 w-5 text-hp-electric" aria-hidden="true" />
             </span>
             <div className="min-w-0">
-              <p className="font-mono text-[11px] text-hp-electric mb-2">
+              <p className="font-mono text-sm text-hp-electric mb-2">
                 Go deeper
               </p>
               <h2 className="roadmap-title font-heading text-lg sm:text-xl md:text-2xl font-bold text-ink mb-2">
@@ -206,7 +208,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               >
                 <Button
                   size="lg"
-                  className="font-bold bg-hp-electric text-white hover:bg-hp-deep whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold bg-sky-action text-ink hover:bg-sky-hover whitespace-normal xl:whitespace-nowrap"
                 >
                   Get the Roadmap Audit
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
@@ -217,7 +219,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
         </div>
       </BlurFade>
 
-      {/* Diagnosis — moved below the CTA so depth is opt-in, not a gate. */}
+      {/* Diagnosis, moved below the CTA so depth is opt-in, not a gate. */}
       <BlurFade inView delay={0.4}>
         <div className="space-y-5 mb-10">
           <h2 className="font-heading text-xl md:text-2xl font-bold text-ink">

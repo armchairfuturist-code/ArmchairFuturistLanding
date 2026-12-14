@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: '/concepts/the-last-mile',
   },
   openGraph: {
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
     description:
       'The agents arrived. The mental models did not. Why capable people get little from AI and conclude it does not work for them.',
@@ -196,7 +196,7 @@ const faqItems = [
     "name": "Why do capable people get so little from AI tools?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Because the interface is easy, people assume the work is easy. They do not know that context is finite, that models differ in price by more than 30,000 times, that reasoning effort has a cost curve, or that a desktop harness can touch files a web chat cannot see. So they rewrite the same request, get plausible but wrong output, and conclude the tool does not work. Workday found a third of users lose at least half their time savings to rework."
+      "text": "The interface hides the work. People do not know that context is finite, that models differ in price by more than 30,000 times, that reasoning effort has a cost curve, or that a desktop harness can touch files a web chat cannot see. So they rewrite the same request, get plausible but wrong output, and conclude the tool does not work. Workday found a third of users lose at least half their time savings to rework."
     }
   },
   {
@@ -211,7 +211,7 @@ const faqItems = [
 
 export default function TheLastMilePage() {
   return (
-    <div className="min-h-[100dvh] bg-background">
+    <main id="main-content" className="min-h-[100dvh] bg-background">
       <LastUpdated date="2026-10-31" />
 
       {/* Navigation */}
@@ -233,7 +233,7 @@ export default function TheLastMilePage() {
 
       {/* Hero */}
       <section className="py-12 md:py-16 bg-secondary">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="flex flex-col md:flex-row md:items-start gap-10">
             <BlurFade inView className="flex-1">
               <h1 className="font-heading text-5xl md:text-7xl font-bold text-primary mb-6" style={{ viewTransitionName: "concept-the-last-mile" }}>
@@ -249,7 +249,7 @@ export default function TheLastMilePage() {
                   <Link href="/services">Learn the last mile</Link>
                 </Button>
                 <Button asChild variant="outline" size="lg">
-                  <Link href="/assessment">Take Free Assessment</Link>
+                  <Link href="/assessment">Take the Free Assessment</Link>
                 </Button>
               </div>
             </BlurFade>
@@ -260,7 +260,7 @@ export default function TheLastMilePage() {
                 width={1255}
                 height={1102}
                 sizes="(max-width: 768px) 60vw, 256px"
-                className="w-full h-auto rounded-2xl object-cover"
+                className="w-full h-auto rounded-hp-xl object-cover"
               />
               <p className="mt-3 text-sm text-muted-foreground">
                 Alex Myers. I build these systems with individuals and small
@@ -300,7 +300,7 @@ export default function TheLastMilePage() {
 
       {/* Key Statistics */}
       <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-6">
             {statistics.map((stat, i) => (
               <BlurFade key={stat.label} inView delay={i * 0.08}>
@@ -316,8 +316,8 @@ export default function TheLastMilePage() {
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-                                        <div className="max-w-3xl space-y-6 text-[17px] leading-relaxed text-foreground/85">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="max-w-xl space-y-6 text-base leading-relaxed text-foreground/85">
             <p>
               I work with individuals and small teams, and the pattern is the
               same at every skill level. The tools are not the problem, and
@@ -359,8 +359,13 @@ export default function TheLastMilePage() {
               request never fixes them.
             </p>
             <BlurFade inView>
-              <div className="mt-6 mb-10 overflow-x-auto">
-                <table className="w-full border-collapse text-left text-[15px]">
+              <div
+                role="region"
+                aria-label="Six common assumptions about AI tools"
+                tabIndex={0}
+                className="mt-6 mb-10 overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric"
+              >
+                <table className="w-full border-collapse text-left text-base">
                   <caption className="sr-only">
                     Six common assumptions about AI tools, what is true in 2026,
                     and what to do about each
@@ -432,7 +437,7 @@ export default function TheLastMilePage() {
                 <Link
                   key={concept.href}
                   href={concept.href}
-                  className="group p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+                  className="group p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
                 >
                   <div className="flex items-center justify-between">
                     <div>
@@ -480,7 +485,7 @@ export default function TheLastMilePage() {
             '@context': 'https://schema.org',
             '@type': 'Article',
             headline: 'The Last Mile: Why Access to AI Was Never the Hard Part',
-            image: 'https://thearmchairfuturist.com/opengraph-image',
+            image: 'https://thearmchairfuturist.com/og-card.png',
             author: { '@id': 'https://thearmchairfuturist.com/#person' },
             publisher: { '@id': 'https://thearmchairfuturist.com/#organization' },
             datePublished: '2026-10-10',
@@ -512,6 +517,6 @@ export default function TheLastMilePage() {
       />
       {/* FAQPage Schema - answer-first citation block */}
       <ConceptFaq items={faqItems} />
-    </div>
+    </main>
   );
 }

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     canonical: '/concepts/the-install-trap',
   },
   openGraph: {
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     title: 'The Install Trap: Why Running an Agent Is Not the Win',
     description:
       'Work-automation agents made installation a weekend task. Deciding what they own, how they are structured, and whether they pay off is still the work.',
@@ -56,7 +56,7 @@ const keyPoints = [
   {
     title: 'The Root Cause',
     content:
-      "Installation answers a tooling question: how do I get this running? Adoption answers three different questions: what should this agent own, what workflow does it live inside, and who measures whether it returns time worth having. Skip those three and you have automated a guess. Coding agents came with a natural spec — the code either runs or it doesn't. Work agents need you to define done before they can hit it.",
+      "Installation answers a tooling question: how do I get this running? Adoption answers three different questions: what should this agent own, what workflow does it live inside, and who measures whether it returns time worth having. Skip those three and you have automated a guess. Coding agents came with a natural spec, the code either runs or it doesn't. Work agents need you to define done before they can hit it.",
   },
   {
     title: 'The Cure',
@@ -66,7 +66,7 @@ const keyPoints = [
 ];
 
 const statistics = [
-  { value: '67%', label: 'Of AI pilots never scale to production — the same pattern, one agent at a time' },
+  { value: '67%', label: 'Of AI pilots never scale to production; the same pattern, one agent at a time' },
   { value: '72%', label: 'Cite workflow redesign, not technology, as the top barrier to AI value' },
   { value: '10–20 hrs', label: 'Reclaimed per week when agents are given owned, structured workflows' },
 ];
@@ -92,7 +92,7 @@ const faqItems = [
 
 export default function TheInstallTrapPage() {
   return (
-    <div className="min-h-[100dvh] bg-canvas">
+    <main id="main-content" className="min-h-[100dvh] bg-canvas">
       <LastUpdated date="2026-08-21" />
       <AuthorByline published="2026-10-10" />
 
@@ -110,10 +110,10 @@ export default function TheInstallTrapPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-16 bg-cloud">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-graphite/70 font-mono uppercase tracking-widest">
+              <span className="text-xs text-graphite/70 font-mono ">
                 Core Concept
               </span>
             </div>
@@ -130,7 +130,7 @@ export default function TheInstallTrapPage() {
                 <Link href="/services">Get Past Installation</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link href="/assessment">Take Free Assessment</Link>
+                <Link href="/assessment">Take the Free Assessment</Link>
               </Button>
             </div>
           </BlurFade>
@@ -150,7 +150,7 @@ export default function TheInstallTrapPage() {
 
       {/* Key Statistics */}
       <section className="py-12 bg-canvas">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {statistics.map((stat) => (
               <div key={stat.label} className="text-center p-6 rounded-hp-lg bg-cloud border border-hairline">
@@ -164,8 +164,8 @@ export default function TheInstallTrapPage() {
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <div className="grid grid-cols-1 gap-8">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="grid max-w-xl grid-cols-1 gap-8">
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
                 <article className="p-6 rounded-hp-lg border border-hairline bg-canvas">
@@ -187,10 +187,10 @@ export default function TheInstallTrapPage() {
                 What It&apos;s NOT
               </h3>
               <ul className="space-y-2 text-charcoal">
-                <li>• A failure of the agent: most trapped agents run exactly as installed</li>
-                <li>• A prompt-engineering problem: better words cannot fix an unowned workflow</li>
-                <li>• A reason to avoid agents: structured agents reclaim 10–20 hours per week</li>
-                <li>• Permanent: one owned task and eight weeks of measurement breaks it</li>
+                <li>A failure of the agent: most trapped agents run exactly as installed</li>
+                <li>A prompt-engineering problem: better words cannot fix an unowned workflow</li>
+                <li>A reason to avoid agents: structured agents reclaim 10–20 hours per week</li>
+                <li>Permanent: one owned task and eight weeks of measurement breaks it</li>
               </ul>
             </div>
           </BlurFade>
@@ -254,7 +254,7 @@ export default function TheInstallTrapPage() {
             '@context': 'https://schema.org',
             '@type': 'Article',
             headline: 'The Install Trap: Why Running an Agent Is Not the Win',
-            "image": "https://thearmchairfuturist.com/opengraph-image",
+            "image": "https://thearmchairfuturist.com/og-card.png",
             author: { '@id': 'https://thearmchairfuturist.com/#person' },
             publisher: { '@id': 'https://thearmchairfuturist.com/#organization' },
             datePublished: '2026-08-21',
@@ -272,6 +272,6 @@ export default function TheInstallTrapPage() {
       />
       {/* FAQPage Schema - answer-first citation block */}
       <ConceptFaq items={faqItems} />
-    </div>
+    </main>
   );
 }

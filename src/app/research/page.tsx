@@ -20,7 +20,7 @@ export const metadata: Metadata = {
       'Empirical benchmarks from 40+ organizational AI deployments by Alex Myers (The Armchair Futurist).',
     url: '/research',
     siteName: 'The Armchair Futurist',
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     type: 'article',
   },
 };
@@ -38,12 +38,12 @@ const benchmarks = [
   },
   {
     metric: '72% cite workflow redesign as top barrier',
-    finding: 'Stalled AI projects fail on process, incentives, and messy data—not model intelligence.',
+    finding: 'Stalled AI projects fail on process, incentives, and messy data, not model intelligence.',
     source: '/concepts/accountability-gap',
   },
   {
     metric: '14 weeks to 80% team adoption',
-    finding: 'Organizations that profile and empower their top 5% Results Thinkers reach 80% voluntary adoption 3x faster.',
+    finding: 'Organizations that identify and support their top 5% Results Thinkers reach 80% voluntary adoption 3x faster.',
     source: '/concepts/psychology-led-adoption',
   },
   {
@@ -56,7 +56,7 @@ const benchmarks = [
 export default function ResearchPage() {
   return (
     <main id="main-content" className="min-h-screen bg-canvas pt-20 pb-16">
-      <article className="max-w-3xl mx-auto px-4 md:px-6">
+      <article className="max-w-2xl mx-auto px-4 md:px-6">
         <Breadcrumbs
           items={[
             { label: 'Home', href: '/' },
@@ -65,8 +65,8 @@ export default function ResearchPage() {
         />
 
         <header className="mt-6 mb-10">
-          <p className="font-mono text-[11px] uppercase tracking-[0.35em] text-hp-electric mb-3">
-            Original Research · 2022–2026
+          <p className="font-mono text-sm  text-hp-electric mb-3">
+            Original research, 2022–2026
           </p>
           <h1 className="font-heading text-display font-medium text-ink mb-4">
             AI Adoption Benchmarks: Why 67% of Pilots Stall and How Teams Reach 80% Adoption
@@ -76,9 +76,9 @@ export default function ResearchPage() {
 
         <section
           aria-label="Quick answer"
-          className="mb-10 rounded-xl border border-hp-electric/30 bg-surface p-6"
+          className="mb-10 rounded-hp-xl border border-hp-electric/30 bg-surface p-6"
         >
-          <p className="font-mono text-xs uppercase tracking-widest text-hp-electric mb-2">
+          <p className="font-mono text-xs  text-hp-electric mb-2">
             Quick Summary
           </p>
           <p className="text-ink text-base md:text-lg leading-relaxed">
@@ -93,7 +93,12 @@ export default function ResearchPage() {
           <h2 className="font-heading text-2xl font-medium text-ink mb-4">
             Key Benchmarks (2022–2026)
           </h2>
-          <div className="overflow-x-auto rounded-lg border border-border">
+          <div
+            role="region"
+            aria-label="Key benchmarks, 2022 to 2026"
+            tabIndex={0}
+            className="overflow-x-auto rounded-hp-xl border border-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric"
+          >
             <table className="w-full text-left text-sm">
               <thead className="bg-surface text-ink">
                 <tr>
@@ -130,11 +135,11 @@ export default function ResearchPage() {
             Just as early factories bolted electric motors onto steam-era floor plans for decades
             before redesigning the factory floor, most teams bolt frontier LLMs onto broken
             approval chains and messy folders. The limiting factor for enterprise AI is rarely model
-            intelligence—it is authority, clean data, and outcome ownership.
+            intelligence: it is authority, clean data, and outcome ownership.
           </p>
         </section>
 
-        <section className="rounded-xl border border-border bg-surface p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <section className="rounded-hp-xl border border-border bg-surface p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
             <h2 className="font-heading text-xl font-medium text-ink mb-1">
               Benchmark your team&apos;s readiness
@@ -146,12 +151,12 @@ export default function ResearchPage() {
           <div className="flex flex-wrap gap-3">
             <Button asChild>
               <Link href="/assessment">
-                Free Assessment <ArrowRight className="ml-2 h-4 w-4" />
+                Take the Free Assessment <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
             <Button variant="outline" asChild>
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
-                Book 15-min Call <ExternalLink className="ml-2 h-4 w-4" />
+                Book Free Strategy Call <ExternalLink className="ml-2 h-4 w-4" />
               </a>
             </Button>
           </div>

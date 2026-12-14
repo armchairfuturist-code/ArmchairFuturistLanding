@@ -38,7 +38,7 @@ export const SERVICE_PATHS: ServicePath[] = [
     title: "We Do It Together",
     kicker: "Build the literacy to do it yourself",
     description:
-      "We work on work you are already doing, not a demo dataset, so the learning survives the trip back to the office. Session packs build literacy. The Self-Sufficiency Program turns that literacy into an AI-powered business.",
+      "We work on the live work already on your desk, so the learning survives the trip back to the office. Session packs build literacy. The Self-Sufficiency Program turns that literacy into an AI-powered business.",
     tiers: [
       {
         name: SERVICES_PRICING.roadmapAudit.name,
@@ -62,7 +62,7 @@ export const SERVICE_PATHS: ServicePath[] = [
       {
         name: "1-on-1 AI Guidance",
         priceKey: "guidanceRange",
-        tag: "5 · 10 · 20 Packs",
+        tag: "5, 10 and 20 packs",
         description:
           "Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room; most clients get there in eight to ten weeks. Most people start with five and scale up once they know what the work asks.",
         features: [
@@ -88,11 +88,11 @@ export const SERVICE_PATHS: ServicePath[] = [
           "Your own AI-powered service, designed & launched by week 8",
           "Structured build playbook (not open coaching)",
           "Coaching that guides each phase of your build",
-          "Async support between sessions — never stuck waiting a week",
+          "Async support between sessions, never stuck waiting a week",
           "Personal brand & service framework",
           "Lifetime alumni access",
         ],
-        cta: "Book a Fit Call",
+        cta: "Book Free Strategy Call",
         ctaLink: CALENDAR_URL,
         highlighted: true,
         icon: "Target",
@@ -131,13 +131,13 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "customAiProvisioning",
         tag: "1–2 Weeks",
         description:
-          "A private AI command center, delivered: custom workflows, agent installs (OpenClaw, Hermes), API, calendar, and email integrations, on secure infrastructure. Clients reclaim 10 to 20 hours a week. Open standard, so nothing locks you in.",
+          "A private AI command center, delivered: custom workflows, agent installs (OpenClaw, Hermes), API, calendar, and email integrations, on secure infrastructure. Open standard, so nothing locks you in.",
         features: [
           "Custom business workflows",
           "Agent installation (OpenClaw, Hermes)",
           "Private AI command center",
           "Calendar, email, and tool integrations",
-          "Open-standard stack — no lock-in",
+          "Open-standard stack, no lock-in",
           "You own the infrastructure",
         ],
         cta: "Request a Build",
@@ -218,12 +218,17 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Context Layer",
         content:
-          "One place for data, SOPs, and workflows. It replaces 20 disconnected tools as the reference point. Staff checks here first. The system becomes the single truth for every process decision — when a question arises, the team searches the knowledge base before asking a person or guessing from memory.",
+          "One place for data, SOPs, and workflows. It replaces 20 disconnected tools as the reference point. Staff checks here first. The system becomes the single truth for every process decision, when a question arises, the team searches the knowledge base before asking a person or guessing from memory.",
       },
       {
         title: "Data Consolidation",
         content:
-          "Pipelines pull scattered sheets and inbox threads into one system you can query. Nightly sync. Dedupe rules you can read.",
+          "Pipelines pull scattered sheets and inbox threads into one system you can query. Nightly sync. Dedupe rules you can read. We map your existing Drive folders and Sheets so nothing is migrated, only connected.",
+      },
+      {
+        title: "Company Rollout",
+        content:
+          "Once the foundation is live, we connect it to your CRM, shared drives, and internal SOPs so every team member works from the same source. Staff stop putting client data into personal accounts because the company account has what they need and the guardrails to keep it safe. This is where most companies stall: they build a great pilot but can't get their team to adopt it consistently. We handle both: the tech and the change management.",
       },
       {
         title: "Internal Knowledge Base",
@@ -232,7 +237,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       },
     ],
     keep:
-      "Repo, pipeline configs, vector store, access keys, 2-page runbook. Running cost is typically $20–80 per month plus model use. One named owner and one hour per week keeps it clean.",
+      "Repo, pipeline configs, vector store, access keys, 2-page runbook. Running cost runs $20–80 per month plus model use. One named owner and one hour per week keeps it clean.",
     notFor: [
       "No one can own it. The system needs one named owner and one hour a week.",
       "You want a migration project. This wires the tools you already have.",
@@ -256,7 +261,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "One source of truth for the workflows your team and AI share.",
     hubDescription:
       "One place for data, SOPs, and workflows. Pipelines pull scattered sheets and inbox threads into one system you can query. AI answers from your SOPs and cites the source.",
-    covers: "Context Layer · Data Consolidation · Internal Knowledge Base",
+    covers: "Context Layer, Data Consolidation, Company Rollout, Internal Knowledge Base",
   },
   {
     slug: "revenue-operations",
@@ -288,7 +293,12 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Document Generation",
         content:
-          "Proposals, contracts, and memos draft from structured data. You approve before anything sends.",
+          "Proposals, quotes, contracts, and memos draft from structured data and past projects. Pricing knowledge gets extracted from the owner's head so drawings and specs turn into accurate quotes the same day. You approve before anything sends.",
+      },
+      {
+        title: "Client Portal",
+        content:
+          "One login where clients see project status, files, invoices, and reports instead of emailing the team for updates. They get what they need without interrupting your staff. The portal pulls from your CRM, project tools, and accounting system, no manual updates required.",
       },
       {
         title: "Automated Reporting",
@@ -323,7 +333,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "The handoffs, documents, and reporting between sale and renewal.",
     hubDescription:
       "Onboarding, pipeline, documents, reporting, and billing that run without copy-paste. Deals get touched. Reports build themselves. Invoices match the work.",
-    covers: "Onboarding · Pipeline · Documents · Reporting · Billing",
+    covers: "Onboarding, Pipeline, Quoting, Client Portal, Reporting, Billing",
   },
   {
     slug: "visibility",
@@ -352,6 +362,11 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
         content:
           "Live view of who holds too much and who has room. Assignments move before burnout. History stays for planning.",
       },
+      {
+        title: "ROI Observability",
+        content:
+          "Baselines measured before the build, live dashboard after. Leadership sees what each AI dollar returns with source-traced numbers from CRM, ERP, and accounting. No guesswork, just proof that travels up the org chart.",
+      },
     ],
     keep:
       "Sources, refresh times, and field map, plus keys and a 2-page runbook. You see where every number comes from.",
@@ -376,7 +391,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "The source-traceable view of performance, workload, and margin.",
     hubDescription:
       "Dashboards and capacity views pull from CRM, ad platforms, and books. You see who holds too much and what pays before month end.",
-    covers: "Automated Reporting · Capacity Tracking",
+    covers: "Automated Reporting, Capacity Tracking, ROI Observability",
   },
   {
     slug: "frontline-help",
@@ -396,9 +411,14 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       "Tier-1 agents, SaaS consolidation, and model routing. Scoped pilots with human handoff. Client owns the stack.",
     blocks: [
       {
-        title: "Tier-1 AI Agents",
+        title: "Inbound Voice & Chat Agents",
         content:
-          "Tier-1 agents take scheduling, routine intake forms, and repeat customer questions around the clock. They handle about 60–70% of inbound volume using your knowledge base so humans only touch exceptions. Every response links back to its source document. When an agent hits its limit it hands the full conversation to a human with one click and zero context loss.",
+          "Tier-1 agents take inbound calls, texts, forms, and repeat customer questions around the clock. They handle about 60–70% of inbound volume using your knowledge base so humans only touch exceptions. Every response links back to its source document. When an agent hits its limit it hands the full conversation to a human with one click and zero context loss.",
+      },
+      {
+        title: "Ops Agents",
+        content:
+          "Agents working inside email, Slack, and your CRM triage requests, chase updates, and keep records current without waiting for a person. Outbound follow-ups, status checks, and data entry happen on rails while your team focuses on decisions that need judgment.",
       },
       {
         title: "SaaS Consolidation",
@@ -433,7 +453,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     hubSummary: "Repeat intake and support with a clean human handoff.",
     hubDescription:
       "Agents take scheduling, intake, and repeat support questions. Overlapping seats go. Model spend drops while output holds.",
-    covers: "Tier-1 Agents · SaaS Consolidation · Cost Reduction",
+    covers: "Inbound Voice & Chat Agents, Ops Agents, SaaS Consolidation, Cost Reduction",
   },
 ] as const;
 
@@ -457,7 +477,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
   },
   {
     question: "What does it cost to run?",
-    answer: "Typically $20–80 per month in infra plus model use. Builds reuse your data layer to cut seat spend.",
+    answer: "Expect $20–80 per month in infra plus model use. Builds reuse your data layer to cut seat spend.",
   },
 ];
 
@@ -467,12 +487,12 @@ export const SERVICE_HUB_HERO = {
     "I install the system with you. You run it after. Every build starts with the ROI Blueprint. You keep the code, the docs, and the keys.",
   support:
     "Four build groups. One starting audit. Team training closes every handoff, so logins turn into daily use.",
-  assessmentCta: "Take Free Assessment",
+  assessmentCta: "Take the Free Assessment",
 } as const;
 
 export const SERVICE_HUB_STATS = {
   proof: "40+ AI systems deployed.",
-  result: "10–20 hours a week handed back. Rated 4.9/5 across 40+ engagements.",
+  result: "Shannon Myers reports 10–20 hours a week handed back.",
 } as const;
 
 export const SERVICE_HUB_TRAINING = {

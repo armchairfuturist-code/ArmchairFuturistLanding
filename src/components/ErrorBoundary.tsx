@@ -41,7 +41,7 @@ class ErrorBoundary extends Component<Props, State> {
               If it does not, the rest of the site still works.
             </p>
             {/* This boundary wraps the header and footer as well as the page,
-                so when it triggers the visitor has no navigation at all — and
+                so when it triggers the visitor has no navigation at all, and
                 if the error is deterministic, "Refresh" loops them straight
                 back here. A plain anchor to "/" is deliberate: it forces a
                 full document load instead of a client-side route change,
@@ -49,13 +49,13 @@ class ErrorBoundary extends Component<Props, State> {
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <button
                 onClick={() => window.location.reload()}
-                className="bg-hp-electric hover:bg-hp-deep active:scale-[0.97] text-white px-6 py-3 rounded-lg font-medium transition-[background-color,transform] duration-150"
+                className="bg-hp-electric hover:bg-hp-deep active:scale-[0.97] text-white px-6 py-3 rounded-hp-md font-medium transition-[background-color,transform] duration-150"
               >
                 Refresh Page
               </button>
               <a
                 href="/"
-                className="inline-flex items-center justify-center border border-ink/20 hover:bg-ink/5 active:scale-[0.97] text-ink px-6 py-3 rounded-lg font-medium transition-[background-color,transform] duration-150"
+                className="inline-flex items-center justify-center border border-ink/20 hover:bg-ink/5 active:scale-[0.97] text-ink px-6 py-3 rounded-hp-md font-medium transition-[background-color,transform] duration-150"
               >
                 Return Home
               </a>

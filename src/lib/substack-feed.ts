@@ -1,4 +1,7 @@
 import { XMLParser } from 'fast-xml-parser';
+import writing from '@/content/writing-index.json';
+
+const local = new Map(writing.filter(row => row.kind === 'article').map(row => [row.source, row.href]));
 
 export interface SubstackPost {
   title: string;
@@ -43,7 +46,7 @@ export function parseSubstackFeed(text: string, limit = 3): SubstackPost[] {
       description: description
         ? description.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
         : '',
-      link: item.link || '',
+      link: local.get(item.link) ?? (item.link || ''),
       pubDate: item.pubDate || '',
       imageUrl,
     });

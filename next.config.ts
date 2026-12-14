@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   // output file tracer then copies that single file into
   // .next/standalone/public/, and the Worker serves that directory as the
   // static root — which hides every other file in public/ (images, favicon,
-  // sitemap-ai.xml). The route is force-static, so nothing needs it at
+  // fonts). The route is force-static, so nothing needs it at
   // runtime. Keep public/ out of the trace so the real public/ is served.
   outputFileTracingExcludes: {
     "*": ["./public/**/*"],
@@ -57,8 +57,22 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async rewrites() {
+    return [
+      { source: "/sitemap-ai.xml", destination: "/sitemap.xml" },
+      // Markdown copies: /about.md -> /api/markdown/about.
+      // The .md suffix is matched explicitly; the route handler serves
+      // text/markdown generated from structured sources (see
+      // src/content/markdown-pages.ts). Unknown .md paths 404 from the handler.
+      { source: "/index.md", destination: "/api/markdown" },
+      { source: "/:path*.md", destination: "/api/markdown/:path*" },
+    ];
+  },
   async redirects() {
     return [
+      // The Open Graph card moved from a generated route to a designed static
+      // PNG. Social platforms cached the old URL, so keep it resolving.
+      { source: "/opengraph-image", destination: "/og-card.png", permanent: true },
       // 2026-06 slug rename dropped the "the-" prefix; old URLs were published
       // in sitemaps and return soft-404 shells without this redirect.
       ...["stalled-executive", "curious-professional", "ready-builder", "overwhelmed-leader"].map(
@@ -72,6 +86,7 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      ...(process.env.AF_MOTION_PREVIEW === "1" ? [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }] : []),
       {
         source: "/:path*",
         headers: [

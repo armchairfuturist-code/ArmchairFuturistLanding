@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: '/concepts/accountability-gap',
   },
   openGraph: {
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     title: 'The Accountability Gap in AI Adoption',
     description: 'The space between AI outputs and business results, where AI adoption stalls because no one owns the outcome.',
     url: '/concepts/accountability-gap',
@@ -53,7 +53,7 @@ const keyPoints = [
   },
   {
     title: 'The Fix',
-    content: 'Assign a Human Architect, someone who bridges AI outputs to business outcomes. Their job isn\'t to use AI; it\'s to ensure AI output connects to decisions, actions, and measurable results. This is the highest-leverage intervention in AI adoption.'
+    content: 'Assign a Human Architect, someone who bridges AI outputs to business outcomes. Their job isn\'t to use AI; it\'s to ensure AI output connects to decisions, actions, and measurable results. This is the highest-impact intervention in AI adoption.'
   }
 ];
 
@@ -92,7 +92,7 @@ const faqItems = [
 
 export default function AccountabilityGapPage() {
   return (
-    <div className="min-h-[100dvh] bg-background">
+    <main id="main-content" className="min-h-[100dvh] bg-background">
       <LastUpdated date="2026-03-29" />
       <AuthorByline published="2026-03-29" />
       {/* Navigation */}
@@ -112,10 +112,10 @@ export default function AccountabilityGapPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-16 bg-secondary">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-muted-foreground/60 font-mono uppercase tracking-widest">
+              <span className="text-xs text-muted-foreground font-mono ">
                 Core Concept
               </span>
             </div>
@@ -131,7 +131,7 @@ export default function AccountabilityGapPage() {
                 <Link href="/services">See How Alex Bridges This Gap</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link href="/assessment">Take Free Assessment</Link>
+                <Link href="/assessment">Take the Free Assessment</Link>
               </Button>
             </div>
           </BlurFade>
@@ -139,11 +139,11 @@ export default function AccountabilityGapPage() {
       </section>
 
 <section className="py-8 bg-background">
-          <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-            <div className="rounded-xl border-2 border-hp-electric bg-surface p-5">
-              <span className="font-mono text-[10px] uppercase tracking-widest text-hp-electric mb-2 block">Quick Answer</span>
+          <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+            <div className="rounded-hp-xl border-2 border-hp-electric bg-surface p-5">
+              <span className="font-mono text-sm  text-hp-electric mb-2 block">Quick Answer</span>
               <p className="text-ink text-base md:text-lg leading-relaxed">
-                The Accountability Gap is the space between what an AI system produces and what a business needs. It opens when companies layer AI onto existing processes without rethinking workflows, incentives, or decision rights — nobody owns the outcome.
+                The Accountability Gap is the space between what an AI system produces and what a business needs. It opens when companies layer AI onto existing processes without rethinking workflows, incentives, or decision rights, nobody owns the outcome.
               </p>
             </div>
           </div>
@@ -167,10 +167,10 @@ export default function AccountabilityGapPage() {
 
       {/* Key Statistics */}
       <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-xl bg-card border border-border/60">
+              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
                 <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
               </div>
@@ -181,11 +181,11 @@ export default function AccountabilityGapPage() {
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <div className="grid grid-cols-1 gap-8">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="grid max-w-xl grid-cols-1 gap-8">
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
-                <article className="p-6 rounded-xl border border-border/60 bg-card">
+                <article className="p-6 rounded-hp-xl border border-border/60 bg-card">
                   <h2 className="font-heading text-xl font-bold text-primary mb-3">
                     {point.title}
                   </h2>
@@ -199,15 +199,15 @@ export default function AccountabilityGapPage() {
 
           {/* What It's Not */}
           <BlurFade inView className="mt-8">
-            <div className="p-6 rounded-xl border border-primary/20 bg-primary/5">
+            <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It\'s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A technology problem that better AI tools can solve</li>
-                <li>• A training problem that more workshops can fix</li>
-                <li>• A communication problem that better documentation addresses</li>
-                <li>• Temporary: it requires structural change, not band-aids</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A technology problem that better AI tools can solve</li>
+                <li>A training problem that more workshops can fix</li>
+                <li>A communication problem that better documentation addresses</li>
+                <li>Temporary: it requires structural change, not band-aids</li>
               </ul>
             </div>
           </BlurFade>
@@ -224,7 +224,7 @@ export default function AccountabilityGapPage() {
                 <Link
                   key={concept.href}
                   href={concept.href}
-                  className="group p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+                  className="group p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
                 >
                   <div className="flex items-center justify-between">
                     <div>
@@ -247,7 +247,7 @@ export default function AccountabilityGapPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
             <h2 className="font-heading text-3xl font-bold text-primary mb-4">
-              Ready to Bridge Your Accountability Gap?
+              Bridge Your Accountability Gap
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
               Start with a free 15-minute strategy call. Alex will identify where your AI systems 
@@ -270,7 +270,7 @@ export default function AccountabilityGapPage() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "The Accountability Gap in AI Adoption",
-            "image": "https://thearmchairfuturist.com/opengraph-image",
+            "image": "https://thearmchairfuturist.com/og-card.png",
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
@@ -287,6 +287,6 @@ export default function AccountabilityGapPage() {
       />
       {/* FAQPage Schema - answer-first citation block */}
       <ConceptFaq items={faqItems} />
-    </div>
+    </main>
   );
 }

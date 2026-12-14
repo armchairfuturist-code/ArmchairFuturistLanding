@@ -13,7 +13,7 @@ export interface CarouselPhoto {
 }
 
 /**
- * Photo carousel — one slide at a time, driven by arrows, dots, keyboard,
+ * Photo carousel, one slide at a time, driven by arrows, dots, keyboard,
  * or swipe. No autoplay: the reader moves it. Motion is a single expo-out
  * translate; reduced motion snaps instead of gliding.
  */
@@ -56,9 +56,9 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
       tabIndex={0}
       onFocus={() => setFocused(true)}
       onBlur={() => setFocused(false)}
-      className="rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 focus-visible:ring-offset-[#f3f3f3]"
+      className="max-w-full min-w-0 rounded-hp-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
     >
-      <div className="relative overflow-hidden rounded-2xl border border-border/60 bg-ink">
+      <div className="relative overflow-hidden rounded-hp-xl border border-border/60 bg-ink">
         <motion.div
           className="flex"
           drag={reduced ? false : "x"}
@@ -84,7 +84,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
                 fill
                 draggable={false}
                 priority={i === 0}
-                className="select-none object-cover"
+                className="h-full w-full select-none object-cover"
                 sizes="(max-width: 768px) 100vw, 1024px"
               />
             </div>
@@ -94,7 +94,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
         {/* Caption sits on a vignette so it stays legible on any photo. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 via-ink/30 to-transparent px-5 pb-5 pt-16"
+          className="pointer-events-none absolute inset-x-0 bottom-0 bg-lc-canvas/80 px-5 pb-5 pt-16"
         >
           <p className="font-display text-base font-medium text-white md:text-lg">
             {active.caption}
@@ -106,7 +106,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
           onClick={() => go(index - 1)}
           disabled={index === 0}
           aria-label="Previous photo"
-          className="absolute left-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-ink transition-colors duration-200 hover:bg-white disabled:pointer-events-none disabled:opacity-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric sm:flex"
+          className="absolute left-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-card text-ink transition-colors duration-200 hover:bg-hp-soft disabled:pointer-events-none disabled:opacity-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric sm:flex"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
         </button>
@@ -115,32 +115,36 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
           onClick={() => go(index + 1)}
           disabled={index === last}
           aria-label="Next photo"
-          className="absolute right-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-ink transition-colors duration-200 hover:bg-white disabled:pointer-events-none disabled:opacity-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric sm:flex"
+          className="absolute right-3 top-1/2 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-card text-ink transition-colors duration-200 hover:bg-hp-soft disabled:pointer-events-none disabled:opacity-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric sm:flex"
         >
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </button>
       </div>
 
       <div className="mt-4 flex items-center justify-between gap-4">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1">
           {photos.map((photo, i) => (
+            /* 44px hit box; the visible pill is the span inside it. */
             <button
               key={photo.src}
               type="button"
               onClick={() => go(i)}
               aria-label={`Go to photo ${i + 1}`}
               aria-current={i === index}
-              className={`h-1.5 rounded-full transition-all duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 ${
-                i === index
-                  ? "w-8 bg-hp-electric"
-                  : "w-1.5 bg-charcoal/30 hover:bg-charcoal/50"
-              }`}
-            />
+              className="group flex h-11 w-8 shrink-0 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric sm:w-11"
+            >
+              <span
+                aria-hidden="true"
+                className={`block h-1.5 rounded-full transition-all duration-300 ease-out ${
+                  i === index ? "w-8 bg-hp-electric" : "w-1.5 bg-charcoal/30 group-hover:bg-charcoal/50"
+                }`}
+              />
+            </button>
           ))}
         </div>
-        <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-charcoal">
+        <p className="font-mono text-sm  text-charcoal">
           <span aria-live="polite">
-            {String(index + 1).padStart(2, "0")} / {String(photos.length).padStart(2, "0")}
+            {index + 1} / {photos.length}
           </span>
         </p>
       </div>

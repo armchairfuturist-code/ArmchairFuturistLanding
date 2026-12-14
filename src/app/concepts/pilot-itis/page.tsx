@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: '/concepts/pilot-itis',
   },
   openGraph: {
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     title: 'Pilot-itis: Why AI Pilots Die in Production',
     description: 'The disease where AI pilots launch, demonstrate value, and never scale. 67% of AI initiatives never make it past pilot stage.',
     url: '/concepts/pilot-itis',
@@ -93,7 +93,7 @@ const faqItems = [
 
 export default function PilotItisPage() {
   return (
-    <div className="min-h-[100dvh] bg-background">
+    <main id="main-content" className="min-h-[100dvh] bg-background">
       <LastUpdated date="2026-06-14" />
       <AuthorByline published="2026-06-14" />
 
@@ -111,10 +111,10 @@ export default function PilotItisPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-16 bg-secondary">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-muted-foreground/60 font-mono uppercase tracking-widest">
+              <span className="text-xs text-muted-foreground font-mono ">
                 Core Concept
               </span>
             </div>
@@ -130,7 +130,7 @@ export default function PilotItisPage() {
                 <Link href="/services">Break the Pilot Pattern</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link href="/assessment">Take Free Assessment</Link>
+                <Link href="/assessment">Take the Free Assessment</Link>
               </Button>
             </div>
           </BlurFade>
@@ -138,9 +138,9 @@ export default function PilotItisPage() {
       </section>
 
 <section className="py-8 bg-background">
-          <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-            <div className="rounded-xl border-2 border-hp-electric bg-surface p-5">
-              <span className="font-mono text-[10px] uppercase tracking-widest text-hp-electric mb-2 block">Quick Answer</span>
+          <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+            <div className="rounded-hp-xl border-2 border-hp-electric bg-surface p-5">
+              <span className="font-mono text-sm  text-hp-electric mb-2 block">Quick Answer</span>
               <p className="text-ink text-base md:text-lg leading-relaxed">
                 67% of AI pilots never reach production because they are designed to minimize risk while
                 production is designed to maximize reliability. The cure: name the production owner before
@@ -165,10 +165,10 @@ export default function PilotItisPage() {
 
       {/* Key Statistics */}
       <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-xl bg-card border border-border/60">
+              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
                 <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
               </div>
@@ -179,11 +179,11 @@ export default function PilotItisPage() {
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <div className="grid grid-cols-1 gap-8">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="grid max-w-xl grid-cols-1 gap-8">
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
-                <article className="p-6 rounded-xl border border-border/60 bg-card">
+                <article className="p-6 rounded-hp-xl border border-border/60 bg-card">
                   <h2 className="font-heading text-xl font-bold text-primary mb-3">
                     {point.title}
                   </h2>
@@ -197,15 +197,15 @@ export default function PilotItisPage() {
 
           {/* What It's NOT */}
           <BlurFade inView className="mt-8">
-            <div className="p-6 rounded-xl border border-primary/20 bg-primary/5">
+            <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It&apos;s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A failure of the AI tool: the pilot typically proved the tool works</li>
-                <li>• A budget problem: most stalled pilots had funding; they lacked an owner</li>
-                <li>• A technical integration issue: integration is solvable with the right Human Architect</li>
-                <li>• A unique problem: 67% of organizations hit this same pattern with the same cause</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A failure of the AI tool: the pilot proved the tool works</li>
+                <li>A budget problem: most stalled pilots had funding; they lacked an owner</li>
+                <li>A technical integration issue: integration is solvable with the right Human Architect</li>
+                <li>A unique problem: 67% of organizations hit this same pattern with the same cause</li>
               </ul>
             </div>
           </BlurFade>
@@ -222,7 +222,7 @@ export default function PilotItisPage() {
                 <Link
                   key={concept.href}
                   href={concept.href}
-                  className="group p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+                  className="group p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
                 >
                   <div className="flex items-center justify-between">
                     <div>
@@ -267,7 +267,7 @@ export default function PilotItisPage() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Pilot-itis: Why AI Pilots Die in Production",
-            "image": "https://thearmchairfuturist.com/opengraph-image",
+            "image": "https://thearmchairfuturist.com/og-card.png",
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-06-14",
@@ -284,6 +284,6 @@ export default function PilotItisPage() {
       />
       {/* FAQPage Schema - answer-first citation block */}
       <ConceptFaq items={faqItems} />
-    </div>
+    </main>
   );
 }
