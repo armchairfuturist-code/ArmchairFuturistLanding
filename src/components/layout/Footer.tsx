@@ -4,6 +4,7 @@ import { BookCallButton } from "@/components/ui/BookCallButton";
 import { Linkedin, Mail } from "lucide-react";
 import { SUBSTACK_URL, WHATSAPP_URL } from "@/lib/constants";
 import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
+import { OPEN_CONSENT_EVENT } from "@/components/analytics/ConsentBanner";
 
 export default function Footer() {
   return (
@@ -85,6 +86,15 @@ export default function Footer() {
               >
                 Terms
               </Link>
+              <button
+                type="button"
+                onClick={() =>
+                  window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))
+                }
+                className="inline-flex min-h-[44px] items-center text-lc-ink/75 hover:text-lc-sky transition-colors duration-150"
+              >
+                Cookie settings
+              </button>
             </div>
           </div>
 

@@ -56,7 +56,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
       tabIndex={0}
       onFocus={() => setFocused(true)}
       onBlur={() => setFocused(false)}
-      className="rounded-hp-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
+      className="max-w-full min-w-0 rounded-hp-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
     >
       <div className="relative overflow-hidden rounded-hp-xl border border-border/60 bg-ink">
         <motion.div
@@ -131,7 +131,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
               onClick={() => go(i)}
               aria-label={`Go to photo ${i + 1}`}
               aria-current={i === index}
-              className="group flex h-11 w-11 shrink-0 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric"
+              className="group flex h-11 w-8 shrink-0 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric sm:w-11"
             >
               <span
                 aria-hidden="true"

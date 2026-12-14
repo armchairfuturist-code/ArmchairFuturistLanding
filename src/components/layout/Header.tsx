@@ -63,14 +63,6 @@ export default function Header() {
             >
               Text me
             </WhatsAppButton>
-            <BookCallButton
-              location="header_desktop"
-              size="default"
-              variant="ghost"
-              className="px-4 xl:px-5 border border-lc-stroke/40 text-lc-ink hover:border-lc-sky hover:bg-lc-slate hover:text-lc-light"
-            >
-              Book Free Strategy Call
-            </BookCallButton>
           </div>
 
           <div className="flex shrink-0 items-center gap-1 min-[1180px]:hidden">

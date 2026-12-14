@@ -267,7 +267,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <BlurFade inView>
+          <BlurFade inView className="min-w-0">
             <PhotoCarousel photos={inTheRoom} />
           </BlurFade>
         </div>

@@ -85,7 +85,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
             15-minute call to turn this diagnosis into a concrete next move.
           </p>
 
-          <div className="flex flex-col lg:flex-row gap-3">
+          <div className="flex flex-col xl:flex-row gap-3">
             {archetype.primaryCta.external ? (
               <a
                 href={archetype.primaryCta.href}
@@ -96,7 +96,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               >
                 <Button
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.primaryCta.label}
                   <CalendarDays className="ml-2 h-5 w-5" aria-hidden="true" />
@@ -109,7 +109,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               >
                 <Button
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-white text-hp-electric hover:bg-white/90 whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.primaryCta.label}
                   <ArrowRight className="ml-2 h-5 w-5" aria-hidden="true" />
@@ -127,7 +127,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.secondaryCta.label}
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
@@ -141,7 +141,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="font-bold w-full lg:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold w-full xl:w-auto bg-transparent border-white/40 text-white hover:bg-white/10 hover:border-white whitespace-normal xl:whitespace-nowrap"
                 >
                   {archetype.secondaryCta.label}
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
@@ -208,7 +208,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               >
                 <Button
                   size="lg"
-                  className="font-bold bg-sky-action text-ink hover:bg-sky-hover whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold bg-sky-action text-ink hover:bg-sky-hover whitespace-normal xl:whitespace-nowrap"
                 >
                   Get the Roadmap Audit
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />

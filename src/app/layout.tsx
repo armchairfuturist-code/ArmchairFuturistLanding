@@ -10,6 +10,7 @@ import ScrollToHash from "@/components/ui/ScrollToHash";
 import { SmoothScrollProvider } from "@/components/ui/SmoothScrollProvider";
 import StructuredData from "@/components/seo/StructuredData";
 import TrackingPixels from "@/components/analytics/TrackingPixels";
+import ConsentBanner from "@/components/analytics/ConsentBanner";
 import "./gemini-theme.css";
 import "./globals.css";
 
@@ -112,6 +113,7 @@ export default function RootLayout({
             <MotionProvider>
               <StructuredData />
               <TrackingPixels />
+              <ConsentBanner />
               <ScrollProgress />
               <ScrollToHash />
               <a
