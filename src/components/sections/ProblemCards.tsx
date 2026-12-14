@@ -51,6 +51,15 @@ const CARDS: readonly ProblemCard[] = [
     client: byName("Shannon Myers"),
     excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
   },
+  {
+    id: "fit",
+    message: "Hi Alex, I got an AI answer that sounds fine but doesn’t fit my business. Can I show you what I asked?",
+    problem: "The answer sounds fine. It just doesn’t fit my business.",
+    approach: "Show me what you asked and the answer you got. Add what someone on your team knows that the AI missed. Test the new answer on live work. You decide whether it earns use.",
+    client: byName("Brenda Fonseca"),
+    excerpt:
+      "When I first reached out to him, I wasn't even sure what type of training to ask for. … Now I have a foundational understanding of what AI actually is and how I can use it.",
+  },
 ];
 
 function Client({ client }: { client: Testimonial }) {
@@ -80,11 +89,14 @@ export default function ProblemCards() {
           </h2>
         </BlurFade>
 
-        <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {CARDS.map((card) => (
-            <BlurFade inView key={card.id}>
+        <div className="mt-12 grid gap-8 md:grid-cols-2">
+          {CARDS.map((card, index) => (
+            <BlurFade inView key={card.id} delay={index * 0.08}>
               <article className="lc-card-frame flex h-full flex-col p-7 md:p-8">
-                <h3 className="font-display text-2xl font-normal leading-snug text-ink">
+                <p aria-hidden="true" className="font-mono text-sm text-graphite">
+                  0{index + 1}
+                </p>
+                <h3 className="mt-3 font-display text-2xl font-normal leading-snug text-ink">
                   {card.problem}
                 </h3>
 

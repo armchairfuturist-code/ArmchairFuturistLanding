@@ -12,7 +12,7 @@ describe("ProblemCards", () => {
   it("quotes each featured client verbatim", () => {
     const { container } = render(<ProblemCards />);
     const quotes = [...container.querySelectorAll("blockquote")];
-    expect(quotes).toHaveLength(3);
+    expect(quotes).toHaveLength(4);
 
     for (const quote of quotes) {
       const name = quote.querySelector("p + div p")?.textContent;
@@ -38,13 +38,14 @@ describe("ProblemCards", () => {
     expect(screen.getByRole("heading", { name: /forgets your rules/i })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: /nobody checked the work/i })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: /limits burn in days/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /doesn’t fit my business/i })).toBeInTheDocument();
   });
 
   it("offers the WhatsApp path from each card", () => {
     render(<ProblemCards />);
     const links = screen.getAllByRole("link", { name: /ask me about this/i });
-    expect(links).toHaveLength(3);
-    const topics = [/forgetting my rules/, /never asked for/, /usage limits burn/];
+    expect(links).toHaveLength(4);
+    const topics = [/forgetting my rules/, /never asked for/, /usage limits burn/, /doesn’t fit my business/];
     links.forEach((link, i) => {
       const url = new URL(link.getAttribute("href")!);
       expect(url.hostname).toBe("wa.me");
