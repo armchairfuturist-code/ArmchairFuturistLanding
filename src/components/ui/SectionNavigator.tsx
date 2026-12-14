@@ -111,12 +111,12 @@ export default function SectionNavigator({
                  snapped on the first frame while the colour eased 300ms. */
               className={`block h-2 w-2 rounded origin-center transition-transform duration-150 ${
                 isActive
-                  ? "scale-125 bg-primary"
-                  : "scale-100 bg-foreground/30 group-hover:scale-110 group-hover:bg-foreground/60"
+                  ? "scale-125 bg-lc-sky"
+                  : "scale-100 bg-lc-sky/45 group-hover:scale-110 group-hover:bg-lc-sky"
               }`}
             />
             {/* Label on hover and keyboard focus */}
-            <span className={`absolute right-12 top-1/2 -translate-y-1/2 transition-opacity duration-200 pointer-events-none whitespace-nowrap text-xs font-medium text-foreground/80 bg-background/90 backdrop-blur-sm px-2 py-1 rounded border border-border/50 ${isActive ? "opacity-100" : "opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100"}`}>
+            <span className={`absolute right-12 top-1/2 -translate-y-1/2 transition-opacity duration-200 pointer-events-none whitespace-nowrap font-mono text-base text-lc-ink bg-lc-navy/95 backdrop-blur-sm px-2.5 py-1 rounded-hp-md border border-lc-stroke/40 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100`}>
               {section.label}
             </span>
           </button>

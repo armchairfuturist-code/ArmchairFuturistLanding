@@ -10,7 +10,7 @@ export const staggerContainer: Variants = {
 };
 
 export const staggerItem: Variants = {
-  hidden: { opacity: 0, y: 20 },
+  hidden: { opacity: 1, y: 12 },
   visible: {
     opacity: 1,
     y: 0,
@@ -27,4 +27,4 @@ export const diagonalWipe: Variants = {
 };
 
 // Spring-driven stagger, weightier, premium feel on card grids
-export const springStaggerItem: Variants = { hidden: { opacity: 0, y: 36, filter: "blur(2px)" }, visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { type: "spring", stiffness: 120, damping: 18, mass: 0.8 }, }, };
+export const springStaggerItem: Variants = { hidden: { opacity: 1, y: 16 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 18, mass: 0.8 }, }, };

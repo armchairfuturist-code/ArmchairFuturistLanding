@@ -224,11 +224,11 @@ export default function ResultsThinkersPage() {
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It\'s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A personality type or permanent trait: it\'s observable behavior in context</li>
-                <li>• An excuse to ignore everyone else: Process Guardians need structural roles</li>
-                <li>• Only for technical people: it\'s about orientation to uncertainty, not tools</li>
-                <li>• A hiring criterion: you find them inside your organization</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A personality type or permanent trait: it\'s observable behavior in context</li>
+                <li>An excuse to ignore everyone else: Process Guardians need structural roles</li>
+                <li>Only for technical people: it\'s about orientation to uncertainty, not tools</li>
+                <li>A hiring criterion: you find them inside your organization</li>
               </ul>
             </div>
           </BlurFade>
@@ -287,7 +287,7 @@ export default function ResultsThinkersPage() {
               Find Your Results Thinkers
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Adoption Strategy ($10,625) identifies the 5% who will lead change in your organization 
+              Psychology-led adoption work identifies the 5% who will lead change in your organization 
               and builds a plan to equip them.
             </p>
             <Button asChild size="lg" className="font-bold">

@@ -22,17 +22,17 @@ describe('PhotoCarousel', () => {
   it('starts on the first photo and steps through arrows and dots', () => {
     render(<PhotoCarousel photos={photos} />);
     expect(screen.getByText('First caption')).toBeDefined();
-    expect(screen.getByText('01 / 02')).toBeDefined();
+    expect(screen.getByText('1 / 2')).toBeDefined();
 
     fireEvent.click(screen.getByRole('button', { name: 'Next photo' }));
-    expect(screen.getByText('02 / 02')).toBeDefined();
+    expect(screen.getByText('2 / 2')).toBeDefined();
     expect(screen.getByText('Second caption')).toBeDefined();
 
     // Last slide: next is disabled, dots jump back
     const next = screen.getByRole('button', { name: 'Next photo' }) as HTMLButtonElement;
     expect(next.disabled).toBe(true);
     fireEvent.click(screen.getByRole('button', { name: 'Go to photo 1' }));
-    expect(screen.getByText('01 / 02')).toBeDefined();
+    expect(screen.getByText('1 / 2')).toBeDefined();
   });
 
   it('keeps a carousel label and per-slide alt text', () => {

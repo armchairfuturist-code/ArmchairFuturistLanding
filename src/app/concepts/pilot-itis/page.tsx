@@ -201,11 +201,11 @@ export default function PilotItisPage() {
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It&apos;s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A failure of the AI tool: the pilot proved the tool works</li>
-                <li>• A budget problem: most stalled pilots had funding; they lacked an owner</li>
-                <li>• A technical integration issue: integration is solvable with the right Human Architect</li>
-                <li>• A unique problem: 67% of organizations hit this same pattern with the same cause</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A failure of the AI tool: the pilot proved the tool works</li>
+                <li>A budget problem: most stalled pilots had funding; they lacked an owner</li>
+                <li>A technical integration issue: integration is solvable with the right Human Architect</li>
+                <li>A unique problem: 67% of organizations hit this same pattern with the same cause</li>
               </ul>
             </div>
           </BlurFade>

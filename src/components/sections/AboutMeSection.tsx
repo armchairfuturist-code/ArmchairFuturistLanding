@@ -29,17 +29,12 @@ const EPISODE = {
 export default function AboutMeSection() {
   return (
     <section
-      className="relative py-16 md:py-20 bg-ink text-white scroll-mt-20 overflow-hidden"
+      className="relative py-16 md:py-20 bg-lc-canvas text-lc-ink scroll-mt-20 overflow-hidden lc-dark"
     >
-      <div
-        className="absolute left-0 top-0 bottom-0 w-1.5 md:w-2 bg-hp-electric z-10"
-        aria-hidden="true"
-      />
-
-      <div className="container mx-auto px-4 md:px-6 max-w-6xl relative z-10">
+            <div className="container mx-auto px-4 md:px-6 max-w-6xl relative z-10">
         <BlurFade inView>
           <div className="flex items-center gap-3 mb-8">
-            <h2 className="font-display text-display font-medium text-white">
+            <h2 className="font-display text-display font-medium text-lc-light">
               Partner in learning
             </h2>
             <a
@@ -49,7 +44,7 @@ export default function AboutMeSection() {
               // An icon-only control needs a 44px touch area; the glyph stays
               // 20px and the padding supplies the target. It was 50% white,
               // which reads as decoration rather than a link.
-              className="-m-2 inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center p-2 text-white/70 transition-colors hover:text-hp-bright"
+              className="-m-2 inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center p-2 text-lc-ink/80 transition-colors hover:text-on-dark-link"
               aria-label="Alex Myers LinkedIn Profile"
             >
               <Linkedin className="h-5 w-5" />
@@ -66,17 +61,17 @@ export default function AboutMeSection() {
               startAt={EPISODE.startAt}
               analyticsEvent="intelligence_series_play"
             />
-            <p className="mt-4 text-sm md:text-base leading-relaxed text-white/80 max-w-prose">
+            <p className="mt-4 text-sm md:text-base leading-relaxed text-lc-ink/90 max-w-prose">
               In 51 minutes: why 80% of the work is planning, how to structure
               AI context, and what changes in a small team that adopts AI.
             </p>
-            <p className="mt-2 text-sm leading-relaxed text-white/55">
+            <p className="mt-2 text-sm leading-relaxed text-lc-ink/75">
               The Intelligence Series Ep.01, recorded with{" "}
               <a
                 href={EPISODE.source}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/80 underline underline-offset-4 transition-colors hover:text-hp-bright"
+                className="text-lc-ink/90 underline underline-offset-4 transition-colors hover:text-on-dark-link"
               >
                 Subvisual
               </a>
@@ -85,7 +80,7 @@ export default function AboutMeSection() {
           </BlurFade>
 
           <BlurFade inView delay={0.08} className="md:col-span-5">
-            <div className="relative h-28 w-28 md:h-32 md:w-32 overflow-hidden rounded-hp-xl border border-white/10 bg-ink-soft">
+            <div className="relative h-28 w-28 md:h-32 md:w-32 overflow-hidden rounded-hp-xl border border-lc-stroke/35 bg-lc-navy">
               <Image
                 src="/alexheadshot-nobg.png"
                 alt="Alex Myers"
@@ -94,27 +89,27 @@ export default function AboutMeSection() {
                 sizes="128px"
               />
             </div>
-            <p className="mt-6 text-white/70 text-base md:text-lg leading-relaxed">
+            <p className="mt-6 text-lc-ink/80 text-base md:text-lg leading-relaxed">
               I hold CCMP, Agile Coaching, and four more certifications. I teach
               founders and operators to run AI systems without me.
             </p>
-            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/55 font-mono">
+            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-lc-ink/75 font-mono">
               <span>
-                <strong className="text-white font-display text-base">40+</strong>{" "}
+                <strong className="text-lc-light font-display text-base">40+</strong>{" "}
                 systems
               </span>
-              <span className="text-white/20" aria-hidden="true">
+              <span className="text-lc-stroke/40" aria-hidden="true">
                 /
               </span>
               <span>
-                <strong className="text-white font-display text-base">6</strong>{" "}
+                <strong className="text-lc-light font-display text-base">6</strong>{" "}
                 certs
               </span>
-              <span className="text-white/20" aria-hidden="true">
+              <span className="text-lc-stroke/40" aria-hidden="true">
                 /
               </span>
               <span>
-                <strong className="text-white font-display text-base">
+                <strong className="text-lc-light font-display text-base">
                   10–20h
                 </strong>{" "}
                 /wk reclaimed
@@ -122,7 +117,7 @@ export default function AboutMeSection() {
             </div>
             <Link
               href="/about"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-hp-bright hover:text-white transition-colors"
+              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-on-dark-link hover:text-lc-light transition-colors"
             >
               Full story, certifications & approach
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
