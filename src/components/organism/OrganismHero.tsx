@@ -53,9 +53,6 @@ export function OrganismHero() {
         <p className="organism-deck">
           Tell me the task. I’ll tell you whether I can help. You don’t need to know which tool to ask for.
         </p>
-        <p className="organism-deck organism-deck--offer">
-          1-on-1 AI coaching for individuals and small teams, from $120 a session.
-        </p>
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
               a stranger; a text is a thought you can send in ten seconds.
@@ -76,7 +73,7 @@ export function OrganismHero() {
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
-        <p className="mt-2 text-sm">Free to ask. No call to book.</p>
+        <p className="organism-hint-copy">Free to ask. No call to book.</p>
       </div>
     </motion.section>
   );

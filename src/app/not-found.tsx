@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function NotFound() {
   return (
-    <main id="main-content" className="min-h-[80vh] flex items-center justify-center bg-cloud px-4 py-20">
+    <main id="main-content" className="min-h-[80vh] flex items-center justify-center bg-canvas px-4 py-20">
       <div className="max-w-2xl w-full text-center">
         <p className="font-mono text-xs  text-muted-foreground mb-4">
           404 Error
@@ -24,7 +24,7 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
           <Link
             href="/assessment"
-            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-hp-md bg-primary text-primary-foreground font-bold text-base hover:bg-primary/90 transition-colors"
+            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-hp-md bg-lc-canvas text-lc-ink font-mono text-base hover:bg-lc-navy transition-colors"
           >
             <Brain className="mr-2 h-4 w-4" />
             Take the Free Assessment

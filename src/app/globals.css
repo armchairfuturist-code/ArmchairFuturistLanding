@@ -4,247 +4,167 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 10%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 10%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 10%;
-    --primary: 220 96% 43%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 96%;
-    --secondary-foreground: 0 0% 10%;
-    --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 40%;
-    --accent: 195 33% 68%;
-    --accent-foreground: 0 0% 10%;
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
-    --border: 0 0% 90%;
-    --input: 0 0% 90%;
-    --ring: 220 96% 43%;
-    --radius: 0.5rem;
-    --ink: 0 0% 10%;
-    --canvas: 0 0% 100%;
-    --cloud: 0 0% 97%;
-    --paper: 0 0% 97%;
-    --graphite: 0 0% 35%;
-    --charcoal: 0 0% 20%;
-    --steel: 0 0% 70%;
-    --org-ink: #080d17;
-    --org-paper: #f0eee8;
-    --org-muted: #9ba2b1;
-    --org-blue: #296ef9; /* alias of hp-bright — the on-dark primary step of the one signal hue */
-    --org-warm: #f2a66e;
-    --org-line: rgba(240, 238, 232, 0.16);
-    --org-mono: var(--font-body), "Manrope", system-ui, sans-serif; /* two families: labels reuse the body face */
-    --org-sans: var(--font-body), "Manrope", system-ui, sans-serif;
+    --background: var(--lc-light);
+    --foreground: var(--lc-canvas);
+    --card: var(--lc-white);
+    --card-foreground: var(--lc-canvas);
+    --popover: var(--lc-white);
+    --popover-foreground: var(--lc-canvas);
+    --primary: var(--lc-azure-aa);
+    --primary-foreground: var(--lc-white);
+    --secondary: var(--lc-white);
+    --secondary-foreground: var(--lc-canvas);
+    --muted: var(--lc-tint-light);
+    --muted-foreground: var(--lc-slate-muted);
+    --accent: var(--lc-tint-light);
+    --accent-foreground: var(--lc-canvas);
+    --destructive: hsl(0 72% 41%);
+    --destructive-foreground: var(--lc-white);
+    --border: var(--lc-divider-light);
+    --input: var(--lc-hairline-light);
+    --ring: var(--lc-azure-aa);
+    --radius: 0.421875rem;
+    --org-ink: var(--lc-canvas);
+    --org-paper: var(--lc-light);
+    --org-muted: var(--lc-ink-muted);
+    --org-blue: var(--lc-sky);
+    --org-warm: var(--lc-sky);
+    --org-line: var(--lc-hairline-steel);
+    --org-mono: var(--lc-font-mono);
+    --org-sans: var(--lc-font-sans);
 
-    /* Motion easings. Keep in step with src/lib/easing.ts — the built-in
-       `ease` / `ease-out` are symmetric and read as slow next to these. */
-    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);     /* entering, leaving, press */
-    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); /* on-screen movement */
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
     --duration-press: 150ms;
     --duration-small: 200ms;
   }
 
   * { box-sizing: border-box; }
-  /* No native smooth scrolling: Lenis owns wheel and anchor easing. Two
-     smoothing systems on the same property made anchor jumps stutter. */
-  html { scroll-behavior: auto; }
+  html { color-scheme: light; scroll-behavior: auto; }
   html.lenis, html.lenis body { height: auto; }
   .lenis.lenis-smooth { scroll-behavior: auto !important; }
-  body { margin: 0; background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-body), "Manrope", system-ui, sans-serif; font-size: 16px; font-weight: 400; line-height: 1.65; }
-  /* Keyboard focus. The button rule below covered only <button>, but most of
-     the site's calls to action are <a> (the hero CTA, every "Book a Call",
-     the assessement entry). Anchors therefore fell back to the browser's
-     default outline — outline: auto 1px rgb(16,16,16), measured — which
-     against the hero's #080d17 is about 1.02:1, i.e. invisible. */
-  button:focus-visible,
-  a:focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 4px; }
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--lc-font-sans);
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.45;
+  }
 
-  /* On the dark sections the primary blue only reaches ~2.6:1 against ink, so
-     the ring tracks the section's own text colour instead. currentColor is
-     legible by definition here: it is the colour already chosen to read
-     against this background. */
+  button:focus-visible,
+  a:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 4px;
+  }
+
   .bg-ink a:focus-visible,
   .bg-ink button:focus-visible,
-  .organism-hero a:focus-visible,
-  .organism-hero button:focus-visible { outline-color: currentColor; }
-  ::selection { background: #024ad8; color: #ffffff; }
-  input, textarea { caret-color: #024ad8; }
+  .bg-ink summary:focus-visible,
+  .bg-lc-canvas a:focus-visible,
+  .bg-lc-canvas button:focus-visible,
+  .bg-lc-navy a:focus-visible,
+  .bg-lc-navy button:focus-visible,
+  .lc-dark a:focus-visible,
+  .lc-dark button:focus-visible {
+    outline-color: var(--lc-sky);
+  }
 
-  /* Tap targets. Footer links measured 19-24px tall (a 171x19 call-to-action),
-     well under the 44px a thumb needs. These sit in a `gap-y-2` flex row, so
-     they are grown with min-height + inline-flex rather than padding and a
-     cancelling negative margin — margins on a flex item collapse against the
-     row gap, which would have made the 44px hit boxes overlap by 24px and
-     sent boundary taps to the neighbouring link. */
+  ::selection { background: var(--lc-sky); color: var(--lc-canvas); }
+  input, textarea { caret-color: var(--lc-azure-aa); }
+
   footer a[href] {
     min-height: 44px;
-    /* Width too: short labels need a 44px box on both axes. */
     min-width: 44px;
     justify-content: center;
     display: inline-flex;
     align-items: center;
   }
 
-  /* Craft-floor browser surfaces: the scrollbar belongs to the palette too. */
-  html { scrollbar-color: #c2c2c2 #ffffff; scrollbar-width: thin; }
+  html { scrollbar-color: var(--lc-hairline-steel) var(--lc-canvas); scrollbar-width: thin; }
   ::-webkit-scrollbar { width: 12px; height: 12px; }
-  ::-webkit-scrollbar-track { background: #ffffff; }
-  ::-webkit-scrollbar-thumb { background: #c2c2c2; border: 3px solid #ffffff; border-radius: 9999px; }
-  ::-webkit-scrollbar-thumb:hover { background: #024ad8; }
+  ::-webkit-scrollbar-track { background: var(--lc-canvas); }
+  ::-webkit-scrollbar-thumb { background: var(--lc-hairline-steel); border: 3px solid var(--lc-canvas); border-radius: 9999px; }
+  @media (hover: hover) { ::-webkit-scrollbar-thumb:hover { background: var(--lc-sky); } }
 }
 
-.organism-hero { position: relative; min-height: 92svh; isolation: isolate; display: flex; flex-direction: column; justify-content: center; padding: 88px 4vw 32px; overflow: hidden; color: var(--org-paper); font-family: var(--org-sans); -webkit-tap-highlight-color: transparent; }
-.organism-hero__wash { position: absolute; z-index: -3; inset: 0; background: radial-gradient(circle at 74% 36%, rgba(22, 72, 180, .34), transparent 28%), radial-gradient(circle at 18% 82%, rgba(21, 39, 75, .34), transparent 28%), linear-gradient(120deg, #080d17, #0b1425 60%, #080d17); }
+/* Hero organism: the WebGL particle field ("3D sprites") on the LangChain canvas.
+   The engine paints its own sprite colors; only the shell is themed here. */
+.organism-hero { position: relative; min-height: 92svh; isolation: isolate; display: flex; flex-direction: column; justify-content: center; padding: 88px 4vw 32px; overflow: hidden; color: var(--lc-light); font-family: var(--lc-font-sans); -webkit-tap-highlight-color: transparent; }
+.organism-hero__wash { position: absolute; z-index: -3; inset: 0; background: radial-gradient(circle at 74% 36%, rgba(0, 109, 221, .28), transparent 28%), radial-gradient(circle at 18% 82%, rgba(13, 19, 34, .55), transparent 28%), linear-gradient(120deg, #030710, #0d1322 60%, #030710); }
 .organism-canvas { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; mix-blend-mode: screen; opacity: 1; cursor: crosshair; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 .organism-fallback { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; transition: opacity .45s ease; }
 .organism-fallback.is-visible { opacity: .9; }
-/* The placeholder phase is gone from the component: this SVG now renders only
-   as the real artwork (WebGL unavailable, or reduced motion preferred). */
 .organism-noise { position: absolute; z-index: -1; inset: 0; pointer-events: none; opacity: .08; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E"); }
-.organism-status { font-size: 14px; letter-spacing: 0; } /* preview: text face, 14px */
 .organism-hero__copy { position: relative; max-width: 1120px; margin: 8vh 0 0 8vw; }
 
 @media (min-width: 801px) {
-  .organism-hero {
-    min-height: 82svh;
-    justify-content: center;
-  }
+  .organism-hero { min-height: 82svh; justify-content: center; }
   .organism-hero__copy { margin: 0 0 0 8vw; }
-  .organism-status { position: absolute; left: 4vw; bottom: 28px; }
-  .organism-hero__hint {
-    position: absolute;
-    left: 50%;
-    bottom: 28px;
-    transform: translateX(-50%);
-  }
 }
-.organism-hero__copy::before { content: ""; position: absolute; z-index: -1; inset: -56px -72px -72px -8vw; pointer-events: none; background: radial-gradient(ellipse 130% 100% at 22% 40%, rgba(8, 13, 23, .88) 30%, rgba(8, 13, 23, .55) 58%, transparent 78%); }
+.organism-hero__copy::before { content: ""; position: absolute; z-index: -1; inset: -56px -72px -72px -8vw; pointer-events: none; background: radial-gradient(ellipse 130% 100% at 22% 40%, rgba(3, 7, 16, .88) 30%, rgba(3, 7, 16, .55) 58%, transparent 78%); }
 /* The copy paints with the HTML and rises in CSS. The H1 keeps full opacity
    from the first frame (LCP is measured on it); only the lines under it fade. */
 @keyframes hero-rise { from { opacity: .001; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 @keyframes hero-rise-solid { from { transform: translateY(16px); } to { transform: none; } }
-.organism-hero__copy > * { animation: hero-rise .42s cubic-bezier(.23, 1, .32, 1) both; }
+.organism-hero__copy > * { animation: hero-rise .42s cubic-bezier(.22, 1, .36, 1) both; }
 .organism-hero__copy > :first-child { animation-name: hero-rise-solid; }
-/* Stagger per modern-web-guidance: sibling-index() (Baseline 2026-08) is one rule
-   instead of three; the nth-child rules above stay as the fallback for browsers
-   that drop the unsupported declaration (cascade: later same-specificity wins). */
 .organism-hero__copy > :nth-child(2) { animation-delay: .06s; }
 .organism-hero__copy > :nth-child(3) { animation-delay: .12s; }
-.organism-hero__copy > :nth-child(4) { animation-delay: .18s; }
 .organism-hero__copy > :not(:first-child) { animation-delay: calc((sibling-index() - 1) * .06s); }
 @media (prefers-reduced-motion: reduce) { .organism-hero__copy > * { animation: none; } }
-.organism-kicker { display: flex; align-items: center; gap: 10px; margin: 0 0 22px; color: var(--org-blue); font-size: 14px; letter-spacing: 0; } /* preview: text face, 14px, sentence case */
-.organism-kicker span { width: 28px; height: 1px; background: currentColor; }
-.organism-hero h1 { max-width: 1000px; margin: 0; font-size: clamp(3rem, 6.5vw, 6rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.02; color: var(--org-paper); }
-.organism-hero h1 em { color: var(--org-paper); font-style: normal; }
-.organism-deck { max-width: 450px; margin: 24px 0 0; color: #c9ced8; font-size: 16px; line-height: 1.6; }
-.organism-deck--offer { margin-top: 14px; color: #e3e7ee; }
-.organism-actions { display: flex; gap: 16px; margin-top: 35px; }
-.organism-hero__whatsapp-icon { width: 15px; height: 15px; flex-shrink: 0; }
-.organism-button { display: inline-flex; align-items: center; justify-content: center; gap: 16px; min-height: 48px; padding: 0 20px; border: 1px solid transparent; border-radius: 4px; /* DESIGN.md: all buttons 4px — the 999px pill was a token violation */ cursor: pointer; transition: transform var(--duration-press) var(--ease-out), background var(--duration-small) var(--ease-out), border-color var(--duration-small) var(--ease-out); }
-/* White on --org-blue (#296ef9) measures 4.48:1, just under the 4.5 WCAG AA
-   needs for text this size, on the hero's most important button. The declared
-   --org-blue is the HOVER step of the signal hue, so the primary was sitting on
-   the lighter of the two blues while every other primary button on the site
-   uses the darker one. The button now uses the same base as the rest of the
-   site (5.99:1) and a hover that still passes (5.19:1) rather than the old
-   #5b8cff, which measured 3.16:1. --org-blue itself is untouched: it is also
-   the kicker colour and several decorative SVG fills. */
-.organism-button--primary { color: #fff; background: #1852f0; } /* preview: glow off — flat fill */
-.organism-button--primary:hover { background: #2a63e8; } /* lighter step of the same hue that keeps white legible */
-.organism-button--quiet { color: #d5d9e0; border-color: var(--org-line); background: rgba(8, 13, 23, .22); }
-.organism-button--quiet:hover { border-color: rgba(240, 238, 232, .5); }
-.organism-button--price { color: var(--org-paper); border-color: rgba(240, 238, 232, .42); background: rgba(8, 13, 23, .38); }
-.organism-button--price:hover { border-color: var(--org-paper); background: rgba(8, 13, 23, .6); }
-.organism-button--text { min-height: 44px; padding: 0 8px; color: var(--org-muted); font-family: var(--org-mono); font-size: 14px; letter-spacing: 0; background: none; }
 
-/* Press feedback. The hero CTAs are the most-repeated interaction on the
-   site; without a scale the press reads as nothing happening. */
+.organism-hero h1 { max-width: 1000px; margin: 0; font-size: clamp(2.75rem, 6.2vw, 5.75rem); font-weight: 200; letter-spacing: -.03em; line-height: 1.04; color: var(--lc-light); text-wrap: balance; }
+.organism-hero h1 em { color: var(--lc-sky); font-style: normal; }
+.organism-deck { max-width: 46ch; margin: 20px 0 0; color: var(--lc-ink); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.45; text-wrap: balance; }
+.organism-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.organism-hero__whatsapp-icon { width: 16px; height: 16px; flex-shrink: 0; }
+.organism-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 13.5px 27px; border: 1px solid transparent; border-radius: 6.75px; font-family: var(--lc-font-mono); font-size: 1rem; font-weight: 400; letter-spacing: 0; cursor: pointer; transition: transform var(--duration-press) var(--ease-out), background-color var(--duration-small) var(--ease-out), border-color var(--duration-small) var(--ease-out), color var(--duration-small) var(--ease-out); }
+/* Ice button, the one bright fill on the dark band. Night label on primary is 17.97:1. */
+.organism-button--primary { color: var(--lc-canvas); background: var(--lc-primary); }
+.organism-button--quiet { color: var(--lc-ink); border-color: var(--lc-hairline-steel); background: transparent; }
+.organism-button--text { min-height: 44px; padding: 0 8px; color: var(--lc-ink-muted); font-family: var(--lc-font-mono); font-size: 1rem; letter-spacing: 0; background: none; }
 .organism-button:active { transform: scale(0.97); }
-
 @media (hover: hover) and (pointer: fine) {
   .organism-button:hover { transform: translateY(-1px); }
-  .organism-button--text:hover { color: var(--org-paper); }
-  /* Hovered *and* pressed: keep the lift, add the squeeze. Overriding
-     transform drops the -1px, so compose them rather than replace. */
+  .organism-button--primary:hover { background: var(--lc-primary-hover); }
+  .organism-button--quiet:hover { color: var(--lc-light); border-color: var(--lc-sky); background: var(--lc-tint-dark); }
+  .organism-button--text:hover { color: var(--lc-light); }
   .organism-button:hover:active { transform: translateY(-1px) scale(0.97); }
 }
-.organism-status { display: flex; gap: 26px; color: var(--org-muted); }
-.organism-status span { color: #c5cad3; }
-.organism-hero__hint { display: flex; align-items: center; gap: 10px; align-self: center; color: var(--org-muted); font-size: 14px; letter-spacing: 0; animation: drift 2.2s ease-in-out infinite; } /* preview */
-@keyframes drift { 50% { transform: translateY(5px); opacity: .55; } }
-
+.organism-hint-copy { margin: 10px 0 0; color: var(--lc-ink-muted); font-size: 1rem; }
 
 @media (max-width: 800px) {
   .organism-hero { padding: 76px 6vw 24px; }
-  .organism-actions { flex-wrap: wrap; }
   .organism-actions .organism-button { flex: 1 1 180px; }
   .organism-hero__copy { margin-left: 0; margin-top: 10vh; }
-  .organism-hero h1 { font-size: clamp(2.5rem, 10vw, 5rem); }
-  .organism-deck { font-size: 16px; line-height: 1.65; }
-  .organism-status { flex-wrap: wrap; gap: 10px 16px; font-size: 14px; }
+  .organism-hero h1 { font-size: clamp(2.25rem, 10vw, 5rem); }
+  .organism-deck { font-size: 1rem; line-height: 1.5; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-
-  /* Reduced motion means gentler, not zero. The previous rule set every
-     transition-duration to .01ms, which stripped colour and opacity fades
-     too — so a selected filter, an error message, or a focused control
-     snapped with no feedback at all. That is harder to use than a short
-     fade, and it is not what the preference asks for.
-
-     Instead: drop `transform` from the transition list everywhere, so
-     anything that moves or resizes changes instantly and does not travel,
-     and keep colour/opacity/border on a short fade so a state change stays
-     legible. */
   *, *::before, *::after {
-    transition-property: opacity, color, background-color, background-image,
-      border-color, outline-color, text-decoration-color, fill, stroke,
-      box-shadow !important;
+    transition-property: opacity, color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, box-shadow !important;
     transition-duration: 120ms !important;
     transition-timing-function: var(--ease-out) !important;
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
   }
-
-  /* Keep essential feedback alive under the global motion kill:
-     the submit spinner must still spin while a form posts. */
   .animate-spin { animation-duration: 1s !important; }
 }
 
 @layer utilities {
-  /* Skip rendering work for homepage sections nobody is looking at.
-     The page is ~14,000px across 15 sections; without this the browser
-     lays out and paints all of them during load. Measured four long tasks
-     over 150ms during first paint before this landed.
-
-     contain-intrinsic-size is required — without a placeholder the browser
-     has no height estimate, the scrollbar jumps as sections resolve, and
-     anchor scrolling drifts. The hero is deliberately not included.
-
-     Measured on a production build: FCP 476ms -> 244ms, long-task total
-     646ms -> 412ms. The remaining jank is the hero WebGL, untouched. */
   .homepage-section {
     content-visibility: auto;
-    contain-intrinsic-size: auto 1200px;
+    contain-intrinsic-size: auto 1000px;
   }
-
-  /* A deep-linked visit needs real heights before it can aim at the anchor:
-     with placeholders in place, #roi-calculator landed 436px above the
-     viewport. ScrollToHash sets this flag and re-aligns once layout is full,
-     so the skip is given up only on the rare hashed load. */
   [data-hash-nav] .homepage-section {
     content-visibility: visible;
   }
 
-  /* Scroll-progress rule. Chrome, not content: present from first paint,
-     no enter/exit transition (any transition would lag the scroll it
-     describes). 2px, composited via scaleX. */
   .scroll-progress {
     position: fixed;
     top: 0;
@@ -252,15 +172,24 @@
     right: 0;
     z-index: 60;
     height: 2px;
-    /* #024ad8 = hp-electric. Hardcoded to match ::selection and the
-       scrollbar thumb, which are already literal in this file. */
-    background: #024ad8;
+    background: var(--lc-sky);
     pointer-events: none;
     will-change: transform;
   }
 
-  /* Nav links: electric underline slides in on hover and keyboard focus.
-     currentColor follows the link's hover color (ink -> hp-electric). */
+  /* LangChain 1px sky-stroke frame on light cards */
+  .lc-card-frame {
+    border: 1px solid var(--lc-stroke-sky);
+    background: var(--lc-white);
+    border-radius: 18px;
+  }
+
+  .lc-dark-frame {
+    border: 1px solid var(--lc-hairline-steel);
+    background: var(--lc-navy);
+    border-radius: 18px;
+  }
+
   .underline-animate {
     position: relative;
   }
@@ -274,18 +203,11 @@
     background: currentColor;
     transform: scaleX(0);
     transform-origin: 0 50%;
-    /* --duration-press, not a bare 300ms: this underline sits under nav
-       links that are hovered dozens of times per session, and the header
-       runs a colour transition alongside it. Two stacked 300ms reads as lag. */
     transition: transform var(--duration-press) var(--ease-out);
   }
-  /* Keyboard focus stays ungated: a touch device can still run a keyboard,
-     and focus needs the same affordance hover gives. */
   .underline-animate:focus-visible::after {
     transform: scaleX(1);
   }
-  /* Hover is gated: a tap on a touch screen fires :hover and leaves the
-     underline stuck on a link the user has already left. */
   @media (hover: hover) and (pointer: fine) {
     .underline-animate:hover::after {
       transform: scaleX(1);
@@ -293,7 +215,6 @@
   }
 }
 
-/* Confused-agent field (LastMileSection): slow drift around a still diagram. */
 @keyframes lm-drift {
   0% { transform: translateY(0) rotate(-2deg); }
   50% { transform: translateY(-12px) rotate(2deg); }
@@ -308,63 +229,58 @@
   }
 }
 
-/* One shared hierarchy. :root gives semantic rules enough specificity to
-   beat local Tailwind utilities without !important. Code keeps its own face. */
+/* Strict 3-size body discipline + architectural display scale */
 :root body :is(p, li, blockquote) {
-  font-weight: 400;
+  font-weight: 300;
   font-style: normal;
+  text-wrap: pretty;
 }
 :root body :is(h1, h2, h3, h4, h5, h6), :root body .type-card-title {
-  font-family: var(--font-display), "Space Grotesk", system-ui, sans-serif;
-  font-weight: 500;
+  font-family: var(--lc-font-sans);
+  font-weight: 300;
   font-style: normal;
+  letter-spacing: -0.03em;
   text-wrap: balance;
-  /* No explicit tracking here: letter-spacing defeats text-wrap: balance
-     in Chrome (measured — 'Accountability Gap?' stranded alone with it,
-     balanced without it), and Space Grotesk needs no help at display sizes. */
 }
 :root body :is(h1, h2, h3, h4, h5, h6) :is(em, i) { font-style: normal; }
-:root body h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.05; }
-:root body h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; }
-:root body h3 { font-size: 22px; line-height: 1.25; }
-:root body :is(h4, h5, h6), :root body .type-card-title { font-size: 18px; line-height: 1.3; }
-:root body .organism-hero h1 { font-size: clamp(3rem, 6.5vw, 6rem); line-height: 1.02; }
-:root body .type-card { font-family: var(--font-body), "Manrope", system-ui, sans-serif; font-size: 16px; font-weight: 400; }
-:root body .type-card :is(p, li, blockquote) { font-size: 16px; }
-:root body .type-card :is(h2, h3, h4, h5, h6) { font-size: 18px; letter-spacing: -.01em; line-height: 1.3; }
-:root body .type-value { font-family: var(--font-display), "Space Grotesk", system-ui, sans-serif; font-size: 32px; font-weight: 500; line-height: 1.1; }
-:root body :is(button, [data-variant], .organism-button) { font-family: var(--font-body), "Manrope", system-ui, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0; }
-:root body .organism-button--text { font-family: var(--org-mono); font-size: 14px; letter-spacing: 0; }
-:root body .type-card :is(button, [data-variant]) { font-size: 14px; }
-/* Accordion triggers are headings, not calls to action. */
-:root body :is(h1, h2, h3, h4, h5, h6) > :is(button, [data-variant]) { font: inherit; letter-spacing: inherit; text-wrap: balance; }
-.homepage-section > section { padding-block: clamp(64px, 7vw, 112px); }
-@media (max-width: 800px) {
-  :root body .organism-hero h1 { font-size: clamp(2.5rem, 10vw, 5rem); letter-spacing: -.04em; }
+:root body h1 { font-size: clamp(2.5rem, 5.5vw, 4.5rem); font-weight: 200; line-height: 1.06; }
+:root body h2 { font-size: clamp(2rem, 4vw, 3.375rem); font-weight: 300; line-height: 1.1; }
+:root body h3 { font-size: 27px; font-weight: 300; line-height: 1.15; }
+:root body :is(h4, h5, h6), :root body .type-card-title { font-size: 20px; font-weight: 400; line-height: 1.25; letter-spacing: -0.015em; }
+:root body .type-card { font-family: var(--lc-font-sans); font-size: 18px; font-weight: 300; }
+:root body .type-card :is(p, li, blockquote) { font-size: 18px; line-height: 1.45; }
+:root body .type-card :is(h2, h3, h4, h5, h6) { font-size: 22px; font-weight: 400; letter-spacing: -0.02em; line-height: 1.2; }
+:root body .type-value { font-family: var(--lc-font-sans); font-size: 36px; font-weight: 300; line-height: 1.08; letter-spacing: -0.03em; }
+:root body :is(button, [data-variant]) {
+  font-family: var(--lc-font-mono);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
 }
+:root body :is(h1, h2, h3, h4, h5, h6) > :is(button, [data-variant]) {
+  font-family: var(--lc-font-sans);
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  text-wrap: balance;
+}
+.homepage-section > section { padding-block: clamp(72px, 8vw, 128px); }
 
-/* The archetype H1 is a two-word name on a narrow card: the shared clamp
-   would orphan it at 320px, so the mobile step steps down. */
 @media (max-width: 480px) {
   :root body .archetype-title { font-size: 1.75rem; }
-  /* The Audit card's title shares its row with a 40px icon on phones. */
   :root body .roadmap-title { font-size: 1.125rem; }
-  /* 'Accountability Gap?' only balances two full lines at 28px on phones. */
   :root body .about-cta-title { font-size: 1.75rem; }
 }
 
-/* Route morphs via the View Transition API (Chrome 111+). The root crossfade
-   stays short so the named element carries the motion; reduced motion gets
-   none of it, and browsers without the API navigate as they always did. */
 @media (prefers-reduced-motion: no-preference) {
   ::view-transition-group(*),
   ::view-transition-old(*),
   ::view-transition-new(*) {
-    animation-duration: 320ms;
-    animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+    animation-duration: 240ms;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
   }
   ::view-transition-group(root) {
-    animation-duration: 220ms;
+    animation-duration: 200ms;
   }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -25,17 +25,17 @@ export const metadata: Metadata = {
 export default function TestimonialsPage() {
   return (
     <main id="main-content" className="flex flex-col bg-background">
-      <section className="bg-ink py-16 md:py-24">
+      <section className="bg-lc-canvas text-lc-ink py-16 md:py-24 lc-dark">
         <div className="container mx-auto max-w-5xl px-4 md:px-6">
           {/* hp-soft, not hp-electric: on the ink slab the brand blue measures
               3.2:1, and this kicker is 14px text that needs 4.5:1. */}
-          <p className="mb-3 font-mono text-sm text-hp-soft">
+          <p className="mb-3 font-mono text-sm text-lc-sky">
             In their words
           </p>
-          <h1 className="max-w-[24ch] font-display text-4xl font-medium text-white md:text-5xl">
+          <h1 className="max-w-[24ch] font-display text-4xl font-medium text-lc-light md:text-5xl">
             What clients report, at full length.
           </h1>
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/70 md:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-lc-ink/80 md:text-lg">
             Short quotes fit on a homepage. These do not. Every word below came
             from a client, unedited except for length.
           </p>
