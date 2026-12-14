@@ -41,7 +41,7 @@ const CARDS: readonly ProblemCard[] = [
     approach: "You lose hours reversing changes you never approved. Irreversible actions run without a dry-run. Checking everything yourself then slows the work down. We narrow the task, require a dry-run where deletion is possible, and add a visible checkpoint. You keep control.",
     client: byName("Maria Fonseca"),
     excerpt:
-      "…obliging us to focus just on what we really needed … in order not to need him around",
+      "Alex kept us focused on what we really needed and taught us to run the tools ourselves. He is helping us not to depend on him in the future.",
   },
   {
     id: "usage",
