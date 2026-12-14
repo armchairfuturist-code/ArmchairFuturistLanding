@@ -8,35 +8,35 @@ import { trackEvent } from "@/lib/analytics";
 /** Community anchor, live-site preview as background, proof-forward. */
 export default function CommunityAnchor() {
   return (
-    <section className="relative overflow-hidden bg-ink text-white">
+    <section className="relative overflow-hidden bg-lc-canvas text-lc-ink lc-dark">
       {/* Real site screenshot as the section background, faded under ink */}
       <div className="absolute inset-0" aria-hidden="true">
         <Image
           src="/braga-ai-builders-preview.jpg"
           alt=""
           fill
-          className="object-cover object-top opacity-20"
+          className="h-full w-full object-cover object-top opacity-20"
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/90 to-ink/70" />
+        <div className="absolute inset-0 bg-lc-canvas/85" />
       </div>
 
       <div className="relative container mx-auto px-4 md:px-6 py-16 md:py-20 max-w-4xl">
-        <p className="inline-flex items-center gap-2 font-mono text-sm  text-hp-soft mb-3">
+        <p className="inline-flex items-center gap-2 font-mono text-sm  text-lc-sky mb-3">
           <Users className="h-3.5 w-3.5" aria-hidden="true" />
           In the room, not just in front of it
         </p>
         <h2 className="font-display text-display font-medium mb-4">
           I host Braga AI Builders
         </h2>
-        <p className="text-white/80 text-base md:text-lg leading-relaxed max-w-2xl mb-8 font-sans">
+        <p className="text-lc-ink/90 text-base md:text-lg leading-relaxed max-w-2xl mb-8 font-sans">
           It&apos;s an AI community in Braga, Portugal. Every month I co-host
           TechLands there with{" "}
           <a
             href="https://subvisual.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white font-medium underline underline-offset-4 hover:text-hp-bright transition-colors"
+            className="text-lc-light font-medium underline underline-offset-4 hover:text-on-dark-link transition-colors"
           >
             Subvisual
           </a>
@@ -44,7 +44,7 @@ export default function CommunityAnchor() {
           faster. Nobody needs to arrive advanced, only curious.
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
-          <Button asChild>
+          <Button asChild variant="navy">
             <a
               href="https://luma.com/TechLands"
               target="_blank"
@@ -55,7 +55,7 @@ export default function CommunityAnchor() {
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </Button>
-          <Button asChild variant="ghost" className="border border-white/40 hover:border-white">
+          <Button asChild variant="ghost" className="border border-lc-stroke/50 hover:border-lc-sky">
             <a
               href="https://braga-ai-builders.vercel.app/"
               target="_blank"

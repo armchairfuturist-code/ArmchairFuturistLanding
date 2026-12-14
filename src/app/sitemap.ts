@@ -74,6 +74,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     page('/speaking', '2026-08-24', 'monthly', 0.6),
+    page('/ai-mentoring', '2026-12-13', 'monthly', 0.8),
+    page('/custom-ai-provisioning', '2026-12-13', 'monthly', 0.8),
 
     // Methodology (E-E-A-T)
     page('/how-i-work', '2026-06-19', 'monthly', 0.7),

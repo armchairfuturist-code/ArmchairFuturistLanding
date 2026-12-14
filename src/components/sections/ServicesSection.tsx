@@ -11,7 +11,6 @@ import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
 import { staggerContainer, springStaggerItem } from '@/lib/animation-variants';
 import { SERVICE_PATHS, type ServiceTier } from "@/content/service-catalog";
 
-
 const ICON_MAP: Record<string, LucideIcon> = {
   Zap,
   BookOpen,
@@ -20,12 +19,9 @@ const ICON_MAP: Record<string, LucideIcon> = {
   Wrench,
   Sparkles,
   Compass,
-}
-
+};
 
 export default function ServicesSection() {
-  // Adapter over the priceKey seam: pricing.ts owns the labels (locality),
-  // this module only maps the interface key to a label. Exhaustive, no fallback.
   const displayPrice = (tier: ServiceTier): string => {
     switch (tier.priceKey) {
       case "roadmapAudit": return AUDIT_PRICE_LABEL;
@@ -41,37 +37,32 @@ export default function ServicesSection() {
   };
 
   return (
-<section className="py-16 md:py-20 bg-canvas scroll-mt-20 relative">
-      <div className="container mx-auto px-4 md:px-6">
+    <section className="py-20 md:py-28 bg-lc-canvas text-lc-ink scroll-mt-20 relative lc-dark">
+      <div className="container mx-auto px-4 md:px-6 max-w-6xl">
         <BlurFade inView>
           <div className="mb-16 grid md:grid-cols-12 gap-6 items-end">
-              <div className="md:col-span-7">
-                <h2 className="font-display text-display-lg font-medium text-ink">
-                  Build with me, or have me build it for you
-                </h2>
-              </div>
-              <p className="md:col-span-5 text-base md:text-lg text-charcoal font-sans leading-relaxed md:text-right">
-                Two paths sit side by side, and the choice comes down to who does the building.
-              </p>
+            <div className="md:col-span-7">
+              <h2 className="font-display text-display-lg font-light text-lc-light">
+                Services &amp; Pricing
+              </h2>
             </div>
+            <p className="md:col-span-5 text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed md:text-right">
+              Build with me, or have me build it for you. Two paths sit side by side, and the choice comes down to who does the building.
+            </p>
+          </div>
         </BlurFade>
 
         <div className="space-y-20">
-          {SERVICE_PATHS.map((path) => {
-            // All tiers render on mount: both paths show their full option set.
-            // (Tiers mounted after a toggle were left at opacity 0 by the
-            // whileInView/once stagger, the removed-disclosure bug of 2026-09.)
-
-            return (
+          {SERVICE_PATHS.map((path) => (
             <div key={path.id}>
               <BlurFade inView>
-                <div className="mb-8 flex flex-col md:flex-row md:items-end md:justify-between gap-4 border-b border-hairline pb-6">
+                <div className="mb-8 flex flex-col md:flex-row md:items-end md:justify-between gap-4 border-b border-lc-stroke/25 pb-6">
                   <div>
-                    <h3 className="font-heading text-2xl md:text-3xl font-medium text-ink">
+                    <h3 className="font-heading text-2xl md:text-3xl font-light text-lc-sky">
                       {path.title}
                     </h3>
                   </div>
-                  <p className="text-sm md:text-base text-charcoal font-sans leading-relaxed md:max-w-md md:text-right">
+                  <p className="text-base text-lc-ink/80 font-sans leading-relaxed md:max-w-md md:text-right">
                     {path.description}
                   </p>
                 </div>
@@ -79,9 +70,9 @@ export default function ServicesSection() {
 
               <motion.div
                 variants={staggerContainer}
-                initial="hidden"
+                initial={false}
                 whileInView="visible"
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: "some" }}
                 className={`grid grid-cols-1 gap-6 mx-auto ${
                   path.id === 'foryou'
                     ? 'md:grid-cols-2 max-w-4xl'
@@ -91,55 +82,53 @@ export default function ServicesSection() {
                 {path.tiers.map((tier) => {
                   const Icon = ICON_MAP[tier.icon];
                   return (
-                      <motion.div
-                        key={tier.name}
-                        variants={springStaggerItem}
-                        className="type-card relative flex flex-col rounded-hp-xl border border-ink/10 bg-canvas overflow-hidden transition-colors duration-150 ease-out hover:border-hp-electric/35"
-                  data-highlighted={tier.highlighted ? "true" : "false"}
-                      >
-
-                      <CardHeader className="pt-6 pb-4">
-                        <div className="w-10 h-10 rounded-hp-lg flex items-center justify-center mb-3 bg-hp-electric/10 text-hp-electric">
-                          <Icon className="w-5 h-5" />
-                        </div>
-                        <h4 className="font-heading text-lg font-medium text-ink mb-2">
-                          {tier.name}
+                    <motion.div
+                      key={tier.name}
+                      variants={springStaggerItem}
+                      className={`type-card relative flex flex-col rounded-hp-xl overflow-hidden transition-colors duration-150 ease-out ${
+                        tier.highlighted
+                          ? 'bg-lc-slate border border-lc-sky/60'
+                          : 'bg-lc-navy border border-lc-stroke/35 hover:border-lc-sky/60'
+                      }`}
+                      data-highlighted={tier.highlighted ? "true" : "false"}
+                    >
+                      <CardHeader className="pt-7 pb-4">
+                        <h4 className="flex items-center gap-2.5 font-heading text-xl font-normal text-lc-light mb-2">
+                          <Icon className="w-5 h-5 shrink-0 text-lc-sky" aria-hidden="true" />
+                          <span>{tier.name}</span>
                         </h4>
                         <div className="flex items-baseline gap-1">
-                          <span className="font-medium tabular-nums text-xl md:text-2xl leading-snug [text-wrap:balance] text-hp-electric">
+                          <span className="font-normal tabular-nums text-xl md:text-2xl leading-snug [text-wrap:balance] text-lc-sky">
                             {displayPrice(tier)}
                           </span>
                         </div>
                       </CardHeader>
 
                       <CardContent className="flex-1 px-6">
-                        <p className="text-sm text-charcoal font-sans leading-relaxed mb-5">
+                        <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-5">
                           {tier.description}
                         </p>
                         {tier.note && (
-                          <p className="text-xs text-graphite font-mono mb-4 italic">
+                          <p className="text-base text-lc-ink/75 font-mono mb-4">
                             {tier.note}
                           </p>
                         )}
                         <ul className="space-y-2.5">
                           {tier.features.map((feature) => (
-                            <li key={feature} className="flex items-start gap-2.5 text-sm text-charcoal">
-                              <CheckCircle2 className="w-4 h-4 mt-0.5 shrink-0 text-hp-electric" aria-hidden="true" />
+                            <li key={feature} className="flex items-start gap-2.5 text-base text-lc-ink/90">
+                              <CheckCircle2 className="w-4 h-4 mt-1 shrink-0 text-lc-sky" aria-hidden="true" />
                               <span>{feature}</span>
                             </li>
                           ))}
                         </ul>
                       </CardContent>
 
-                      <CardFooter className="px-6 pb-6 pt-4 mt-auto">
+                      <CardFooter className="px-6 pb-7 pt-4 mt-auto">
                         <Button
                           asChild
                           size="lg"
-                          className={`w-full font-semibold ${
-                            tier.highlighted
-                              ? 'bg-hp-electric text-white hover:bg-hp-electric/90 border-2 border-hp-electric'
-                              : 'bg-canvas text-ink border-2 border-foreground/10 hover:border-hp-electric hover:text-hp-electric'
-                          }`}
+                          variant={tier.highlighted ? "navy" : "secondary"}
+                          className="w-full"
                         >
                           <a
                             href={tier.ctaLink}
@@ -155,15 +144,12 @@ export default function ServicesSection() {
                 })}
               </motion.div>
             </div>
-          );
-          })}
+          ))}
         </div>
 
-        {/* Honest-fit band, moved here when the old Fit section folded.
-            The page's only moment of refusing work: it earns its place. */}
         <BlurFade inView>
-          <div className="mt-16 flex flex-col md:flex-row md:items-center md:justify-between gap-6 border border-ink/10 bg-cloud rounded-hp-xl px-6 py-8 md:px-10 text-left">
-            <p className="text-base md:text-lg text-ink font-display font-medium max-w-xl leading-snug">
+          <div className="mt-16 flex flex-col md:flex-row md:items-center md:justify-between gap-6 lc-dark-frame px-6 py-8 md:px-10 text-left">
+            <p className="text-base md:text-lg text-lc-light font-display font-light max-w-xl leading-snug">
               Tell me the problem you&apos;re stuck on and I&apos;ll tell you
               whether I&apos;m the right fit. If I&apos;m not, I&apos;ll point you
               to someone who is.
@@ -171,7 +157,8 @@ export default function ServicesSection() {
             <WhatsAppButton
               location="what_this_is_not"
               size="lg"
-              className="font-bold shrink-0"
+              variant="navy"
+              className="shrink-0"
               trackOnClick={false}
               onClick={() => trackEvent("what_this_is_not_cta_click")}
             >
@@ -181,24 +168,23 @@ export default function ServicesSection() {
         </BlurFade>
 
         <BlurFade inView>
-          <div className="mx-auto mt-16 max-w-2xl space-y-4 text-center">
-            <p className="text-sm text-graphite font-sans">
-              If you need the systems built for you,
-              start with the{" "}
-              <Link href="/services" className="text-hp-electric font-semibold hover:underline">
+          <div className="mx-auto mt-14 max-w-2xl space-y-4 text-center">
+            <p className="text-base text-lc-ink/80 font-sans">
+              If you need the systems built for you, start with the{" "}
+              <Link href="/services" className="font-mono text-lc-sky hover:underline">
                 build catalog
               </Link>
               : data, revenue ops, visibility, front-line help.
             </p>
-            <p className="text-sm text-charcoal/80 font-sans">
+            <p className="text-base text-lc-ink/80 font-sans">
               I also run roundtables and strategy sessions.{" "}
               <a
                 href="/speaking"
-                className="text-hp-electric font-semibold hover:underline underline-offset-4"
+                className="font-mono text-lc-sky hover:underline underline-offset-4"
               >
                 See speaking →
               </a>
-</p>
+            </p>
           </div>
         </BlurFade>
       </div>

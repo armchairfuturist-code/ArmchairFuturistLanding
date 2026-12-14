@@ -58,7 +58,15 @@ const nextConfig: NextConfig = {
     ],
   },
   async rewrites() {
-    return [{ source: "/sitemap-ai.xml", destination: "/sitemap.xml" }];
+    return [
+      { source: "/sitemap-ai.xml", destination: "/sitemap.xml" },
+      // Markdown copies: /about.md -> /api/markdown/about.
+      // The .md suffix is matched explicitly; the route handler serves
+      // text/markdown generated from structured sources (see
+      // src/content/markdown-pages.ts). Unknown .md paths 404 from the handler.
+      { source: "/index.md", destination: "/api/markdown" },
+      { source: "/:path*.md", destination: "/api/markdown/:path*" },
+    ];
   },
   async redirects() {
     return [
@@ -78,6 +86,7 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      ...(process.env.AF_MOTION_PREVIEW === "1" ? [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }] : []),
       {
         source: "/:path*",
         headers: [

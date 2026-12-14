@@ -241,11 +241,11 @@ export default function PsychologyLedAdoptionPage() {
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It\'s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• Change management consulting with a psychology veneer</li>
-                <li>• A training program to make everyone comfortable with AI</li>
-                <li>• Personality testing for hiring decisions</li>
-                <li>• A way to identify and remove "resistant" employees</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>Change management consulting with a psychology veneer</li>
+                <li>A training program to make everyone comfortable with AI</li>
+                <li>Personality testing for hiring decisions</li>
+                <li>A way to identify and remove "resistant" employees</li>
               </ul>
             </div>
           </BlurFade>
@@ -288,7 +288,7 @@ export default function PsychologyLedAdoptionPage() {
               Ready to Find Your Results Thinkers?
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Adoption Strategy ($10,625) identifies the 5% who will lead change in your organization 
+              Psychology-led adoption work identifies the 5% who will lead change in your organization 
               and provides coaching for leaders to manage uncertainty.
             </p>
             <Button asChild size="lg" className="font-bold">
