@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: '/privacy-policy',
   },
   openGraph: {
-  images: ['/opengraph-image'],
+  images: ['/og-card.png'],
   title: 'Privacy Policy',
     description: 'Privacy policy for The Armchair Futurist.',
     url: '/privacy-policy',
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="container mx-auto py-12 px-4 md:px-6">
-      <Card className="max-w-3xl mx-auto shadow-lg">
+    <main id="main-content" className="container mx-auto py-12 px-4 md:px-6">
+      <Card className="max-w-xl mx-auto shadow-lg">
         <CardHeader>
           <CardTitle className="text-3xl font-bold text-primary">
             <h1>Privacy Policy</h1>
@@ -90,6 +90,6 @@ export default function PrivacyPolicyPage() {
           </p>
         </CardContent>
       </Card>
-    </div>
+    </main>
   );
 }

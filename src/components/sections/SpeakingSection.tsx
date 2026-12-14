@@ -25,7 +25,7 @@ const eventPhotos = [
 ];
 
 /**
- * Slim proof band — stage photos + one CTA.
+ * Slim proof band, stage photos + one CTA.
  * Facilitation detail lives here only as proof; primary paths stay in Services/Mentoring.
  */
 export default function SpeakingSection({
@@ -43,12 +43,15 @@ export default function SpeakingSection({
         <BlurFade inView>
           <div className="mb-8 md:mb-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
             <div>
-              <p className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.35em] text-hp-electric mb-3">
+              <p className="inline-flex items-center gap-2 font-mono text-sm  text-hp-electric mb-3">
                 <Mic className="h-3.5 w-3.5" aria-hidden="true" />
                 On stage
               </p>
               <Heading className="font-display text-display font-medium text-ink max-w-[26ch]">
-                Also lead rooms that need a decision
+                {headingLevel === "h1"
+                  ? "I lead rooms that need a decision"
+                  : "Also lead rooms that need a decision"
+                }
               </Heading>
             </div>
             <p className="text-charcoal text-base md:text-lg max-w-md md:text-right leading-snug">
@@ -70,21 +73,17 @@ export default function SpeakingSection({
                 delay: i * 0.06,
                 ease: EASE_OUT,
               }}
-              className="group relative aspect-[16/10] overflow-hidden rounded-hp-xl border border-ink/10"
+              className="group relative aspect-[16/10] overflow-hidden rounded-hp-xl border border-lc-stroke"
             >
-              <div
-                className="absolute left-0 top-0 bottom-0 w-1.5 bg-hp-electric z-10"
-                aria-hidden="true"
-              />
-              <Image
+                            <Image
                 src={photo.src}
                 alt={photo.alt}
                 fill
-                className={`object-cover ${photo.objectPos} transition-transform duration-250 ease-out group-hover:scale-[1.03]`}
+                className={`h-full w-full object-cover ${photo.objectPos} transition-transform duration-250 ease-out group-hover:scale-[1.03]`}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <figcaption className="absolute bottom-0 inset-x-0 z-10 p-4 md:p-5 bg-ink/70">
-                <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/90">
+              <figcaption className="absolute bottom-0 inset-x-0 z-10 p-4 md:p-5 bg-lc-canvas/85">
+                <span className="font-mono text-sm  text-lc-light">
                   {photo.label}
                 </span>
               </figcaption>
@@ -92,7 +91,7 @@ export default function SpeakingSection({
           ))}
         </div>
 
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border border-ink/10 bg-cloud rounded-hp-xl px-5 py-5 md:px-8 md:py-6">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border border-lc-stroke bg-cloud rounded-hp-xl px-5 py-5 md:px-8 md:py-6">
           <p className="text-sm md:text-base text-charcoal max-w-xl leading-relaxed">
             If your leadership team needs someone to lead the AI discussion,
             bring a real decision into the room.
@@ -116,18 +115,18 @@ export default function SpeakingSection({
 
 /**
  * Show-notes bio for podcast & event hosts.
- * Rendered on /speaking only (see src/app/speaking/page.tsx) — moved off the
+ * Rendered on /speaking only (see src/app/speaking/page.tsx), moved off the
  * homepage per critique 2026-09-23: off-audience content sitting mid-persuasion.
  */
 export function HostBio({ className = "" }: { className?: string }) {
   return (
-    <div className={`border border-ink/10 bg-canvas rounded-hp-xl px-5 py-6 md:px-8 md:py-7 ${className}`}>
-      <p className="font-mono text-[11px] text-hp-electric mb-3">
+    <div className={`border border-lc-stroke bg-canvas rounded-hp-xl px-5 py-6 md:px-8 md:py-7 ${className}`}>
+      <p className="font-mono text-sm text-hp-electric mb-3">
         For podcast &amp; event hosts
       </p>
-      <p className="text-charcoal text-sm md:text-base leading-relaxed max-w-3xl">
-        Alex Myers is an AI Technical Literacy &amp; Workflow Strategy
-        Consultant and founder of The Armchair Futurist. He has deployed
+      <p className="text-charcoal text-sm md:text-base leading-relaxed max-w-xl">
+        Alex Myers is a consultant in AI Technical Literacy and Workflow
+        Strategy, and the founder of The Armchair Futurist. He has deployed
         40+ AI systems since 2022 and helps professionals build AI skills
         they own instead of rent. Most clients are self-sufficient in 8
         to 10 weeks.

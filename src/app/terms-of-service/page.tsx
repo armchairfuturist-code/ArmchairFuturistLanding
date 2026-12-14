@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: '/terms-of-service',
   },
   openGraph: {
-  images: ['/opengraph-image'],
+  images: ['/og-card.png'],
   title: 'Terms of Service',
     description: 'Terms of service for The Armchair Futurist.',
     url: '/terms-of-service',
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
 
 export default function TermsOfServicePage() {
   return (
-    <div className="container mx-auto py-12 px-4 md:px-6">
-      <Card className="max-w-3xl mx-auto shadow-lg">
+    <main id="main-content" className="container mx-auto py-12 px-4 md:px-6">
+      <Card className="max-w-xl mx-auto shadow-lg">
         <CardHeader>
           <CardTitle className="text-3xl font-bold text-primary">
             <h1>Terms of Service</h1>
@@ -80,6 +80,6 @@ export default function TermsOfServicePage() {
           </p>
         </CardContent>
       </Card>
-    </div>
+    </main>
   );
 }

@@ -1,8 +1,5 @@
 "use client";
 
-import { EASE_OUT } from "@/lib/easing"
-
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "motion/react";
 import { Input } from "@/components/ui/input";
@@ -10,11 +7,13 @@ import { Textarea } from "@/components/ui/textarea";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { BookCallButton } from "@/components/ui/BookCallButton";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
-import { MessageCircle, Loader2, CheckCircle2, TriangleAlert } from "lucide-react";
+import { Loader2, CheckCircle2, TriangleAlert } from "lucide-react";
 import { useLeadCapture } from "@/lib/hooks/useLeadCapture";
 import { validateEmailField } from "@/lib/lead-capture";
 import { useFineHover } from "@/lib/pointer";
 import { trackEvent } from "@/lib/analytics";
+import { EASE_OUT } from "@/lib/easing";
+
 type ConnectFields = {
   name: string;
   email: string;
@@ -60,36 +59,29 @@ export default function ConnectSection() {
       setField(field, e.target.value);
     };
 
-
   return (
-    <section
-      className="py-20 md:py-24 bg-hp-electric text-primary-foreground scroll-mt-20"
-    >
+    <section className="py-20 md:py-28 bg-lc-canvas text-lc-ink scroll-mt-20 lc-dark">
       <motion.div
         className="container mx-auto px-4 md:px-6 text-center"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.5, ease: EASE_OUT }}
+        transition={{ duration: 0.28, ease: EASE_OUT }}
       >
         <BlurFade inView>
-          <h2 className="font-display text-display font-medium mb-6">
+          <h2 className="font-display text-display font-light text-lc-sky mb-6 max-w-3xl mx-auto">
             One honest conversation. You leave with a next step either way.
           </h2>
         </BlurFade>
-        <BlurFade inView delay={0.15}>
-          <p className="max-w-2xl mx-auto text-lg text-primary-foreground/90 mb-10 font-sans">
+        <BlurFade inView delay={0.08}>
+          <p className="max-w-2xl mx-auto text-lg text-lc-ink/90 mb-10 font-sans">
             You don&apos;t need it all figured out. You need one honest
             conversation about your next step, with someone who&apos;s been
             here before.
           </p>
         </BlurFade>
-        <BlurFade inView delay={0.2}>
+        <BlurFade inView delay={0.12}>
           <motion.div
-            // `hoverOnlyWhenSupported` gates Tailwind's `hover:` utilities in
-            // CSS, but it cannot gate a `whileHover` prop — that runs in JS
-            // and fires on the emulated hover a tap produces, sticking the
-            // card 2px up after the finger lifts. Gate it here to match.
             whileHover={fineHover ? { y: -2 } : undefined}
             transition={{ type: "spring", stiffness: 400, damping: 25 }}
             className="inline-flex flex-col sm:flex-row w-full sm:w-auto items-stretch sm:items-center justify-center gap-3"
@@ -97,174 +89,168 @@ export default function ConnectSection() {
             <WhatsAppButton
               location="connect_whatsapp"
               size="lg"
+              variant="navy"
               iconClassName="mr-2 h-5 w-5"
-              className="bg-white text-primary hover:bg-white/90 shadow-lg transition-transform duration-200 whitespace-normal sm:whitespace-nowrap"
+              className="whitespace-normal sm:whitespace-nowrap"
             >
               Text me on WhatsApp
             </WhatsAppButton>
           </motion.div>
-          <p className="mt-4 text-sm text-primary-foreground/85">
+          <p className="mt-5 text-base text-lc-ink/80 max-w-xl mx-auto">
             I answer these myself, usually within hours. No pitch. Most
             clients are self-sufficient in eight to ten weeks, so this call is
             step one or a pointer elsewhere.
           </p>
-          <p className="mt-4 text-sm text-primary-foreground/85">
+          <p className="mt-4 text-base text-lc-ink/80">
             If you are not sure yet,{" "}
             <BookCallButton
               location="connect_book_call"
               bare
               icon="none"
               onClick={() => trackEvent("connect_book_call_link")}
-              className="inline-flex items-center min-h-[44px] py-2 underline underline-offset-4 hover:text-white transition-colors"
+              className="inline-flex items-center min-h-[44px] py-2 font-mono text-lc-sky underline underline-offset-4 hover:text-lc-light transition-colors"
             >
-              book a 15-minute call
+              book a free strategy call
             </BookCallButton>{" "}
             and we&apos;ll work out what that step is before you commit to
             anything.
           </p>
         </BlurFade>
-        {/* Contact Form — disclosed so the close offers two doors, not four */}
-        <details className="mt-10 w-full max-w-md mx-auto group">
-          <summary
-            className="cursor-pointer list-none inline-flex items-center gap-2 px-2 text-sm font-medium text-white underline underline-offset-4 hover:text-white/85 transition-colors justify-center min-h-[44px] [&::-webkit-details-marker]:hidden"
-          >
+
+        <details className="mt-10 w-full max-w-lg mx-auto group">
+          <summary className="cursor-pointer list-none inline-flex items-center gap-2 px-2 font-mono text-base text-lc-sky underline underline-offset-4 hover:text-lc-light transition-colors justify-center min-h-[44px] [&::-webkit-details-marker]:hidden">
             Prefer writing? Send a note instead
-            <span className="text-[11px] font-mono uppercase tracking-widest text-white/70 group-open:hidden">Expand</span>
-            <span className="text-[11px] font-mono uppercase tracking-widest text-white/70 hidden group-open:inline">Collapse</span>
+            <span className="text-base font-mono text-lc-ink/80 group-open:hidden">Expand</span>
+            <span className="text-base font-mono text-lc-ink/80 hidden group-open:inline">Collapse</span>
           </summary>
-        <motion.div
-          className="mt-6 w-full"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-        >
-        {/* Persistent live region. It must exist in the DOM *before* its
-            content changes or the announcement is unreliable — a live region
-            inserted together with its text is often missed entirely. */}
-        <div role="status" aria-live="polite">
-          <AnimatePresence mode="wait" initial={false}>
-            {success ? (
-              <motion.div
-                key="success"
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.3, ease: EASE_OUT }}
-                className="bg-white/10 border border-white/20 rounded-hp-xl p-6 text-center"
-              >
-                <CheckCircle2 className="mx-auto h-8 w-8 text-white mb-3" aria-hidden="true" />
-                <p className="text-white font-semibold text-lg">
-                  Message received.
-                </p>
-                <p className="mt-1.5 text-sm text-white/80">A reply from me, with no pitch attached to it.</p>
-                <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.3em] text-white/80">Received · I reply to every note</p>
-              </motion.div>
-            ) : (
-              <motion.form
-                key="form"
-                onSubmit={handleSubmit}
-                className="space-y-3"
-                noValidate
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.3, ease: EASE_OUT }}
-              >
-              <div>
-                <label htmlFor="connect-name" className="block text-sm font-medium text-white mb-1">Your name</label>
-                <Input
-                  id="connect-name"
-                  name="name"
-                  placeholder="Jane Silva"
-                  value={formData.name}
-                  onChange={handleChange("name")}
-                  required
-                  autoComplete="name"
-                  aria-invalid={Boolean(fieldErrors.name)}
-                  aria-describedby={fieldErrors.name ? "connect-name-error" : undefined}
-                  className={`bg-white border-white text-ink placeholder:text-graphite ${fieldErrors.name ? "ring-2 ring-white/70 focus-visible:ring-white" : ""}`}
-                />
-                {fieldErrors.name && (
-                  <p id="connect-name-error" role="alert" className="mt-1.5 text-xs font-medium text-white flex items-center gap-1.5">
-                    <TriangleAlert className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    {fieldErrors.name}
-                  </p>
-                )}
-              </div>
-              <div>
-                <label htmlFor="connect-email" className="block text-sm font-medium text-white mb-1">Your email</label>
-                <Input
-                  id="connect-email"
-                  type="email"
-                  name="email"
-                  placeholder="jane@studio.co"
-                  value={formData.email}
-                  onChange={handleChange("email")}
-                  required
-                  autoComplete="email"
-                  aria-invalid={Boolean(fieldErrors.email)}
-                  aria-describedby={fieldErrors.email ? "connect-email-error" : undefined}
-                  className={`bg-white border-white text-ink placeholder:text-graphite ${fieldErrors.email ? "ring-2 ring-white/70 focus-visible:ring-white" : ""}`}
-                />
-                {fieldErrors.email && (
-                  <p id="connect-email-error" role="alert" className="mt-1.5 text-xs font-medium text-white flex items-center gap-1.5">
-                    <TriangleAlert className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    {fieldErrors.email}
-                  </p>
-                )}
-              </div>
-              <div>
-                <label htmlFor="connect-message" className="block text-sm font-medium text-white mb-1">What's on your mind?</label>
-                <Textarea
-                  id="connect-message"
-                  name="message"
-                  placeholder="I run a small consultancy and…"
-                  value={formData.message}
-                  onChange={handleChange("message")}
-                  required
-                  rows={3}
-                  maxLength={2000}
-                  aria-invalid={Boolean(fieldErrors.message)}
-                  aria-describedby={fieldErrors.message ? "connect-message-error" : undefined}
-                  className={`bg-white border-white text-ink placeholder:text-graphite resize-none ${fieldErrors.message ? "ring-2 ring-white/70 focus-visible:ring-white" : ""}`}
-                />
-                {fieldErrors.message && (
-                  <p id="connect-message-error" role="alert" className="mt-1.5 text-xs font-medium text-white flex items-center gap-1.5">
-                    <TriangleAlert className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    {fieldErrors.message}
-                  </p>
-                )}
-              </div>
-              {error && (
-                <div role="alert" className="text-white text-sm font-medium space-y-1">
-                  <p>{error}</p>
-                  <p className="text-white/85 text-xs">Your message is still here — press Send again, or book a call above.</p>
-                </div>
-              )}
-              <Button
-                type="submit"
-                disabled={loading}
-                variant="outline"
-                className="w-full bg-white border-white text-hp-electric font-semibold hover:bg-white/90 hover:text-hp-deep disabled:opacity-70 disabled:cursor-not-allowed"
-              >
-                {loading ? (
-                  <>
-                    <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
-                    Sending...
-                  </>
+          <motion.div
+            className="mt-6 w-full lc-dark-frame p-6 md:p-8"
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.24, delay: 0.08 }}
+          >
+            <div role="status" aria-live="polite">
+              <AnimatePresence mode="wait" initial={false}>
+                {success ? (
+                  <motion.div
+                    key="success"
+                    initial={{ opacity: 0, y: 12 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -8 }}
+                    transition={{ duration: 0.24, ease: EASE_OUT }}
+                    className="p-4 text-center"
+                  >
+                    <CheckCircle2 className="mx-auto h-8 w-8 text-lc-sky mb-3" aria-hidden="true" />
+                    <p className="text-lc-light font-medium text-lg">
+                      Message received.
+                    </p>
+                    <p className="mt-1.5 text-base text-lc-ink/85">A reply from me, with no pitch attached to it.</p>
+                    <p className="mt-4 font-mono text-base text-lc-sky">Received. I reply to every note.</p>
+                  </motion.div>
                 ) : (
-                  "Send"
+                  <motion.form
+                    key="form"
+                    onSubmit={handleSubmit}
+                    className="grid gap-4 text-left"
+                    noValidate
+                    initial={{ opacity: 0, y: 12 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -8 }}
+                    transition={{ duration: 0.24, ease: EASE_OUT }}
+                  >
+                    <div>
+                      <label htmlFor="connect-name" className="block font-mono text-base text-lc-ink mb-1.5">Your name</label>
+                      <Input
+                        id="connect-name"
+                        name="name"
+                        placeholder="Jane Silva"
+                        value={formData.name}
+                        onChange={handleChange("name")}
+                        required
+                        autoComplete="name"
+                        aria-invalid={Boolean(fieldErrors.name)}
+                        aria-describedby={fieldErrors.name ? "connect-name-error" : undefined}
+                        className={`bg-lc-canvas border-lc-stroke/45 text-lc-light placeholder:text-lc-ink/55 ${fieldErrors.name ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
+                      />
+                      {fieldErrors.name && (
+                        <p id="connect-name-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
+                          <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          {fieldErrors.name}
+                        </p>
+                      )}
+                    </div>
+                    <div>
+                      <label htmlFor="connect-email" className="block font-mono text-base text-lc-ink mb-1.5">Your email</label>
+                      <Input
+                        id="connect-email"
+                        type="email"
+                        name="email"
+                        placeholder="jane@studio.co"
+                        value={formData.email}
+                        onChange={handleChange("email")}
+                        required
+                        autoComplete="email"
+                        aria-invalid={Boolean(fieldErrors.email)}
+                        aria-describedby={fieldErrors.email ? "connect-email-error" : undefined}
+                        className={`bg-lc-canvas border-lc-stroke/45 text-lc-light placeholder:text-lc-ink/55 ${fieldErrors.email ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
+                      />
+                      {fieldErrors.email && (
+                        <p id="connect-email-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
+                          <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          {fieldErrors.email}
+                        </p>
+                      )}
+                    </div>
+                    <div>
+                      <label htmlFor="connect-message" className="block font-mono text-base text-lc-ink mb-1.5">What&apos;s on your mind?</label>
+                      <Textarea
+                        id="connect-message"
+                        name="message"
+                        placeholder="I run a small consultancy and…"
+                        value={formData.message}
+                        onChange={handleChange("message")}
+                        required
+                        rows={3}
+                        maxLength={2000}
+                        aria-invalid={Boolean(fieldErrors.message)}
+                        aria-describedby={fieldErrors.message ? "connect-message-error" : undefined}
+                        className={`bg-lc-canvas border-lc-stroke/45 text-lc-light placeholder:text-lc-ink/55 resize-none ${fieldErrors.message ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
+                      />
+                      {fieldErrors.message && (
+                        <p id="connect-message-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
+                          <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          {fieldErrors.message}
+                        </p>
+                      )}
+                    </div>
+                    {error && (
+                      <div role="alert" className="text-lc-sky text-base space-y-1">
+                        <p>{error}</p>
+                        <p className="text-lc-ink/80 text-base">Your message is still here. Press Send again, or book a call above.</p>
+                      </div>
+                    )}
+                    <Button
+                      type="submit"
+                      disabled={loading}
+                      variant="navy"
+                      className="w-full disabled:opacity-70 disabled:cursor-not-allowed"
+                    >
+                      {loading ? (
+                        <>
+                          <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
+                          Sending...
+                        </>
+                      ) : (
+                        "Send message"
+                      )}
+                    </Button>
+                  </motion.form>
                 )}
-              </Button>
-              </motion.form>
-            )}
-          </AnimatePresence>
-        </div>
-        </motion.div>
+              </AnimatePresence>
+            </div>
+          </motion.div>
         </details>
       </motion.div>
     </section>
   );
 }
-
-

@@ -1,0 +1,31 @@
+/* LangChain-inspired palette: 5 core tokens in :root, derived shades in html. */
+:root {
+  --lc-canvas: #030710;
+  --lc-light: #f2faff;
+  --lc-ink: #cce9ff;
+  --lc-sky: #7fc8ff;
+  --lc-azure: #006ddd;
+  font-variant-numeric: tabular-nums;
+}
+
+html {
+  --lc-primary: color-mix(in srgb, var(--lc-light) 92%, var(--lc-sky));
+  --lc-primary-hover: color-mix(in srgb, var(--lc-light) 72%, var(--lc-sky));
+  --lc-canvas-alt: color-mix(in srgb, var(--lc-canvas) 96%, var(--lc-sky));
+  --lc-navy: color-mix(in srgb, var(--lc-canvas) 92%, var(--lc-azure));
+  --lc-slate: color-mix(in srgb, var(--lc-canvas) 84%, var(--lc-sky));
+  --lc-white: color-mix(in srgb, var(--lc-light) 35%, #ffffff);
+  --lc-ink-muted: color-mix(in srgb, var(--lc-ink) 72%, var(--lc-canvas));
+  --lc-ink-subtle: color-mix(in srgb, var(--lc-ink) 62%, var(--lc-canvas));
+  --lc-slate-muted: color-mix(in srgb, var(--lc-canvas) 68%, var(--lc-light));
+  --lc-azure-aa: color-mix(in srgb, var(--lc-azure) 88%, var(--lc-canvas));
+  --lc-hairline-dark: color-mix(in srgb, var(--lc-ink) 18%, var(--lc-canvas));
+  --lc-hairline-steel: color-mix(in srgb, var(--lc-sky) 34%, var(--lc-canvas));
+  --lc-hairline-light: color-mix(in srgb, var(--lc-canvas) 16%, var(--lc-light));
+  --lc-divider-light: color-mix(in srgb, var(--lc-canvas) 10%, var(--lc-light));
+  --lc-stroke-sky: color-mix(in srgb, var(--lc-sky) 55%, var(--lc-light));
+  --lc-tint-light: color-mix(in srgb, var(--lc-sky) 16%, var(--lc-light));
+  --lc-tint-dark: color-mix(in srgb, var(--lc-sky) 12%, var(--lc-canvas));
+  --lc-font-sans: var(--font-sans-display, "Albert Sans"), system-ui, sans-serif;
+  --lc-font-mono: var(--font-ui-mono, "JetBrains Mono"), ui-monospace, monospace;
+}

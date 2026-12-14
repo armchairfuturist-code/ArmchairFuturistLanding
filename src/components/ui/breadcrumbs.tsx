@@ -26,7 +26,7 @@ interface BreadcrumbsProps {
  * ]} />
  */
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
-  // Build JSON-LD for breadcrumbs — always start with Home
+  // Build JSON-LD for breadcrumbs, always start with Home
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -59,7 +59,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
           <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
             <Link 
               href="/" 
-              // The glyph is 16px, which left the touch target 16x16 — under the
+              // The glyph is 16px, which left the touch target 16x16, under the
               // 24x24 WCAG 2.2 asks for, and awkward on a phone. The padding
               // supplies the target while the icon keeps its size.
               className="-m-2 inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 p-2 hover:text-primary transition-colors"
@@ -80,7 +80,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
               itemScope 
               itemType="https://schema.org/ListItem"
             >
-              <ChevronRight className="w-4 h-4 text-muted-foreground/50" />
+              <ChevronRight className="w-4 h-4 text-muted-foreground" />
               {index === items.length - 1 ? (
                 // Last item - current page (not a link)
                 <span className="text-foreground font-medium" itemProp="name">
@@ -90,7 +90,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
                 // Link to parent pages
                 <Link 
                   href={item.href}
-                  className="-my-3 inline-flex min-h-[44px] items-center py-3 hover:text-primary transition-colors"
+                  className="-my-3 inline-flex min-h-[44px] items-center px-2 py-3 hover:text-primary transition-colors"
                   itemProp="item"
                 >
                   <span itemProp="name">{item.label}</span>

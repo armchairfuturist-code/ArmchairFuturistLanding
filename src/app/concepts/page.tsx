@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     canonical: '/concepts',
   },
   openGraph: {
-  images: ['/opengraph-image'],
+  images: ['/og-card.png'],
   title: 'Core Concepts',
     description: 'Key concepts in AI adoption and organizational change. Understand the frameworks that drive successful AI implementation.',
     url: '/concepts',
@@ -31,7 +31,7 @@ const concepts = CONCEPTS;
 
 export default function ConceptsIndexPage() {
   return (
-    <div className="min-h-[100dvh] bg-background">
+    <main id="main-content" className="min-h-[100dvh] bg-background">
       {/* Schema */}
       <script
         type="application/ld+json"
@@ -64,7 +64,7 @@ export default function ConceptsIndexPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-muted-foreground/60 font-mono uppercase tracking-widest">
+              <span className="text-xs text-muted-foreground font-mono ">
                 Knowledge Base
               </span>
             </div>
@@ -80,7 +80,15 @@ export default function ConceptsIndexPage() {
               <Link href="/glossary" className="mx-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary">
                 AI adoption glossary
               </Link>
-              if you need the short version first.
+              if you need the short version first. The research behind these
+              frameworks is on the{" "}
+              <Link
+                href="/research"
+                className="mr-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
+              >
+                research page
+              </Link>
+              .
             </p>
           </BlurFade>
         </div>
@@ -96,11 +104,11 @@ export default function ConceptsIndexPage() {
                 <BlurFade inView key={concept.href} delay={index * 0.1}>
                   <ViewTransitionLink
                     href={concept.href}
-                    className="type-card group block p-6 rounded-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
+                    className="type-card group block p-6 rounded-hp-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
                     style={{ viewTransitionName: `concept-${concept.slug}` }}
                   >
                     <div className="flex items-start gap-4 mb-4">
-                      <div className="p-2 rounded-lg bg-primary/10">
+                      <div className="p-2 rounded-hp-xl bg-primary/10">
                         <Icon className="w-5 h-5 text-primary" />
                       </div>
                       <div>
@@ -115,7 +123,7 @@ export default function ConceptsIndexPage() {
                     <div className="space-y-1">
                       {concept.stats.map((stat) => (
                         <p key={stat} className="text-xs text-muted-foreground">
-                          • {stat}
+                          {stat}
                         </p>
                       ))}
                     </div>
@@ -132,20 +140,20 @@ export default function ConceptsIndexPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
             <h2 className="font-heading text-3xl font-bold text-primary mb-4">
-              Ready to Apply These Concepts?
+              Put These Concepts to Work
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Book a free strategy call to discuss how these frameworks apply to your organization.
+              See how these frameworks show up in each service.
             </p>
             <Link
               href="/#services"
-              className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-3 text-sm font-bold text-primary-foreground hover:bg-primary/90 transition-colors"
+              className="inline-flex items-center justify-center rounded-hp-md bg-primary px-8 py-3 text-sm font-bold text-primary-foreground hover:bg-primary/90 transition-colors"
             >
               Explore Services
             </Link>
           </BlurFade>
         </div>
       </section>
-    </div>
+    </main>
   );
 }

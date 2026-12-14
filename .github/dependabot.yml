@@ -7,10 +7,9 @@ updates:
     open-pull-requests-limit: 5
     labels:
       - 'dependencies'
-  - package-ecosystem: 'docker'
-    directory: '/'
-    schedule:
-      interval: 'weekly'
+  # No docker ecosystem: this repo has no Dockerfile (it deploys to
+  # Cloudflare Workers), so a weekly docker job only ever fails with
+  # "No Dockerfiles nor Kubernetes YAML found".
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:

@@ -1,4 +1,4 @@
-/** Mentoring pillar content — icon keys mapped in section adapter. */
+/** Mentoring pillar content, icon keys mapped in section adapter. */
 export interface MentoringPillar {
   icon: string;
   title: string;
@@ -16,12 +16,12 @@ export const MENTORING_PILLARS: MentoringPillar[] = [
     icon: "FlaskConical",
     title: "Test it live",
     description:
-      "Then we run it against live work: the bottleneck you arrived with, the workflow eating your week. You watch it hold or break. The next move comes from what just happened.",
+      "Then we run it against live work: the bottleneck you arrived with, the workflow eating your week. You watch it hold or break. The next move comes from what happened.",
   },
   {
     icon: "TrendingUp",
     title: "Own the judgment",
     description:
-      "By the end of a pack you decide where AI fits, and you build from your judgment, not my notes.",
+      "By the end of a pack you decide where AI fits, and you build from your own judgment.",
   },
 ];

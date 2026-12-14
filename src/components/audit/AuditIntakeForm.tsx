@@ -14,9 +14,9 @@ import { useLeadCapture } from "@/lib/hooks/useLeadCapture";
 import { validateEmailField } from "@/lib/lead-capture";
 
 const AI_MATURITY_OPTIONS = [
-  { value: "chat", label: "Mostly chat — I ask, copy, paste" },
-  { value: "automations", label: "Automations — scheduled workflows run without me" },
-  { value: "agents", label: "Agents — tools that take a goal and come back with finished work" },
+  { value: "chat", label: "Mostly chat, I ask, copy, paste" },
+  { value: "automations", label: "Automations, scheduled workflows run without me" },
+  { value: "agents", label: "Agents, tools that take a goal and come back with finished work" },
   { value: "unsure", label: "I honestly can't tell what's real yet" },
 ] as const;
 
@@ -63,18 +63,23 @@ function Field({
   helper,
   htmlFor,
   error,
+  optional = false,
   children,
 }: {
   label: string;
   helper?: string;
   htmlFor: string;
   error?: string | null;
+  /* Said in the label, not only the helper: "can I skip this?" is asked
+     before the helper is read. */
+  optional?: boolean;
   children: React.ReactNode;
 }) {
   return (
     <div>
       <label htmlFor={htmlFor} className="block text-sm font-medium text-ink mb-1">
         {label}
+        {optional && <span className="font-normal text-graphite"> (optional)</span>}
       </label>
       {helper && <p className="text-base text-graphite font-sans mb-2">{helper}</p>}
       {children}
@@ -111,12 +116,12 @@ export default function AuditIntakeForm() {
         if (!v.name.trim()) errs.name = "Name is required";
         const emailError = validateEmailField(v.email);
         if (emailError) errs.email = emailError;
-        if (!v.role.trim()) errs.role = "Tell me what you do — one sentence is enough";
-        if (!v.scope) errs.scope = "Pick one — the roadmap differs";
+        if (!v.role.trim()) errs.role = "Tell me what you do, one sentence is enough";
+        if (!v.scope) errs.scope = "Pick one, the roadmap differs";
         if (!v.aiMaturity) errs.aiMaturity = "Pick the closest one";
         if (!v.paidTools.trim()) errs.paidTools = "Rough is fine, but I need something";
         if (!v.weekEaters.trim()) errs.weekEaters = "This is the raw material of your roadmap";
-        if (!v.win90d.trim()) errs.win90d = "Hours or money — what would a win look like?";
+        if (!v.win90d.trim()) errs.win90d = "Hours or money, what would a win look like?";
         if (!v.biggestQuestion.trim()) errs.biggestQuestion = "Alex answers this first on the call";
         if (!v.availability.trim()) errs.availability = "Timezone plus rough windows";
         return Object.keys(errs).length ? errs : null;
@@ -153,7 +158,7 @@ export default function AuditIntakeForm() {
             rel="noopener noreferrer"
             onClick={() => trackConversion("audit_booking_click")}
           >
-            <Button size="lg" className="font-bold bg-hp-electric text-white hover:bg-hp-deep h-12 px-6">
+            <Button size="lg" className="font-bold bg-sky-action text-ink hover:bg-sky-hover h-12 px-6">
               Book the fit call
               <CalendarDays className="ml-2 h-5 w-5" aria-hidden="true" />
             </Button>
@@ -183,12 +188,12 @@ export default function AuditIntakeForm() {
       data-testid="audit-form"
     >
       {archetypeName && (
-        <p className="text-xs font-mono uppercase tracking-widest text-hp-electric">
+        <p className="text-xs font-mono  text-hp-electric">
           Continuing from your assessment profile
         </p>
       )}
 
-      {/* Honeypot — hidden from humans, catnip for bots */}
+      {/* Honeypot, hidden from humans, catnip for bots */}
       <div className="absolute -left-[9999px]" aria-hidden="true">
         <label htmlFor="audit-website">Website</label>
         <input
@@ -209,7 +214,6 @@ export default function AuditIntakeForm() {
             name="name"
             value={values.name}
             onChange={(e) => setField("name", e.target.value)}
-            placeholder="Your name"
             aria-invalid={!!errors.name}
             autoComplete="name"
           />
@@ -241,7 +245,7 @@ export default function AuditIntakeForm() {
           value={values.role}
           onChange={(e) => setField("role", e.target.value)}
           aria-invalid={!!errors.role}
-          className="flex w-full rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed md:text-sm"
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed md:text-sm"
         />
       </Field>
 
@@ -270,7 +274,7 @@ export default function AuditIntakeForm() {
                 value={opt.value}
                 checked={values.scope === opt.value}
                 onChange={() => setField("scope", opt.value)}
-                className="accent-[#024ad8]"
+                className="accent-hp-electric"
               />
               <span className="text-sm text-charcoal font-sans">{opt.label}</span>
             </label>
@@ -305,7 +309,7 @@ export default function AuditIntakeForm() {
                 value={opt.value}
                 checked={values.aiMaturity === opt.value}
                 onChange={() => setField("aiMaturity", opt.value)}
-                className="mt-0.5 accent-[#024ad8]"
+                className="mt-0.5 accent-hp-electric"
               />
               <span className="text-sm text-charcoal font-sans">{opt.label}</span>
             </label>
@@ -347,7 +351,7 @@ export default function AuditIntakeForm() {
           value={values.weekEaters}
           onChange={(e) => setField("weekEaters", e.target.value)}
           aria-invalid={!!errors.weekEaters}
-          className="flex w-full rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
         />
       </Field>
 
@@ -369,7 +373,8 @@ export default function AuditIntakeForm() {
 
       <Field
         label="What have you tried that didn't stick?"
-        helper="Optional. Courses, tools, consultants."
+        optional
+        helper="Courses, tools, consultants."
         htmlFor="audit-triedFailed"
         error={errors.triedFailed}
       >
@@ -425,7 +430,7 @@ export default function AuditIntakeForm() {
         type="submit"
         size="lg"
         disabled={isLoading}
-        className="w-full font-bold bg-hp-electric text-white hover:bg-hp-deep h-12"
+        className="w-full font-bold bg-sky-action text-ink hover:bg-sky-hover h-12"
       >
         {isLoading ? (
           <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />

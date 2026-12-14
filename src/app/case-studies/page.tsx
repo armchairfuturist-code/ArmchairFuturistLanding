@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { BlurFade } from '@/components/ui/blur-fade';
 import Breadcrumbs from '@/components/ui/breadcrumbs';
-import { ArrowLeft, ExternalLink, RefreshCw } from 'lucide-react';
+import { ArrowLeft, RefreshCw } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     canonical: '/case-studies',
   },
   openGraph: {
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     title: 'Case Studies | The Armchair Futurist',
     description: 'Real results from AI adoption implementations. See measurable success stories from organizations that partnered with Alex Myers.',
     url: '/case-studies',
@@ -99,7 +99,7 @@ const caseStudies = [
       { metric: '75%', label: 'Reduction in RFP turnaround time' },
       { metric: '4 days', label: 'From 3 weeks (median)' },
       { metric: '2.1x', label: 'Increase in RFPs submitted per quarter' },
-      { metric: '$420K', label: 'Annualized BD capacity unlocked' },
+      { metric: '$420K', label: 'Annualized BD capacity gained' },
     ],
     tags: ['Workflow Automation', 'Custom GPT', 'Domain Fine-Tuning'],
     featured: true,
@@ -123,7 +123,7 @@ const caseStudies = [
 
 export default function CaseStudiesPage() {
   return (
-    <div className="min-h-[100dvh] bg-background">
+    <main id="main-content" className="min-h-[100dvh] bg-background">
       {/* Schema for Case Studies */}
       <script
         type="application/ld+json"
@@ -143,7 +143,7 @@ export default function CaseStudiesPage() {
                 "item": {
                   "@type": "Article",
                   "headline": cs.title,
-                  "image": "https://thearmchairfuturist.com/opengraph-image",
+                  "image": "https://thearmchairfuturist.com/og-card.png",
                   "description": cs.summary,
                   "author": { "@id": "https://thearmchairfuturist.com/#person" },
                 }
@@ -169,11 +169,6 @@ export default function CaseStudiesPage() {
       <section className="py-12 md:py-16 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <BlurFade inView>
-            <div className="mb-4">
-              <span className="text-xs text-muted-foreground/60 font-mono uppercase tracking-widest">
-                Results & Evidence
-              </span>
-            </div>
             <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-6">
               Case Studies
             </h1>
@@ -215,7 +210,7 @@ export default function CaseStudiesPage() {
                         <div className="flex flex-wrap items-center gap-2 mb-3">
                           <span className="text-xs text-muted-foreground font-mono">{cs.industry}</span>
                           {cs.featured && (
-                            <span className="text-xs bg-primary/10 text-primary px-2 py-0.5 rounded-md font-semibold">
+                            <span className="text-xs bg-primary/10 text-primary px-2 py-0.5 rounded-hp-md font-semibold">
                               Featured
                             </span>
                           )}
@@ -231,7 +226,7 @@ export default function CaseStudiesPage() {
                         </p>
                         <div className="flex flex-wrap gap-2">
                           {cs.tags.map((tag) => (
-                            <span key={tag} className="text-xs bg-muted px-2.5 py-1 rounded-md">
+                            <span key={tag} className="text-xs bg-muted px-2.5 py-1 rounded-hp-md">
                               {tag}
                             </span>
                           ))}
@@ -242,7 +237,7 @@ export default function CaseStudiesPage() {
                       <div className="md:w-64 shrink-0">
                         <div className="grid grid-cols-2 gap-3">
                           {cs.results.map((result) => (
-                            <div key={result.label} className="text-center p-3 rounded-lg bg-muted/50">
+                            <div key={result.label} className="text-center p-3 rounded-hp-xl bg-muted/50">
                               <p className="text-xl md:text-2xl font-black text-primary">{result.metric}</p>
                               <p className="text-xs text-muted-foreground">{result.label}</p>
                             </div>
@@ -251,17 +246,11 @@ export default function CaseStudiesPage() {
                       </div>
                     </div>
 
-                    {/* Call to Action */}
+                    {/* Methodology note */}
                     <div className="mt-6 pt-6 border-t border-border/60">
                       <p className="text-sm text-muted-foreground mb-3">
                         Metrics reflect representative results from client implementations. Contact for detailed case study methodology and reference clients.
                       </p>
-                      <Button asChild variant="outline" size="sm" className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap">
-                        <Link href="/#services">
-                          Discuss Your Implementation
-                          <ExternalLink className="ml-2 w-4 h-4" />
-                        </Link>
-                      </Button>
                     </div>
                   </CardContent>
                 </Card>
@@ -276,7 +265,7 @@ export default function CaseStudiesPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
             <h2 className="font-heading text-3xl font-bold text-primary mb-4">
-              Ready to Write Your Case Study?
+              Your Case Study Starts With a Call
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
               Book a free 15-minute strategy call. Alex will identify where your AI systems 
@@ -300,42 +289,59 @@ export default function CaseStudiesPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             <Link
               href="/concepts/accountability-gap"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Accountability Gap</h4>
               <p className="text-sm text-muted-foreground">Where AI outputs fail to become business results</p>
             </Link>
             <Link
               href="/concepts/psychology-led-adoption"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Psychology-Led Adoption</h4>
               <p className="text-sm text-muted-foreground">Address human barriers before technical ones</p>
             </Link>
             <Link
               href="/concepts/results-thinkers"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Results Thinkers</h4>
               <p className="text-sm text-muted-foreground">The 5% who drive disproportionate success</p>
             </Link>
             <Link
               href="/concepts/human-architect"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Human Architect</h4>
               <p className="text-sm text-muted-foreground">The role that bridges AI output and business outcome</p>
             </Link>
             <Link
               href="/concepts/pilot-itis"
-              className="p-4 rounded-lg border border-border/60 hover:border-primary/50 transition-colors"
+              className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Pilot-itis</h4>
               <p className="text-sm text-muted-foreground">Why 67% of AI pilots never scale to production</p>
             </Link>
           </div>
+          <p className="mt-6 text-sm text-muted-foreground">
+            The research behind this work is on the{" "}
+            <Link
+              href="/research"
+              className="mr-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
+            >
+              research page
+            </Link>
+            , and more client words are on the{" "}
+            <Link
+              href="/testimonials"
+              className="mr-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
+            >
+              testimonials page
+            </Link>
+            .
+          </p>
         </div>
       </section>
-    </div>
+    </main>
   );
 }

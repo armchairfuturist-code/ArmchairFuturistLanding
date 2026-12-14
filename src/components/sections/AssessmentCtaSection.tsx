@@ -8,27 +8,21 @@ import { BlurFade } from "@/components/ui/blur-fade";
 
 export default function AssessmentCtaSection() {
   return (
-    <section
-      className="relative py-16 md:py-20 bg-ink scroll-mt-20 overflow-hidden"
-    >
-      <div
-        className="absolute left-0 top-0 bottom-0 w-1.5 md:w-2 bg-hp-electric"
-        aria-hidden="true"
-      />
+    <section className="relative py-20 md:py-28 bg-lc-navy text-lc-ink scroll-mt-20 overflow-hidden lc-dark">
       <BlurFade inView className="container mx-auto px-4 md:px-6 max-w-5xl">
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8 border border-white/10 bg-white/[0.03] rounded-hp-xl px-6 py-8 md:px-10 md:py-10">
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8 border border-lc-stroke/40 bg-lc-canvas/60 rounded-hp-xl px-6 py-8 md:px-10 md:py-12">
           <div className="max-w-xl">
-            <h2 className="font-display text-display font-medium text-white mb-3">
+            <h2 className="font-display text-display font-light text-lc-sky mb-3">
               Not sure where to start?
             </h2>
-            <p className="text-white/80 text-base md:text-lg leading-relaxed">
+            <p className="text-lc-ink/90 text-base md:text-lg leading-relaxed">
               Ten questions, about three minutes. You get a diagnosis and a
               clear next step. No email needed to see it.
             </p>
           </div>
-          <Button asChild size="lg" className="shrink-0" onClick={() => trackEvent("homepage_assessment_cta")}>
+          <Button asChild size="lg" variant="navy" className="shrink-0" onClick={() => trackEvent("homepage_assessment_cta")}>
             <Link href="/assessment">
-              Take the free assessment
+              Take the Free Assessment
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </Button>

@@ -15,22 +15,22 @@ export const metadata: Metadata = {
     description: 'The agent infrastructure behind thearmchairfuturist.com: Hermes agent, DeepSeek models, cron automation, and verifiable public output.',
     url: '/how-i-work',
     siteName: 'The Armchair Futurist',
-    images: ['/opengraph-image'],
+    images: ['/og-card.png'],
     type: 'article',
   },
 };
 
 export default function HowIWorkPage() {
   return (
-    <main className="max-w-3xl mx-auto px-6 py-16">
+    <main id="main-content" className="max-w-2xl mx-auto px-6 py-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: 'How I Work — Agent Infrastructure & Methodology',
-            image: 'https://thearmchairfuturist.com/opengraph-image',
+            headline: 'How I Work | Agent Infrastructure & Methodology',
+            image: 'https://thearmchairfuturist.com/og-card.png',
             description:
               'The agent infrastructure behind The Armchair Futurist: Hermes v0.19, DeepSeek V4 Pro/Flash, cron automation, plain-text memory, and guardrails that keep autonomous work honest.',
             author: {
@@ -57,7 +57,7 @@ export default function HowIWorkPage() {
         }}
       />
       <h1 className="text-4xl font-bold mb-2">How I Work</h1>
-      <p className="text-lg text-gray-500 mb-6">The agent infrastructure behind thearmchairfuturist.com</p>
+      <p className="text-lg text-muted-foreground mb-6">The agent infrastructure behind thearmchairfuturist.com</p>
 
       <div className="mb-16">
         <p className="text-xl leading-relaxed mb-4">
@@ -126,8 +126,8 @@ export default function HowIWorkPage() {
       <section className="mb-16">
         <h2 className="text-2xl font-semibold mb-4">Shipped</h2>
         <ul className="space-y-6">
-          <li><strong>Daily AI Digest</strong> every day at 11:00. Delivered to <a href="/blog" className="text-blue-600 underline">the blog</a> and Substack.</li>
-          <li><strong>GitHub</strong> pull requests, issues, and commits on public repos at <a href="https://github.com/armchairfuturist-code" className="text-blue-600 underline">armchairfuturist-code</a>.</li>
+          <li><strong>Daily AI Digest</strong> every day at 11:00. Delivered to <a href="/blog" className="text-hp-electric underline">the blog</a> and Substack.</li>
+          <li><strong>GitHub</strong> pull requests, issues, and commits on public repos at <a href="https://github.com/armchairfuturist-code" className="text-hp-electric underline">armchairfuturist-code</a>.</li>
           <li><strong>mindscape-site</strong> Next.js 16, Cloud Run. Full-stack client project.</li>
           <li><strong>Investment-Engine</strong> Python MCP server for portfolio analysis.</li>
         </ul>
@@ -164,9 +164,9 @@ export default function HowIWorkPage() {
         </div>
       </section>
 
-      <div className="p-6 bg-gray-50 rounded-lg">
-        <p className="text-sm text-gray-600">
-          Questions? Reach me at <strong>armchairfuturist@gmail.com</strong> or on <a href="https://www.linkedin.com/in/alex-myers-34572a10/" className="text-blue-600 underline">LinkedIn</a>.
+      <div className="p-6 bg-gray-50 rounded-hp-xl">
+        <p className="text-sm text-muted-foreground">
+          Questions? Reach me at <strong>armchairfuturist@gmail.com</strong> or on <a href="https://www.linkedin.com/in/alex-myers-34572a10/" className="text-hp-electric underline">LinkedIn</a>.
         </p>
       </div>
     </main>
