@@ -6,7 +6,8 @@ import { Card, CardContent } from '@/components/ui/card';
 import { BlurFade } from '@/components/ui/blur-fade';
 import PhotoCarousel from '@/components/about/PhotoCarousel';
 import { LINKEDIN_URL } from '@/lib/constants';
-import { ArrowRight, ArrowUpRight, CheckCircle2, Linkedin, MessageSquareQuote, Trophy } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CheckCircle2, MessageSquareQuote, Trophy } from 'lucide-react';
+import LinkedinGlyph from '@/components/ui/LinkedinGlyph';
 
 const siteUrl = 'https://thearmchairfuturist.com';
 export const metadata: Metadata = {
@@ -165,7 +166,7 @@ export default function AboutPage() {
                   </BookCallButton>
                   <Button asChild size="lg" variant="outline" className="h-12 px-6">
                     <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
-                      <Linkedin className="mr-2 h-4 w-4" />
+                      <LinkedinGlyph className="mr-2 h-4 w-4" />
                       Connect on LinkedIn
                     </a>
                   </Button>
@@ -297,7 +298,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="group flex items-start gap-4 rounded-hp-xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
                 >
-                  <Linkedin className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
+                  <LinkedinGlyph className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
                   <span>
                     <span className="flex items-center gap-1.5 font-display text-lg font-medium text-ink">
                       Connect on LinkedIn
