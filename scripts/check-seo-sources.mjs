@@ -32,7 +32,12 @@ console.log('site.yaml:');
 ok('domain is thearmchairfuturist.com', site.includes('thearmchairfuturist.com'));
 ok('pricing source is pricing.ts', site.includes('src/lib/pricing.ts'));
 ok('banned claims present', site.includes('banned_claims'));
-ok('proof stats cite llms.txt', site.includes('public/llms.txt'));
+const proofBlock = site.match(/^proof_stats:\s*\n([\s\S]*?)(?=^\S|(?![\s\S]))/m)?.[1] ?? '';
+const proofRecords = proofBlock.split(/^\s*- stat:/m).slice(1);
+ok('each proof stat cites a source other than llms.txt alone', proofRecords.length > 0 && proofRecords.every((record) => {
+  const source = record.match(/^\s+source:\s*"([^"\n]+)"/m)?.[1]?.trim();
+  return source && !/^(?:public\/)?llms\.txt$/i.test(source);
+}));
 
 console.log('queries.yaml:');
 const qids = [...queries.matchAll(/-\s+id:\s+(q\d+)/g)].map((m) => m[1]);

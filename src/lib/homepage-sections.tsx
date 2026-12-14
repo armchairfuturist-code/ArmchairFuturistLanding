@@ -1,22 +1,8 @@
-import dynamic from "next/dynamic";
-import SectionSkeleton from "@/components/ui/SectionSkeleton";
-
-/** Stable homepage seam: order, loading, and navigation facts live here. */
-export interface HomepageSection {
-  id: string;
-  label: string;
-  component?: React.ComponentType;
-  /** Show in the floating section navigator. Default true. */
-  navigable?: boolean;
-  /** Render on the homepage. Default true. */
-  homepage?: boolean;
-}
-
+/** Public anchors. Keep old inbound links when the homepage order changes. */
 export const SECTION_IDS = {
   hero: "hero",
-  /** Replaced the testimonial marquee: two problem cards, each with one
-      client quote. Proof in full stays in ProofSection. */
   problemCards: "problem-cards",
+  workbench: "workbench",
   lastMile: "last-mile",
   whatIsNot: "what-this-is-not",
   services: "services",
@@ -32,95 +18,20 @@ export const SECTION_IDS = {
   connect: "connect",
 } as const;
 
-const sections: readonly HomepageSection[] = [
-  {
-    id: SECTION_IDS.hero,
-    label: "Hero",
-    navigable: false,
-  },
-  {
-    id: SECTION_IDS.problemCards,
-    label: "Problems",
-    navigable: false,
-    homepage: true,
-    component: dynamic(
-      () => import("@/components/sections/ProblemCards"),
-    ) as React.ComponentType,
-  },
-  {
-    id: SECTION_IDS.services,
-    label: "Services",
-    // Conversion funnel (consolidated): offers with prices, then the lane
-    // selector (build-it vs coached), then the coaching offer, then proof.
-    component: dynamic(() => import("@/components/sections/ServicesSection")),
-  },
-  {
-    id: SECTION_IDS.mentoring,
-    label: "Guidance",
-    component: dynamic(() => import("@/components/sections/MentoringSection")),
-  },
-  {
-    id: SECTION_IDS.caseStudies,
-    label: "Results",
-    component: dynamic(() => import("@/components/sections/ProofSection"), {
-      loading: () => (
-        <SectionSkeleton minHeight="min-h-[640px]" label="Loading client results" />
-      ),
-    }),
-  },
-  {
-    id: SECTION_IDS.lastMile,
-    label: "Why",
-    component: dynamic(() => import("@/components/sections/LastMileSection")),
-  },
-  {
-    id: SECTION_IDS.faq,
-    label: "FAQ",
-    component: dynamic(() => import("@/components/sections/FAQSection")),
-  },
-  {
-    id: SECTION_IDS.assessment,
-    label: "Assessment",
-    component: dynamic(
-      () => import("@/components/sections/AssessmentCtaSection"),
-      {
-        loading: () => (
-          <SectionSkeleton minHeight="min-h-[280px]" label="Loading assessment" />
-        ),
-      },
-    ),
-  },
-  {
-    id: SECTION_IDS.substack,
-    label: "Newsletter",
-    // Permanent section, see DESIGN.md "Permanent Sections (No Removal)".
-    component: dynamic(() => import("@/components/sections/SubstackSection"), {
-      loading: () => (
-        <SectionSkeleton minHeight="min-h-[600px]" label="Loading newsletter" />
-      ),
-    }) as React.ComponentType,
-  },
-  {
-    id: SECTION_IDS.connect,
-    label: "Contact",
-    component: dynamic(() => import("@/components/sections/ConnectSection")),
-  },
-];
+export const HOMEPAGE_SECTIONS = [
+  SECTION_IDS.hero,
+  SECTION_IDS.caseStudies,
+  SECTION_IDS.services,
+  SECTION_IDS.lastMile,
+  SECTION_IDS.faq,
+  SECTION_IDS.assessment,
+  SECTION_IDS.substack,
+  SECTION_IDS.connect,
+] as const;
 
-// Sections consolidated off the homepage into their dedicated routes (all
-// footer-linked): ROI calculator, community, about, speaking. The constants
-// stay exported because pages and links may still reference the ids.
-
-export function getSections(): readonly HomepageSection[] {
-  return sections;
-}
-
-export function getHomepageSections(): readonly HomepageSection[] {
-  return sections.filter((section) => section.homepage !== false);
-}
-
-export function getNavigatorItems(): Array<{ id: string; label: string }> {
-  return sections
-    .filter((section) => section.homepage !== false && section.navigable !== false)
-    .map(({ id, label }) => ({ id, label }));
-}
+export const PRIMARY_NAV = [
+  { href: `/#${SECTION_IDS.services}`, label: "Work with me" },
+  { href: "/case-studies", label: "Client work" },
+  { href: "/concepts", label: "Ideas" },
+  { href: "/about", label: "About" },
+] as const;

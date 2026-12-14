@@ -4,7 +4,7 @@ category: customers
 date: 2026-12-13
 topics: [testimonial, hours-saved]
 verified: true
-source: testimonial published on thearmchairfuturist.com homepage
+source: /testimonials and src/content/testimonials.ts
 ---
 # Shannon Myers testimonial (attributed only)
 Shannon Myers reported saving 10-20 hours/week and over $10,000/year.

@@ -1,12 +1,25 @@
 "use client";
 
 import Script from "next/script";
+import { useEffect } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 /**
  * GA4 gtag.js, loads on interactive when NEXT_PUBLIC_GA_MEASUREMENT_ID is set.
  * Removed: Meta Pixel & LinkedIn Insight Tag (env vars unpopulated; no retargeting).
  */
 export default function TrackingPixels() {
+  useEffect(() => {
+    const onClick = (event: MouseEvent) => {
+      if (!(event.target instanceof Element)) return;
+      const link = event.target.closest<HTMLElement>("[data-af-action]");
+      const action = link?.dataset.afAction;
+      if (action) trackEvent(action, { location: link.dataset.afLocation });
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
+
   const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
   return (

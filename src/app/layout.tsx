@@ -1,16 +1,13 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import Head from "next/head";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import { MotionProvider } from "@/components/ui/MotionProvider";
-import ScrollProgress from "@/components/ui/ScrollProgress";
-import ScrollToHash from "@/components/ui/ScrollToHash";
-import { SmoothScrollProvider } from "@/components/ui/SmoothScrollProvider";
 import StructuredData from "@/components/seo/StructuredData";
 import TrackingPixels from "@/components/analytics/TrackingPixels";
 import "./globals.css";
+import "./workbench.css";
 
 
 // Self-hosted woff2 files, zero font network calls at build time and runtime
@@ -20,31 +17,33 @@ const spaceGrotesk = localFont({
   src: "./fonts/SpaceGrotesk-Variable.woff2",
   variable: "--font-display",
   display: "swap",
+  preload: false,
 });
 const manrope = localFont({
   src: "./fonts/Manrope-Variable.woff2",
   variable: "--font-body",
   display: "swap",
+  preload: false,
 });
 
 const siteUrl = "https://thearmchairfuturist.com";
 
 const title = "The Armchair Futurist | AI literacy & implementation";
 const description =
-  "Alex Myers, consultant in AI Technical Literacy and Workflow Strategy. 40+ AI systems deployed. 1:1 coaching that makes you self-sufficient in 8–10 weeks.";
+  "Alex Myers, consultant in AI Technical Literacy and Workflow Strategy. 40+ AI systems deployed. One-to-one AI coaching, small-team training, and workflows you can run without me.";
 
-// The link preview leads with the hero, not the SEO title: a card that repeats
-// the H1 reads as one idea, where a tagline under a different headline reads as
-// two. The document title stays keyword-led for search.
+// The preview keeps the brand promise. The on-page headline asks for a task.
 const ogTitle = "Your Last AI Consultant.";
 const ogDescription =
-  "One-to-one AI coaching on your real work. You leave running systems you built yourself.";
+  "Bring me the work AI gets wrong. AI coaching, small-team training, and workflows you own.";
 const ogImage = {
   url: "/og-card.png",
   width: 1200,
   height: 630,
   alt: "Your Last AI Consultant | The Armchair Futurist",
 } as const;
+
+export const viewport: Viewport = { themeColor: "#f7f5ed" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -91,22 +90,8 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <>
-      <Head>
-        {/* Prefetch conversion routes to shave 300–600ms on navigation clicks */}
-        <link rel="prefetch" href="/audit" />
-      </Head>
-      <html
-        lang="en"
-        className={`${spaceGrotesk.variable} ${manrope.variable}`}
-      >
-        <body>
-        {/*
-          Critical base rules, inlined so every page carries them: tabular
-          numerals everywhere numbers appear, and one global reduced-motion
-          backstop instead of per-component diligence. globals.css keeps the
-          targeted blocks; this guarantees the baseline.
-        */}
+    <html lang="en" className={`${spaceGrotesk.variable} ${manrope.variable}`}>
+      <body>
         <style>{`
           :root { font-variant-numeric: tabular-nums; }
           @media (prefers-reduced-motion: reduce) {
@@ -119,26 +104,16 @@ export default function RootLayout({
           }
         `}</style>
         <ErrorBoundary>
-          <SmoothScrollProvider>
-            <MotionProvider>
-              <StructuredData />
-              <TrackingPixels />
-              <ScrollProgress />
-              <ScrollToHash />
-              <a
-                href="#main-content"
-                className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-hp-md focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:text-foreground focus:outline-none focus:ring-2 focus:ring-hp-electric focus:ring-offset-2"
-              >
-                Skip to content
-              </a>
-              <Header />
-              {children}
-              <Footer />
-            </MotionProvider>
-          </SmoothScrollProvider>
+          <MotionProvider>
+            <StructuredData />
+            <TrackingPixels />
+            <a href="#main-content" className="af-skip af-shell">Skip to content</a>
+            <Header />
+            {children}
+            <Footer />
+          </MotionProvider>
         </ErrorBoundary>
       </body>
     </html>
-    </>
   );
 }

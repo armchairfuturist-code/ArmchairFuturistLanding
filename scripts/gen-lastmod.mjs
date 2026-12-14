@@ -29,23 +29,14 @@ try {
 // URL path -> source files whose change should bump lastmod. Nonexistent paths are skipped.
 const page = (seg) => [`src/app/${seg}/page.tsx`, `src/app/${seg}/page.mdx`];
 const MAP = {
-  // The homepage sections read their copy from content/ too, so an edit to
-  // case studies, testimonials, FAQs or the mentoring pillars changes "/"
-  // without touching page.tsx. Left unmapped, those edits never moved the
-  // sitemap date and search engines kept seeing a stale page.
-  //
-  // The section components themselves were unmapped for the same reason: all
-  // twelve under components/sections are homepage sections, so editing one
-  // changed live copy without moving the date.
   '/': [
     'src/app/page.tsx',
     'src/lib/homepage-sections.tsx',
     'src/lib/pricing.ts',
-    'src/components/sections',
-    'src/content/case-studies.ts',
+    'src/components/homepage/HomepageComposition.tsx',
+    'src/components/homepage/WorkflowWorkbench.tsx',
+    'src/components/organism/OrganismHero.tsx',
     'src/content/testimonials.ts',
-    'src/content/faqs.ts',
-    'src/content/mentoring-pillars.ts',
   ],
   '/about': page('about'),
   '/assessment': page('assessment'),
