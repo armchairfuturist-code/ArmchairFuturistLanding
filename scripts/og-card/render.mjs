@@ -4,7 +4,8 @@
 //   node scripts/og-card/render.mjs            # writes public/og-card.png
 //
 // Chromium: set OG_CHROME, else the Playwright cache is searched, else a
-// system chrome/chromium on PATH. The card shares the self-hosted WOFF2 files.
+// system chrome/chromium on PATH. Fonts: fonts/*.ttf beside this script,
+// produced once from src/app/fonts/*.woff2 by `npm run og:card:fonts`.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";

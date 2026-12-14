@@ -345,10 +345,6 @@ components:
 ---
 # Design System — The Armchair Futurist (HP Edition)
 
-## Current homepage, shared navigation, workshop and 404 design
-
-The December 2026 Workbench redesign supersedes the HP treatment on these surfaces. See [the visual contract](docs/UX-VISUAL-CONTRACT.md) and [the UX critique](docs/UX-CRITIQUE-2026-12-14.md). The rest of this section records the legacy detail-page system. In the Workbench, the permanent newsletter remains live. The hero’s tangle-to-line signature remains, but responds to the visitor’s review instead of running continuously in WebGL.
-
 ## Overview
 
 The Armchair Futurist's web presence adopts HP's **white-paper enterprise-consumer design language**: a system anchored by **HP Electric Blue (`#024ad8`)** as the lone signal CTA, **near-black ink (`#1a1a1a`)** for headlines, **Space Grotesk** geometric sans for display with **Manrope** for body/UI, and angular blue-chevron decorations that nod to the HP wordmark's slashes. Cards round at 8–16px, photos sit in soft 16px frames, and dark navy slabs anchor the customer-story and "how can we help" closing bands.
@@ -598,7 +594,7 @@ shows the scribble, not the blank-hero side effect it used to be.
 These sections are load-bearing for positioning and conversion. Removing one — or hiding it with `homepage: false` in `src/lib/homepage-sections.tsx` — is a regression, not a cleanup. `src/lib/__tests__/homepage-sections.test.ts` pins the homepage order and fails on removal.
 
 - **Newsletter feed** (`newsletter` → `SubstackSection`): live Substack feed with subscribe CTA on the homepage, after the Assessment CTA and before Connect. It is the list-building surface and the newsletter's only organic funnel on the site. If the feed fetch fails, the section still renders the CTA plus a retry — degraded, never absent.
-- **Hero organism** (`hero` → `OrganismHero`): the tangle-to-line signature and its static fallback. On the Workbench homepage it uses SVG and follows the selected sample stage. The previous WebGL runtime notes above are historical.
+- **Hero organism** (`hero` → `OrganismHero`): the signature WebGL2 particle moment; see Motion & Interaction.
 
 Deletion policy: motion may be trimmed to the system's rules, but section presence is not a motion decision.
 

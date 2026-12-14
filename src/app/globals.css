@@ -314,7 +314,7 @@
   font-weight: 400;
   font-style: normal;
 }
-:root body :is(h1, h2, h3, h4, h5, h6):not(:where(.af-shell *)), :root body .type-card-title {
+:root body :is(h1, h2, h3, h4, h5, h6), :root body .type-card-title {
   font-family: var(--font-display), "Space Grotesk", system-ui, sans-serif;
   font-weight: 500;
   font-style: normal;
@@ -324,16 +324,16 @@
      balanced without it), and Space Grotesk needs no help at display sizes. */
 }
 :root body :is(h1, h2, h3, h4, h5, h6) :is(em, i) { font-style: normal; }
-:root body h1:not(:where(.af-shell *)) { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.05; }
-:root body h2:not(:where(.af-shell *)) { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; }
-:root body h3:not(:where(.af-shell *)) { font-size: 22px; line-height: 1.25; }
+:root body h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.05; }
+:root body h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; }
+:root body h3 { font-size: 22px; line-height: 1.25; }
 :root body :is(h4, h5, h6), :root body .type-card-title { font-size: 18px; line-height: 1.3; }
 :root body .organism-hero h1 { font-size: clamp(3rem, 6.5vw, 6rem); line-height: 1.02; }
 :root body .type-card { font-family: var(--font-body), "Manrope", system-ui, sans-serif; font-size: 16px; font-weight: 400; }
 :root body .type-card :is(p, li, blockquote) { font-size: 16px; }
 :root body .type-card :is(h2, h3, h4, h5, h6) { font-size: 18px; letter-spacing: -.01em; line-height: 1.3; }
 :root body .type-value { font-family: var(--font-display), "Space Grotesk", system-ui, sans-serif; font-size: 32px; font-weight: 500; line-height: 1.1; }
-:root body :is(button, [data-variant], .organism-button):not(:where(.af-shell *)) { font-family: var(--font-body), "Manrope", system-ui, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0; }
+:root body :is(button, [data-variant], .organism-button) { font-family: var(--font-body), "Manrope", system-ui, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0; }
 :root body .organism-button--text { font-family: var(--org-mono); font-size: 14px; letter-spacing: 0; }
 :root body .type-card :is(button, [data-variant]) { font-size: 14px; }
 /* Accordion triggers are headings, not calls to action. */

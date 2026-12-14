@@ -70,13 +70,13 @@ proof_stats:
   # aggregate hours, rating, and research percentages that traced only to
   # llms.txt itself. Re-add only with a named source and date.
   - stat: "40+ AI systems deployed"
-    source: "/about; src/content/faqs.ts qualifications answer"
+    source: "/about and homepage; src/content/faqs.ts qualifications answer"
     date: "2026-12-13"
   - stat: "6 professional certifications"
     source: "/about; src/content/faqs.ts qualifications answer"
     date: "2026-12-13"
   - stat: "Shannon Myers reports 10-20 hours a week returned"
-    source: "/testimonials (src/content/testimonials.ts); named client, her reported result, never generalize to clients as a class"
+    source: "homepage Results section (src/components/sections/ProofSection.tsx); named client, her reported result, never generalize to clients as a class"
     date: "2026-12-13"
 
 concepts:
