@@ -35,16 +35,16 @@ describe("ProblemCards", () => {
     expect(
       screen.getByRole("heading", { name: /does this happen to you\?/i }),
     ).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: /doesn’t fit my business/i })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: /explaining my project again/i })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: /do I need both/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /forgets your rules/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /nobody checked the work/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /limits burn in days/i })).toBeInTheDocument();
   });
 
   it("offers the WhatsApp path from each card", () => {
     render(<ProblemCards />);
     const links = screen.getAllByRole("link", { name: /ask me about this/i });
     expect(links).toHaveLength(3);
-    const topics = [/doesn’t fit my business/, /forgetting my project/, /paying for several AI tools/];
+    const topics = [/forgetting my rules/, /never asked for/, /usage limits burn/];
     links.forEach((link, i) => {
       const url = new URL(link.getAttribute("href")!);
       expect(url.hostname).toBe("wa.me");
