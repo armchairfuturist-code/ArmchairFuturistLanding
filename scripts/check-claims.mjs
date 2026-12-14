@@ -82,6 +82,9 @@ const allowedEUR = new Set([
   ...num(/pricePerSession:\s*(\d+)/g),
   ...num(/savings:\s*(\d+)/g),
 ]);
+// Attributed testimonial amounts are not prices: Shannon Myers' reported
+// $10,000/year saving (seo/kb/proof/customers/shannon-myers-testimonial.md).
+allowedUSD.add(10000);
 const llms = surfaces['public/llms.txt'];
 console.log('llms prices trace to pricing.ts:');
 for (const m of llms.matchAll(/\$([\d,]+)/g)) {

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
+import TestimonialProofBlock from '@/components/sections/TestimonialProofBlock';
 import { buildWhatsAppHref } from '@/lib/constants';
 import { CUSTOM_PROVISIONING_RANGE_LABEL } from '@/lib/pricing';
 
@@ -104,6 +105,36 @@ export default function CustomAiProvisioningPage() {
           </Link>
           .
         </p>
+
+
+        <TestimonialProofBlock
+          heading="What clients report"
+          context="Build clients, in their words."
+          quotes={[
+            {
+              quote:
+                'We set up Claude with history from ALL my other chatbots, connected cloud storage, and skills that handle repetitive work for me. He helped me clean and import hundreds of companies and thousands of contacts into HubSpot - automating outreach in my own voice that I approve from my phone.',
+              name: 'Manny Toribio',
+              title: 'MPA, VP of Business Development',
+              slug: 'manny-toribio',
+            },
+            {
+              quote:
+                'He found what was blocking me, got me the technology training I was missing, and built a website that gets seen. He has saved me over $10,000 a year. I save 10 to 20 hours a week now.',
+              name: 'Shannon Myers',
+              title: 'Founder of The Integrative Practitioner',
+              slug: 'shannon-myers',
+              note: 'her reported result, not a typical or guaranteed outcome',
+            },
+            {
+              quote:
+                'Alex is a fantastic communicator who made the website redesign process effortless.',
+              name: 'Stephan Kerby',
+              title: 'Co-Founder, Mindscape Psychedelic Institute',
+              slug: 'stephan-kerby',
+            },
+          ]}
+        />
 
         <a
           href={buildWhatsAppHref('Hi Alex, I want to request a build. Here is what I need it to do:')}
