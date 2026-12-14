@@ -86,6 +86,7 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      ...(process.env.AF_MOTION_PREVIEW === "1" ? [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }] : []),
       {
         source: "/:path*",
         headers: [
