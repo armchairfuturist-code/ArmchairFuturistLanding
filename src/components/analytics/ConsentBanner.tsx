@@ -14,10 +14,11 @@ export type ConsentChoice = "accepted" | "declined";
  * localStorage; the footer "Cookie settings" button reopens this banner
  * by dispatching OPEN_CONSENT_EVENT.
  */
-export default function ConsentBanner() {
+export default function ConsentBanner({ enabled = true }: { enabled?: boolean }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
+    if (!enabled) return;
     try {
       if (!window.localStorage.getItem(CONSENT_STORAGE_KEY)) {
         setVisible(true);

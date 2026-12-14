@@ -80,6 +80,8 @@ export const metadata: Metadata = {
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+  const analyticsEnabled = Boolean(gaId && gaId !== "G-XXXXXXXXXX");
   return (
     <>
       <Head>
@@ -113,7 +115,7 @@ export default function RootLayout({
             <MotionProvider>
               <StructuredData />
               <TrackingPixels />
-              <ConsentBanner />
+              <ConsentBanner enabled={analyticsEnabled} />
               <ScrollProgress />
               <ScrollToHash />
               <a
