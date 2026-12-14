@@ -1,7 +1,6 @@
 "use client"
 import { useRef } from "react"
 import {
-  AnimatePresence,
   motion,
   MotionProps,
   useInView,
@@ -32,53 +31,48 @@ export function BlurFade({
   children,
   className,
   variant,
-  duration = 0.35,
+  duration = 0.22,
   delay = 0,
   offset = 6,
   direction = "down",
   inView = false,
   inViewMargin = "-50px",
-  blur = "2px",
   ...props
 }: BlurFadeProps) {
   const ref = useRef(null)
-  const inViewResult = useInView(ref, { once: true, margin: inViewMargin })
+  const inViewResult = useInView(ref, { once: true, amount: "some", margin: inViewMargin })
   const isInView = !inView || inViewResult
 
+  // Keep opacity at 1 so fast scrolling and accessibility scans never catch headings mid-fade.
   const defaultVariants: Variants = {
     hidden: {
       [direction === "left" || direction === "right" ? "x" : "y"]:
         direction === "right" || direction === "down" ? -offset : offset,
-      opacity: 0,
-      filter: `blur(${blur})`,
+      opacity: 1,
     },
     visible: {
       [direction === "left" || direction === "right" ? "x" : "y"]: 0,
       opacity: 1,
-      filter: `blur(0px)`,
     },
   }
 
   const combinedVariants = variant || defaultVariants
 
   return (
-    <AnimatePresence>
-      <motion.div
-        ref={ref}
-        initial="hidden"
-        animate={isInView ? "visible" : "hidden"}
-        exit="hidden"
-        variants={combinedVariants}
-        transition={{
-          delay: 0.04 + delay,
-          duration,
-          ease: EASE_OUT,
-        }}
-        className={className}
-        {...props}
-      >
-        {children}
-      </motion.div>
-    </AnimatePresence>
+    <motion.div
+      ref={ref}
+      initial="hidden"
+      animate={isInView ? "visible" : "hidden"}
+      variants={combinedVariants}
+      transition={{
+        delay,
+        duration,
+        ease: EASE_OUT,
+      }}
+      className={className}
+      {...props}
+    >
+      {children}
+    </motion.div>
   )
 }

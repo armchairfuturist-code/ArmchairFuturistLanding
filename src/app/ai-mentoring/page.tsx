@@ -1,0 +1,136 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import ConceptFaq from '@/components/concepts/ConceptFaq';
+import TestimonialProofBlock from '@/components/sections/TestimonialProofBlock';
+import { CALENDAR_URL } from '@/lib/constants';
+import { COACHING_PACKAGES, packLabel, SINGLE_SESSION_LABEL } from '@/lib/pricing';
+
+/**
+ * Commercial target for seo/queries.yaml q03 ("How much does 1-on-1 AI
+ * mentoring cost?"). Every price renders from src/lib/pricing.ts; the FAQ
+ * below is the same list that feeds FAQPage schema via ConceptFaq.
+ */
+export const metadata: Metadata = {
+  title: '1-on-1 AI Mentoring Cost | The Armchair Futurist',
+  description:
+    `1-on-1 AI mentoring with Alex Myers starts at ${SINGLE_SESSION_LABEL} for a single 60-minute session, ` +
+    'with 5, 10, and 20-session packs at up to 15% off. Remote, worldwide from Portugal.',
+  alternates: { canonical: '/ai-mentoring' },
+};
+
+const FAQS = [
+  {
+    name: 'How much does 1-on-1 AI mentoring cost?',
+    acceptedAnswer: {
+      text: `A single 60-minute session is ${SINGLE_SESSION_LABEL}. Packs cost less per session: the 5-session pack is ${packLabel('pack-5')}, the 10-session pack is ${packLabel('pack-10')}, and the 20-session pack is ${packLabel('pack-20')}. Prices show USD and EUR; you pay in the currency that suits you.`,
+    },
+  },
+  {
+    name: 'What happens in a mentoring session?',
+    acceptedAnswer: {
+      text: 'We work on the live work already on your desk, over video, for 60 minutes. We pick a bottleneck, work it together, and you leave with something running plus a session summary. The goal is judgment you keep, not a tool you rent.',
+    },
+  },
+  {
+    name: 'Should I buy a pack or the 8-Week Build Sprint?',
+    acceptedAnswer: {
+      text: 'Buy a pack to get good with AI at your pace. Choose the 8-Week Build Sprint (the AI Self-Sufficiency Program) when you want a shipped AI-powered service or brand by week eight, with a structured playbook and launch accountability. Amounts paid for packs credit toward the Program.',
+    },
+  },
+  {
+    name: 'Where does mentoring happen?',
+    acceptedAnswer: {
+      text: 'Remotely, by video call. Alex Myers is based in Braga, Portugal and works with founders, creators, and independents worldwide.',
+    },
+  },
+] as const;
+
+export default function AiMentoringPage() {
+  return (
+    <main id="main-content" className="min-h-[100dvh] bg-canvas">
+      <div className="max-w-3xl mx-auto px-4 md:px-6 py-16 md:py-24">
+        <p className="font-mono text-sm text-hp-electric mb-4">1-on-1 AI Mentoring</p>
+        <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
+          How much does 1-on-1 AI mentoring cost?
+        </h1>
+        <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
+          A single 60-minute session with Alex Myers is {SINGLE_SESSION_LABEL}. Session packs
+          bring the per-session price down by up to 15%. Mentoring is remote and worldwide from
+          Portugal, built for founders, creators, and independents who want AI skills they own.
+        </p>
+
+        <div className="space-y-4 mb-10">
+          {COACHING_PACKAGES.map((pkg) => (
+            <section key={pkg.id} className="lc-card-frame p-6">
+              <h2 className="font-display text-xl font-medium text-ink mb-1">
+                {pkg.name} — {packLabel(pkg.id)}
+              </h2>
+              <p className="text-charcoal font-sans leading-relaxed mb-3">{pkg.description}</p>
+              <ul className="list-disc pl-5 text-charcoal font-sans space-y-1">
+                {pkg.features.map((feature) => (
+                  <li key={feature}>{feature}</li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+
+        <p className="text-charcoal font-sans leading-relaxed mb-8">
+          Coaching builds your judgment; it does not include build work. If you want a system
+          built for you, see{' '}
+          <Link href="/custom-ai-provisioning" className="underline">
+            Custom AI Provisioning
+          </Link>
+          . If you are not sure where to start, the{' '}
+          <Link href="/audit" className="underline">
+            AI Roadmap Audit
+          </Link>{' '}
+          ranks what to automate, buy, or build first. The thinking behind the mentoring is in{' '}
+          <Link href="/concepts/the-last-mile" className="underline">
+            The Last Mile
+          </Link>
+          .
+        </p>
+
+
+        <TestimonialProofBlock
+          heading="What clients report"
+          context="1-on-1 mentoring clients, in their words."
+          quotes={[
+            {
+              quote:
+                "A few sessions into my training package with Alex and I'm already working differently. I'd been 'chatting' with AI for over a year - and only now have I fully connected the dots on what I was missing.",
+              name: 'Manny Toribio',
+              title: 'MPA, VP of Business Development',
+              slug: 'manny-toribio',
+            },
+            {
+              quote:
+                "When I first reached out to him, I wasn't even sure what type of training to ask for. Now I have a foundational understanding of what AI actually is and how I can use it as a tool in my daily productivity for both work and personal.",
+              name: 'Brenda Fonseca',
+              title: 'PhD',
+              slug: 'brenda-fonseca',
+            },
+            {
+              quote:
+                'Alex kept us focused on what we really needed and taught us to run the tools ourselves. He is helping us not to depend on him in the future.',
+              name: 'Maria Fonseca',
+              title: 'Braga',
+              slug: 'maria-fonseca',
+            },
+          ]}
+        />
+
+        <a
+          href={CALENDAR_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-md hover:bg-lc-navy transition-colors"
+        >
+          Book a free 15-minute strategy call
+        </a>
+      </div>
+      <ConceptFaq items={FAQS} />
+    </main>
+  );
+}

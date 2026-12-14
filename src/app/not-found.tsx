@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function NotFound() {
   return (
-    <main id="main-content" className="min-h-[80vh] flex items-center justify-center bg-cloud px-4 py-20">
+    <main id="main-content" className="min-h-[80vh] flex items-center justify-center bg-canvas px-4 py-20">
       <div className="max-w-2xl w-full text-center">
         <p className="font-mono text-xs  text-muted-foreground mb-4">
           404 Error
@@ -24,14 +24,14 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
           <Link
             href="/assessment"
-            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-md bg-primary text-primary-foreground font-bold text-base hover:bg-primary/90 transition-colors"
+            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-hp-md bg-lc-canvas text-lc-ink font-mono text-base hover:bg-lc-navy transition-colors"
           >
             <Brain className="mr-2 h-4 w-4" />
             Take the Free Assessment
           </Link>
           <Link
             href="/"
-            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-md border border-border text-foreground font-medium hover:bg-muted transition-colors"
+            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-hp-md border border-border text-foreground font-medium hover:bg-muted transition-colors"
           >
             <Home className="mr-2 h-4 w-4" />
             Return Home
@@ -46,7 +46,7 @@ export default function NotFound() {
             <li>
               <Link
                 href="/#services"
-                className="flex items-center gap-3 p-4 rounded-lg border border-border hover:border-primary/40 hover:bg-primary/5 transition-colors"
+                className="flex items-center gap-3 p-4 rounded-hp-xl border border-border hover:border-primary/40 hover:bg-primary/5 transition-colors"
               >
                 <BookOpen className="h-5 w-5 text-primary shrink-0" />
                 <div>
@@ -58,7 +58,7 @@ export default function NotFound() {
             <li>
               <Link
                 href="/#case-studies"
-                className="flex items-center gap-3 p-4 rounded-lg border border-border hover:border-primary/40 hover:bg-primary/5 transition-colors"
+                className="flex items-center gap-3 p-4 rounded-hp-xl border border-border hover:border-primary/40 hover:bg-primary/5 transition-colors"
               >
                 <BookOpen className="h-5 w-5 text-primary shrink-0" />
                 <div>
@@ -70,7 +70,7 @@ export default function NotFound() {
             <li>
               <a
                 href="mailto:armchairfuturist@gmail.com"
-                className="flex items-center gap-3 p-4 rounded-lg border border-border hover:border-primary/40 hover:bg-primary/5 transition-colors"
+                className="flex items-center gap-3 p-4 rounded-hp-xl border border-border hover:border-primary/40 hover:bg-primary/5 transition-colors"
               >
                 <Mail className="h-5 w-5 text-primary shrink-0" />
                 <div>

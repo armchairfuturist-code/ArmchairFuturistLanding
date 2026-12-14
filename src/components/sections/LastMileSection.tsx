@@ -10,10 +10,6 @@ import { Blobatar } from "@blobatar/react";
 import { surprised, thinking, unsure } from "blobatar/expression";
 import SameAgentTwice from "./SameAgentTwice";
 
-/**
- * The three moves the paragraphs above describe, one screenful each, so the
- * diagram can hold still beside them.
- */
 const LAST_MILE_STEPS = [
   {
     title: "Plan on the strong model.",
@@ -29,14 +25,6 @@ const LAST_MILE_STEPS = [
   },
 ] as const;
 
-/**
- * Confused agents in the margins.
- *
- * Positions are percentages of the section and stay outside the lg'd text
- * column: content is max-w-2xl inside max-w-4xl, so the field only mounts at
- * xl (gutters >= 190px) and never crosses x=12% / x=88%. Low opacity keeps
- * them texture, not subject; the workflow diagram below stays the focus.
- */
 const CONFUSED_AGENTS = [
   { name: "agent-confused-01", size: 88, x: 2, y: 6, delay: 0, expression: unsure },
   { name: "agent-confused-02", size: 64, x: 9, y: 22, delay: 1.6, expression: thinking },
@@ -50,30 +38,6 @@ const CONFUSED_AGENTS = [
   { name: "agent-confused-10", size: 64, x: 88.5, y: 86, delay: 1.9, expression: thinking },
 ] as const;
 
-/**
- * The homepage statement of the core thesis.
- *
- * The Last Mile concept page existed but was reachable only through the
- * footer link to /concepts, then the hub. The site's central argument was
- * three clicks deep, behind its least-prominent exit. This section states it
- * on the front page, right after the hero, and links to the full argument.
- *
- * Deliberately short. The concept page carries the depth; this carries the
- * claim and the exit.
- */
-/**
- * One-shot electric wash behind a phrase, swept once when it enters view.
- * Composited scaleX, matching ScrollHighlight's reasoning; reduced motion
- * renders the wash at rest instead of animating it.
- */
-/**
- * Layered scroll velocity for the agent field.
- *
- * Velocity, not position: a damped delta of scrollY, clamped to +-40px and
- * written as one CSS variable the agents multiply by their own depth. The
- * loop parks itself when the section is offscreen, and reduced motion skips
- * it entirely, so this costs nothing when nobody can see it.
- */
 function useFieldParallax(ref: React.RefObject<HTMLDivElement | null>) {
   useEffect(() => {
     const el = ref.current;
@@ -121,11 +85,11 @@ function Wash({ children }: { children: React.ReactNode }) {
     <span className="relative inline-block">
       <motion.span
         aria-hidden="true"
-        className="absolute inset-0 origin-left rounded-sm bg-hp-electric opacity-25"
+        className="absolute inset-0 origin-left rounded-hp-xs bg-hp-soft"
         initial={reduce ? { scaleX: 1 } : { scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true, amount: 0.8 }}
-        transition={reduce ? { duration: 0 } : { duration: 0.7, delay: 0.15, ease: "easeOut" }}
+        transition={reduce ? { duration: 0 } : { duration: 0.28, delay: 0.1, ease: "easeOut" }}
       />
       <span className="relative">{children}</span>
     </span>
@@ -137,7 +101,7 @@ export default function LastMileSection() {
   useFieldParallax(fieldRef);
 
   return (
-    <section className="relative py-16 md:py-24 bg-background scroll-mt-20">
+    <section className="relative py-20 md:py-28 bg-canvas scroll-mt-20">
       <div
         ref={fieldRef}
         aria-hidden="true"
@@ -154,7 +118,7 @@ export default function LastMileSection() {
             }}
           >
             <div
-              className="lm-drift opacity-25"
+              className="lm-drift opacity-20"
               style={{ animationDelay: `${agent.delay}s` }}
             >
               <Blobatar
@@ -169,7 +133,7 @@ export default function LastMileSection() {
       </div>
       <div className="relative container mx-auto px-4 md:px-6 max-w-4xl">
         <BlurFade inView>
-          <h2 className="font-display text-display font-medium text-ink mb-6 max-w-[20ch]">
+          <h2 className="font-display text-display font-light text-ink mb-6 max-w-[20ch]">
             Access to AI was never the hard part.
           </h2>
 
@@ -204,27 +168,20 @@ export default function LastMileSection() {
           </div>
 
           <div className="mt-16 grid gap-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-12">
-            {/* Sticky diagram, stepped copy: the diagram holds still while the
-                three lines that describe it scroll past. On mobile the
-                diagram leads and the steps follow, no pinning. */}
-            <ol className="order-2 lg:order-1">
+            <ol className="order-2 lg:order-1 divide-y divide-hairline">
               {LAST_MILE_STEPS.map((step, i) => (
-                <motion.li
+                <li
                   key={step.title}
-                  className="py-8 lg:flex lg:min-h-[62vh] lg:flex-col lg:justify-center"
-                  initial={false}
-                  whileInView={{ opacity: 1 }}
-                  viewport={{ margin: "-40% 0px -40% 0px" }}
-                  style={{ opacity: 0.35 }}
+                  className="py-8 lg:flex lg:min-h-[48vh] lg:flex-col lg:justify-center"
                 >
-                  <span className="text-xs font-medium tabular-nums tracking-wide text-hp-electric">
-                    0{i + 1}
+                  <span className="font-mono text-base tabular-nums text-hp-electric">
+                    Step {i + 1}
                   </span>
-                  <h3 className="mt-2 text-lg md:text-xl font-medium text-ink">
+                  <h3 className="mt-2 text-xl font-normal text-ink">
                     {step.title}
                   </h3>
                   <p className="mt-2 text-ink-soft">{step.body}</p>
-                </motion.li>
+                </li>
               ))}
             </ol>
             <div className="order-1 lg:order-2 lg:sticky lg:top-24 lg:self-start">
@@ -235,7 +192,7 @@ export default function LastMileSection() {
           <div className="mt-8">
             <Link
               href="/concepts/the-last-mile"
-              className="-my-3 inline-flex min-h-[44px] items-center gap-2 py-3 text-sm md:text-base font-medium text-hp-electric hover:underline transition-colors duration-150"
+              className="-my-3 inline-flex min-h-[44px] items-center gap-2 py-3 font-mono text-base text-hp-electric hover:underline transition-colors duration-150"
             >
               Read the full argument
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

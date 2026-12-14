@@ -92,7 +92,7 @@ export default function IdentityIntakeForm() {
     );
   }
 
-  const inputCls = "flex w-full min-h-[44px] rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm";
+  const inputCls = "flex w-full min-h-[44px] rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm";
 
   return (
     <form
@@ -156,7 +156,7 @@ export default function IdentityIntakeForm() {
                 value={opt.value}
                 checked={values.scope === opt.value}
                 onChange={() => setField("scope", opt.value)}
-                className="accent-[#024ad8]"
+                className="accent-hp-electric"
               />
               <span className="text-sm text-charcoal font-sans">{opt.label}</span>
             </label>
@@ -238,7 +238,7 @@ export default function IdentityIntakeForm() {
         <p role="alert" className="text-sm text-bloom-deep">{serverError}</p>
       )}
 
-      <Button type="submit" size="lg" disabled={isLoading} className="w-full font-bold bg-hp-electric text-white hover:bg-hp-deep h-12">
+      <Button type="submit" size="lg" disabled={isLoading} className="w-full font-bold bg-sky-action text-ink hover:bg-sky-hover h-12">
         {isLoading ? (
           <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
         ) : (

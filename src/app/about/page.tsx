@@ -45,37 +45,31 @@ const certifications = [
     name: "Certified Futurist & Long-Term Analyst (FLTA)",
     issuer: "Futures Institute",
     description: "Futures thinking, scenario planning, and long-term strategic analysis",
-    icon: "🔮"
   },
   {
     name: "Certified Change Management Professional (CCMP)",
     issuer: "ACMP",
     description: "Organizational change management methodology and implementation",
-    icon: "🔄"
   },
   {
     name: "GenAI Academy Expert",
     issuer: "GenAI Academy",
     description: "Generative AI implementation and AI-powered service design",
-    icon: "🤖"
   },
   {
     name: "Certified Enterprise Blockchain Professional (CEBP)",
     issuer: "Blockchain Council",
     description: "Distributed systems architecture and blockchain strategy",
-    icon: "⛓️"
   },
   {
     name: "Professional Scrum Master (PSM)",
     issuer: "Scrum.org",
     description: "Agile methodology and Scrum framework expertise",
-    icon: "📋"
   },
   {
     name: "Professional Agile Leadership (PAL)",
     issuer: "Scrum.org",
     description: "Organizational agility and adaptive leadership",
-    icon: "🎯"
   },
 ];
 
@@ -136,12 +130,12 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <BlurFade inView>
               <div className="relative">
-                <div className="relative w-full max-w-md mx-auto aspect-square rounded-2xl overflow-hidden shadow-2xl border border-primary/20">
+                <div className="relative w-full max-w-md mx-auto aspect-square rounded-hp-xl overflow-hidden shadow-2xl border border-primary/20">
                   <Image
                     src="/alexheadshot-nobg.png"
                     alt="Alex Myers - AI Guide"
                     fill
-                    className="object-cover"
+                    className="h-full w-full object-cover"
                     priority
                   />
                 </div>
@@ -193,7 +187,7 @@ export default function AboutPage() {
               { value: "4.9/5", label: "Client Rating" },
             ].map((stat, i) => (
               <BlurFade inView key={stat.label} delay={i * 0.1}>
-                <div className="text-center p-6 rounded-xl bg-card border border-border/60">
+                <div className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
                   <p className="type-value text-primary mb-2">{stat.value}</p>
                   <p className="text-sm text-muted-foreground font-medium">{stat.label}</p>
                 </div>
@@ -222,13 +216,10 @@ export default function AboutPage() {
               <BlurFade inView key={cert.name} delay={i * 0.1}>
                 <Card className="border-border/60 hover:border-primary/30 transition-colors">
                   <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <span className="text-3xl">{cert.icon}</span>
-                      <div>
-                        <h3 className="font-heading font-bold text-foreground mb-1">{cert.name}</h3>
-                        <p className="text-xs text-muted-foreground font-mono mb-2">{cert.issuer}</p>
-                        <p className="text-sm text-foreground/80">{cert.description}</p>
-                      </div>
+                    <div>
+                      <h3 className="font-heading font-bold text-foreground mb-1">{cert.name}</h3>
+                      <p className="text-xs text-muted-foreground font-mono mb-2">{cert.issuer}</p>
+                      <p className="text-sm text-foreground/80">{cert.description}</p>
                     </div>
                   </CardContent>
                 </Card>
@@ -252,7 +243,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
             {expertiseAreas.map((area, i) => (
               <BlurFade inView key={area} delay={i * 0.05}>
-                <div className="flex items-center gap-2 p-4 rounded-lg bg-card border border-border/60 min-w-0">
+                <div className="flex items-center gap-2 p-4 rounded-hp-xl bg-card border border-border/60 min-w-0">
                   <CheckCircle2 className="w-4 h-4 text-green-500 shrink-0" />
                   <span className="text-sm font-medium text-foreground break-words min-w-0">{area}</span>
                 </div>
@@ -263,7 +254,7 @@ export default function AboutPage() {
       </section>
 
       {/* In the room, every photo of Alex working lives here, nowhere else */}
-      <section className="border-y border-border/60 bg-[#f3f3f3] py-20 md:py-28">
+      <section className="border-y border-border/60 bg-secondary py-20 md:py-28">
         <div className="container mx-auto max-w-5xl px-4 md:px-6">
           <div className="mb-8 grid items-end gap-6 md:grid-cols-12">
             <div className="md:col-span-7">
@@ -276,7 +267,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <BlurFade inView>
+          <BlurFade inView className="min-w-0">
             <PhotoCarousel photos={inTheRoom} />
           </BlurFade>
         </div>
@@ -304,7 +295,7 @@ export default function AboutPage() {
                   href={LINKEDIN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-start gap-4 rounded-2xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
+                  className="group flex items-start gap-4 rounded-hp-xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
                 >
                   <Linkedin className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
                   <span>
@@ -324,7 +315,7 @@ export default function AboutPage() {
 
                 <a
                   href="/testimonials"
-                  className="group flex items-start gap-4 rounded-2xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
+                  className="group flex items-start gap-4 rounded-hp-xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
                 >
                   <MessageSquareQuote className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
                   <span>

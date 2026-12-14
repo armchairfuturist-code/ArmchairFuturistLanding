@@ -1,34 +1,14 @@
 "use client";
 
-import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ClientAvatar } from "@/components/ui/ClientAvatar";
+import { Button } from "@/components/ui/button";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { TESTIMONIALS, type Testimonial } from "@/content/testimonials";
-import { WHATSAPP_URL } from "@/lib/constants";
-import {
-  AUDIT_PRICE_LABEL,
-  CUSTOM_PROVISIONING_RANGE_LABEL,
-  GUIDANCE_RANGE_LABEL,
-  PROGRAM_PRICE_LABEL,
-  SINGLE_SESSION_LABEL,
-} from "@/lib/pricing";
+import { buildWhatsAppHref } from "@/lib/constants";
 import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
 
-/**
- * Three problems strangers arrive with, named in the words clients used.
- *
- * Why this replaced the testimonial marquee: the marquee sat second on the
- * homepage, so a visitor read praise before knowing what was for sale, and
- * the strip moved, so a reader who lost their place started the same card
- * again. Six quotes is one memory slot. Here each quote sits under the
- * problem it answers, so the same sentence argues instead of decorating.
- *
- * Proof is still pulled from TESTIMONIALS by name and never typed twice:
- * the quote text and the portrait come from the single source, so a client
- * who rewrites their line updates this section and ProofSection together.
- */
-
-/** Fail at module load, not mid-render, if a featured name drifts. */
 const byName = (name: string): Testimonial => {
   const client = TESTIMONIALS.find((item) => item.name === name);
   if (!client) throw new Error(`ProblemCards: no testimonial named "${name}"`);
@@ -37,98 +17,59 @@ const byName = (name: string): Testimonial => {
 
 interface ProblemCard {
   id: string;
-  /** The problem, stated as the client hit it. */
   problem: string;
-  /** What it looks like once fixed. No adjectives. */
-  fixed: string;
-  /** Three to five steps, one short clause each. */
-  steps: readonly string[];
-  /** Time and cost, built from the pricing seam. */
-  terms: string;
+  message: string;
+  approach: string;
   client: Testimonial;
-  /** The sentence from the client's own review that answers this problem. */
   excerpt: string;
 }
 
 const CARDS: readonly ProblemCard[] = [
   {
     id: "memory",
-    problem: "You hear what AI can do. You try it, get stuck, and give up. The model knows the world, but nothing about your business.",
-    fixed: "It clicks. Your context, memory, and automations load before you type. The work that took hours takes minutes.",
-    steps: [
-      "Show me where you got stuck.",
-      "I load your files into the AI's memory.",
-      "We wire the connector or automation the job needs.",
-      "You ask something only your team can answer.",
-      "It gets it right, first try.",
-    ],
-    terms: `${SINGLE_SESSION_LABEL} for one session. Packs of five to twenty: ${GUIDANCE_RANGE_LABEL}. Eight-week build program: ${PROGRAM_PRICE_LABEL}.`,
+    message: "Hi Alex, my AI keeps forgetting my rules and project. Can I show you what I asked?",
+    problem: "It worked yesterday. Today it forgets your rules.",
+    approach: "Your rules get ignored. Your context mixes with old projects. Simple tasks burn time while you re-explain basics. We set up one rules file and one memory folder, loaded at session start. Stop re-explaining.",
+    client: byName("Manny Toribio"),
+    excerpt:
+      "We set up Claude with history from ALL my other chatbots, connected cloud storage, and skills that handle repetitive work for me.",
+  },
+  {
+    id: "unchecked",
+    message: "Hi Alex, my AI does work I never asked for and says it is done before checking. Can you help me add checks?",
+    problem: "It says done. Nobody checked the work.",
+    approach: "You lose hours reversing changes you never approved. Irreversible actions run without a dry-run. Checking everything yourself then slows the work down. We narrow the task, require a dry-run where deletion is possible, and add a visible checkpoint. You keep control.",
+    client: byName("Maria Fonseca"),
+    excerpt:
+      "Alex kept us focused on what we really needed and taught us to run the tools ourselves. He is helping us not to depend on him in the future.",
+  },
+  {
+    id: "usage",
+    message: "Hi Alex, I’m paying for several AI tools and my usage limits burn in days. Can you help me compare them?",
+    problem: "You pay for the biggest model. Limits burn in days.",
+    approach: "Usage limits hit in days, not weeks. Spawned subagents multiply cache reads unchecked. Every routine job pays frontier prices. We cap subagents, plan once on the strong model, and route routine steps to cheaper models. Cancel overlap you no longer need.",
+    client: byName("Shannon Myers"),
+    excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
+  },
+  {
+    id: "fit",
+    message: "Hi Alex, I got an AI answer that sounds fine but doesn’t fit my business. Can I show you what I asked?",
+    problem: "The answer sounds fine. It just doesn’t fit my business.",
+    approach: "Generic chat fits none of your patterns. Your voice, files, calendar, and routines stay outside. Every answer needs translation before use. We build fit on your live work. Add missing context, test the answer, keep only what earns use.",
     client: byName("Brenda Fonseca"),
     excerpt:
       "When I first reached out to him, I wasn't even sure what type of training to ask for. … Now I have a foundational understanding of what AI actually is and how I can use it.",
   },
-  {
-    id: "configs",
-    problem: "You changed a setting somewhere. Now the replies are wrong, or the AI forgets your project.",
-    fixed: "You find the stale instruction and fix it. The replies come back right, and they stay right.",
-    steps: [
-      "Send me what changed.",
-      "I find the stale instruction.",
-      "We rewrite it for the job it owns.",
-      "Your replies come back right.",
-      "It stays right, and you know why.",
-    ],
-    terms: `Fix and model map: one session, ${SINGLE_SESSION_LABEL}. Written setup doc: ${AUDIT_PRICE_LABEL}. A build with the right model wired in: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
-    client: byName("Maria Fonseca"),
-    excerpt:
-      "…he was able to explain all this new concepts and tools in a way that even I, a neophyte, could follow … Alex has been very organized and obliging us to focus just on what we really needed.",
-  },
-  {
-    id: "usage",
-    problem: "Two subscriptions, one job. Or your month's allowance gone by Wednesday, and one prompt ate it.",
-    fixed: "Each ask gets the tool and depth it needs. The bill drops. The work doesn't change.",
-    steps: [
-      "Send me your last two AI bills.",
-      "I map each task to the tool it needs.",
-      "We set the depth to match the ask.",
-      "We cancel the overlap.",
-      "The bill drops. The work doesn't.",
-    ],
-    terms: `The list is one session: ${SINGLE_SESSION_LABEL}. Written roadmap: ${AUDIT_PRICE_LABEL}. Full build: ${CUSTOM_PROVISIONING_RANGE_LABEL}.`,
-    client: byName("Shannon Myers"),
-    excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
-  },
-];function Client({ client }: { client: Testimonial }) {
-  const initials = client.name
-    .split(/\s+/)
-    .map((part) => part[0])
-    .filter(Boolean)
-    .slice(0, 2)
-    .join("")
-    .toUpperCase();
+];
 
+function Client({ client }: { client: Testimonial }) {
   return (
     <div className="mt-5 flex items-center gap-3">
-      {client.imageSrc ? (
-        <Image
-          src={client.imageSrc}
-          alt={`Profile picture of ${client.name}`}
-          width={40}
-          height={40}
-          className="h-10 w-10 shrink-0 rounded-full object-cover"
-        />
-      ) : (
-        <span
-          aria-hidden="true"
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-hp-electric/10 font-display text-sm font-medium text-hp-electric"
-        >
-          {initials}
-        </span>
-      )}
+      <ClientAvatar client={client} size={40} />
       <div className="min-w-0">
-        <p className="font-semibold text-ink">{client.name}</p>
+        <p className="font-medium text-ink">{client.name}</p>
         {client.title ? (
-          <p className="text-sm text-graphite">{client.title}</p>
+          <p className="text-base text-graphite">{client.title}</p>
         ) : null}
       </div>
     </div>
@@ -137,56 +78,42 @@ const CARDS: readonly ProblemCard[] = [
 
 export default function ProblemCards() {
   return (
-    <section aria-labelledby="problems-heading" className="bg-canvas py-16 md:py-20">
+    <section aria-labelledby="problems-heading" className="bg-canvas py-20 md:py-28">
       <div className="container mx-auto max-w-6xl px-4 md:px-6">
         <BlurFade inView>
           <h2
             id="problems-heading"
-            className="max-w-3xl font-display text-display font-medium text-ink"
+            className="max-w-3xl font-display text-display font-light text-ink"
           >
             Does this happen to you?
           </h2>
         </BlurFade>
 
-        <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {CARDS.map((card) => (
-            <BlurFade inView key={card.id}>
-              <article className="flex h-full flex-col border-t-2 border-hp-electric pt-6">
-                <h3 className="font-display text-xl font-medium leading-snug text-ink">
+        <div className="mt-12 grid gap-8 md:grid-cols-2">
+          {CARDS.map((card, index) => (
+            <BlurFade inView key={card.id} delay={index * 0.08}>
+              <article className="lc-card-frame flex h-full flex-col p-7 md:p-8">
+                <p aria-hidden="true" className="font-mono text-sm text-graphite">
+                  0{index + 1}
+                </p>
+                <h3 className="mt-3 font-display text-2xl font-normal leading-snug text-ink">
                   {card.problem}
                 </h3>
 
                 <p className="mt-4 text-base leading-relaxed text-charcoal">
-                  <span className="font-semibold text-ink">Fixed: </span>
-                  {card.fixed}
+                  {card.approach}
                 </p>
 
-                <ol className="mt-4 space-y-1 text-base leading-relaxed text-charcoal">
-                  {card.steps.map((step, i) => (
-                    <li key={step} className="flex gap-3">
-                      <span
-                        aria-hidden="true"
-                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-hp-soft text-xs font-semibold text-hp-deep"
-                      >
-                        {i + 1}
-                      </span>
-                      <span>{step}</span>
-                    </li>
-                  ))}
-                </ol>
-
-                <p className="mt-4 text-sm leading-relaxed text-graphite">{card.terms}</p>
-
-                <blockquote className="mt-6 rounded-hp-xl bg-cloud p-5 font-sans text-base italic leading-relaxed text-ink-soft">
+                <blockquote className="mt-6 border-t border-hairline pt-5 font-sans text-base leading-relaxed text-ink">
                   <p>{card.excerpt}</p>
                   <Client client={card.client} />
                 </blockquote>
 
                 <a
-                  href={WHATSAPP_URL}
+                  href={buildWhatsAppHref(card.message)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-flex min-h-11 items-center gap-2 self-start font-semibold text-hp-electric underline-offset-4 hover:underline"
+                  className="mt-6 inline-flex min-h-11 items-center gap-2 self-start font-mono text-base text-hp-electric underline-offset-4 hover:underline"
                 >
                   <WhatsAppGlyph className="h-4 w-4" tone="inherit" />
                   Ask me about this
@@ -195,6 +122,15 @@ export default function ProblemCards() {
               </article>
             </BlurFade>
           ))}
+        </div>
+
+        <div className="mt-12 flex justify-start">
+          <Button asChild size="lg">
+            <Link href="#services">
+              Services &amp; Pricing
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </Button>
         </div>
       </div>
     </section>

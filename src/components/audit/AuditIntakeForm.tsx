@@ -158,7 +158,7 @@ export default function AuditIntakeForm() {
             rel="noopener noreferrer"
             onClick={() => trackConversion("audit_booking_click")}
           >
-            <Button size="lg" className="font-bold bg-hp-electric text-white hover:bg-hp-deep h-12 px-6">
+            <Button size="lg" className="font-bold bg-sky-action text-ink hover:bg-sky-hover h-12 px-6">
               Book the fit call
               <CalendarDays className="ml-2 h-5 w-5" aria-hidden="true" />
             </Button>
@@ -245,7 +245,7 @@ export default function AuditIntakeForm() {
           value={values.role}
           onChange={(e) => setField("role", e.target.value)}
           aria-invalid={!!errors.role}
-          className="flex w-full rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed md:text-sm"
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed md:text-sm"
         />
       </Field>
 
@@ -274,7 +274,7 @@ export default function AuditIntakeForm() {
                 value={opt.value}
                 checked={values.scope === opt.value}
                 onChange={() => setField("scope", opt.value)}
-                className="accent-[#024ad8]"
+                className="accent-hp-electric"
               />
               <span className="text-sm text-charcoal font-sans">{opt.label}</span>
             </label>
@@ -309,7 +309,7 @@ export default function AuditIntakeForm() {
                 value={opt.value}
                 checked={values.aiMaturity === opt.value}
                 onChange={() => setField("aiMaturity", opt.value)}
-                className="mt-0.5 accent-[#024ad8]"
+                className="mt-0.5 accent-hp-electric"
               />
               <span className="text-sm text-charcoal font-sans">{opt.label}</span>
             </label>
@@ -351,7 +351,7 @@ export default function AuditIntakeForm() {
           value={values.weekEaters}
           onChange={(e) => setField("weekEaters", e.target.value)}
           aria-invalid={!!errors.weekEaters}
-          className="flex w-full rounded-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
         />
       </Field>
 
@@ -430,7 +430,7 @@ export default function AuditIntakeForm() {
         type="submit"
         size="lg"
         disabled={isLoading}
-        className="w-full font-bold bg-hp-electric text-white hover:bg-hp-deep h-12"
+        className="w-full font-bold bg-sky-action text-ink hover:bg-sky-hover h-12"
       >
         {isLoading ? (
           <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
