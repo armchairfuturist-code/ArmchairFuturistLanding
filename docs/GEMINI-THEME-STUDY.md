@@ -1,29 +1,29 @@
-# Gemini type and color study
+# LangChain + Gemini Frontend Design Polish Study
 
-**Quality line:** The hero, navigation, and detail pages feel like the same site without changing how visitors find or use anything.
+**Quality line:** Address visitor concerns first, keep pricing one click away via a clear Services & Pricing path, and sustain one dark-and-light control-room aesthetic across every route.
 
-**Identity:** The Armchair Futurist’s existing site on Gemini’s warm canvas, with a white technical drawing and sky-blue action color. Preserve the hero’s choreography, page order, copy, and destinations. Do not reproduce the chat layout or the Gemini brand.
+**Identity:** Near-black `#030710` control-room bands alternating with ice-white `#f2faff` reading bands, `#7fc8ff` sky accents, `#006ddd` links/checks, and `1px` sky-stroke card frames. Adapted from [LangChain DESIGN.md](https://getdesign.md/langchain/design-md) and the [Gemini Frontend Design skill](https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md).
 
-Reference: [Gemini DESIGN.md](https://getdesign.md/gemini/design-md), an independent analysis by getdesign.md. This preview adapts the reference; it does not reproduce the design file.
-
-| Role | `:root` token | Reference value |
+| Role | `:root` token | Value |
 | --- | --- | --- |
-| Warm canvas | `--gm-canvas` | `#faf9f9` |
-| Raised surface | `--gm-surface` | `#ffffff` |
-| Main ink and text on sky | `--gm-ink` | `#1f1f1f` |
-| Links and focus | `--gm-link` | `#0b57d0` |
-| Sky action fill | `--gm-sky` | `#9dd2ff` |
+| Dark canvas | `--lc-canvas` | `#030710` |
+| Ice-white canvas | `--lc-light` | `#f2faff` |
+| Ice ink on dark | `--lc-ink` | `#cce9ff` |
+| Sky accent | `--lc-sky` | `#7fc8ff` |
+| Azure link/check | `--lc-azure` | `#006ddd` |
 
-Support colors mix these five: quiet text, dividers, hover, and soft surfaces. Preserve reserved error colors for form feedback. Use named tokens in both Tailwind and CSS. Use dark ink on sky actions and white on solid link-blue surfaces. Keep dark editorial sections, but draw their ink, accents, and borders from the same scheme.
+**Typography:** Two self-hosted SIL Open Font License faces: **Albert Sans** (weights 200–600) for architectural display headlines and body prose, and **JetBrains Mono** (weights 400–500) for navigation links, buttons, and UI labels, with `tabular-nums` for all figures.
 
-**Type:** Google Sans Flex throughout. Use the reference’s 320/350 weights for display and headings, 400 for body, 500 for controls, and 540 for strong labels. Keep larger marketing sizes and a 16px text floor rather than importing chat-scale text. Self-host the variable-weight Latin file and its SIL Open Font License.
+**Hero & Pricing Flow:**
+- Centered monumental hero (`weight: 200`) bleeding seamlessly behind the dark header, concise supporting copy, one primary WhatsApp CTA, and the interactive handoff drawing + 3-stage controls fitting above the `1440x900` fold.
+- Removed repeated pricing copy from the hero and from the three `"Does this happen to you?"` concern cards.
+- Added a clear **Services & Pricing** button right after the concern cards (`#services`) and in the top navigation (`/#services`), plus a unified Services & Pricing overview on `/services`.
 
-**One highlight:** Keep the motion study’s bracket around “stuck with AI.” Keep its line morph, controls, reduced-motion behavior, and no-script drawing. Preserve the original private motion study and leave production untouched.
+## Verification
 
-## Preview checks
-
-- Tested the homepage at ten Chromium widths from 320 to 1920px. The full menu starts at 1100px so the links and calls to action fit on one line.
-- Verified keyboard, touch, reduced motion, and the static drawing with JavaScript off. The drawing logic and home section order match the original motion preview.
-- Passed 294 unit tests and 243 browser checks. Axe reported zero violations across eight scanned pages and states. These scans are not an accessibility certification.
-- Ink on canvas: 15.68:1. Link blue on canvas: 6.08:1. Ink on sky: 10.28:1. The full-page static style audit still reports pre-existing stylesheet and motion warnings, plus contrast warnings on transitional content; settled browser states passed the contrast scans.
-- The preview is tailnet-only and sends `X-Robots-Tag: noindex, nofollow`. No production deployment or live form submissions were made.
+- `tsc --noEmit` passed; all 45 Vitest files (294 tests) passed.
+- Chromium verified 11 widths (`320` to `1920px`), 12 routes, keyboard/touch hero stage transitions, reduced motion, and no-JS fallback (`257` checks passed).
+- Axe reported zero violations across all 9 scanned pages and states (`home`, `phone`, `menu`, `services`, `assessment`, `audit`, `speaking`, `intake/digital-identity`, `404`).
+- `impeccable detect` on the live rendered homepage (`1440x900`) reported `0 anti-patterns found`.
+- Contrast ratios: `#f2faff` on `#030710` (`19.10:1`), `#cce9ff` on `#030710` (`16.00:1`), `#7fc8ff` on `#030710` (`11.14:1`), `#030710` on `#f2faff` (`19.10:1`), `#0062c7` (`--lc-azure-aa`) on `#f2faff` (`5.57:1`).
+- Preview is tailnet-only (`https://alex-asus-rogzephyrus.tail2aa58c.ts.net:8448/`) with `X-Robots-Tag: noindex, nofollow`. Production (`https://thearmchairfuturist.com/`) is untouched.

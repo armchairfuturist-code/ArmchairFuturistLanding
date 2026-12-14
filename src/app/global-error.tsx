@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { googleSansFlex } from "./site-font";
+import { albertSans, jetbrainsMono } from "./site-font";
 import "./gemini-theme.css";
 
 /**
@@ -21,7 +21,7 @@ export default function GlobalError({
   }, [error]);
 
   return (
-    <html lang="en" className={googleSansFlex.variable}>
+    <html lang="en" className={`${albertSans.variable} ${jetbrainsMono.variable}`}>
       <head>
         <title>This page did not load | The Armchair Futurist</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -30,17 +30,17 @@ export default function GlobalError({
       <body>
         <style>{`
           :root {
-            --ink: var(--gm-ink, #1f1f1f);
-            --bg: var(--gm-canvas, #faf9f9);
-            --muted: var(--gm-muted, #444746);
-            --accent: var(--gm-link, #0b57d0);
-            --action: var(--gm-sky, #9dd2ff);
+            --ink: var(--lc-ink, #cce9ff);
+            --bg: var(--lc-canvas, #030710);
+            --muted: var(--lc-ink-muted, #9a9c9f);
+            --accent: var(--lc-sky, #7fc8ff);
+            --action: var(--lc-primary, #e5f4ff);
           }
           body {
             margin: 0;
             background: var(--bg);
             color: var(--ink);
-            font-family: var(--gm-font, system-ui, sans-serif);
+            font-family: var(--lc-font-sans, system-ui, sans-serif);
             font-size: 18px;
             line-height: 1.5;
           }
@@ -51,14 +51,14 @@ export default function GlobalError({
             font: inherit;
             font-size: 16px;
             background: var(--action);
-            color: var(--ink);
+            color: var(--bg);
             border: none;
-            border-radius: 9999px;
+            border-radius: 6.75px;
             padding: 12px 24px;
             min-height: 44px;
             cursor: pointer;
           }
-          @media (hover: hover) { button:hover { background: var(--gm-sky-hover, var(--action)); } }
+          @media (hover: hover) { button:hover { background: var(--lc-primary-hover, var(--action)); } }
           button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
           a { color: var(--accent); }
           a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

@@ -30,10 +30,15 @@ export default {
         "out-expo": "cubic-bezier(0.23, 1, 0.32, 1)",
         "in-out-expo": "cubic-bezier(0.77, 0, 0.175, 1)",
       },
-      fontFamily: Object.fromEntries(
-        ["display", "sans", "heading", "body", "ui", "mono"].map((role) => [role, "var(--gm-font)"]),
-      ),
-      fontWeight: { medium: "500", semibold: "540", bold: "600" },
+      fontFamily: {
+        display: ["var(--lc-font-sans)"],
+        sans: ["var(--lc-font-sans)"],
+        heading: ["var(--lc-font-sans)"],
+        body: ["var(--lc-font-sans)"],
+        ui: ["var(--lc-font-mono)"],
+        mono: ["var(--lc-font-mono)"],
+      },
+      fontWeight: { light: "300", normal: "300", medium: "400", semibold: "500", bold: "600" },
       letterSpacing: {
         // HP button signature: uppercase +0.7px tracking
         "hp-button": "0.7px",
@@ -52,32 +57,41 @@ export default {
       // A 15-section marketing page needs more range than a dashboard, so
       // this is deliberately not flattened to a 32/24/18 utility scale.
       fontSize: {
-        "display-lg": ["clamp(2.25rem, 5vw, 3.75rem)", { lineHeight: "0.98" }],
-        display: ["clamp(1.75rem, 4vw, 2.75rem)", { lineHeight: "1.05" }],
-        "display-sm": ["clamp(1.5rem, 3vw, 2.25rem)", { lineHeight: "1.05" }],
+        "display-lg": ["clamp(2.25rem, 4.8vw, 3.9375rem)", { lineHeight: "1.08", letterSpacing: "-0.03em" }],
+        display: ["clamp(1.875rem, 3.8vw, 3.375rem)", { lineHeight: "1.1", letterSpacing: "-0.03em" }],
+        "display-sm": ["clamp(1.5rem, 2.8vw, 2.25rem)", { lineHeight: "1.12", letterSpacing: "-0.025em" }],
         xs: ["1rem", { lineHeight: "1.4" }],
         sm: ["1rem", { lineHeight: "1.45" }],
       },
       colors: {
-        // Keep the old utility names as aliases for the shared theme.
-        "hp-electric": token("gm-link"),
-        "hp-bright": token("gm-link"),
-        "hp-deep": token("gm-press"),
-        "hp-soft": token("gm-tint"),
-        "sky-action": token("gm-sky"),
-        "sky-hover": token("gm-sky-hover"),
-        "on-dark-link": token("gm-sky"),
-        ink: token("gm-ink"),
-        "ink-deep": token("gm-ink"),
-        "ink-soft": token("gm-muted"),
-        canvas: token("gm-canvas"),
-        cloud: token("gm-chip"),
-        fog: token("gm-line"),
-        steel: token("gm-edge"),
-        graphite: token("gm-muted"),
-        charcoal: token("gm-muted"),
-        hairline: token("gm-line"),
-        "hairline-strong": token("gm-edge"),
+        // LangChain-inspired palette aliases mapped to CSS tokens.
+        "hp-electric": token("lc-azure-aa"),
+        "hp-bright": token("lc-sky"),
+        "hp-deep": token("lc-navy"),
+        "hp-soft": token("lc-tint-light"),
+        "sky-action": token("lc-primary"),
+        "sky-hover": token("lc-primary-hover"),
+        "on-dark-link": token("lc-sky"),
+        "lc-canvas": token("lc-canvas"),
+        "lc-alt": token("lc-canvas-alt"),
+        "lc-navy": token("lc-navy"),
+        "lc-slate": token("lc-slate"),
+        "lc-light": token("lc-light"),
+        "lc-ink": token("lc-ink"),
+        "lc-sky": token("lc-sky"),
+        "lc-azure": token("lc-azure-aa"),
+        "lc-stroke": token("lc-stroke-sky"),
+        ink: token("lc-canvas"),
+        "ink-deep": token("lc-canvas"),
+        "ink-soft": token("lc-slate-muted"),
+        canvas: token("lc-light"),
+        cloud: token("lc-white"),
+        fog: token("lc-divider-light"),
+        steel: token("lc-hairline-light"),
+        graphite: token("lc-slate-muted"),
+        charcoal: token("lc-slate-muted"),
+        hairline: token("lc-divider-light"),
+        "hairline-strong": token("lc-hairline-light"),
 
         // Accent library (reserved)
         "bloom-coral": "oklch(68.5% 0.217 12.6)", // #ff5050 — Sale urgency
@@ -89,7 +103,7 @@ export default {
         "storm-deep": "oklch(46.2% 0.062 224.3)", // #356373 — Cool photo frame
 
         // Semantic surfaces (HP paper = off-white soft section background)
-        paper: token("gm-canvas"),
+        paper: token("lc-light"),
 
         // Shadcn/ui CSS variable colors
         background: token("background"),
@@ -148,11 +162,11 @@ export default {
       },
       borderRadius: {
         // HP radius system — two anchors: 4px on buttons/inputs, 16px on cards/photos
-        "hp-xs": "2px", // micro UI
-        "hp-sm": "3px", // sale badges
-        "hp-md": "4px", // buttons, inputs (anchor)
-        "hp-lg": "8px", // pill badges
-        "hp-xl": "16px", // cards, photo frames (anchor)
+        "hp-xs": "4px",
+        "hp-sm": "6.75px",
+        "hp-md": "6.75px",
+        "hp-lg": "13.5px",
+        "hp-xl": "18px",
         "hp-pill": "9999px", // category tabs
         "hp-full": "9999px", // avatars
         lg: "var(--radius)",

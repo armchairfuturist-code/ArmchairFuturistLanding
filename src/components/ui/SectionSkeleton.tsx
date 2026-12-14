@@ -15,7 +15,7 @@ export default function SectionSkeleton({
       role="status"
       aria-live="polite"
       aria-label={label}
-      className={`w-full ${minHeight} bg-hp-base/30 animate-pulse`}
+      className={`w-full ${minHeight} bg-hp-soft/30 animate-pulse`}
     >
       <span className="sr-only">{label}…</span>
     </div>

@@ -74,13 +74,13 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           ("15 minutes. No pitch. Just clarity.") so visitors get a single,
           consistent promise of what the call is. */}
       <BlurFade inView delay={0.3}>
-        <div className="bg-hp-electric text-white rounded-hp-xl p-6 md:p-8 mb-10">
+        <div className="bg-lc-navy text-lc-ink border border-lc-stroke/40 rounded-hp-xl lc-dark p-6 md:p-8 mb-10">
           <h2 className="font-heading text-xl md:text-2xl font-bold mb-2">
             Your next step
           </h2>
-          {/* text-white/90, not /80: at 80% white on HP electric the copy
+          {/* text-lc-ink/90, not /80: at 80% white on HP electric the copy
               measures 4.37:1, just under the 4.5:1 floor for body text. */}
-          <p className="text-sm md:text-base text-white/90 font-sans leading-relaxed mb-6 max-w-xl">
+          <p className="text-sm md:text-base text-lc-ink/90 font-sans leading-relaxed mb-6 max-w-xl">
             Based on your profile, here is what I recommend. Most clients book a
             15-minute call to turn this diagnosis into a concrete next move.
           </p>
@@ -166,7 +166,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               </p>
             )}
 
-          <p className="mt-4 text-sm text-white/90 font-sans">
+          <p className="mt-4 text-sm text-lc-ink/90 font-sans">
             15 minutes. No pitch. Just clarity on your next step.
           </p>
         </div>

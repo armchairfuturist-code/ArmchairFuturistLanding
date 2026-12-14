@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { googleSansFlex } from "./site-font";
+import { albertSans, jetbrainsMono } from "./site-font";
 import Head from "next/head";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import Footer from "@/components/layout/Footer";
@@ -33,7 +33,7 @@ const ogImage = {
   alt: "Your Last AI Consultant | The Armchair Futurist",
 } as const;
 
-export const viewport: Viewport = { themeColor: "#faf9f9" };
+export const viewport: Viewport = { themeColor: "#030710" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -87,7 +87,7 @@ export default function RootLayout({
       </Head>
       <html
         lang="en"
-        className={googleSansFlex.variable}
+        className={`${albertSans.variable} ${jetbrainsMono.variable}`}
       >
         <body>
         {/*

@@ -1,22 +1,31 @@
-/* Gemini reference colors. Every supporting shade derives from these five. */
+/* LangChain-inspired palette: 5 core tokens in :root, derived shades in html. */
 :root {
-  --gm-canvas: #faf9f9;
-  --gm-surface: #ffffff;
-  --gm-ink: #1f1f1f;
-  --gm-link: #0b57d0;
-  --gm-sky: #9dd2ff;
+  --lc-canvas: #030710;
+  --lc-light: #f2faff;
+  --lc-ink: #cce9ff;
+  --lc-sky: #7fc8ff;
+  --lc-azure: #006ddd;
   font-variant-numeric: tabular-nums;
 }
 
 html {
-  --gm-chip: color-mix(in srgb, var(--gm-ink) 4%, var(--gm-canvas));
-  --gm-muted: color-mix(in srgb, var(--gm-ink) 82%, var(--gm-surface));
-  --gm-line: color-mix(in srgb, var(--gm-ink) 18%, var(--gm-surface));
-  --gm-edge: color-mix(in srgb, var(--gm-ink) 59%, var(--gm-surface));
-  --gm-press: color-mix(in srgb, var(--gm-link) 76%, var(--gm-ink));
-  --gm-tint: color-mix(in srgb, var(--gm-sky) 28%, var(--gm-surface));
-  --gm-sky-hover: color-mix(in srgb, var(--gm-sky) 90%, var(--gm-link));
-  --gm-dark: color-mix(in srgb, var(--gm-ink) 95%, var(--gm-link));
-  --gm-dark-muted: color-mix(in srgb, var(--gm-surface) 80%, var(--gm-ink));
-  --gm-font: var(--font-gemini, "Google Sans Flex"), system-ui, sans-serif;
+  --lc-primary: color-mix(in srgb, var(--lc-light) 92%, var(--lc-sky));
+  --lc-primary-hover: color-mix(in srgb, var(--lc-light) 72%, var(--lc-sky));
+  --lc-canvas-alt: color-mix(in srgb, var(--lc-canvas) 96%, var(--lc-sky));
+  --lc-navy: color-mix(in srgb, var(--lc-canvas) 92%, var(--lc-azure));
+  --lc-slate: color-mix(in srgb, var(--lc-canvas) 84%, var(--lc-sky));
+  --lc-white: color-mix(in srgb, var(--lc-light) 35%, #ffffff);
+  --lc-ink-muted: color-mix(in srgb, var(--lc-ink) 72%, var(--lc-canvas));
+  --lc-ink-subtle: color-mix(in srgb, var(--lc-ink) 62%, var(--lc-canvas));
+  --lc-slate-muted: color-mix(in srgb, var(--lc-canvas) 68%, var(--lc-light));
+  --lc-azure-aa: color-mix(in srgb, var(--lc-azure) 88%, var(--lc-canvas));
+  --lc-hairline-dark: color-mix(in srgb, var(--lc-ink) 18%, var(--lc-canvas));
+  --lc-hairline-steel: color-mix(in srgb, var(--lc-sky) 34%, var(--lc-canvas));
+  --lc-hairline-light: color-mix(in srgb, var(--lc-canvas) 16%, var(--lc-light));
+  --lc-divider-light: color-mix(in srgb, var(--lc-canvas) 10%, var(--lc-light));
+  --lc-stroke-sky: color-mix(in srgb, var(--lc-sky) 55%, var(--lc-light));
+  --lc-tint-light: color-mix(in srgb, var(--lc-sky) 16%, var(--lc-light));
+  --lc-tint-dark: color-mix(in srgb, var(--lc-sky) 12%, var(--lc-canvas));
+  --lc-font-sans: var(--font-sans-display, "Albert Sans"), system-ui, sans-serif;
+  --lc-font-mono: var(--font-ui-mono, "JetBrains Mono"), ui-monospace, monospace;
 }

@@ -5,24 +5,24 @@ import Header from "@/components/layout/Header";
 // jsdom does not apply Tailwind media queries. Assert that the full and
 // compact menus share one breakpoint. The browser check verifies the fit.
 describe("Header responsive layout", () => {
-  it("shows the full navigation from 1100px", () => {
+  it("shows the full navigation from 1180px", () => {
     render(<Header />);
     const nav = screen.getByRole("navigation");
     // Leave room for the shared type and three desktop actions.
     expect(nav.className).toContain("hidden");
-    expect(nav.className).toContain("min-[1100px]:flex");
+    expect(nav.className).toContain("min-[1180px]:flex");
     // Must NOT revert to the buggy `md` breakpoint
     expect(nav.className).not.toContain("md:flex");
   });
 
-  it("keeps the compact menu below 1100px", () => {
+  it("keeps the compact menu below 1180px", () => {
     render(<Header />);
     const trigger = screen.getByRole("button", { name: /toggle menu/i });
     expect(trigger).toBeInTheDocument();
 
     // Swap menus at the same width as the desktop navigation.
     const mobileGroup = trigger.closest("div");
-    expect(mobileGroup?.className).toContain("min-[1100px]:hidden");
+    expect(mobileGroup?.className).toContain("min-[1180px]:hidden");
   });
 
   it("opens the mobile navigation sheet with its primary actions", () => {
