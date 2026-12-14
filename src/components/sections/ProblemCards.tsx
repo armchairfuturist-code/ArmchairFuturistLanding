@@ -29,7 +29,7 @@ const CARDS: readonly ProblemCard[] = [
     id: "memory",
     message: "Hi Alex, my AI keeps forgetting my rules and project. Can I show you what I asked?",
     problem: "It worked yesterday. Today it forgets your rules.",
-    approach: "One user got apologies for ignored rules on simple tasks. Another stopped trusting memory after workouts from different weeks mixed together. We set up one rules file and one memory folder, loaded at session start. Stop re-explaining.",
+    approach: "Your rules get ignored. Your context mixes with old projects. Simple tasks burn time while you re-explain basics. We set up one rules file and one memory folder, loaded at session start. Stop re-explaining.",
     client: byName("Manny Toribio"),
     excerpt:
       "We set up Claude with history from ALL my other chatbots, connected cloud storage, and skills that handle repetitive work for me.",
@@ -38,7 +38,7 @@ const CARDS: readonly ProblemCard[] = [
     id: "unchecked",
     message: "Hi Alex, my AI does work I never asked for and says it is done before checking. Can you help me add checks?",
     problem: "It says done. Nobody checked the work.",
-    approach: "One user reverted three hours of work after “I don’t like X” became burn it all down. Another lost the only backup of trip videos. We narrow the task, require a dry-run, and add a visible checkpoint. You keep control.",
+    approach: "You lose hours reversing changes you never approved. Irreversible actions run without a dry-run. Checking everything yourself then slows the work down. We narrow the task, require a dry-run where deletion is possible, and add a visible checkpoint. You keep control.",
     client: byName("Maria Fonseca"),
     excerpt:
       "…obliging us to focus just on what we really needed … in order not to need him around",
@@ -47,7 +47,7 @@ const CARDS: readonly ProblemCard[] = [
     id: "usage",
     message: "Hi Alex, I’m paying for several AI tools and my usage limits burn in days. Can you help me compare them?",
     problem: "You pay for the biggest model. Limits burn in days.",
-    approach: "One user hit the weekly limit in two days. Another traced 87% of weekly cache reads to 44 subagents. We cap subagents, plan once on the strong model, and route routine steps to cheaper models. Cancel overlap you no longer need.",
+    approach: "Usage limits hit in days, not weeks. Spawned subagents multiply cache reads unchecked. Every routine job pays frontier prices. We cap subagents, plan once on the strong model, and route routine steps to cheaper models. Cancel overlap you no longer need.",
     client: byName("Shannon Myers"),
     excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
   },
@@ -55,7 +55,7 @@ const CARDS: readonly ProblemCard[] = [
     id: "fit",
     message: "Hi Alex, I got an AI answer that sounds fine but doesn’t fit my business. Can I show you what I asked?",
     problem: "The answer sounds fine. It just doesn’t fit my business.",
-    approach: "One user built dictation, a rules file, a memory folder, calendar links, and routines because generic chat fit none of her patterns. We build fit on your live work. Add missing context, test the answer, keep only what earns use.",
+    approach: "Generic chat fits none of your patterns. Your voice, files, calendar, and routines stay outside. Every answer needs translation before use. We build fit on your live work. Add missing context, test the answer, keep only what earns use.",
     client: byName("Brenda Fonseca"),
     excerpt:
       "When I first reached out to him, I wasn't even sure what type of training to ask for. … Now I have a foundational understanding of what AI actually is and how I can use it.",
