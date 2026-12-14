@@ -130,8 +130,8 @@ export default function ServiceSystemPage({ system }: { system: ServiceSystem })
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <h2 className="font-heading text-2xl font-bold text-foreground mb-6">Not for you if</h2>
           <div className="p-6 rounded-hp-xl border border-border/60 bg-card mb-10">
-            <ul className="space-y-2 text-foreground/80 text-sm leading-relaxed">
-              {system.notFor.map((item) => <li key={item}>· {item}</li>)}
+            <ul className="list-disc space-y-2 pl-5 text-foreground/80 text-sm leading-relaxed marker:text-muted-foreground">
+              {system.notFor.map((item) => <li key={item}>{item}</li>)}
             </ul>
           </div>
           <h2 className="font-heading text-2xl font-bold text-foreground mb-6">Asked before an audit</h2>

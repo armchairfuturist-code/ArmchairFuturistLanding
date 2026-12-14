@@ -99,7 +99,7 @@ const caseStudies = [
       { metric: '75%', label: 'Reduction in RFP turnaround time' },
       { metric: '4 days', label: 'From 3 weeks (median)' },
       { metric: '2.1x', label: 'Increase in RFPs submitted per quarter' },
-      { metric: '$420K', label: 'Annualized BD capacity unlocked' },
+      { metric: '$420K', label: 'Annualized BD capacity gained' },
     ],
     tags: ['Workflow Automation', 'Custom GPT', 'Domain Fine-Tuning'],
     featured: true,

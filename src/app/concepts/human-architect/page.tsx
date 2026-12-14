@@ -45,7 +45,7 @@ const keyPoints = [
   },
   {
     title: 'Why the Role Exists',
-    content: 'The Human Architect closes the gap between AI output and business outcome. Most companies deploy AI tools and assume usage equals value \u2014 it does not. Research on Generative Engine Optimization (GEO) confirms that without structured ownership, information decays into noise (Princeton KDD 2024). AI output arrives in a dashboard, a Slack thread, or an email. Someone must own what happens next: review, route, decide, action, and close the loop. When no one owns that path, the output stalls. The Human Architect owns the path.'
+    content: 'The Human Architect closes the gap between AI output and business outcome. Most companies deploy AI tools and assume usage equals value. It does not. Research on Generative Engine Optimization (GEO) confirms that without structured ownership, information decays into noise (Princeton KDD 2024). AI output arrives in a dashboard, a Slack thread, or an email. Someone must own what happens next: review, route, decide, action, and close the loop. When no one owns that path, the output stalls. The Human Architect owns the path.'
   },
   {
     title: 'Where to Find Them',
@@ -209,11 +209,11 @@ export default function HumanArchitectPage() {
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
                 What It&apos;s NOT
               </h3>
-              <ul className="space-y-2 text-foreground/80">
-                <li>• A new VP or C-suite hire: best done by an existing operator with cross-functional reach</li>
-                <li>• A part-time AI champion with no outcome ownership: it becomes ceremonial fast</li>
-                <li>• The person who built the AI workflow: builders tend to defend the tool, not close the loop</li>
-                <li>• A consultant or vendor role: ownership must live inside the organization to stick</li>
+              <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
+                <li>A new VP or C-suite hire: best done by an existing operator with cross-functional reach</li>
+                <li>A part-time AI champion with no outcome ownership: it becomes ceremonial fast</li>
+                <li>The person who built the AI workflow: builders tend to defend the tool, not close the loop</li>
+                <li>A consultant or vendor role: ownership must live inside the organization to stick</li>
               </ul>
             </div>
           </BlurFade>

@@ -17,6 +17,7 @@ const OrganismCanvas = dynamic(
 import { WHATSAPP_URL } from "@/lib/constants";
 
 import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
+import { TextReveal } from "@/components/motion/text-reveal";
 
 
 /**
@@ -50,9 +51,15 @@ export function OrganismHero() {
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
         <h1>Show me where you got <em>stuck with AI.</em></h1>
-        <p className="organism-deck">
-          Tell me the task. I’ll tell you whether I can help. You don’t need to know which tool to ask for.
-        </p>
+        <TextReveal
+          as="p"
+          className="organism-deck"
+          text="Tell me the task. I’ll tell you if I can help. Bring any tool. Stop re-explaining, rechecking output, burning limits. Leave with judgment you own."
+          stagger={0.035}
+          delay={0.15}
+          blur={6}
+          yOffset="20%"
+        />
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
               a stranger; a text is a thought you can send in ten seconds.
@@ -73,7 +80,7 @@ export function OrganismHero() {
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
-        <p className="mt-2 text-sm">Free to ask. No call to book.</p>
+        <p className="organism-hint-copy">Free to ask. No call to book.</p>
       </div>
     </motion.section>
   );

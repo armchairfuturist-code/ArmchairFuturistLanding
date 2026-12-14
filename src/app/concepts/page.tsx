@@ -123,7 +123,7 @@ export default function ConceptsIndexPage() {
                     <div className="space-y-1">
                       {concept.stats.map((stat) => (
                         <p key={stat} className="text-xs text-muted-foreground">
-                          • {stat}
+                          {stat}
                         </p>
                       ))}
                     </div>

@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { BlurFade } from "@/components/ui/blur-fade";
 import Breadcrumbs from "@/components/ui/breadcrumbs";
 import { ArrowRight } from "lucide-react";
-import { AUDIT_PRICE_LABEL } from "@/lib/pricing";
+import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, GUIDANCE_RANGE_LABEL, PROGRAM_PRICE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
 import { SITE_URL } from "@/lib/constants";
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import {
@@ -46,23 +46,23 @@ export default function ServicesHubPage() {
         <Breadcrumbs items={[{ label: "Services", href: "/services" }]} />
       </div>
 
-      <section className="py-12 md:py-16 bg-secondary">
+      <section className="py-16 md:py-20 bg-lc-canvas text-lc-ink lc-dark">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <BlurFade inView>
-            <h1 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-6">
+            <h1 className="font-heading text-4xl md:text-5xl font-light text-lc-light mb-6">
               {SERVICE_HUB_HERO.title}
             </h1>
-            <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-4">
+            <p className="text-xl text-lc-ink/90 font-sans leading-relaxed mb-4">
               {SERVICE_HUB_HERO.lead}
             </p>
-            <p className="text-base text-foreground/70 font-sans leading-relaxed mb-8">
+            <p className="text-base text-lc-ink/80 font-sans leading-relaxed mb-8">
               {SERVICE_HUB_HERO.support}
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button asChild size="lg">
+              <Button asChild size="lg" variant="navy">
                 <Link href="/audit">Get the ROI Blueprint</Link>
               </Button>
-              <Button asChild variant="outline" size="lg">
+              <Button asChild variant="ghost" size="lg" className="border border-lc-stroke/40 text-lc-ink hover:border-lc-sky hover:bg-lc-slate hover:text-lc-light">
                 <Link href="/assessment">{SERVICE_HUB_HERO.assessmentCta}</Link>
               </Button>
             </div>
@@ -89,8 +89,32 @@ export default function ServicesHubPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16">
+      <section className="py-12 md:py-16 bg-canvas">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+          <h2 className="font-heading text-3xl font-light text-ink mb-6">Services &amp; Pricing</h2>
+          <div className="grid gap-4 md:grid-cols-2 mb-14">
+            <Link href="/ai-mentoring" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
+              <h3 className="font-heading text-xl font-normal text-ink mb-1">1-on-1 AI Mentoring</h3>
+              <p className="font-mono text-base text-hp-electric mb-2">{SINGLE_SESSION_LABEL} single · {GUIDANCE_RANGE_LABEL} packs</p>
+              <p className="text-base text-charcoal">60-minute sessions on your live work. Build judgment you keep.</p>
+            </Link>
+            <Link href="/audit" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
+              <h3 className="font-heading text-xl font-normal text-ink mb-1">AI Roadmap Audit</h3>
+              <p className="font-mono text-base text-hp-electric mb-2">{AUDIT_PRICE_LABEL}</p>
+              <p className="text-base text-charcoal">90-minute working session with a scored roadmap and written report.</p>
+            </Link>
+            <Link href="/#services" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
+              <h3 className="font-heading text-xl font-normal text-ink mb-1">8-Week Build Sprint</h3>
+              <p className="font-mono text-base text-hp-electric mb-2">{PROGRAM_PRICE_LABEL}</p>
+              <p className="text-base text-charcoal">Launch an AI-powered service or brand in eight weeks with async support.</p>
+            </Link>
+            <Link href="/custom-ai-provisioning" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
+              <h3 className="font-heading text-xl font-normal text-ink mb-1">Done-For-You Builds</h3>
+              <p className="font-mono text-base text-hp-electric mb-2">{DIGITAL_IDENTITY_LABEL} identity · {CUSTOM_PROVISIONING_RANGE_LABEL} custom</p>
+              <p className="text-base text-charcoal">Digital Identity pages in 2–4 days or private AI command centers in 1–2 weeks.</p>
+            </Link>
+          </div>
+          <h2 className="font-heading text-3xl font-light text-ink mb-6">Build groups</h2>
           <div className="grid gap-6 md:grid-cols-2">
             {SERVICE_SYSTEMS.map((system) => (
               <div key={system.href}>

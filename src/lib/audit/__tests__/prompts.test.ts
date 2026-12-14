@@ -31,7 +31,7 @@ describe('audit prompt bank (ADR-004)', () => {
     expect(p).toContain('clarity 60');
     expect(p).toContain('Writing client proposals');
     expect(p).toContain('Can agents do client research end to end?');
-    expect(p).toContain('$297 · €247');
+    expect(p).toContain('$297 (€247)');
     expect(p).toContain('two-path close');
   });
 
