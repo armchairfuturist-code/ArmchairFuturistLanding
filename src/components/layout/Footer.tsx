@@ -7,83 +7,83 @@ import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
 
 export default function Footer() {
   return (
-    <footer className="bg-hp-deep text-white">
+    <footer className="bg-secondary text-foreground">
       {/* USVC-style top border with square markers */}
       <div className="relative">
-        <div className="h-px bg-hp-electric/20" />
+        <div className="h-px bg-border" />
       </div>
       <div className="container mx-auto px-4 md:px-6 max-w-screen-2xl">
         <div className="flex flex-col items-center justify-between gap-8 py-12 md:flex-row md:py-12">
           {/* Left, brand + links */}
           <div className="flex flex-col items-center gap-4 md:items-start">
-            <p className="text-center text-sm text-white/70 md:text-left font-body">
+            <p className="text-center text-sm text-muted-foreground md:text-left font-body">
               © {new Date().getFullYear()} Alex Myers Consulting LLC. Based in
               Portugal.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-body">
               <Link
                 href="/about"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 About
               </Link>
               <Link
                 href="/services"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 Services
               </Link>
               <Link
                 href="/concepts"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 Concepts
               </Link>
               <Link
                 href="/glossary"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 Glossary
               </Link>
               <Link
                 href="/case-studies"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 Case Studies
               </Link>
               <Link
                 href="/how-i-work"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 How I Work
               </Link>
               <Link
                 href="/assessment"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 Assessment
               </Link>
               <Link
                 href="/speaking"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 Speaking
               </Link>
               <Link
                 href="/blog"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 underline-animate"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 underline-animate"
               >
                 Blog
               </Link>
               <Link
                 href="/privacy-policy"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 text-xs"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 text-xs"
               >
                 Privacy
               </Link>
               <Link
                 href="/terms-of-service"
-                className="text-white/70 hover:text-hp-bright transition-colors duration-150 text-xs"
+                className="text-muted-foreground hover:text-hp-bright transition-colors duration-150 text-xs"
               >
                 Terms
               </Link>
@@ -97,14 +97,14 @@ export default function Footer() {
               bare
               icon="calendar"
               iconClassName="h-3.5 w-3.5"
-              className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-sm text-white/70 hover:text-hp-bright transition-colors duration-150 font-body"
+              className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-sm text-muted-foreground hover:text-hp-bright transition-colors duration-150 font-body"
             >
               Book Free Strategy Call
             </BookCallButton>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <a
                 href="mailto:armchairfuturist@gmail.com"
-                className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-sm text-white/70 hover:text-hp-bright transition-colors duration-150 font-body"
+                className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-sm text-muted-foreground hover:text-hp-bright transition-colors duration-150 font-body"
               >
                 <Mail className="h-3.5 w-3.5" />
                 Email
@@ -113,7 +113,7 @@ export default function Footer() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-sm text-white/70 hover:text-hp-bright transition-colors duration-150 font-body"
+                className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-sm text-muted-foreground hover:text-hp-bright transition-colors duration-150 font-body"
               >
                 <WhatsAppGlyph className="h-3.5 w-3.5" />
                 WhatsApp
@@ -124,7 +124,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/in/alex-myers-34572a10/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-white/70 hover:text-hp-bright transition-colors duration-150"
+                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-muted-foreground hover:text-hp-bright transition-colors duration-150"
                 aria-label="LinkedIn Profile"
               >
                 <Linkedin className="h-5 w-5" aria-hidden="true" />
@@ -133,7 +133,7 @@ export default function Footer() {
                 href={SUBSTACK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-white/70 hover:text-hp-bright transition-colors duration-150"
+                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-muted-foreground hover:text-hp-bright transition-colors duration-150"
                 aria-label="Substack Profile"
               >
                 <svg

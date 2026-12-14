@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-import localFont from "next/font/local";
+import type { Metadata, Viewport } from "next";
+import { googleSansFlex } from "./site-font";
 import Head from "next/head";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import Footer from "@/components/layout/Footer";
@@ -10,22 +10,9 @@ import ScrollToHash from "@/components/ui/ScrollToHash";
 import { SmoothScrollProvider } from "@/components/ui/SmoothScrollProvider";
 import StructuredData from "@/components/seo/StructuredData";
 import TrackingPixels from "@/components/analytics/TrackingPixels";
+import "./gemini-theme.css";
 import "./globals.css";
 
-
-// Self-hosted woff2 files, zero font network calls at build time and runtime
-// (the next/font/google fetch flaked intermittently in CI; this removes it).
-// Space Grotesk = display, Manrope = body/UI and small labels: two families.
-const spaceGrotesk = localFont({
-  src: "./fonts/SpaceGrotesk-Variable.woff2",
-  variable: "--font-display",
-  display: "swap",
-});
-const manrope = localFont({
-  src: "./fonts/Manrope-Variable.woff2",
-  variable: "--font-body",
-  display: "swap",
-});
 
 const siteUrl = "https://thearmchairfuturist.com";
 
@@ -45,6 +32,8 @@ const ogImage = {
   height: 630,
   alt: "Your Last AI Consultant | The Armchair Futurist",
 } as const;
+
+export const viewport: Viewport = { themeColor: "#faf9f9" };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -98,7 +87,7 @@ export default function RootLayout({
       </Head>
       <html
         lang="en"
-        className={`${spaceGrotesk.variable} ${manrope.variable}`}
+        className={googleSansFlex.variable}
       >
         <body>
         {/*

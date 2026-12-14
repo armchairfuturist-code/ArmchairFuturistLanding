@@ -1,0 +1,22 @@
+/* Gemini reference colors. Every supporting shade derives from these five. */
+:root {
+  --gm-canvas: #faf9f9;
+  --gm-surface: #ffffff;
+  --gm-ink: #1f1f1f;
+  --gm-link: #0b57d0;
+  --gm-sky: #9dd2ff;
+  font-variant-numeric: tabular-nums;
+}
+
+html {
+  --gm-chip: color-mix(in srgb, var(--gm-ink) 4%, var(--gm-canvas));
+  --gm-muted: color-mix(in srgb, var(--gm-ink) 82%, var(--gm-surface));
+  --gm-line: color-mix(in srgb, var(--gm-ink) 18%, var(--gm-surface));
+  --gm-edge: color-mix(in srgb, var(--gm-ink) 59%, var(--gm-surface));
+  --gm-press: color-mix(in srgb, var(--gm-link) 76%, var(--gm-ink));
+  --gm-tint: color-mix(in srgb, var(--gm-sky) 28%, var(--gm-surface));
+  --gm-sky-hover: color-mix(in srgb, var(--gm-sky) 90%, var(--gm-link));
+  --gm-dark: color-mix(in srgb, var(--gm-ink) 95%, var(--gm-link));
+  --gm-dark-muted: color-mix(in srgb, var(--gm-surface) 80%, var(--gm-ink));
+  --gm-font: var(--font-gemini, "Google Sans Flex"), system-ui, sans-serif;
+}

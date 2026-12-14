@@ -4,37 +4,25 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-	// Base: HP button per spec (sentence case), plus btn-hp-smooth for color-mix hover
+	// Shared controls use Gemini’s sky fill and a separate link color.
 	"inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold ring-offset-background transition-[background-color,color,box-shadow,transform] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric focus-visible:ring-offset-2 active:not-disabled:scale-[0.96] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 btn-hp-smooth",
 	{
 		variants: {
 			variant: {
-				// Primary, HP Electric Blue, 4px radius
-				default: "bg-hp-electric text-white hover:bg-hp-bright rounded",
-				// Deep-blue utility, for secondary / dark-surface CTAs
-				navy: "bg-hp-deep text-white hover:bg-hp-electric rounded",
-				// Ghost blue with 1px border
-				pillGhost:
-					"bg-transparent border border-hp-electric text-hp-electric hover:bg-hp-electric hover:text-white rounded",
-				// Light / secondary option
-				secondary:
-					"bg-[#f2f3f9] text-ink hover:bg-hp-electric hover:text-white rounded",
-				// Ghost rectangle with hairline border
-				outline:
-					"bg-transparent border border-hairline text-ink hover:bg-hp-electric hover:text-white hover:border-hp-electric rounded",
-				// Destructive
-				destructive: "bg-hp-electric text-white hover:bg-hp-deep rounded",
-				// Ghost on dark surfaces
-				ghost:
-					"bg-transparent text-white hover:text-hp-electric hover:bg-white/10 rounded",
-				// Link
-				link: "text-hp-electric underline-offset-4 hover:text-hp-bright",
+				default: "bg-sky-action text-ink hover:bg-sky-hover rounded-hp-pill",
+				navy: "bg-hp-deep text-white hover:bg-hp-electric rounded-hp-pill",
+				pillGhost: "bg-transparent border border-hp-electric text-hp-electric hover:bg-hp-soft rounded-hp-pill",
+				secondary: "bg-secondary text-ink hover:bg-hp-soft rounded-hp-pill",
+				outline: "bg-transparent border border-hairline-strong text-ink hover:bg-hp-soft hover:border-hp-electric rounded-hp-pill",
+				destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90 rounded-hp-pill",
+				ghost: "bg-transparent text-current hover:bg-hp-soft hover:text-ink rounded-hp-pill",
+				link: "text-hp-electric underline-offset-4 hover:underline",
 			},
 			size: {
 				default: "h-11 px-7 py-2 text-sm",
-				sm: "h-9 px-4 py-1.5",
+				sm: "h-11 px-4 py-1.5",
 				lg: "h-12 px-8 py-3",
-				icon: "h-10 w-10",
+				icon: "h-11 w-11",
 			},
 		},
 		defaultVariants: {

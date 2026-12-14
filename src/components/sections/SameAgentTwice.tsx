@@ -19,8 +19,8 @@ export default function SameAgentTwice() {
       aria-label="Diagram: an ad-hoc attempt and a skilled workflow run the same task with different cost and outcome"
     >
       <style>{`
-        .sat text { font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif; }
-        .sat .mono { font-family: var(--font-mono), ui-monospace, monospace; letter-spacing: .02em; }
+        .sat text { font-family: var(--gm-font); }
+        .sat .mono { font-family: var(--gm-font); letter-spacing: .02em; }
       `}</style>
       <svg className="sat w-full h-auto" viewBox="0 0 760 430" role="img" aria-labelledby="sat-title">
         <title id="sat-title">The same AI agent, run two ways: by hand with pasted prompts and nothing logged, or as a saved recipe that runs on a trigger and logs every run.</title>

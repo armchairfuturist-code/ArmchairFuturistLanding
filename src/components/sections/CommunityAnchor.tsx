@@ -36,7 +36,7 @@ export default function CommunityAnchor() {
             href="https://subvisual.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white font-medium underline underline-offset-4 hover:text-hp-bright transition-colors"
+            className="text-white font-medium underline underline-offset-4 hover:text-on-dark-link transition-colors"
           >
             Subvisual
           </a>

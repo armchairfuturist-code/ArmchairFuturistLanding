@@ -1,11 +1,13 @@
 "use client";
 
 import { useEffect } from "react";
+import { googleSansFlex } from "./site-font";
+import "./gemini-theme.css";
 
 /**
  * The crash page. global-error replaces the root layout, so it styles
  * itself inline: no external chunk can be assumed to have loaded. The
- * tokens are the site's own ink, canvas, graphite and Electric Blue.
+ * palette has fallbacks if the shared stylesheet did not load.
  */
 export default function GlobalError({
   error,
@@ -19,7 +21,7 @@ export default function GlobalError({
   }, [error]);
 
   return (
-    <html lang="en">
+    <html lang="en" className={googleSansFlex.variable}>
       <head>
         <title>This page did not load | The Armchair Futurist</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -28,17 +30,17 @@ export default function GlobalError({
       <body>
         <style>{`
           :root {
-            --ink: #1a1a1a;
-            --bg: #ffffff;
-            --muted: #636363;
-            --accent: #024ad8;
-            --accent-deep: #0e3191;
+            --ink: var(--gm-ink, #1f1f1f);
+            --bg: var(--gm-canvas, #faf9f9);
+            --muted: var(--gm-muted, #444746);
+            --accent: var(--gm-link, #0b57d0);
+            --action: var(--gm-sky, #9dd2ff);
           }
           body {
             margin: 0;
             background: var(--bg);
             color: var(--ink);
-            font-family: ui-sans-serif, system-ui, sans-serif;
+            font-family: var(--gm-font, system-ui, sans-serif);
             font-size: 18px;
             line-height: 1.5;
           }
@@ -48,15 +50,15 @@ export default function GlobalError({
           button {
             font: inherit;
             font-size: 16px;
-            background: var(--accent);
-            color: var(--bg);
+            background: var(--action);
+            color: var(--ink);
             border: none;
-            border-radius: 12px;
+            border-radius: 9999px;
             padding: 12px 24px;
             min-height: 44px;
             cursor: pointer;
           }
-          button:hover { background: var(--accent-deep); }
+          @media (hover: hover) { button:hover { background: var(--gm-sky-hover, var(--action)); } }
           button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
           a { color: var(--accent); }
           a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

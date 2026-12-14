@@ -137,7 +137,7 @@ export default function ServicesSection() {
                           size="lg"
                           className={`w-full font-semibold ${
                             tier.highlighted
-                              ? 'bg-hp-electric text-white hover:bg-hp-electric/90 border-2 border-hp-electric'
+                              ? 'bg-sky-action text-ink hover:bg-sky-hover border border-transparent'
                               : 'bg-canvas text-ink border-2 border-foreground/10 hover:border-hp-electric hover:text-hp-electric'
                           }`}
                         >

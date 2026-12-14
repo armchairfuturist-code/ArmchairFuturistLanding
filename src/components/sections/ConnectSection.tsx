@@ -63,7 +63,7 @@ export default function ConnectSection() {
 
   return (
     <section
-      className="py-16 md:py-20 bg-hp-electric text-primary-foreground scroll-mt-20"
+      className="py-16 md:py-20 bg-hp-soft text-ink scroll-mt-20"
     >
       <motion.div
         className="container mx-auto px-4 md:px-6 text-center"
@@ -78,7 +78,7 @@ export default function ConnectSection() {
           </h2>
         </BlurFade>
         <BlurFade inView delay={0.15}>
-          <p className="max-w-2xl mx-auto text-lg text-primary-foreground/90 mb-10 font-sans">
+          <p className="max-w-2xl mx-auto text-lg text-graphite mb-10 font-sans">
             You don&apos;t need it all figured out. You need one honest
             conversation about your next step, with someone who&apos;s been
             here before.
@@ -98,24 +98,24 @@ export default function ConnectSection() {
               location="connect_whatsapp"
               size="lg"
               iconClassName="mr-2 h-5 w-5"
-              className="bg-white text-primary hover:bg-white/90 shadow-lg transition-transform duration-200 whitespace-normal sm:whitespace-nowrap"
+              className="bg-sky-action text-ink hover:bg-sky-hover transition-transform duration-200 whitespace-normal sm:whitespace-nowrap"
             >
               Text me on WhatsApp
             </WhatsAppButton>
           </motion.div>
-          <p className="mt-4 text-sm text-primary-foreground/85">
+          <p className="mt-4 text-sm text-graphite">
             I answer these myself, usually within hours. No pitch. Most
             clients are self-sufficient in eight to ten weeks, so this call is
             step one or a pointer elsewhere.
           </p>
-          <p className="mt-4 text-sm text-primary-foreground/85">
+          <p className="mt-4 text-sm text-graphite">
             If you are not sure yet,{" "}
             <BookCallButton
               location="connect_book_call"
               bare
               icon="none"
               onClick={() => trackEvent("connect_book_call_link")}
-              className="inline-flex items-center min-h-[44px] py-2 underline underline-offset-4 hover:text-white transition-colors"
+              className="inline-flex items-center min-h-[44px] py-2 text-hp-electric underline underline-offset-4 hover:text-hp-deep transition-colors"
             >
               book a free strategy call
             </BookCallButton>{" "}
@@ -126,11 +126,11 @@ export default function ConnectSection() {
         {/* Contact Form, disclosed so the close offers two doors, not four */}
         <details className="mt-10 w-full max-w-md mx-auto group">
           <summary
-            className="cursor-pointer list-none inline-flex items-center gap-2 px-2 text-sm font-medium text-white underline underline-offset-4 hover:text-white/85 transition-colors justify-center min-h-[44px] [&::-webkit-details-marker]:hidden"
+            className="cursor-pointer list-none inline-flex items-center gap-2 px-2 text-sm font-medium text-hp-electric underline underline-offset-4 hover:text-hp-deep transition-colors justify-center min-h-[44px] [&::-webkit-details-marker]:hidden"
           >
             Prefer writing? Send a note instead
-            <span className="text-sm font-mono  text-white/90 group-open:hidden">Expand</span>
-            <span className="text-sm font-mono  text-white/70 hidden group-open:inline">Collapse</span>
+            <span className="text-sm font-mono  text-graphite group-open:hidden">Expand</span>
+            <span className="text-sm font-mono  text-graphite hidden group-open:inline">Collapse</span>
           </summary>
         <motion.div
           className="mt-6 w-full"
@@ -150,20 +150,20 @@ export default function ConnectSection() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.3, ease: EASE_OUT }}
-                className="bg-white/10 border border-white/20 rounded-hp-xl p-6 text-center"
+                className="bg-card border border-border rounded-hp-xl p-6 text-center"
               >
-                <CheckCircle2 className="mx-auto h-8 w-8 text-white mb-3" aria-hidden="true" />
-                <p className="text-white font-semibold text-lg">
+                <CheckCircle2 className="mx-auto h-8 w-8 text-ink mb-3" aria-hidden="true" />
+                <p className="text-ink font-semibold text-lg">
                   Message received.
                 </p>
-                <p className="mt-1.5 text-sm text-white/80">A reply from me, with no pitch attached to it.</p>
-                <p className="mt-4 font-mono text-sm  text-white/80">Received. I reply to every note.</p>
+                <p className="mt-1.5 text-sm text-graphite">A reply from me, with no pitch attached to it.</p>
+                <p className="mt-4 font-mono text-sm  text-graphite">Received. I reply to every note.</p>
               </motion.div>
             ) : (
               <motion.form
                 key="form"
                 onSubmit={handleSubmit}
-                className="space-y-3"
+                className="grid gap-3 text-left"
                 noValidate
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -171,7 +171,7 @@ export default function ConnectSection() {
                 transition={{ duration: 0.3, ease: EASE_OUT }}
               >
               <div>
-                <label htmlFor="connect-name" className="block text-sm font-medium text-white mb-1">Your name</label>
+                <label htmlFor="connect-name" className="block text-sm font-medium text-ink mb-1">Your name</label>
                 <Input
                   id="connect-name"
                   name="name"
@@ -182,17 +182,17 @@ export default function ConnectSection() {
                   autoComplete="name"
                   aria-invalid={Boolean(fieldErrors.name)}
                   aria-describedby={fieldErrors.name ? "connect-name-error" : undefined}
-                  className={`bg-white border-white text-ink placeholder:text-graphite ${fieldErrors.name ? "ring-2 ring-white/70 focus-visible:ring-white" : ""}`}
+                  className={`bg-card text-ink placeholder:text-graphite ${fieldErrors.name ? "ring-2 ring-destructive focus-visible:ring-destructive" : ""}`}
                 />
                 {fieldErrors.name && (
-                  <p id="connect-name-error" role="alert" className="mt-1.5 text-xs font-medium text-white flex items-center gap-1.5">
+                  <p id="connect-name-error" role="alert" className="mt-1.5 text-xs font-medium text-destructive flex items-center gap-1.5">
                     <TriangleAlert className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                     {fieldErrors.name}
                   </p>
                 )}
               </div>
               <div>
-                <label htmlFor="connect-email" className="block text-sm font-medium text-white mb-1">Your email</label>
+                <label htmlFor="connect-email" className="block text-sm font-medium text-ink mb-1">Your email</label>
                 <Input
                   id="connect-email"
                   type="email"
@@ -204,17 +204,17 @@ export default function ConnectSection() {
                   autoComplete="email"
                   aria-invalid={Boolean(fieldErrors.email)}
                   aria-describedby={fieldErrors.email ? "connect-email-error" : undefined}
-                  className={`bg-white border-white text-ink placeholder:text-graphite ${fieldErrors.email ? "ring-2 ring-white/70 focus-visible:ring-white" : ""}`}
+                  className={`bg-card text-ink placeholder:text-graphite ${fieldErrors.email ? "ring-2 ring-destructive focus-visible:ring-destructive" : ""}`}
                 />
                 {fieldErrors.email && (
-                  <p id="connect-email-error" role="alert" className="mt-1.5 text-xs font-medium text-white flex items-center gap-1.5">
+                  <p id="connect-email-error" role="alert" className="mt-1.5 text-xs font-medium text-destructive flex items-center gap-1.5">
                     <TriangleAlert className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                     {fieldErrors.email}
                   </p>
                 )}
               </div>
               <div>
-                <label htmlFor="connect-message" className="block text-sm font-medium text-white mb-1">What's on your mind?</label>
+                <label htmlFor="connect-message" className="block text-sm font-medium text-ink mb-1">What's on your mind?</label>
                 <Textarea
                   id="connect-message"
                   name="message"
@@ -226,26 +226,25 @@ export default function ConnectSection() {
                   maxLength={2000}
                   aria-invalid={Boolean(fieldErrors.message)}
                   aria-describedby={fieldErrors.message ? "connect-message-error" : undefined}
-                  className={`bg-white border-white text-ink placeholder:text-graphite resize-none ${fieldErrors.message ? "ring-2 ring-white/70 focus-visible:ring-white" : ""}`}
+                  className={`bg-card text-ink placeholder:text-graphite resize-none ${fieldErrors.message ? "ring-2 ring-destructive focus-visible:ring-destructive" : ""}`}
                 />
                 {fieldErrors.message && (
-                  <p id="connect-message-error" role="alert" className="mt-1.5 text-xs font-medium text-white flex items-center gap-1.5">
+                  <p id="connect-message-error" role="alert" className="mt-1.5 text-xs font-medium text-destructive flex items-center gap-1.5">
                     <TriangleAlert className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                     {fieldErrors.message}
                   </p>
                 )}
               </div>
               {error && (
-                <div role="alert" className="text-white text-sm font-medium space-y-1">
+                <div role="alert" className="text-destructive text-sm font-medium space-y-1">
                   <p>{error}</p>
-                  <p className="text-white/85 text-xs">Your message is still here. Press Send again, or book a call above.</p>
+                  <p className="text-graphite text-xs">Your message is still here. Press Send again, or book a call above.</p>
                 </div>
               )}
               <Button
                 type="submit"
                 disabled={loading}
-                variant="outline"
-                className="w-full bg-white border-white text-hp-electric font-semibold hover:bg-white/90 hover:text-hp-deep disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full font-semibold disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {loading ? (
                   <>

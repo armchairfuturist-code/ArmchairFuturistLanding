@@ -208,7 +208,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               >
                 <Button
                   size="lg"
-                  className="font-bold bg-hp-electric text-white hover:bg-hp-deep whitespace-normal lg:whitespace-nowrap"
+                  className="font-bold bg-sky-action text-ink hover:bg-sky-hover whitespace-normal lg:whitespace-nowrap"
                 >
                   Get the Roadmap Audit
                   <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />

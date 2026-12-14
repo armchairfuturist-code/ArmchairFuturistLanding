@@ -87,20 +87,20 @@ export default function ProofSection() {
           </details>
         </div>
 
-        <div id="stats" className="mt-10 scroll-mt-20 rounded-hp-xl bg-hp-electric p-6 text-white md:p-8">
+        <div id="stats" className="mt-10 scroll-mt-20 rounded-hp-xl bg-hp-soft p-6 text-ink md:p-8">
           {/* Stats render as plain text, not count-ups: a ticker's initial
               render is 0, which is what crawlers and no-JS visitors saw. */}
           <h3 className="font-display text-2xl leading-tight font-medium">Across the work</h3>
           <dl className="mt-6 grid gap-6 md:grid-cols-2 md:gap-8">
             <div>
-              <dt className="text-sm text-white/90">AI systems deployed</dt>
+              <dt className="text-sm text-ink">AI systems deployed</dt>
               <dd className="mt-2 font-display text-[32px] leading-tight font-medium tabular-nums">40+</dd>
-              <dd className="mt-2 text-sm leading-relaxed text-white/85">From response pipelines to meeting-to-action workflows.</dd>
+              <dd className="mt-2 text-sm leading-relaxed text-graphite">From response pipelines to meeting-to-action workflows.</dd>
             </div>
             <div>
-              <dt className="text-sm text-white/90">Time to self-sufficiency</dt>
+              <dt className="text-sm text-ink">Time to self-sufficiency</dt>
               <dd className="mt-2 font-display text-[32px] leading-tight font-medium tabular-nums">8–10 weeks</dd>
-              <dd className="mt-2 text-sm leading-relaxed text-white/85">Typical guided program timeline; individual engagements can take longer.</dd>
+              <dd className="mt-2 text-sm leading-relaxed text-graphite">Typical guided program timeline; individual engagements can take longer.</dd>
             </div>
           </dl>
         </div>

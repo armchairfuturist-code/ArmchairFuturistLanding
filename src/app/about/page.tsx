@@ -254,7 +254,7 @@ export default function AboutPage() {
       </section>
 
       {/* In the room, every photo of Alex working lives here, nowhere else */}
-      <section className="border-y border-border/60 bg-[#f3f3f3] py-20 md:py-28">
+      <section className="border-y border-border/60 bg-secondary py-20 md:py-28">
         <div className="container mx-auto max-w-5xl px-4 md:px-6">
           <div className="mb-8 grid items-end gap-6 md:grid-cols-12">
             <div className="md:col-span-7">

@@ -1,5 +1,8 @@
 import type { Config } from "tailwindcss";
 
+// Tailwind replaces <alpha-value> for standard and /opacity utilities.
+const token = (name: string) => `color-mix(in srgb, var(--${name}) calc(<alpha-value> * 100%), transparent)`;
+
 export default {
   content: [
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -27,17 +30,10 @@ export default {
         "out-expo": "cubic-bezier(0.23, 1, 0.32, 1)",
         "in-out-expo": "cubic-bezier(0.77, 0, 0.175, 1)",
       },
-      fontFamily: {
-        // Display: Space Grotesk (next/font, --font-display) — geometric sans
-        // Body/UI: Manrope (next/font, --font-body) — neutral, high readability
-        // Labels: Manrope with tabular-nums, never a third face for numbers
-        display: ['var(--font-display)', '"Space Grotesk"', '"Manrope"', "system-ui", "sans-serif"],
-        sans: ['var(--font-body)', '"Manrope"', "system-ui", "sans-serif"],
-        heading: ['var(--font-display)', '"Space Grotesk"', '"Manrope"', "system-ui", "sans-serif"],
-        body: ['var(--font-body)', '"Manrope"', "system-ui", "sans-serif"],
-        ui: ['var(--font-body)', '"Manrope"', "system-ui", "sans-serif"],
-        mono: ['var(--font-body)', '"Manrope"', "system-ui", "sans-serif"],
-      },
+      fontFamily: Object.fromEntries(
+        ["display", "sans", "heading", "body", "ui", "mono"].map((role) => [role, "var(--gm-font)"]),
+      ),
+      fontWeight: { medium: "500", semibold: "540", bold: "600" },
       letterSpacing: {
         // HP button signature: uppercase +0.7px tracking
         "hp-button": "0.7px",
@@ -59,36 +55,29 @@ export default {
         "display-lg": ["clamp(2.25rem, 5vw, 3.75rem)", { lineHeight: "0.98" }],
         display: ["clamp(1.75rem, 4vw, 2.75rem)", { lineHeight: "1.05" }],
         "display-sm": ["clamp(1.5rem, 3vw, 2.25rem)", { lineHeight: "1.05" }],
-        // The small step is 13px: the floor for label text, one step below prose.
-        xs: ["0.8125rem", { lineHeight: "1.5" }],
+        xs: ["1rem", { lineHeight: "1.4" }],
+        sm: ["1rem", { lineHeight: "1.45" }],
       },
       colors: {
-        // === HP COLOR SYSTEM ===
-        // Colors expressed in OKLCH (better-colors skill): perceptually
-        // uniform, stable hue across lightness, constant-chroma ramps.
-
-        // Brand — Electric Blue system
-        "hp-electric": "oklch(51.6% 0.243 264.05)", // #024ad8 — Primary CTA, links, focus
-        "hp-bright": "oklch(63.6% 0.207 259.82)", // #296ef9 — Hover on primary
-        "hp-deep": "oklch(41.4% 0.169 264.4)", // #0e3191 — Pressed, dark borders
-        "hp-soft": "oklch(91.4% 0.048 258.4)", // #c9e0fc — Tinted blue surfaces
-
-        // Ink (text)
-        ink: "oklch(17.5% 0 0)", // #1a1a1a — Display headlines, primary text
-        "ink-deep": "oklch(0% 0 0)", // #000000 — Hero overlay, absolute contrast
-        "ink-soft": "oklch(22.5% 0 0)", // #292929 — Secondary body, dense text
-
-        // Surfaces
-        canvas: "oklch(100% 0 0)", // #ffffff — Page background
-        cloud: "oklch(97.1% 0 0)", // #f7f7f7 — Card backgrounds, soft sections
-        fog: "oklch(91.1% 0 0)", // #e8e8e8 — Hairline dividers
-        steel: "oklch(76.1% 0 0)", // #c2c2c2 — Disabled, placeholder
-        graphite: "oklch(38.9% 0 0)", // #636363 — Secondary metadata
-        charcoal: "oklch(24.1% 0 0)", // #3d3d3d — Strong secondary text
-
-        // Hairlines
-        hairline: "oklch(91.1% 0 0)", // #e8e8e8 — Light dividers
-        "hairline-strong": "oklch(76.1% 0 0)", // #c2c2c2 — Strong 1px borders
+        // Keep the old utility names as aliases for the shared theme.
+        "hp-electric": token("gm-link"),
+        "hp-bright": token("gm-link"),
+        "hp-deep": token("gm-press"),
+        "hp-soft": token("gm-tint"),
+        "sky-action": token("gm-sky"),
+        "sky-hover": token("gm-sky-hover"),
+        "on-dark-link": token("gm-sky"),
+        ink: token("gm-ink"),
+        "ink-deep": token("gm-ink"),
+        "ink-soft": token("gm-muted"),
+        canvas: token("gm-canvas"),
+        cloud: token("gm-chip"),
+        fog: token("gm-line"),
+        steel: token("gm-edge"),
+        graphite: token("gm-muted"),
+        charcoal: token("gm-muted"),
+        hairline: token("gm-line"),
+        "hairline-strong": token("gm-edge"),
 
         // Accent library (reserved)
         "bloom-coral": "oklch(68.5% 0.217 12.6)", // #ff5050 — Sale urgency
@@ -100,45 +89,45 @@ export default {
         "storm-deep": "oklch(46.2% 0.062 224.3)", // #356373 — Cool photo frame
 
         // Semantic surfaces (HP paper = off-white soft section background)
-        paper: "#f7f7f7",
+        paper: token("gm-canvas"),
 
         // Shadcn/ui CSS variable colors
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
+        background: token("background"),
+        foreground: token("foreground"),
         "hero-title-1": "hsl(var(--hero-title-color-1))",
         "hero-title-2": "hsl(var(--hero-title-color-2))",
         card: {
-          DEFAULT: "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
+          DEFAULT: token("card"),
+          foreground: token("card-foreground"),
         },
         popover: {
-          DEFAULT: "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
+          DEFAULT: token("popover"),
+          foreground: token("popover-foreground"),
         },
         primary: {
-          DEFAULT: "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))",
+          DEFAULT: token("primary"),
+          foreground: token("primary-foreground"),
         },
         secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
+          DEFAULT: token("secondary"),
+          foreground: token("secondary-foreground"),
         },
         sectionBlue: "hsl(var(--section-blue-background))",
         muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
+          DEFAULT: token("muted"),
+          foreground: token("muted-foreground"),
         },
         accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
+          DEFAULT: token("accent"),
+          foreground: token("accent-foreground"),
         },
         destructive: {
-          DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
+          DEFAULT: token("destructive"),
+          foreground: token("destructive-foreground"),
         },
-        border: "hsl(var(--border))",
-        input: "hsl(var(--input))",
-        ring: "hsl(var(--ring))",
+        border: token("border"),
+        input: token("input"),
+        ring: token("ring"),
         chart: {
           "1": "hsl(var(--chart-1))",
           "2": "hsl(var(--chart-2))",

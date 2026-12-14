@@ -49,7 +49,7 @@ export default function AboutMeSection() {
               // An icon-only control needs a 44px touch area; the glyph stays
               // 20px and the padding supplies the target. It was 50% white,
               // which reads as decoration rather than a link.
-              className="-m-2 inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center p-2 text-white/70 transition-colors hover:text-hp-bright"
+              className="-m-2 inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center p-2 text-white/70 transition-colors hover:text-on-dark-link"
               aria-label="Alex Myers LinkedIn Profile"
             >
               <Linkedin className="h-5 w-5" />
@@ -76,7 +76,7 @@ export default function AboutMeSection() {
                 href={EPISODE.source}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/80 underline underline-offset-4 transition-colors hover:text-hp-bright"
+                className="text-white/80 underline underline-offset-4 transition-colors hover:text-on-dark-link"
               >
                 Subvisual
               </a>
@@ -122,7 +122,7 @@ export default function AboutMeSection() {
             </div>
             <Link
               href="/about"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-hp-bright hover:text-white transition-colors"
+              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-on-dark-link hover:text-white transition-colors"
             >
               Full story, certifications & approach
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
