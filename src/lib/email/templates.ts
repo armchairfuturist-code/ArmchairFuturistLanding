@@ -150,7 +150,7 @@ export function buildLeadProspectEmail(data: LeadProspectData): string {
       <tr>
         <td style="padding:16px;background:#f0f7ff;border-radius:8px;">
           <p style="margin:0;font-weight:700;font-size:16px;">Step 2: Book a Free Strategy Call</p>
-          <p style="margin:8px 0 0;font-size:14px;color:${EMAIL_BRAND.mutedColor};line-height:1.5;">15 minutes. We'll look at your specific situation and find your highest-leverage move. No pitch, no pressure.</p>
+          <p style="margin:8px 0 0;font-size:14px;color:${EMAIL_BRAND.mutedColor};line-height:1.5;">15 minutes. We'll look at your specific situation and find the change worth making first. No pitch, no pressure.</p>
         </td>
       </tr>
     </table>

@@ -1,6 +1,6 @@
 ---
 name: The Armchair Futurist
-description: HP-inspired system evolved into ink-drench + electric signal. Space Grotesk display + Manrope body. Near-black ink heroes and bands, HP Electric Blue as the sole CTA/signal color, canvas/cloud surfaces, tight 4px controls. The hero organism is a wordless WebGL2 particle field spread across the entire hero: it settles from scatter on load, breathes cool at rest, glows warm around the cursor, and ripples on click. Signature motion is the organism intro, a scramble decode on the stats slab header, count-up stat tickers, and the permanent newsletter feed's hover lift. Angular blue chevrons nod to the HP wordmark. Anti-slop: no purple gradients, no glassmorphism, no fade-up-every-section. Detail pages (/about, /roi, /how-i-work) hold depth; homepage stays proof-forward and short.
+description: HP-inspired system evolved into ink-drench + electric signal. Albert Sans display/body + JetBrains Mono controls/labels (src/app/site-font.ts). Near-black ink heroes and bands, HP Electric Blue as the sole CTA/signal color, canvas/cloud surfaces, tight 4px controls. The hero organism is a wordless WebGL2 particle field spread across the entire hero: it settles from scatter on load, breathes cool at rest, glows warm around the cursor, and ripples on click. Signature motion is the organism intro, count-up stat tickers, and the permanent newsletter feed's hover lift. Angular blue chevrons nod to the HP wordmark. Anti-slop: no purple gradients, no glassmorphism, no fade-up-every-section. Detail pages (/about, /roi, /how-i-work) hold depth; homepage stays proof-forward and short.
 colors:
   primary: "#024ad8"
   primary-bright: "#296ef9"
@@ -51,73 +51,73 @@ colors:
   error: "#b3262b"
 typography:
   display-xxl:
-    fontFamily: Space Grotesk
+    fontFamily: Albert Sans
     fontSize: 72px
     fontWeight: 500
     lineHeight: 1.0
     letterSpacing: 0
   display-xl:
-    fontFamily: Space Grotesk
+    fontFamily: Albert Sans
     fontSize: 56px
     fontWeight: 500
     lineHeight: 1.0
     letterSpacing: 0
   display-lg:
-    fontFamily: Space Grotesk
+    fontFamily: Albert Sans
     fontSize: 44px
     fontWeight: 500
     lineHeight: 1.0
     letterSpacing: 0
   display-md:
-    fontFamily: Space Grotesk
+    fontFamily: Albert Sans
     fontSize: 32px
     fontWeight: 500
     lineHeight: 1.0
     letterSpacing: 0
   display-sm:
-    fontFamily: Space Grotesk
+    fontFamily: Albert Sans
     fontSize: 24px
     fontWeight: 500
     lineHeight: 1.17
     letterSpacing: 0
   display-xs:
-    fontFamily: Space Grotesk
+    fontFamily: Albert Sans
     fontSize: 20px
     fontWeight: 500
     lineHeight: 1.0
     letterSpacing: 0
   body-lg:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 18px
     fontWeight: 400
     lineHeight: 1.33
     letterSpacing: 0
   body-md:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 16px
     fontWeight: 400
     lineHeight: 1.38
     letterSpacing: 0
   body-emphasis:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 16px
     fontWeight: 500
     lineHeight: 1.38
     letterSpacing: 0
   caption-md:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 14px
     fontWeight: 400
     lineHeight: 1.5
     letterSpacing: 0
   caption-sm:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 12px
     fontWeight: 400
     lineHeight: 1.33
     letterSpacing: 0
   caption-bold:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 14px
     fontWeight: 700
     lineHeight: 1.3
@@ -137,25 +137,25 @@ typography:
     letterSpacing: 0.16em
     textTransform: uppercase
   link-md:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 16px
     fontWeight: 500
     lineHeight: 1.38
     letterSpacing: 0
   button-md:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 14px
     fontWeight: 600
     lineHeight: 1.4
     letterSpacing: 0
   button-sm:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 12.6px
     fontWeight: 700
     lineHeight: 1.0
     letterSpacing: 0.126px
   price-md:
-    fontFamily: Manrope
+    fontFamily: Albert Sans
     fontSize: 24px
     fontWeight: 500
     lineHeight: 1.17
@@ -345,21 +345,24 @@ components:
 ---
 # Design System — The Armchair Futurist (HP Edition)
 
+> **Shipped-truth note (2026-12-15).** Where HP-era prose below conflicts with code, code wins. Fonts: Albert Sans (200–600, display/prose) and JetBrains Mono (400–500, controls/buttons) load via `next/font/local` in `src/app/site-font.ts` (`--font-sans-display`, `--font-ui-mono`); Tailwind maps display/sans/heading/body to `--lc-font-sans` and ui/mono to `--lc-font-mono` (`tailwind.config.ts`). Buttons render `font-mono text-base` at normal weight (`src/components/ui/button.tsx`) — any “Albert Sans button” wording below is superseded. Colour tokens: `lc-*` in `tailwind.config.ts` and `src/app/globals.css`. Homepage order seam: `src/lib/homepage-sections.tsx`.
+
+
 ## Overview
 
-The Armchair Futurist's web presence adopts HP's **white-paper enterprise-consumer design language**: a system anchored by **HP Electric Blue (`#024ad8`)** as the lone signal CTA, **near-black ink (`#1a1a1a`)** for headlines, **Space Grotesk** geometric sans for display with **Manrope** for body/UI, and angular blue-chevron decorations that nod to the HP wordmark's slashes. Cards round at 8–16px, photos sit in soft 16px frames, and dark navy slabs anchor the customer-story and "how can we help" closing bands.
+The Armchair Futurist's web presence adopts HP's **white-paper enterprise-consumer design language**: a system anchored by **HP Electric Blue (`#024ad8`)** as the lone signal CTA, **near-black ink (`#1a1a1a`)** for headlines, **Albert Sans** geometric sans for display with **Albert Sans** for body/UI, and angular blue-chevron decorations that nod to the HP wordmark's slashes. Cards round at 8–16px, photos sit in soft 16px frames, and dark navy slabs anchor the customer-story and "how can we help" closing bands.
 
 The aesthetic is **enterprise-credible, consumer-friendly**: a white-paper technical document feel, with one strong signal color, geometric typography, and soft 16px radii. Every interactive element is one of three buttons: solid HP blue (primary), outlined HP blue (secondary), or solid ink (utility). The hero organism earns its warm line as a meaning-bearing exception. There's no decorative gradient, no chrome that doesn't carry meaning.
 
 **Key Characteristics:**
-- **Space Grotesk** geometric sans for display (weights 300/400/500/600/700), **Manrope** for body and UI (weights 400/500/600/700).
+- **Albert Sans** geometric sans for display (weights 300/400/500/600/700), **Albert Sans** for body and UI (weights 400/500/600/700).
 - **HP Electric Blue** (`#024ad8`) as the sole signal color — every CTA, every link, every focus ring.
 - **Ink** (`#1a1a1a`) for all headlines and primary text on light surfaces.
 - **White-paper canvas** — pure white surfaces with subtle cloud (`#f7f7f7`) for cards and fog (`#e8e8e8`) for dividers.
 - **Soft 16px radii** on cards and photos; tight 4px radii on buttons and inputs.
 - **Dark navy customer-story band** — a contrasting `#1a1a1a` slab for testimonials and closing CTA.
 - **Blue chevron decorations** — angular slashes that nod to the HP wordmark, used sparingly as section dividers.
-- **Sentence-case buttons** — every button is 14px Manrope weight 600, sentence case. No exceptions.
+- **Sentence-case buttons** — every button is 14px Albert Sans weight 600, sentence case. No exceptions.
 - **No gradients, no shadows on text, no decorative frames.** Form carries weight; chrome disappears.
 
 ## Colors
@@ -410,12 +413,12 @@ The aesthetic is **enterprise-credible, consumer-friendly**: a white-paper techn
 
 ## Typography
 
-The typography system uses two geometric sans faces — **Space Grotesk** for display and **Manrope** for body/UI. Space Grotesk carries HP-inspired engineering precision with single-story 'a' and tight apertures; Manrope is its high-readability counterpart for paragraphs, UI chrome, and button labels.
+The typography system uses two geometric sans faces — **Albert Sans** for display and **Albert Sans** for body/UI. Albert Sans carries HP-inspired engineering precision with single-story 'a' and tight apertures; Albert Sans is its high-readability counterpart for paragraphs, UI chrome, and button labels.
 
-> **Display:** Space Grotesk (weights 300/400/500/600/700). **Body/UI:** Manrope (weights 400/500/600/700). Both loaded via `next/font/google` in `src/app/layout.tsx` and exposed as CSS variables (`--font-display`, `--font-body`).
+> **Display:** Albert Sans (weights 300/400/500/600/700). **Body/UI:** Albert Sans (weights 400/500/600/700). Both shipped faces load via `next/font/local` in `src/app/site-font.ts` (Albert Sans 200-600; JetBrains Mono 400-500) and expose `--font-sans-display` and `--font-ui-mono`.
 
 ### Font Family
-- **Primary**: `"Space Grotesk", "Manrope", "Inter", system-ui, sans-serif` — geometric, modern, neutral. Display tokens resolve to Space Grotesk; body/UI/button tokens resolve to Manrope via the `fontFamily.display` / `fontFamily.body` Tailwind keys.
+- **Primary**: `var(--lc-font-sans)` (Albert Sans) for display, heading, sans, and body; `var(--lc-font-mono)` (JetBrains Mono) for ui and mono. See the shipped-truth note at the head of this document.
 - **Mono**: `"JetBrains Mono", "Courier New", Courier, monospace` — for code blocks, technical labels.
 
 ### Hierarchy
@@ -444,12 +447,12 @@ The typography system uses two geometric sans faces — **Space Grotesk** for di
 
 ### HP Typography Principles
 
-- **Geometric neutrality.** Space Grotesk (display) and Manrope (body/UI) are geometric, modern, and unornamented. No decorative flourishes, no contrasts that distract.
+- **Geometric neutrality.** Albert Sans (display) and Albert Sans (body/UI) are geometric, modern, and unornamented. No decorative flourishes, no contrasts that distract.
 - **Weight 500 for display.** Headlines sit at 500. Body is 400. Buttons are 600. The 500 weight gives display text a confident-but-not-bold presence.
 - **Line-height 1.0 at display sizes.** Tight, dense, engineered. Display lines pack together with no extra air.
 - **Tight letter-spacing.** The system uses 0 letter-spacing everywhere, buttons included.
-- **Buttons are sentence-case.** Every button is 14px Manrope weight 600, sentence case. This is a non-negotiable brand signature.
-- **Tracking calibration.** Manrope tracks slightly tighter than Space Grotesk's defaults; the 0 letter-spacing baseline applies to both faces consistently.
+- **Buttons are sentence-case.** Every button is 14px Albert Sans weight 600, sentence case. This is a non-negotiable brand signature.
+- **Tracking calibration.** Albert Sans tracks slightly tighter than Albert Sans's defaults; the 0 letter-spacing baseline applies to both faces consistently.
 - **Uppercase is reserved for top-level section markers.** Only page and section lead markers get text-transform: uppercase. Never for buttons or body text.
 
 ## Layout & Spacing
@@ -490,7 +493,7 @@ hairline micro-UI. A new `rounded-lg` is a defect, not a shortcut.
 **1. Button Primary** — Electric Blue, white text
 - Background: `#024ad8`
 - Text: `#ffffff`
-- Typography: 14px Manrope, 600, sentence case
+- Typography: 14px Albert Sans, 600, sentence case
 - Radius: 4px
 - Padding: 12px 24px
 - Height: 44px
@@ -584,7 +587,7 @@ shows the scribble, not the blank-hero side effect it used to be.
 
 - **CSS variables** in `src/app/globals.css` expose the full color system. Tokens are HSL triplets for shadcn/ui compatibility.
 - **Tailwind config** extends the system with `fontFamily.display`, `fontFamily.body`, `fontFamily.mono`, color aliases (e.g. `text-ink`, `bg-canvas`, `border-hairline`), and `borderRadius.hp-md` / `borderRadius.hp-xl`.
-- **Font loading:** Space Grotesk (display) and Manrope (body/UI) are loaded via `next/font/google` in `src/app/layout.tsx` and exposed as `--font-display` and `--font-body` CSS variables. Weights match the token table above.
+- **Font loading:** Albert Sans (display/body) and JetBrains Mono (controls/labels) load via `next/font/local` in `src/app/site-font.ts`, exposed as `--font-sans-display` and `--font-ui-mono`.
 - **Button shape is non-negotiable.** 14px, 600 weight, sentence case, 4px radius. All buttons in the system follow this signature.
 - **Color discipline:** Electric Blue is the primary site signal. Bloom Coral is reserved for commerce urgency. Storm blues are reserved for photo frames. Organism Scribble Gray and Organism Warm belong only to the hero organism.
 - **Measure.** No body paragraph runs past 90 characters per line at 1280px; the target band is 68 to 84. Measure with the live DOM: for the widest text line of a paragraph, divide its pixel width by half the font size. A `max-w-4xl` (896px) column at 16px measured 90 to 106 characters on 21 routes before the November 2026 pass; those columns now cap at `max-w-xl` (576px) or `max-w-2xl` (672px), and the widest remaining line on the site is 89. Long-form columns cap at `max-w-xl` (576px) for cards, legal pages, blog and research bodies, and at `max-w-2xl` (672px) for FAQ accordions and prose inside a section that also carries a grid. A `max-w-4xl` (896px) column with 16px body text measures 90 to 106 characters, which is past the readable band and reads as a wall. The 2026-11 polish pass narrowed 21 such routes; header and hero copy may stay wider because it is set large.

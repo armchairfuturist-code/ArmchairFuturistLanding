@@ -418,8 +418,8 @@ export default function TheLastMilePage() {
             </p>
             <p>
               For a one-person shop or a small team this is cheap to fix and
-              expensive to skip. Literacy is not a training day, it is something
-              you keep paying attention to, since the tools move under you. The
+              expensive to skip. Literacy takes ongoing attention, since the
+              tools move under you. The
               people I see get value are not the ones with the best access. They
               are the ones who can say what the model is doing, roughly what it
               costs, and what it is allowed to touch.
