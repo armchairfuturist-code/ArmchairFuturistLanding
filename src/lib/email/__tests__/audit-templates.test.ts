@@ -16,7 +16,7 @@ describe("audit intake emails (Plan 009 Phase B)", () => {
     expect(html).toContain("Sam");
     expect(html).toContain("Can agents do my research?");
     expect(html).toContain("$497 (€417)");
-    expect(html).toContain("normally $497 (€417)");
+    expect(html).toContain("$999 (€849)");
     expect(html).toContain("at least three concrete, ranked actions");
     expect(html).toContain("Book the 15-minute fit call");
     expect(html).toContain("calendar.app.google");
