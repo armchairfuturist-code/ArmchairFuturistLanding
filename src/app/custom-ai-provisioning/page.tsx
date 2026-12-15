@@ -43,6 +43,42 @@ const FAQS = [
       text: 'A typical provisioning build is delivered in 1–2 weeks once scope is agreed. Larger systems are split into the build groups on the services hub: data foundation, revenue operations, visibility, and frontline help.',
     },
   },
+  {
+    name: 'Do I have to give you the keys to my business?',
+    acceptedAnswer: {
+      text: 'For a build, yes, temporarily, and only the keys the build needs. You invite a named account, never share a password, and you can revoke access at any moment without breaking the system. At handover we remove my access and rotate keys together, on a checklist you keep. The audit and mentoring need no access at all.',
+    },
+  },
+  {
+    name: 'Will I be locked in, or dependent on you afterwards?',
+    acceptedAnswer: {
+      text: 'No. That is the failure mode this whole practice is built against. Open-standard stack, your repo, your configs, your keys, a runbook your team keeps, and training at handoff so you can run and change the system yourselves. Maria, a client in Braga, put it plainly: "taught us to run the tools ourselves. He is helping us not to depend on him in the future." If you still need me monthly, that is a choice you renew, not a trap you fell into.',
+    },
+  },
+  {
+    name: 'Where does my business data go when AI touches it?',
+    acceptedAnswer: {
+      text: 'Only where you approve, tool by tool, before anything connects. We name each system, what data it sees, and why, in the runbook. No data is retained by me after handover, and nothing gets wired to a model or service you have not seen and agreed to. If a tool cannot explain where your data goes, it does not go in.',
+    },
+  },
+  {
+    name: 'What if this breaks a process that currently works?',
+    acceptedAnswer: {
+      text: 'Then we do not start there. Process before AI: we map how the work actually moves, cut steps that should not exist, and automate only what survived, alongside the old way until the new way proves itself on live work. Throwing AI at a broken process gives you a faster broken process, with a subscription attached. We fix the workflow first, or we leave it alone and say why.',
+    },
+  },
+  {
+    name: 'My team is not technical. Will they resist, or look stupid?',
+    acceptedAnswer: {
+      text: 'Most owners and teams I work with are good at their business and new to AI. That is the right starting point, not a problem to hide. We build on the live work already on their desks, in plain language, one workflow at a time. Nobody gets a tool dropped on them with a login and a shrug. They watch it go in, they run it with me, then they run it without me.',
+    },
+  },
+  {
+    name: 'How do I know costs will not spiral? Where is the exit?',
+    acceptedAnswer: {
+      text: 'Scope and final price are set before any build starts, so the number you approve is the number you pay. The audit ranks actions before you commit to building any of them. Exit criteria are agreed up front: what ships, what you own, what gets revoked at handover. If it is not a fit, the free 15-minute call says so before money moves. Certainty comes from the structure, not from a guarantee I cannot honestly make.',
+    },
+  },
 ] as const;
 
 const INCLUDED = [
@@ -68,6 +104,11 @@ export default function CustomAiProvisioningPage() {
           {CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Alex Myers builds it remotely from
           Portugal, and you own the system afterwards.
         </p>
+        <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
+          Done-for-you AI implementation, built done-with-you: you watch every connection go
+          in, you own the system after. For established, owner-led businesses that want AI
+          implemented without becoming technical.
+        </p>
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">What is included</h2>
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-8">
@@ -75,6 +116,29 @@ export default function CustomAiProvisioningPage() {
             <li key={item}>{item}</li>
           ))}
         </ul>
+
+        <h2 className="font-display text-2xl font-medium text-ink mb-4">The boring leaks first</h2>
+        <p className="text-charcoal font-sans leading-relaxed mb-4">
+          The boring leaks first, because they pay first:
+        </p>
+        <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-4">
+          <li>
+            Speed to lead: enquiries answered while they are still warm, in your voice,
+            approved by a human before anything sends.
+          </li>
+          <li>
+            Knowledge system: the same customer questions answered from your own documents,
+            not from a model guessing.
+          </li>
+          <li>
+            Intake triage: inbox and intake sorted before it eats your morning, with
+            checkpoints where a person decides.
+          </li>
+        </ul>
+        <p className="text-charcoal font-sans leading-relaxed mb-8">
+          One system live in 1 to 2 weeks. Agent last, not first: the agent is only as good
+          as the process and data under it.
+        </p>
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">How it runs</h2>
         <p className="text-charcoal font-sans leading-relaxed mb-8">
@@ -106,6 +170,30 @@ export default function CustomAiProvisioningPage() {
           .
         </p>
 
+
+        <h2 className="font-display text-2xl font-medium text-ink mb-4">
+          Temporary keys, permanent ownership
+        </h2>
+        <p className="text-charcoal font-sans leading-relaxed mb-4">
+          To fix a workflow inside your business, I need access to the systems it runs on.
+          That is the honest part nobody puts on the sales page.
+        </p>
+        <p className="text-charcoal font-sans leading-relaxed mb-4">
+          So here is how access works. You invite a named account for me, never a shared
+          password. Least privilege: only the tools the build touches, only the permissions
+          the build needs. Time-boxed: access starts when the build starts and ends at
+          handover. Revocable by you at any moment, without asking me, without breaking
+          anything I built.
+        </p>
+        <p className="text-charcoal font-sans leading-relaxed mb-4">
+          I keep no copy of your data after handover. At exit we run a checklist together:
+          my access removed, keys rotated, accounts transferred. What stays with you is
+          everything: the repo, the configs, the keys, the runbook, and the judgment to run
+          the ship without me standing on the deck.
+        </p>
+        <p className="text-charcoal font-sans leading-relaxed mb-8">
+          Temporary keys. Permanent ownership. That is the whole arrangement.
+        </p>
 
         <TestimonialProofBlock
           heading="What clients report"

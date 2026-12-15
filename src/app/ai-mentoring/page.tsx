@@ -58,6 +58,10 @@ export default function AiMentoringPage() {
           bring the per-session price down by up to 15%. Mentoring is remote and worldwide from
           Portugal, built for founders, creators, and independents who want AI skills they own.
         </p>
+        <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
+          Done-with-you AI consulting for owners and small teams: we work on your live
+          workflows together until the judgment is yours.
+        </p>
 
         <div className="space-y-4 mb-10">
           {COACHING_PACKAGES.map((pkg) => (

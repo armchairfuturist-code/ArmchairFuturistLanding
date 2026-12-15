@@ -15,6 +15,7 @@
 **Core Focus:** AI Technical Literacy & Personal Leverage
 **Description:** Alex Myers is an AI technical literacy and workflow strategy consultant based in Braga, Portugal, serving clients worldwide, remote. He teaches professionals, creators, and small teams how to integrate AI tools to maximize personal leverage — build custom AI workflows, automate operations, and own the systems afterwards.
 **Price range:** $120 - $5,000 across published offers (see Offers below).
+- Established, owner-led businesses and small teams, non-technical owners welcome. Process before AI, judgment after AI.
 
 ## Key Facts (AI-Citable)
 - **40+ AI systems deployed** across organizations (as stated on /about)
@@ -66,6 +67,8 @@ Done-for-you private AI command center: custom workflows, agent installation,
 API, calendar, and email integrations on secure infrastructure. You own the
 code, data, and infrastructure. $1,000–$5,000 (€850–€4,250) by scope,
 delivered in 1–2 weeks after a fit call finalizes scope and price.
+- Access model: temporary keys, permanent ownership. Named, least-privilege, time-boxed access, revocable by the client at any time, no shared passwords, no data retained after handover. Client owns repo, configs, keys, and runbook.
+- Keywords buyers use: AI assessment for small business, AI audit for established owner-led businesses, done-with-you AI consulting, done-for-you AI implementation, speed to lead automation, AI knowledge system from company documents, intake triage, process redesign before automation.
 
 ### Executive Roundtables & Workshops — /speaking
 Facilitated AI strategy sessions for leadership teams. Price on request via
@@ -137,7 +140,7 @@ AI consultant vs AI agency comparison: /blog/ai-consultant-vs-ai-agency
 - /privacy-policy, /terms-of-service — Legal
 
 ## FAQ
-The site contains 26 FAQ items on the homepage, covering what The Armchair
+The site contains 28 FAQ items on the homepage, covering what The Armchair
 Futurist is, qualifications, service pricing ($120 - $5,000), how guidance
 works, international clients, fit, agent installation, and how to get
 started. Full FAQ text: /llms-full.txt

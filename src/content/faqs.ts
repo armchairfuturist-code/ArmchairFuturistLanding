@@ -154,4 +154,14 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer:
       "The cheapest one that finishes the job. Small and fast models handle rewording, sorting, and short answers. Long reasoning pays off for planning, code, and maths. Big models warrant their price when the work is hard and the output is checked by you. I map your weekly jobs to models, so you stop guessing.",
   },
+  {
+    question: "Will I be locked in, or dependent on you afterwards?",
+    answer:
+      "No. That is the failure mode this whole practice is built against. Open-standard stack, your repo, your configs, your keys, a runbook your team keeps, and training at handoff so you can run and change the system yourselves. Maria, a client in Braga, put it plainly: \"taught us to run the tools ourselves. He is helping us not to depend on him in the future.\" If you still need me monthly, that is a choice you renew, not a trap you fell into.",
+  },
+  {
+    question: "Where does my business data go when AI touches it?",
+    answer:
+      "Only where you approve, tool by tool, before anything connects. We name each system, what data it sees, and why, in the runbook. No data is retained by me after handover, and nothing gets wired to a model or service you have not seen and agreed to. If a tool cannot explain where your data goes, it does not go in.",
+  },
 ];
