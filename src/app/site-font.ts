@@ -14,4 +14,7 @@ export const jetbrainsMono = localFont({
   variable: "--font-ui-mono",
   weight: "400 500",
   display: "swap",
+  // Controls/labels only: do not preload 31 KB on first paint. The font
+  // still loads on first use with swap fallback.
+  preload: false,
 });

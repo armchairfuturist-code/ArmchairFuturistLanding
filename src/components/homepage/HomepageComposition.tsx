@@ -2,6 +2,8 @@ import { OrganismHero } from "@/components/organism/OrganismHero";
 import SubstackSection from "@/components/sections/SubstackSection";
 import { getHomepageSections, SECTION_IDS } from "@/lib/homepage-sections";
 import { fetchSubstackPosts } from "@/lib/substack-feed";
+import DeferredHomepageSection from "./DeferredHomepageSection";
+import { DEFERRED_SECTION_IDS } from "./deferred-sections";
 
 /** The single homepage composition seam: ordered sections and wrapper policy. */
 export async function HomepageComposition() {
@@ -22,6 +24,17 @@ export async function HomepageComposition() {
               className="scroll-mt-20 homepage-section"
             >
               <SubstackSection initialPosts={posts} />
+            </div>
+          );
+        }
+        if ((DEFERRED_SECTION_IDS as readonly string[]).includes(section.id)) {
+          return (
+            <div
+              key={section.id}
+              id={section.id}
+              className="scroll-mt-20 homepage-section"
+            >
+              <DeferredHomepageSection sectionId={section.id} />
             </div>
           );
         }

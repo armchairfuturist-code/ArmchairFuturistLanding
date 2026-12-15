@@ -1,7 +1,7 @@
 import dynamic from "next/dynamic";
 import SectionSkeleton from "@/components/ui/SectionSkeleton";
 
-/** Stable homepage seam: order, loading, and navigation facts live here. */
+/** Stable homepage seam: order, loading, and navigation facts live here. Below-fold section chunks load via DeferredHomepageSection (visibility-triggered); only ProblemCards and Substack keep next/dynamic registrations here. */
 export interface HomepageSection {
   id: string;
   label: string;
@@ -52,43 +52,26 @@ const sections: readonly HomepageSection[] = [
     label: "Services",
     // Conversion funnel (consolidated): offers with prices, then the lane
     // selector (build-it vs coached), then the coaching offer, then proof.
-    component: dynamic(() => import("@/components/sections/ServicesSection")),
   },
   {
     id: SECTION_IDS.mentoring,
     label: "Guidance",
-    component: dynamic(() => import("@/components/sections/MentoringSection")),
   },
   {
     id: SECTION_IDS.caseStudies,
     label: "Results",
-    component: dynamic(() => import("@/components/sections/ProofSection"), {
-      loading: () => (
-        <SectionSkeleton minHeight="min-h-[640px]" label="Loading client results" />
-      ),
-    }),
   },
   {
     id: SECTION_IDS.lastMile,
     label: "Why",
-    component: dynamic(() => import("@/components/sections/LastMileSection")),
   },
   {
     id: SECTION_IDS.faq,
     label: "FAQ",
-    component: dynamic(() => import("@/components/sections/FAQSection")),
   },
   {
     id: SECTION_IDS.assessment,
     label: "Assessment",
-    component: dynamic(
-      () => import("@/components/sections/AssessmentCtaSection"),
-      {
-        loading: () => (
-          <SectionSkeleton minHeight="min-h-[280px]" label="Loading assessment" />
-        ),
-      },
-    ),
   },
   {
     id: SECTION_IDS.substack,
@@ -103,7 +86,6 @@ const sections: readonly HomepageSection[] = [
   {
     id: SECTION_IDS.connect,
     label: "Contact",
-    component: dynamic(() => import("@/components/sections/ConnectSection")),
   },
 ];
 
