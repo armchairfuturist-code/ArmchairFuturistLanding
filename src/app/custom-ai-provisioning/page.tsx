@@ -28,7 +28,7 @@ const FAQS = [
   {
     name: 'What does Custom AI Provisioning cost?',
     acceptedAnswer: {
-      text: `Custom AI Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope. Scope and final price are set in a 30-minute fit call before any build starts, so the number you approve is the number you pay.`,
+      text: `Custom AI Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope. Scope and final price are set in a 30-minute fit call before any build starts, so the number you approve is the number you pay. Audit First Fix credit applies to build deposits within 30 days.`,
     },
   },
   {

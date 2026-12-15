@@ -63,7 +63,6 @@ const MODEL = {
   roadmapAudit: {
     kind: 'usd-to-eur',
     eur: (rate, usd) => roundNearest(usd / rate, 1),
-    eurList: (rate, usd) => roundNearest(usd / rate, 1),
   },
   selfSufficiency: {
     kind: 'usd-to-eur',
@@ -83,7 +82,6 @@ const SELF_TEST_EXCEPTIONS = new Set([
   'coaching.pack-20.totalPriceUSD',
   'coaching.pack-20.savingsUSD',
   'roadmapAudit.priceEUR',
-  'roadmapAudit.listPriceEUR',
   'selfSufficiency.priceEUR',
 ]);
 
@@ -135,8 +133,6 @@ function readPricing() {
     roadmapAudit: {
       usd:     block('roadmapAudit',   'roadmapAudit: {',   /priceUSD:\s*(\d+)/),
       eur:     block('roadmapAudit',   'roadmapAudit: {',   /priceEUR:\s*(\d+)/),
-      usdList: block('roadmapAudit',   'roadmapAudit: {',   /listPriceUSD:\s*(\d+)/),
-      eurList: block('roadmapAudit',   'roadmapAudit: {',   /listPriceEUR:\s*(\d+)/),
     },
     selfSufficiency: {
       usd: block('selfSufficiency', 'selfSufficiency: {', /priceUSD:\s*(\d+)/),
@@ -189,7 +185,6 @@ function compute(rate) {
   const ra = svc.roadmapAudit;
   rows.push(
     { key: 'roadmapAudit.priceEUR',     cur: ra.eur,     next: m.roadmapAudit.eur(rate, ra.usd) },
-    { key: 'roadmapAudit.listPriceEUR', cur: ra.eurList, next: m.roadmapAudit.eurList(rate, ra.usdList) },
   );
 
   const ss = svc.selfSufficiency;
@@ -220,7 +215,6 @@ function apply(rate, changed, src) {
     'customAiProvisioning.minPriceUSD':   ['customAiProvisioning', 'minPriceUSD'],
     'customAiProvisioning.maxPriceUSD':   ['customAiProvisioning', 'maxPriceUSD'],
     'roadmapAudit.priceEUR':              ['roadmapAudit', 'priceEUR'],
-    'roadmapAudit.listPriceEUR':          ['roadmapAudit', 'listPriceEUR'],
     'selfSufficiency.priceEUR':           ['selfSufficiency', 'priceEUR'],
   };
 

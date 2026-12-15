@@ -7,7 +7,7 @@
  */
 
 import type { AuditCaseShape } from '../state';
-import { AUDIT_PRICE_LABEL, AUDIT_LIST_LABEL } from '@/lib/pricing';
+import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL } from '@/lib/pricing';
 
 export function buildSalesPrepPrompt(c: AuditCaseShape): string {
   const i = c.intake;
@@ -16,7 +16,7 @@ export function buildSalesPrepPrompt(c: AuditCaseShape): string {
 ## Case
 - Archetype from assessment: ${c.archetypeName} (${c.archetypeSlug})
 - Assessment scores: clarity ${c.scores.clarity}, readiness ${c.scores.readiness}, urgency ${c.scores.urgency}
-- Audit price discussed on the call: ${AUDIT_PRICE_LABEL} (launch rate; normally ${AUDIT_LIST_LABEL})
+- Audit price discussed on the call: ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix credited within 30 days
 
 ## Intake (their words)
 - Role and who they serve: ${i.role}

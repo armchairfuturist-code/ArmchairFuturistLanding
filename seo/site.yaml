@@ -44,9 +44,9 @@ offers:
     target_page: "/services"
     icp: "professionals who want to launch an AI-powered service or brand"
   - name: "AI Roadmap Audit"
-    pricing_keys: ["roadmap_audit"]
+    pricing_keys: ["roadmap_audit", "roadmap_first_fix"]
     target_page: "/audit"
-    icp: "small teams that need a scored automate / buy / build roadmap"
+    icp: "established, owner-led businesses and small teams that need a scored automate / buy / build roadmap"
   - name: "Done-With-You AI Implementation, Monthly"
     pricing_keys: ["done_with_you_core", "done_with_you_plus"]
     target_page: "/done-with-you"

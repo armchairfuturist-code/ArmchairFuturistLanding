@@ -72,7 +72,7 @@ describe('saveAuditCase (ADR-004)', () => {
     expect(JSON.parse(String(args[7]))).toMatchObject({
       caseId: 'case_123',
       offer: 'roadmapAudit',
-      price: { usd: 297, eur: 247 },
+      price: { usd: 497, eur: 417 },
       archetypeSlug: 'ready-builder',
       status: 'submitted',
       source: 'audit-form',

@@ -35,6 +35,7 @@ describe("Service Path catalog", () => {
       "Done-With-You AI Implementation, Monthly (Core)",
       "Digital Identity Landing Page",
       "Custom AI Provisioning",
+      "AI Roadmap Audit + First Fix",
     ]);
     expect(offers[4].priceSpecification).toEqual({
       minPrice: "1000",

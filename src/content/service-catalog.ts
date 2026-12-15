@@ -1,5 +1,5 @@
 import { CALENDAR_URL, buildWhatsAppHref } from "@/lib/constants";
-import { AUDIT_LIST_LABEL, SERVICES_PRICING } from "@/lib/pricing";
+import { AUDIT_FIRST_FIX_LABEL, SERVICES_PRICING } from "@/lib/pricing";
 
 /** Service path content and the icon-key seam consumed by the homepage adapter. */
 export type ServicePriceKey =
@@ -46,7 +46,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "roadmapAudit",
         tag: "90-Minute Working Session",
         description:
-          "An AI assessment for established, owner-led businesses: a paid deep dive that turns diagnosis into a scored roadmap for the workflows you run today. Three answers, ranked by payback: what to automate, what to buy, what to build. Plus a written report, a video walkthrough, and a blueprint you keep.",
+          "An AI assessment for established, owner-led businesses: 90 minutes on your actual workflows, ranked by payback. What to automate, what to buy, what to build, what to leave alone. Add the first fix and workflow number one goes live with me, credited toward going monthly.",
         features: [
           "90-minute deep discovery call",
           "Scored roadmap mapped to your actual workflows",
@@ -58,7 +58,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         ctaLink: "/audit",
         highlighted: false,
         icon: "Compass",
-        note: `Normally ${AUDIT_LIST_LABEL}. Launch pricing while the format is new.`,
+        note: `Or ${AUDIT_FIRST_FIX_LABEL} with first fix credited. Three ranked actions or you do not pay.`,
       },
       {
         name: "1-on-1 AI Guidance",
@@ -540,7 +540,7 @@ export const SERVICE_HUB_STEPS = [
 
 export const SERVICE_HUB_CTA = {
   title: "Map it before you build it",
-  description: "The Blueprint costs {price} while the format is new. If it names fewer than three ranked actions, you do not pay.",
+  description: "The Roadmap Audit costs {price}, or $999 (€849) with your first workflow fixed live and credited. If it names fewer than three ranked actions, you do not pay.",
 } as const;
 
 export const SERVICE_HUB_DESCRIPTION =
@@ -611,6 +611,13 @@ export function getServiceOfferSchemaItems(): ServiceOfferProjection[] {
       }
       return [item];
     }),
-  );
+  ).concat([
+    {
+      name: SERVICES_PRICING.roadmapFirstFix.name,
+      description: SERVICES_PRICING.roadmapFirstFix.description,
+      price: String(SERVICES_PRICING.roadmapFirstFix.priceUSD),
+      priceCurrency: SERVICES_PRICING.roadmapFirstFix.currency,
+    },
+  ]);
 }
 

@@ -10,7 +10,7 @@ import { BlurFade } from "@/components/ui/blur-fade";
 import { motion } from "motion/react";
 import { trackConversion, trackEvent } from "@/lib/analytics";
 import { CALENDAR_URL } from "@/lib/constants";
-import { AUDIT_PRICE_LABEL, AUDIT_LIST_LABEL } from "@/lib/pricing";
+import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL } from "@/lib/pricing";
 import { BookCallButton } from "@/components/ui/BookCallButton";
 import type { Archetype } from "@/lib/assessment/archetypes";
 import type { ScoreResult } from "@/lib/assessment/scoring";
@@ -175,8 +175,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
       {/* AI Roadmap Audit offer, the paid rung between this free result and
           the Self-Sufficiency Program. Sits after the primary CTA block so it
           never competes with the highest-intent action. No countdown, no fake
-          urgency (design principle 4): the price is honest launch pricing with
-          the anchor stated as plain text. */}
+          urgency (design principle 4): both doors stated as plain text. */}
       <BlurFade inView delay={0.35}>
         <div className="bg-canvas rounded-hp-xl border border-hairline-strong p-6 md:p-8 mb-10">
           <div className="flex items-start gap-4">
@@ -198,9 +197,9 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                 walkthrough, yours to keep. Implement it yourself, or with me.
               </p>
               <p className="text-sm text-graphite font-sans mb-6">
-                <span className="font-bold text-ink">{AUDIT_PRICE_LABEL}</span>{" "}
-                launch pricing (normally {AUDIT_LIST_LABEL}) while the format is
-                new.
+                <span className="font-bold text-ink">{AUDIT_PRICE_LABEL}</span>, or{" "}
+                {AUDIT_FIRST_FIX_LABEL} with your first workflow fixed live and credited
+                toward going monthly or a build. Three ranked actions or you do not pay.
               </p>
               <a
                 href="/audit"

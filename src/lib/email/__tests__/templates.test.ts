@@ -8,7 +8,7 @@ describe("assessment nurture ladder templates (Plan 008)", () => {
   it("audit offer email names the archetype, price, and intake URL", () => {
     const html = buildAuditOfferEmail({ archetypeName: "The Ready Builder" });
     expect(html).toContain("The Ready Builder");
-    expect(html).toContain("$297");
+    expect(html).toContain("$497");
     expect(html).toContain("normally $497");
     expect(html).toContain("/audit");
     expect(html).not.toContain("undefined");

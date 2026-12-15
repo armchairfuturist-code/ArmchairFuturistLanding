@@ -8,7 +8,7 @@ import { BlurFade } from "@/components/ui/blur-fade";
 import { Input } from "@/components/ui/input";
 import { trackConversion, trackEvent } from "@/lib/analytics";
 import { AUDIT_BOOKING_URL } from "@/lib/constants";
-import { AUDIT_PRICE_LABEL } from "@/lib/pricing";
+import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL } from "@/lib/pricing";
 import { readAssessmentResult } from "@/lib/assessment/result-session";
 import { useLeadCapture } from "@/lib/hooks/useLeadCapture";
 import { validateEmailField } from "@/lib/lead-capture";
@@ -32,6 +32,7 @@ interface FormValues extends Record<string, string> {
   triedFailed: string;
   biggestQuestion: string;
   availability: string;
+  auditTier: string;
 }
 
 const INITIAL: FormValues = {
@@ -46,6 +47,7 @@ const INITIAL: FormValues = {
   triedFailed: "",
   biggestQuestion: "",
   availability: "",
+  auditTier: "unsure",
 };
 
 const MAX_LENGTHS: Partial<Record<keyof FormValues, number>> = {
@@ -166,7 +168,7 @@ export default function AuditIntakeForm() {
           <p className="text-sm text-charcoal font-sans leading-relaxed mt-6">
             On the call we answer your biggest question, check the audit is the
             right move, and if it is, you get the payment link there.{" "}
-            {AUDIT_PRICE_LABEL} if we proceed. The blueprint is yours either way.
+            {AUDIT_PRICE_LABEL} for the roadmap, or {AUDIT_FIRST_FIX_LABEL} with first fix credited, if we proceed. The blueprint is yours either way.
           </p>
           <p className="text-xs text-graphite font-sans mt-4">
             Questions first?{" "}
@@ -402,6 +404,39 @@ export default function AuditIntakeForm() {
           onChange={(e) => setField("biggestQuestion", e.target.value)}
           aria-invalid={!!errors.biggestQuestion}
         />
+      </Field>
+
+      <Field
+        label="Which audit door are you leaning toward?"
+        helper="Not sure is a fine answer. The fit call decides."
+        htmlFor="audit-auditTier"
+      >
+        <div className="space-y-2">
+          {[
+            { value: "roadmap", label: `Roadmap ${AUDIT_PRICE_LABEL}` },
+            { value: "first-fix", label: `Roadmap + First Fix ${AUDIT_FIRST_FIX_LABEL}, credited` },
+            { value: "unsure", label: "Not sure yet" },
+          ].map((opt) => (
+            <label
+              key={opt.value}
+              className={`flex items-start gap-3 p-3 rounded-hp-lg border cursor-pointer transition-colors ${
+                values.auditTier === opt.value
+                  ? "border-hp-electric bg-hp-electric/5"
+                  : "border-hairline hover:border-hairline-strong"
+              }`}
+            >
+              <input
+                type="radio"
+                name="auditTier"
+                value={opt.value}
+                checked={values.auditTier === opt.value}
+                onChange={() => setField("auditTier", opt.value)}
+                className="mt-0.5 accent-hp-electric"
+              />
+              <span className="text-sm text-charcoal font-sans">{opt.label}</span>
+            </label>
+          ))}
+        </div>
       </Field>
 
       <Field

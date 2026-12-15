@@ -21,14 +21,19 @@ export type CurrencyCode = 'EUR' | 'USD';
 export const SERVICES_PRICING = {
   roadmapAudit: {
     name: "AI Roadmap Audit",
-    // Launch price. EUR charm-rounded at EUR_USD_RATE (297/1.17 ≈ 254 → 247).
-    priceUSD: 297,
-    priceEUR: 247,
-    listPriceUSD: 497,
-    listPriceEUR: 417,
+    priceUSD: 497,
+    priceEUR: 417,
     currency: "USD" as const,
     description:
       "A 90-minute working session that maps what to automate, buy, or build, scored against current-generation agents and tooling. Written report and video walkthrough, yours to keep.",
+  },
+  roadmapFirstFix: {
+    name: "AI Roadmap Audit + First Fix",
+    priceUSD: 999,
+    priceEUR: 849,
+    currency: "USD" as const,
+    description:
+      "Everything in the Roadmap Audit, plus the first ranked workflow fixed live within 14 days. Full $999 credited toward the first month of Done-With-You Monthly or a Custom AI Provisioning build started within 30 days.",
   },
   selfSufficiency: {
     name: "AI Self-Sufficiency Program",
@@ -265,7 +270,7 @@ export function formatServicePrice(
 
 /**
  * Canonical dual-label price strings. Policy (2026-08-31 critique): every
- * price on every surface shows both currencies, "$297 (€247)", so no
+ * price on every surface shows both currencies, "$497 (€417)", so no
  * surface depends on a toggle and no visitor sees a currency they didn't
  * choose. Format helpers here are the single source of truth for UI,
  * emails, FAQs, and schema.
@@ -281,16 +286,16 @@ export function formatDualRange(
   return `$${minUSD.toLocaleString('en-US')}–$${maxUSD.toLocaleString('en-US')} (€${minEUR.toLocaleString('en-US')}–€${maxEUR.toLocaleString('en-US')})`;
 }
 
-/** Roadmap Audit launch price, dual label. */
+/** Roadmap Audit price, dual label. */
 export const AUDIT_PRICE_LABEL = formatDualPrice(
   SERVICES_PRICING.roadmapAudit.priceUSD,
   SERVICES_PRICING.roadmapAudit.priceEUR,
 );
 
-/** Roadmap Audit list (anchor) price, dual label. */
-export const AUDIT_LIST_LABEL = formatDualPrice(
-  SERVICES_PRICING.roadmapAudit.listPriceUSD,
-  SERVICES_PRICING.roadmapAudit.listPriceEUR,
+/** Roadmap + First Fix price, dual label. */
+export const AUDIT_FIRST_FIX_LABEL = formatDualPrice(
+  SERVICES_PRICING.roadmapFirstFix.priceUSD,
+  SERVICES_PRICING.roadmapFirstFix.priceEUR,
 );
 
 /** Self-Sufficiency Program price, dual label. */

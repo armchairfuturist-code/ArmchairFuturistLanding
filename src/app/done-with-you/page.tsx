@@ -229,7 +229,8 @@ export default function DoneWithYouPage() {
           <Link href="/audit" className="underline">
             Roadmap Audit
           </Link>{' '}
-          if you want the ranked plan first.
+          if you want the ranked plan first. Started with Roadmap + First Fix in the
+          last 30 days? Your $999 is credited toward month one.
         </p>
 
         <h2 className={h2}>A retainer designed to end</h2>

@@ -10,7 +10,7 @@
 
 import { buildEmailWrapper, EMAIL_BRAND, escapeHtml } from '@/lib/email-utils';
 import { CALENDAR_URL, SITE_URL } from '@/lib/constants';
-import { AUDIT_PRICE_LABEL, AUDIT_LIST_LABEL, DIGITAL_IDENTITY_LABEL } from '@/lib/pricing';
+import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL, DIGITAL_IDENTITY_LABEL } from '@/lib/pricing';
 
 // ── Assessment ────────────────────────────────────────────────────────
 
@@ -259,7 +259,7 @@ export function buildAuditOfferEmail(data: { archetypeName: string }): string {
     </p>
     <a href="${SITE_URL}/audit" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Start the Roadmap Audit, ${AUDIT_PRICE_LABEL}</a>
     <p style="margin:16px 0 0;font-size:13px;color:${EMAIL_BRAND.mutedColor};">
-      Launch pricing (normally ${AUDIT_LIST_LABEL}) while the format is new.
+      Or ${AUDIT_FIRST_FIX_LABEL} with your first workflow fixed live, credited toward going monthly or a build within 30 days.
     </p>`;
 
   return buildEmailWrapper({
@@ -328,7 +328,7 @@ export function buildAuditConfirmationEmail(data: AuditConfirmationEmailData): s
     </p>
     <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book the 15-minute fit call</a>
     <p style="margin:24px 0 8px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      The audit: 90 minutes on your actual workflows, a scored roadmap ranked by time saved and revenue impact, written report plus video walkthrough. ${AUDIT_PRICE_LABEL} (normally ${AUDIT_LIST_LABEL}) while the format is new.
+      The audit: 90 minutes on your actual workflows, a scored roadmap ranked by time saved and revenue impact, written report plus video walkthrough. ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix credited.
     </p>
     <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
       The guarantee: if the audit doesn't map at least three concrete, ranked actions for your business, you don't pay.
