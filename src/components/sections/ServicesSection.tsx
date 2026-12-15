@@ -47,7 +47,7 @@ export default function ServicesSection() {
               </h2>
             </div>
             <p className="md:col-span-5 text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed md:text-right">
-              Build with me, or have me build it for you. Two paths sit side by side, and the choice comes down to who does the building.
+              Build with me, or have me build it for you. For established, owner-led businesses and small teams who are good at their business and new to AI. Two paths, one rule: process before AI, judgment after AI. The choice is who does the building.
             </p>
           </div>
         </BlurFade>
@@ -123,7 +123,7 @@ export default function ServicesSection() {
                         </ul>
                       </CardContent>
 
-                      <CardFooter className="px-6 pb-7 pt-4 mt-auto">
+                      <CardFooter className="px-6 pb-7 pt-4 mt-auto flex flex-col">
                         <Button
                           asChild
                           size="lg"
@@ -138,6 +138,9 @@ export default function ServicesSection() {
                             <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
                           </a>
                         </Button>
+                        {tier.priceKey === "customAiProvisioning" && (
+                          <p className="mt-3 text-center text-sm"><Link href="/custom-ai-provisioning" className="font-mono text-lc-sky hover:underline">See how access and handover work</Link></p>
+                        )}
                       </CardFooter>
                     </motion.div>
                   );
@@ -146,6 +149,20 @@ export default function ServicesSection() {
             </div>
           ))}
         </div>
+
+        <BlurFade inView>
+          <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
+            <h3 className="font-display text-2xl font-light text-lc-light mb-4">Temporary keys, permanent ownership.</h3>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">To fix a workflow inside your business, I need access to the systems it runs on. That is the honest part nobody puts on the sales page. So: a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything I built. I keep no copy of your data after handover. At exit we remove my access and rotate keys together.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">What stays with you is everything: the repo, the configs, the keys, the runbook, and the judgment to run the ship without me standing on the deck.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Certainty comes from the structure, not from a guarantee I cannot honestly make: scope and price fixed before we start, exit criteria agreed up front, and if it is not a fit, the free 15-minute call says so before money moves.</p>
+            <p className="text-sm text-lc-ink/75 font-sans mb-6">Maria, a client in Braga: &quot;taught us to run the tools ourselves. He is helping us not to depend on him in the future.&quot;</p>
+            <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
+              <Link href="/custom-ai-provisioning" className="text-lc-sky hover:underline">How a build runs</Link>
+              <Link href="/audit" className="text-lc-sky hover:underline">Start with the audit</Link>
+            </p>
+          </div>
+        </BlurFade>
 
         <BlurFade inView>
           <div className="mt-16 flex flex-col md:flex-row md:items-center md:justify-between gap-6 lc-dark-frame px-6 py-8 md:px-10 text-left">
@@ -170,7 +187,9 @@ export default function ServicesSection() {
         <BlurFade inView>
           <div className="mx-auto mt-14 max-w-2xl space-y-4 text-center">
             <p className="text-base text-lc-ink/80 font-sans">
-              If you need the systems built for you, start with the{" "}
+              Not sure where to start? The{" "}
+              <Link href="/audit" className="font-mono text-lc-sky hover:underline">audit</Link>
+              {" "}ranks it before you commit to building anything. Or browse the{" "}
               <Link href="/services" className="font-mono text-lc-sky hover:underline">
                 build catalog
               </Link>

@@ -38,14 +38,14 @@ export const SERVICE_PATHS: ServicePath[] = [
     title: "We Do It Together",
     kicker: "Build the literacy to do it yourself",
     description:
-      "We work on the live work already on your desk, so the learning survives the trip back to the office. Session packs build literacy. The Self-Sufficiency Program turns that literacy into an AI-powered business.",
+      "Done-with-you AI consulting, on the live work already on your desk, so the learning survives the trip back to the office. Session packs build literacy and judgment. When a pack ends and the work keeps coming, we keep going one workflow at a time until the judgment is yours. You never need me in the room to run what we built.",
     tiers: [
       {
         name: SERVICES_PRICING.roadmapAudit.name,
         priceKey: "roadmapAudit",
         tag: "90-Minute Working Session",
         description:
-          "A paid deep dive that turns the diagnosis into a scored roadmap for the workflows you run today. Three answers, ranked by payback: what to automate, what to buy, what to build. Plus a written report, a video walkthrough, and a blueprint you keep.",
+          "An AI assessment for established, owner-led businesses: a paid deep dive that turns diagnosis into a scored roadmap for the workflows you run today. Three answers, ranked by payback: what to automate, what to buy, what to build. Plus a written report, a video walkthrough, and a blueprint you keep.",
         features: [
           "90-minute deep discovery call",
           "Scored roadmap mapped to your actual workflows",
@@ -64,7 +64,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "guidanceRange",
         tag: "5, 10 and 20 packs",
         description:
-          "Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room; most clients get there in eight to ten weeks. Most people start with five and scale up once they know what the work asks.",
+          "Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room; most clients get there in eight to ten weeks. Most people start with five and scale up once they know what the work asks. Most owners start here, then bring the next workflow.",
         features: [
           "60-minute 1-on-1 video sessions",
           "From understanding to agency to action",
@@ -106,7 +106,7 @@ export const SERVICE_PATHS: ServicePath[] = [
     title: "I Do It For You",
     kicker: "Production-ready AI, built and shipped",
     description:
-      "When you need a working system, I provision the servers, install the agents, connect the tools, and hand over a system you own.",
+      "Done-for-you AI implementation, built done-with-you. Running a profitable business that predates the AI hype? Good. You are exactly who this works for. We fix the boring leaks first, then hand over a system you own and can run without me.",
     tiers: [
       {
         name: SERVICES_PRICING.digitalIdentity.name,
@@ -131,14 +131,14 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "customAiProvisioning",
         tag: "1–2 Weeks",
         description:
-          "A private AI command center, delivered: custom workflows, agent installs (OpenClaw, Hermes), API, calendar, and email integrations, on secure infrastructure. Open standard, so nothing locks you in.",
+          "One system live in 1 to 2 weeks, starting where established businesses actually leak: enquiries answered while they are still warm (speed to lead), the same customer questions answered from your own documents (knowledge system), intake sorted before it eats your morning. Agent last, not first: the agent is only as good as the process and data under it. Open standard, so nothing locks you in.",
         features: [
-          "Custom business workflows",
-          "Agent installation (OpenClaw, Hermes)",
-          "Private AI command center",
+          "Speed-to-lead replies, in your voice, human approved",
+          "Knowledge system from your own documents",
+          "Intake and inbox triage, with checkpoints where a person decides",
+          "Custom workflows and agent installation when the process earns it",
           "Calendar, email, and tool integrations",
-          "Open-standard stack, no lock-in",
-          "You own the infrastructure",
+          "You own the repo, configs, keys, and runbook",
         ],
         cta: "Request a Build",
         // A request is a message, not an appointment. This used to send the
@@ -149,7 +149,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         ),
         highlighted: false,
         icon: "Wrench",
-        note: "Scope and price finalized in a 30-min fit call",
+        note: "Scope and final price set before the build starts. Temporary keys, permanent ownership.",
       },
     ],
   },
