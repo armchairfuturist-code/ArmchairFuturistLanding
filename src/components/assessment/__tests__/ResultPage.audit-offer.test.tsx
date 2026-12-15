@@ -34,7 +34,7 @@ describe("ResultPage audit offer (Plan 008)", () => {
     const stalled = archetypes.find((a) => a.name === "The Stalled Executive");
     render(<ResultPage archetype={stalled!} scores={scores} />);
     expect(screen.getByText(/\$497/)).toBeInTheDocument();
-    expect(screen.getByText(/normally \$497/i)).toBeInTheDocument();
+    expect(screen.getByText(/\$999/)).toBeInTheDocument();
     expect(screen.queryByText(/hours left/i)).toBeNull();
     expect(screen.queryByText(/ends (in|soon|today)/i)).toBeNull();
   });
