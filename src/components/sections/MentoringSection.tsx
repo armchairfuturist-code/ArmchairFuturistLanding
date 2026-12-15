@@ -119,9 +119,9 @@ export default function MentoringSection() {
           </h2>
           <p className="text-charcoal text-base md:text-lg max-w-2xl leading-relaxed">
             Most training hands you tools and leaves the room. This is a
-            partnership: we build the mental models, test them on your live
-            work, and you leave with judgment you keep and a bigger idea of
-            what the business could become.
+            partnership: we build the mental models and test them on your live
+            work. You leave with judgment you keep, and a bigger idea of what
+            the business could become.
           </p>
         </div>
 

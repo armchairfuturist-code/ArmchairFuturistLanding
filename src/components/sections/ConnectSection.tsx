@@ -98,8 +98,8 @@ export default function ConnectSection() {
           </motion.div>
           <p className="mt-5 text-base text-lc-ink/80 max-w-xl mx-auto">
             I answer these myself, usually within hours. No pitch. Most
-            clients are self-sufficient in eight to ten weeks, so this call is
-            step one or a pointer elsewhere.
+            clients are self-sufficient in eight to ten weeks, so this call is a first step,
+            or a pointer somewhere else.
           </p>
           <p className="mt-4 text-base text-lc-ink/80">
             If you are not sure yet,{" "}
@@ -144,8 +144,7 @@ export default function ConnectSection() {
                     <p className="text-lc-light font-medium text-lg">
                       Message received.
                     </p>
-                    <p className="mt-1.5 text-base text-lc-ink/85">A reply from me, with no pitch attached to it.</p>
-                    <p className="mt-4 font-mono text-base text-lc-sky">Received. I reply to every note.</p>
+                    <p className="mt-1.5 text-base text-lc-ink/85">I reply to every note myself, usually within hours. No pitch.</p>
                   </motion.div>
                 ) : (
                   <motion.form

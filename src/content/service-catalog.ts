@@ -68,7 +68,7 @@ export const SERVICE_PATHS: ServicePath[] = [
           "Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room; most clients get there in eight to ten weeks. Most people start with five and scale up once they know what the work asks. Most owners start here, then bring the next workflow.",
         features: [
           "60-minute 1-on-1 video sessions",
-          "From understanding to agency to action",
+          "From first steps to working on your own",
           "Custom to your role and goals",
           "Recording + follow-up notes",
           "Flexible scheduling",
@@ -238,7 +238,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Context Layer",
         content:
-          "One place for data, SOPs, and workflows. It replaces 20 disconnected tools as the reference point. Staff checks here first. The system becomes the single truth for every process decision, when a question arises, the team searches the knowledge base before asking a person or guessing from memory.",
+          "One place for data, SOPs, and workflows, replacing 20 disconnected tools as the reference point. Staff check here first. When a question arises, the team searches the knowledge base before asking a person or guessing from memory, so one system becomes the record for every process decision.",
       },
       {
         title: "Data Consolidation",
@@ -248,7 +248,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Company Rollout",
         content:
-          "Once the foundation is live, we connect it to your CRM, shared drives, and internal SOPs so every team member works from the same source. Staff stop putting client data into personal accounts because the company account has what they need and the guardrails to keep it safe. This is where most companies stall: they build a great pilot but can't get their team to adopt it consistently. We handle both: the tech and the change management.",
+          "Once the foundation is live, we connect it to your CRM, shared drives, and internal SOPs so every team member works from the same source. Staff stop putting client data into personal accounts because the company account has what they need and the guardrails to keep it safe. This is where most companies stall: they build a great pilot but can't get their team to adopt it consistently. We handle both the technology and the change management.",
       },
       {
         title: "Internal Knowledge Base",
@@ -308,7 +308,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Pipeline Automation",
         content:
-          "New deals enter, enrich, and flag when they sit too long. Nothing sits untouched.",
+          "New deals enter, get enriched, and flag when they sit too long. Nothing goes untouched.",
       },
       {
         title: "Document Generation",
@@ -328,7 +328,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Billing Reconciliation",
         content:
-          "The system matches actual work delivered against contracted scope before invoices go out. You see exactly what to bill and why, line by line. This catches scope creep and duplicate charges before they leak revenue, and produces a reconciliation report that clients can audited against their own records.",
+          "The system matches actual work delivered against contracted scope before invoices go out. You see exactly what to bill and why, line by line. This catches scope creep and duplicate charges before they leak revenue, and produces a reconciliation report clients can check against their own records.",
       },
     ],
     keep:
@@ -385,7 +385,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "ROI Observability",
         content:
-          "Baselines measured before the build, live dashboard after. Leadership sees what each AI dollar returns with source-traced numbers from CRM, ERP, and accounting. No guesswork, just proof that travels up the org chart.",
+          "We measure baselines before the build and give you a live dashboard after. Leadership sees what each AI dollar returns, with source-traced numbers from CRM, ERP, and accounting.",
       },
     ],
     keep:
@@ -491,8 +491,8 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
   {
     "name": "Speed-to-Lead Reply System",
     "priceLabel": "$1,000 to $1,500 (\u20ac850 to \u20ac1,275). One system live in 1 to 2 weeks.",
-    "description": "Enquiries answered while they are still warm. Replies drafted in your voice from your own offers and answers, with a human approve step before anything sends. You stay the person replying. You just stop replying three hours late.",
-    "ships": "Ships: one enquiry channel wired, reply drafts in your voice, approve-from-your-phone step, runbook entry, training at handoff.",
+    "description": "Enquiries answered while they are still warm. Replies drafted in your voice from your own offers and answers, with a human approval step before anything sends. You stay the person replying. You just stop replying three hours late.",
+    "ships": "Ships: one enquiry channel wired, reply drafts in your voice, approval from your phone, runbook entry, training at handoff.",
     "keys": "Keys: temporary, named, least-privilege, revocable by you.",
     "fromLabel": "from $1,000",
     "pricingKey": "speedToLead"
@@ -509,7 +509,7 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
   {
     "name": "Knowledge System From Your Documents",
     "priceLabel": "$1,500 to $3,000 (\u20ac1,275 to \u20ac2,550). Scoped by document mess, scored in the audit first if the mess is large.",
-    "description": "The same customer and team questions, answered from your own documents, with the source shown. Where the documents do not answer, the system says so instead of inventing. That sentence is the difference between a knowledge system and a confident liar with your logo on it.",
+    "description": "The same customer and team questions, answered from your own documents, with the source shown. Where the documents do not answer, the system says so instead of inventing. That is the difference between a knowledge system and a confident liar with your logo on it.",
     "ships": "Ships: your documents structured as one source of truth, answer system with citations, gap list of questions your documents cannot answer yet, runbook, training at handoff.",
     "keys": "Keys: temporary, named, least-privilege, revocable by you. Your documents stay yours. No copy retained after handover.",
     "fromLabel": "from $1,500",
@@ -573,7 +573,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
   { question: "Do I have to give you the keys to my business for a build?", answer: "Only the keys the build needs, temporarily. You invite a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything built. At handover we remove my access and rotate keys together, on a checklist you keep. Temporary keys, permanent ownership." },
   { question: "What does it cost to keep a system running after handover?", answer: "Your own tool and model bills, named in the runbook before anything connects, so there are no surprise subscriptions. There is no percentage-of-build maintenance retainer here. If you want me back, Done-With-You Monthly covers upkeep plus the next workflow, month to month, cancel anytime. Your team owns the system either way." },
   { question: "What if the build needs more than the menu range?", answer: "Then we phase it, in writing, before money moves. Phase one ships live inside the band at fixed price. Phase two scopes from what phase one proved on your live work, not from a sales estimate. If the honest answer is do not build this yet, the fit call or the audit says so first." },
-  { question: "Is a custom skill the same as a prompt pack?", answer: "No. A prompt is a sentence you rent. A skill is a procedure your team owns: inputs, checks, examples, and what done means, tested on your real routine and stored in your repo. When the model changes next quarter, the procedure survives. That is the whole point of building it properly once." },
+  { question: "Is a custom skill the same as a prompt pack?", answer: "No. A prompt is a sentence you rent. A skill is a procedure your team owns: inputs, checks, examples, and what done means, tested on your real routine and stored in your repo. When the model changes next quarter, the procedure survives." },
   { question: "Will my non-technical team actually use this?", answer: "That is the design constraint, not an afterthought. We build on the live work already on their desks, in plain language, with checkpoints where a person decides. They watch it go in, run it with me, then run it without me. Training closes every handoff. Nobody gets a login and a shrug." },
 ];
 
@@ -594,7 +594,7 @@ export const SERVICE_HUB_STATS = {
 export const SERVICE_HUB_TRAINING = {
   title: "Team Adoption Training",
   description:
-    "Staff use the system in live work, not in a slide deck. Logins mean nothing until the work moves. Training runs inside every build until it moves.",
+    "Staff learn the system on live work, not in a slide deck. A login counts for nothing until the work moves to the new system, so training runs inside every build.",
   href: "/how-i-work",
   linkLabel: "How I work",
 } as const;

@@ -173,11 +173,11 @@ export default function CaseStudiesPage() {
               Case Studies
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
-              Real results from organizations that partnered with Alex Myers to bridge the{' '}
+              Results from organizations that worked with Alex Myers to close the{' '}
               <Link href="/concepts/accountability-gap" className="text-primary font-semibold hover:underline">
                 Accountability Gap
               </Link>{' '}
-              and achieve measurable AI adoption success.
+              and put AI adoption to work.
             </p>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <RefreshCw className="w-4 h-4" />
@@ -268,8 +268,8 @@ export default function CaseStudiesPage() {
               Your Case Study Starts With a Call
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Book a free 15-minute strategy call. Alex will identify where your AI systems 
-              are leaking value and what results you could achieve.
+              Book a free 15-minute strategy call. Alex will look at where your AI work 
+              loses value and what results are possible.
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">

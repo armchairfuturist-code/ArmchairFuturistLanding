@@ -24,7 +24,7 @@ export default function CommunityAnchor() {
       <div className="relative container mx-auto px-4 md:px-6 py-16 md:py-20 max-w-4xl">
         <p className="inline-flex items-center gap-2 font-mono text-sm  text-lc-sky mb-3">
           <Users className="h-3.5 w-3.5" aria-hidden="true" />
-          In the room, not just in front of it
+          In the room
         </p>
         <h2 className="font-display text-display font-medium mb-4">
           I host Braga AI Builders
@@ -40,8 +40,8 @@ export default function CommunityAnchor() {
           >
             Subvisual
           </a>
-          : locals using AI to solve real problems and help each other move
-          faster. Nobody needs to arrive advanced, only curious.
+          : locals using AI on real problems and helping each other out.
+          Nobody needs to arrive advanced, only curious.
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
           <Button asChild variant="navy">

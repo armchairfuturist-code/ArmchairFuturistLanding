@@ -82,7 +82,7 @@ export default function AiMentoringPage() {
           {COACHING_PACKAGES.map((pkg) => (
             <section key={pkg.id} className="lc-card-frame p-6">
               <h2 className="font-display text-xl font-medium text-ink mb-1">
-                {pkg.name} — {packLabel(pkg.id)}
+                {pkg.name} · {packLabel(pkg.id)}
               </h2>
               <p className="text-charcoal font-sans leading-relaxed mb-3">{pkg.description}</p>
               <ul className="list-disc pl-5 text-charcoal font-sans space-y-1">

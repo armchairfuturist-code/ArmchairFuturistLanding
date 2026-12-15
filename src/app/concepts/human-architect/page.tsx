@@ -41,15 +41,15 @@ const relatedConcepts = [
 const keyPoints = [
   {
     title: 'The Definition',
-    content: 'A Human Architect is the person assigned to translate AI output into business outcome. They are not the AI user, the AI builder, or the AI buyer. Their job is to ensure that what the AI produces actually gets used: it reaches a decision, drives an action, and connects to a measurable result. Without this role, the Accountability Gap stays open.'
+    content: 'A Human Architect is the person assigned to turn AI output into a business result. They are not the AI user, the AI builder, or the AI buyer. Their job is to make sure what the AI produces gets used: it reaches a decision, drives an action, and connects to a measurable result. Without this role, the Accountability Gap stays open.'
   },
   {
     title: 'Why the Role Exists',
-    content: 'The Human Architect closes the gap between AI output and business outcome. Most companies deploy AI tools and assume usage equals value. It does not. Research on Generative Engine Optimization (GEO) confirms that without structured ownership, information decays into noise (Princeton KDD 2024). AI output arrives in a dashboard, a Slack thread, or an email. Someone must own what happens next: review, route, decide, action, and close the loop. When no one owns that path, the output stalls. The Human Architect owns the path.'
+    content: 'The Human Architect closes the gap between AI output and business outcome. Most companies deploy AI tools and assume usage equals value. It does not. AI output arrives in a dashboard, a Slack thread, or an email. Someone must own what happens next: review, route, decide, act, and close the loop. When no one owns that path, the output stalls. The Human Architect owns the path.'
   },
   {
     title: 'Where to Find Them',
-    content: 'The best Human Architects are usually existing operators who already sit between teams, tools, and decisions. They are not the most senior leader and not the most junior. They are the people who already translate between functions (product to sales, ops to finance, customer to engineering). Psychology-Led Adoption profiles identify them through behavior, not job title.'
+    content: 'The best Human Architects are usually existing operators who already sit between teams, tools, and decisions, often mid-level people who translate between functions (product to sales, ops to finance, customer to engineering). Psychology-Led Adoption profiles identify them through behavior, not job title.'
   },
   {
     title: 'How to Set Them Up',
@@ -207,7 +207,7 @@ export default function HumanArchitectPage() {
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
-                What It&apos;s NOT
+                What it is not
               </h3>
               <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
                 <li>A new VP or C-suite hire: best done by an existing operator with cross-functional reach</li>

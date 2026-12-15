@@ -52,7 +52,7 @@ export const SERVICES_PRICING = {
     priceEUR: 199,
     currency: "USD" as const,
     description:
-      "Interview-ready digital identity site that translates your LinkedIn, resume, and social links into one professional platform you own. Delivered in 2–4 days.",
+      "An interview-ready site that brings your LinkedIn, resume, and social links together in one place you own. Delivered in 2–4 days.",
   },
   customAiProvisioning: {
     name: "Custom AI Provisioning",
@@ -84,13 +84,13 @@ export const SERVICES_PRICING = {
     description:
       "Everything in Core, plus a build block between sessions where Alex builds the agreed piece on temporary keys, and priority async. Month to month, cancel anytime.",
   },
-  speedToLead: { name: "Speed-to-Lead Reply System", priceUSD: 1000, maxPriceUSD: 1500, minPriceUSD: 1000, minPriceEUR: 850, maxPriceEUR: 1275, priceEUR: 850, currency: "USD" as const, description: "Enquiry replies drafted in the owner voice with a human approve step, one channel wired, runbook and training at handoff." },
+  speedToLead: { name: "Speed-to-Lead Reply System", priceUSD: 1000, maxPriceUSD: 1500, minPriceUSD: 1000, minPriceEUR: 850, maxPriceEUR: 1275, priceEUR: 850, currency: "USD" as const, description: "Enquiry replies drafted in your voice with a human approval step, one channel wired, runbook and training at handoff." },
   intakeTriage: { name: "Intake Triage", priceUSD: 1000, maxPriceUSD: 2000, minPriceUSD: 1000, minPriceEUR: 850, maxPriceEUR: 1700, priceEUR: 850, currency: "USD" as const, description: "Intake classified, routed, and drafted where a draft helps, with checkpoints where a person decides." },
-  knowledgeSystem: { name: "Knowledge System From Your Documents", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "Answers from the business own documents with sources shown and gaps named instead of invented." },
+  knowledgeSystem: { name: "Knowledge System From Your Documents", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "Answers from the business's own documents, with sources shown and gaps named instead of invented." },
   customSkill: { name: "Custom Skill", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "One repeat routine turned into a skill file the team owns: inputs, checks, examples, and what done means." },
-  processRedesign: { name: "Process Redesign, Then Automation", priceUSD: 2000, maxPriceUSD: 4000, minPriceUSD: 2000, minPriceEUR: 1700, maxPriceEUR: 3400, priceEUR: 1700, currency: "USD" as const, description: "Map how work actually moves, cut steps that should not exist, automate what survived, first automation live." },
+  processRedesign: { name: "Process Redesign, Then Automation", priceUSD: 2000, maxPriceUSD: 4000, minPriceUSD: 2000, minPriceEUR: 1700, maxPriceEUR: 3400, priceEUR: 1700, currency: "USD" as const, description: "Map how work actually moves, cut steps that should not exist, and automate what survived until the first automation is live." },
   websiteThatGetsSeen: { name: "Website That Gets Seen", priceUSD: 1000, priceEUR: 850, currency: "USD" as const, description: "A website that says what you do, in your voice, built to be found by people and cited by AI answers. Fixed quote after a fit call." },
-  fullProvisioning: { name: "Full Custom AI Provisioning", priceUSD: 3000, maxPriceUSD: 5000, minPriceUSD: 3000, minPriceEUR: 2550, maxPriceEUR: 4250, priceEUR: 2550, currency: "USD" as const, description: "Multiple systems and integrations, agent installation when the process earns it, phased above $5,000." },
+  fullProvisioning: { name: "Full Custom AI Provisioning", priceUSD: 3000, maxPriceUSD: 5000, minPriceUSD: 3000, minPriceEUR: 2550, maxPriceEUR: 4250, priceEUR: 2550, currency: "USD" as const, description: "Multiple systems and integrations, with agent installation when the process earns it. Larger builds are phased above $5,000." },
   speakingFacilitation: {
     name: "Executive Roundtables & Workshops",
     currency: "USD" as const,

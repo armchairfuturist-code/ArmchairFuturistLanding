@@ -41,7 +41,7 @@ const relatedConcepts = [
 const keyPoints = [
   {
     title: 'The Principle',
-    content: 'Most AI adoption efforts fail because they address technology barriers first. But the real blockers are human: fear of obsolescence, loss of status, uncertainty about new roles, and organizational antibodies that attack change. Psychology-Led Adoption flips the sequence: address human barriers before technical ones.'
+    content: 'Most AI adoption efforts start with the technology. The real blockers are human: fear of obsolescence, loss of status, uncertainty about new roles, and an organization that resists change. Psychology-Led Adoption flips the order and addresses the human barriers first.'
   },
   {
     title: 'The Method',
@@ -53,7 +53,7 @@ const keyPoints = [
   },
   {
     title: 'The Outcome',
-    content: 'Organizations that use Psychology-Led Adoption see 3x faster adoption because change propagates through natural advocates rather than forced mandates. Resistance doesn\'t disappear; it gets addressed through structural roles and clear decision rights.'
+    content: 'Organizations that use Psychology-Led Adoption see 3x faster adoption because change moves through natural advocates rather than forced mandates. Resistance doesn\'t disappear; it gets addressed through structural roles and clear decision rights.'
   }
 ];
 
@@ -239,7 +239,7 @@ export default function PsychologyLedAdoptionPage() {
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
-                What It\'s NOT
+                What it is not
               </h3>
               <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
                 <li>Change management consulting with a psychology veneer</li>

@@ -49,11 +49,11 @@ const keyPoints = [
   },
   {
     title: 'The Opportunity',
-    content: 'Most organizations try to drive AI adoption from the top down: a mandate, training program, or technology rollout. This fights organizational antibodies and takes months. Results Thinkers bypass resistance by modeling success for peers. Adoption spreads through their networks, not through mandates.'
+    content: 'Most organizations drive AI adoption from the top down with a mandate, a training program, or a technology rollout. That fights the organization\'s resistance and takes months. Results Thinkers show their peers what works. Adoption spreads through their networks instead of through mandates.'
   },
   {
     title: 'The Method',
-    content: 'Psychology-Led Adoption uses data-driven profiling to identify your Results Thinkers. They get put on change leadership teams, given early access to tools, and supported to experiment. Their peers see results (real outcomes, not theoretical potential), and resistance drops naturally.'
+    content: 'Psychology-Led Adoption uses data-driven profiling to identify your Results Thinkers. They get put on change leadership teams, given early access to tools, and supported to experiment. Their peers see real results, not theoretical potential, and resistance drops on its own.'
   }
 ];
 
@@ -222,12 +222,12 @@ export default function ResultsThinkersPage() {
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
-                What It\'s NOT
+                What it is not
               </h3>
               <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
-                <li>A personality type or permanent trait: it\'s observable behavior in context</li>
+                <li>A personality type or permanent trait: it&apos;s observable behavior in context</li>
                 <li>An excuse to ignore everyone else: Process Guardians need structural roles</li>
-                <li>Only for technical people: it\'s about orientation to uncertainty, not tools</li>
+                <li>Only for technical people: it&apos;s about orientation to uncertainty, not tools</li>
                 <li>A hiring criterion: you find them inside your organization</li>
               </ul>
             </div>
@@ -241,7 +241,7 @@ export default function ResultsThinkersPage() {
               </h3>
               <p className="text-primary-foreground/90 mb-6 max-w-xl mx-auto">
                 Take our free AI Readiness Assessment to discover your archetype. 
-                Results Thinkers aren\'t born; they\'re identified through their approach to uncertainty.
+                Results Thinkers aren&apos;t born; they&apos;re identified through their approach to uncertainty.
               </p>
               <Button asChild size="lg" variant="secondary" className="font-bold w-full sm:w-auto whitespace-normal sm:whitespace-nowrap">
                 <Link href="/assessment">Take the Free Assessment</Link>

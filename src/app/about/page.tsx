@@ -347,7 +347,7 @@ export default function AboutPage() {
                 Bring Your AI Adoption Questions
               </h2>
               <p className="text-lg text-foreground/80 font-sans mb-8 max-w-2xl mx-auto">
-                Schedule a free 15-minute strategy call to discuss your AI adoption challenges and opportunities.
+                A free 15-minute call about where AI fits in your work.
               </p>
               <p className="text-sm text-charcoal mb-6 max-w-xl mx-auto">
                 Or read first: <a href="/speaking" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">how I run executive roundtables</a>,

@@ -95,7 +95,7 @@ export default function SubstackSection({
           viewport={{ once: true }}
           transition={{ duration: 0.28, delay: 0.12 }}
         >
-          <h3 className="text-xl font-normal font-heading text-ink mb-6 leading-snug">Recent Issues</h3>
+          <h3 className="text-xl font-normal font-heading text-ink mb-6 leading-snug">Recent issues</h3>
 
           {loading && (
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite" aria-busy="true">

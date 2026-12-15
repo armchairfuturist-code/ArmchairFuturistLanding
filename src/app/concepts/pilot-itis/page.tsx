@@ -54,7 +54,7 @@ const keyPoints = [
   },
   {
     title: 'The Cure',
-    content: 'Three things break the pilot-only pattern. First, name the production owner before the pilot launches, not after. Second, design the pilot with production constraints in mind: existing tools, real data, real workflows, real users. Third, fund the transition as a separate workstream with its own timeline. Pilots that ship to production have a Human Architect and protected transition runway.'
+    content: 'Three things break the pilot-only pattern: name the production owner before the pilot launches, design the pilot around production constraints (existing tools, real data, real workflows, real users), and fund the transition as its own workstream with its own timeline. Pilots that ship to production have a Human Architect and protected transition runway.'
   }
 ];
 
@@ -122,7 +122,7 @@ export default function PilotItisPage() {
               Pilot-itis
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
-              The disease where AI pilots launch with fanfare, demonstrate value in isolation,
+              The disease where AI pilots launch, prove value in isolation,
               and never scale. 67% of AI initiatives never make it past the pilot stage.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -199,7 +199,7 @@ export default function PilotItisPage() {
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
-                What It&apos;s NOT
+                What it is not
               </h3>
               <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
                 <li>A failure of the AI tool: the pilot proved the tool works</li>

@@ -31,8 +31,8 @@ export const archetypes: Archetype[] = [
     headline: 'You know AI matters. Your organization doesn\'t move.',
     diagnosis: [
       'You see the wave coming. You\'ve probably been talking about it for a year or more. But every time you push for action, the same thing happens: committees form, pilots launch, reports get written, and nothing changes. The organization treats AI adoption like a risk to manage instead of a direction to commit to.',
-      'This isn\'t a technology problem. It\'s an organizational inertia problem disguised as due diligence. The pilots aren\'t failing because the tools are wrong. They\'re failing because nobody has the authority or the framework to say "this is how we work now" and follow through.',
-      'You need someone who speaks both languages: organizational design and AI logic. Not a vendor pitch. Not another strategy deck. A working session that ends with decisions, not recommendations.',
+      'The obstacle is organizational inertia disguised as due diligence. The pilots do not fail because the tools are wrong. They fail because nobody has the authority or the framework to say "this is how we work now" and follow through.',
+      'You need someone who speaks both languages, organizational design and AI logic, and a working session that ends with decisions rather than another strategy deck.',
     ],
     primaryCta: {
       label: 'Book Free Strategy Call',
@@ -86,7 +86,7 @@ export const archetypes: Archetype[] = [
       },
       {
         question: 'How can a curious professional build AI readiness?',
-        answer: 'Stop trying to track every tool and start building a mental model for evaluating which ones matter to your specific context. AI Guidance with Alex Myers provides a structured framework for moving from overwhelmed consumer to confident decision-maker.',
+        answer: 'Stop trying to track every tool and start building a mental model for judging which ones matter to your work. AI Guidance with Alex Myers gives you a structured way to move from overwhelmed consumer to someone who can decide.',
       },
       {
         question: 'What services help professionals who feel overwhelmed by AI?',
@@ -101,7 +101,7 @@ export const archetypes: Archetype[] = [
     name: 'The Ready Builder',
     headline: 'You know what you need. You need someone to build it.',
     diagnosis: [
-      'You\'ve done the thinking. You have a vision for how AI fits into your work or your business. What\'s missing isn\'t more strategy sessions or another course. It\'s execution capacity: someone who can take your vision and turn it into a specific, working deliverable.',
+      'You\'ve done the thinking. You have a vision for how AI fits into your work or your business. What\'s missing is execution capacity: someone who can take your vision and turn it into a specific, working deliverable.',
       'Maybe it\'s a professional identity that matches where you\'re headed. Maybe it\'s a custom AI workflow that automates the parts of your job that don\'t need you. Either way, you\'re past the exploration phase. You know what you want; you need the right partner to build it.',
       'The good news: you\'re the easiest person to help, because you\'ve already done the hard part. You\'ve made the decision. Now it\'s about execution.',
     ],
@@ -120,7 +120,7 @@ export const archetypes: Archetype[] = [
       },
       {
         question: 'How can a ready builder take the next step with AI?',
-        answer: `Start with a specific deliverable. The Digital Identity Landing Page (${DIGITAL_IDENTITY_LABEL}) is the fastest way to get a tangible result: a professional site that reflects where you\'re going, delivered in 2–4 days. For larger projects, Custom AI Provisioning builds private AI workflows tailored to your business.`,
+        answer: `Start with a specific deliverable. The Digital Identity Landing Page (${DIGITAL_IDENTITY_LABEL}) is the fastest way to get a tangible result: a professional site that reflects where you\'re going, delivered in 2–4 days. For larger projects, Custom AI Provisioning builds private AI workflows for your business.`,
       },
       {
         question: 'What services are available for people ready to build with AI?',
@@ -135,7 +135,7 @@ export const archetypes: Archetype[] = [
     name: 'The Overwhelmed Leader',
     headline: 'You see it clearly. Your organization is frozen.',
     diagnosis: [
-      'This is the hardest place to be. You\'re not confused about AI. You understand what needs to happen. But your organization can\'t metabolize the change. Every initiative gets watered down by consensus. Every timeline gets stretched by "stakeholder alignment." The gap between your clarity and your org\'s readiness is exhausting.',
+      'This is the hardest place to be. You\'re not confused about AI; you understand what needs to happen. But your organization cannot absorb the change. Every initiative gets watered down by consensus. Every timeline gets stretched by "stakeholder alignment." The gap between your clarity and your organization\'s readiness is exhausting.',
       'The bottleneck isn\'t technical and it isn\'t strategic. It\'s cultural. The organization is optimized for stability, and AI adoption requires instability. You can\'t solve this with a better tool selection process or a more compelling business case. You need to change how the organization relates to change itself.',
       'This is transformation work, not tool selection. It requires someone who understands group dynamics, organizational inertia, and how to create the conditions where committed action becomes possible.',
     ],
@@ -163,7 +163,7 @@ export const archetypes: Archetype[] = [
 
       {
         question: 'What services help leaders dealing with organizational AI resistance?',
-        answer: 'A strategy call is the fastest way to diagnose your specific situation. For sustained transformation, the AI Self-Sufficiency Program is an 8-week build sprint designed for organizations stuck between AI awareness and AI action, you finish with a launched AI-powered offering, not just notes from sessions.',
+        answer: 'A strategy call is the fastest way to diagnose your specific situation. For sustained transformation, the AI Self-Sufficiency Program is an 8-week build sprint for organizations stuck between AI awareness and AI action. You finish with a launched AI-powered offering, not just notes from sessions.',
       },
     ],
     metaTitle: 'AI Readiness: The Overwhelmed Leader',

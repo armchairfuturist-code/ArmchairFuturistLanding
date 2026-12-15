@@ -26,10 +26,10 @@ export const CASE_STUDIES: CaseStudy[] = [
     index: "01",
   },
   {
-    title: "Frictionless Service Purchase Flow",
+    title: "Two-Step Service Purchase Flow",
     client: "Consulting & Advisory Practice",
     problem:
-      "People who were ready to buy gave up during booking. The payment backend took several steps, there was no live chat, and anything complex went unanswered until the next day, so revenue walked away at the checkout.",
+      "People who were ready to buy gave up during booking. The payment backend took several steps, there was no live chat, and anything complex went unanswered until the next day, so people left without buying.",
     solution:
       "We cut the purchase flow to two steps and added a chatbot for pricing questions, service comparisons, and booking, then connected the payment backend so a buyer completes the whole thing in one click.",
     patterns: [
@@ -44,7 +44,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     title: "Automated Meeting-to-Action Pipeline",
     client: "Remote Operations Team",
     problem:
-      "The team met weekly and wrote good notes, but the action items inside them never became anyone's job. Follow-up ate a slice of every week while decisions fell through the gaps between tools they already paid for, and nothing stuck.",
+      "The team met weekly and wrote good notes, but the action items inside them never became anyone's job. Follow-up took time every week, decisions fell between tools they already paid for, and nothing stuck.",
     solution:
       "We built a pipeline that transcribes each meeting, extracts the action items, assigns an owner, sets the reminder, and sends a weekly digest. Slack, Calendar, and the project tool all read from the same record.",
     patterns: [

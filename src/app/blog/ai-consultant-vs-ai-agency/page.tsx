@@ -111,14 +111,14 @@ export default function AiConsultantVsAgencyPage() {
             Why Execution Is Cheap, and Premise Is Expensive
           </h2>
           <p>
-            Code and automation scripts are cheap to generate now. What stays expensive is attacking
+            Code and automation scripts are cheap to generate now. What stays expensive is questioning
             the premise of a workflow before you automate it. Agencies profit from complexity and
             ongoing maintenance hours; an independent consultant profits from making you
             self-sufficient.
           </p>
           <p>
             Across 40+ deployments, most small teams carry 30%+ wasted AI spend: paying frontier
-            model prices for unfinished thoughts or running automations on messy folders. Fixing
+            model prices for simple tasks or running automations on messy folders. Fixing
             the foundation first (planning on a strong model and routing execution to fast,
             inexpensive models) delivers results in 4–6 weeks without a permanent vendor bill.
           </p>

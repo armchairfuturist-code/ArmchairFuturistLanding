@@ -64,7 +64,7 @@ const FAQS = [
   {
     name: 'How fast will this pay back?',
     acceptedAnswer: {
-      text: 'I will not invent a number for your business. The audit ranks workflows by payback before you commit monthly, and the log shows what each workflow replaced. If the first month does not earn the second, cancel. That sentence is the guarantee I can honestly make.',
+      text: 'I will not invent a number for your business. The audit ranks workflows by payback before you commit monthly, and the log shows what each workflow replaced. If the first month does not earn the second, cancel. That is the guarantee I can honestly make.',
     },
   },
   {
@@ -96,13 +96,13 @@ export default function DoneWithYouPage() {
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
           Done-with-you AI implementation for established, owner-led businesses and small
-          teams. Not a course. Not a retainer that never ends. We fix real workflows together,
-          live, until your team runs them without me.
+          teams. This is hands-on work rather than a course or an open-ended retainer: we fix real
+          workflows together, live, until your team runs them without me.
         </p>
 
         <p className={p}>Most AI advice dies in the gap between the call and Tuesday.</p>
         <p className={p}>
-          You do not need another tool list. You need one workflow fixed, live, in your
+          Another tool list will not help. What helps is one workflow fixed, live, in your
           business, then the next one. Twice a month we sit down with your actual work. We map
           the process, cut the steps that should not exist, and turn what is left into a skill
           your team can run without me.
@@ -260,10 +260,6 @@ export default function DoneWithYouPage() {
           tools without me, this offer has done its job. Maria, a client in Braga, put it
           plainly: &quot;taught us to run the tools ourselves. He is helping us not to depend on
           him in the future.&quot;
-        </p>
-        <p className={p}>
-          A retainer designed to end. That is either the most authentic sentence on this page or
-          the worst sales copy ever written. Possibly both.
         </p>
 
         <div className="flex flex-wrap gap-4 mt-10">

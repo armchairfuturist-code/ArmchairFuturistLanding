@@ -44,7 +44,7 @@ function header(page: Omit<MarkdownPage, 'body'>): string {
     '',
     `> Canonical: ${page.canonical}`,
     `> Markdown copy generated from structured sources. HTML is canonical.`,
-    `> Source: thearmchairfuturist.com — Alex Myers, Your Last AI Consultant.`,
+    `> Source: thearmchairfuturist.com. Alex Myers, Your Last AI Consultant.`,
     '',
     page.description,
     '',
@@ -82,8 +82,8 @@ function llmsExcerpt(): string {
 }
 
 function homeBody(): string {
-  const concepts = CONCEPTS.map((c) => `- [${c.title}](${SITE}${c.href}) — ${c.summary}`).join('\n');
-  const systems = SERVICE_SYSTEMS.map((s) => `- [${s.heroTitle}](${SITE}${s.href}) — ${s.hubSummary}`).join('\n');
+  const concepts = CONCEPTS.map((c) => `- [${c.title}](${SITE}${c.href}): ${c.summary}`).join('\n');
+  const systems = SERVICE_SYSTEMS.map((s) => `- [${s.heroTitle}](${SITE}${s.href}): ${s.hubSummary}`).join('\n');
   return [
     llmsExcerpt(),
     '',
@@ -137,10 +137,10 @@ function conceptBody(slug: string): string {
     parts.push('', `## ${depth.method.heading}`, '', ...depth.method.paragraphs);
   }
   if (depth?.sources.length) {
-    parts.push('', '## Sources', '', ...depth.sources.map((s) => `- [${s.title}](${s.href}) — ${s.note}`));
+    parts.push('', '## Sources', '', ...depth.sources.map((s) => `- [${s.title}](${s.href}): ${s.note}`));
   }
   const related = CONCEPTS.filter((c) => c.slug !== slug).slice(0, 3);
-  parts.push('', '## Related concepts', '', ...related.map((c) => `- [${c.title}](${SITE}${c.href}) — ${c.summary}`));
+  parts.push('', '## Related concepts', '', ...related.map((c) => `- [${c.title}](${SITE}${c.href}): ${c.summary}`));
   return parts.join('\n');
 }
 
@@ -198,7 +198,7 @@ interface Curated {
 }
 
 const CURATED: Curated[] = [
-  { slug: '', title: 'The Armchair Futurist — Alex Myers', description: 'Your Last AI Consultant. AI Technical Literacy & Workflow Strategy for founders, creators and small teams, worldwide from Portugal.' },
+  { slug: '', title: 'The Armchair Futurist: Alex Myers', description: 'Your Last AI Consultant. AI Technical Literacy & Workflow Strategy for founders, creators and small teams, worldwide from Portugal.' },
   { slug: 'about', title: 'About Alex Myers', description: 'Alex Myers, AI Consultant & Instructor. Six certifications, 40+ AI systems deployed, based in Portugal, serving worldwide.' },
   { slug: 'assessment', title: 'AI Readiness Assessment', description: 'Free 9-question AI readiness assessment. See where you stand before you buy tools or hire help.' },
   { slug: 'audit', title: 'AI Roadmap Audit', description: 'A 90-minute working session that maps what to automate, buy or build, ranked by payback.' },

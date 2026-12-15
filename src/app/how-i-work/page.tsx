@@ -61,8 +61,8 @@ export default function HowIWorkPage() {
 
       <div className="mb-16">
         <p className="text-xl leading-relaxed mb-4">
-          This site is run by my agent stack. Not as a demo. As the actual
-          infrastructure.
+          My agent stack runs this site. It is the actual infrastructure,
+          not a demo.
         </p>
         <p className="mb-4">
           Digital employees, not assistants. That's the phrase I use with

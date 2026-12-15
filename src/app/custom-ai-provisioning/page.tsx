@@ -134,7 +134,7 @@ export default function CustomAiProvisioningPage() {
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">The boring leaks first</h2>
         <p className="text-charcoal font-sans leading-relaxed mb-4">
-          The boring leaks first, because they pay first:
+          Start with the work that pays first:
         </p>
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>

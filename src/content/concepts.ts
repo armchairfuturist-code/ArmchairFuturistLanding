@@ -31,7 +31,7 @@ export const CONCEPTS: Concept[] = [
     title: "The Last Mile",
     summary: "Access to AI stopped being the hard part. Directing it well did not.",
     description:
-      "The distance between an agent that can do almost anything and a person who knows what to ask it for. Capable agents became available to everyone in 2026, which made the remaining difficulty invisible rather than absent.",
+      "The distance between an agent that can do almost anything and a person who knows what to ask it for. Capable agents reached everyone in 2026, which made the remaining difficulty easy to miss.",
     icon: Brain,
     stats: [
       "Access is solved. Judgment is not",
@@ -59,7 +59,7 @@ export const CONCEPTS: Concept[] = [
     title: "The Accountability Gap",
     summary: "The space between what AI produces and what the business needed.",
     description:
-      "The space between AI outputs and business results. Where AI adoption stalls because no one owns the outcome.",
+      "The space between AI outputs and business results, where AI adoption stalls because no one owns the outcome.",
     icon: Brain,
     stats: [
       "72% cite workflow redesign as top barrier",
@@ -73,7 +73,7 @@ export const CONCEPTS: Concept[] = [
     title: "The Human Architect",
     summary: "The role that closes the gap, and how to find who fills it.",
     description:
-      "The role that closes the Accountability Gap. Translates AI output into business outcome. Found through Psychology-Led Adoption profiling, not job title.",
+      "The role that closes the Accountability Gap by turning AI output into business results. Found through Psychology-Led Adoption profiling, not job title.",
     icon: Brain,
     stats: [
       "1 role per AI investment",

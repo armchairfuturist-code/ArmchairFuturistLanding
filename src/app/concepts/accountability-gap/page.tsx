@@ -41,11 +41,11 @@ const relatedConcepts = [
 const keyPoints = [
   {
     title: 'The Definition',
-    content: 'The Accountability Gap is the space between what an AI system produces and what a business actually needs. It\'s where AI outputs (reports, predictions, recommendations) fail to translate into business results because no one is responsible for turning AI output into business outcome.'
+    content: 'The Accountability Gap is the space between what an AI system produces and what a business actually needs. AI outputs (reports, predictions, recommendations) fail to become business results because no one is responsible for turning output into a result.'
   },
   {
     title: 'The Pattern',
-    content: 'Most companies layer AI onto existing processes without rethinking workflows, incentives, or decision rights. The AI produces output. Someone reviews it. No one owns what happens next. The output sits in a dashboard or inbox, unactioned.'
+    content: 'Most companies layer AI onto existing processes without rethinking workflows, incentives, or decision rights. The AI produces output. Someone reviews it. No one owns what happens next, so the output sits in a dashboard or inbox until someone notices.'
   },
   {
     title: 'The Symptom',
@@ -53,7 +53,7 @@ const keyPoints = [
   },
   {
     title: 'The Fix',
-    content: 'Assign a Human Architect, someone who bridges AI outputs to business outcomes. Their job isn\'t to use AI; it\'s to ensure AI output connects to decisions, actions, and measurable results. This is the highest-impact intervention in AI adoption.'
+    content: 'Assign a Human Architect, someone who bridges AI outputs to business outcomes. Their job isn\'t to use AI; it\'s to make sure AI output connects to decisions, actions, and measurable results. This is the highest-impact intervention in AI adoption.'
   }
 ];
 
@@ -123,8 +123,8 @@ export default function AccountabilityGapPage() {
               The Accountability Gap
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
-              The space between what an AI system produces and what a business actually needs.
-              Where AI adoption stalls because no one owns the outcome.
+              The space between what an AI system produces and what a business actually needs,
+              where AI adoption stalls because no one owns the outcome.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg">
@@ -143,7 +143,7 @@ export default function AccountabilityGapPage() {
             <div className="rounded-hp-xl border-2 border-hp-electric bg-surface p-5">
               <span className="font-mono text-sm  text-hp-electric mb-2 block">Quick Answer</span>
               <p className="text-ink text-base md:text-lg leading-relaxed">
-                The Accountability Gap is the space between what an AI system produces and what a business needs. It opens when companies layer AI onto existing processes without rethinking workflows, incentives, or decision rights, nobody owns the outcome.
+                The Accountability Gap is the space between what an AI system produces and what a business needs. It opens when companies layer AI onto existing processes without rethinking workflows, incentives, or decision rights. Then nobody owns the outcome.
               </p>
             </div>
           </div>
@@ -201,7 +201,7 @@ export default function AccountabilityGapPage() {
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
               <h3 className="font-heading text-lg font-bold text-primary mb-3">
-                What It\'s NOT
+                What it is not
               </h3>
               <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
                 <li>A technology problem that better AI tools can solve</li>
@@ -250,8 +250,8 @@ export default function AccountabilityGapPage() {
               Bridge Your Accountability Gap
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Start with a free 15-minute strategy call. Alex will identify where your AI systems 
-              are leaking value and what to do about it.
+              Start with a free 15-minute strategy call. Alex will look at where your AI work 
+              loses value and what to do about it.
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">

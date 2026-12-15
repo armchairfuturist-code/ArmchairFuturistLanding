@@ -13,12 +13,12 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What is the Armchair Futurist?",
     answer:
-      "I'm a partner in learning for founders, creators, and small teams who want to design, launch, and sell AI-powered services on their own terms. However you start, you finish independent.",
+      "I work with founders, creators, and small teams who want to design, launch, and sell AI-powered services on their own terms. However you start, you finish independent.",
   },
   {
     question: "What is the Accountability Gap in AI adoption?",
     answer:
-      "It's the space between what an AI system produces and what a business needs. Most companies layer AI onto existing processes without rethinking workflows or decision rights. Nobody owns the outcome. I bridge this gap by teaching the literacy required to design and own the outcome yourself.",
+      "It's the space between what an AI system produces and what a business needs. Most companies layer AI onto existing processes without rethinking workflows or decision rights, so nobody owns the outcome. I close that gap by teaching you the literacy to design and own the result yourself.",
     hasLink: true,
     linkText: "Learn more about the Accountability Gap →",
     linkHref: "/concepts/accountability-gap",
@@ -64,7 +64,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How are you different from other AI consultants?",
     answer:
-      "Most consultants sell you a tool. I sell you the judgment to outlast them. Procedural skill is deflating as AI absorbs it, so I build judgment first, then systems. Adoption fails on the human side first, so strategy is psychology-led. Stacks are open standard: you own your data, logic, and infrastructure.",
+      "Most consultants sell you a tool. I sell you the judgment to outlast them. Procedural skill is deflating as AI absorbs it, so I build judgment first, then systems. Adoption fails on the human side first, so strategy is psychology-led. The stack is open standard: you own your data, logic, and infrastructure.",
   },
   {
     question: "What is Custom AI Provisioning?",

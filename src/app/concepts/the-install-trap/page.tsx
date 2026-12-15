@@ -46,7 +46,7 @@ const keyPoints = [
   {
     title: 'The Definition',
     content:
-      "The Install Trap is the belief that value arrives when an agent runs. Work-automation agents like Hermes, Grok, and OpenClaw made installation a weekend task: connect your accounts, write a system prompt, schedule a cron job. The agent runs on Monday. The trap closes quietly after that, because running was never the hard part. Value is a property of the workflow around the agent, not a feature of the agent.",
+      "The Install Trap is the belief that value arrives when an agent runs. Work-automation agents like Hermes, Grok, and OpenClaw made installation a weekend task: connect your accounts, write a system prompt, schedule a cron job. The agent runs on Monday. The trap closes quietly after that, because running was never the hard part. Value comes from the workflow around the agent, not from the agent itself.",
   },
   {
     title: 'The Symptoms',
@@ -56,12 +56,12 @@ const keyPoints = [
   {
     title: 'The Root Cause',
     content:
-      "Installation answers a tooling question: how do I get this running? Adoption answers three different questions: what should this agent own, what workflow does it live inside, and who measures whether it returns time worth having. Skip those three and you have automated a guess. Coding agents came with a natural spec, the code either runs or it doesn't. Work agents need you to define done before they can hit it.",
+      "Installation answers a tooling question: how do I get this running? Adoption answers three different questions: what should this agent own, what workflow does it live inside, and who measures whether it returns time worth having. Skip those three and you have automated a guess. Coding agents came with a natural spec: the code either runs or it doesn't. Work agents need you to define done before they can hit it.",
   },
   {
     title: 'The Cure',
     content:
-      "Three decisions close the trap. First, pick one recurring task with a measurable time cost and give the agent ownership of it end to end. Second, structure the workflow before the prompt: inputs, boundaries, outputs, and where a human checks the work. Third, measure reclaimed hours against the baseline for eight weeks. Agents that survive that loop earn more responsibility. The rest get switched off without sentiment.",
+      "Three decisions close the trap: pick one recurring task with a measurable time cost and give the agent ownership of it end to end; structure the workflow before the prompt (inputs, boundaries, outputs, and where a human checks the work); and measure reclaimed hours against the baseline for eight weeks. Agents that survive that loop earn more responsibility. The rest get switched off without sentiment.",
   },
 ];
 
@@ -184,7 +184,7 @@ export default function TheInstallTrapPage() {
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-lg border border-hp-electric/20 bg-hp-electric/5">
               <h3 className="font-display text-lg font-medium text-hp-electric mb-3">
-                What It&apos;s NOT
+                What it is not
               </h3>
               <ul className="space-y-2 text-charcoal">
                 <li>A failure of the agent: most trapped agents run exactly as installed</li>
