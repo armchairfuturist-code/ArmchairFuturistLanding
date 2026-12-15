@@ -80,6 +80,14 @@ export default function AiMentoringPage() {
         </div>
 
         <p className="text-charcoal font-sans leading-relaxed mb-8">
+          Finished a pack? Keep going monthly, one workflow at a time:{' '}
+          <Link href="/done-with-you" className="underline">
+            Done-With-You, Monthly
+          </Link>
+          .
+        </p>
+
+        <p className="text-charcoal font-sans leading-relaxed mb-8">
           Coaching builds your judgment; it does not include build work. If you want a system
           built for you, see{' '}
           <Link href="/custom-ai-provisioning" className="underline">

@@ -148,6 +148,13 @@ export default function ServicesHubPage() {
             >
               {SERVICE_HUB_TRAINING.linkLabel}
             </Link>
+            <p className="text-foreground/80 text-sm leading-relaxed mt-3">
+              Or go monthly, one workflow at a time:{' '}
+              <Link href="/done-with-you" className="font-semibold text-primary hover:underline">
+                Done-With-You, Monthly
+              </Link>
+              .
+            </p>
           </div>
         </div>
       </section>

@@ -163,7 +163,11 @@ export default function CustomAiProvisioningPage() {
           <Link href="/ai-mentoring" className="underline">
             1-on-1 AI mentoring
           </Link>{' '}
-          instead. Why installation alone is not the work:{' '}
+          instead. Want a smaller step first, one workflow a month?{' '}
+          <Link href="/done-with-you" className="underline">
+            Done-With-You, Monthly
+          </Link>
+          . Why installation alone is not the work:{' '}
           <Link href="/concepts/the-install-trap" className="underline">
             The Install Trap
           </Link>

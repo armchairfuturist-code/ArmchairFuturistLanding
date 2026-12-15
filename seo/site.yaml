@@ -26,6 +26,8 @@ pricing_source:
     self_sufficiency_program: "SERVICES_PRICING.selfSufficiency"
     digital_identity: "SERVICES_PRICING.digitalIdentity"
     custom_ai_provisioning: "SERVICES_PRICING.customAiProvisioning"
+    done_with_you_core: "SERVICES_PRICING.doneWithYouCore"
+    done_with_you_plus: "SERVICES_PRICING.doneWithYouPlus"
     single_session: "COACHING_PACKAGES id=single"
     pack_5: "COACHING_PACKAGES id=pack-5"
     pack_10: "COACHING_PACKAGES id=pack-10"
@@ -45,6 +47,10 @@ offers:
     pricing_keys: ["roadmap_audit"]
     target_page: "/audit"
     icp: "small teams that need a scored automate / buy / build roadmap"
+  - name: "Done-With-You AI Implementation, Monthly"
+    pricing_keys: ["done_with_you_core", "done_with_you_plus"]
+    target_page: "/done-with-you"
+    icp: "established, owner-led businesses and small teams; upgrade path from training packs and the Roadmap Audit"
   - name: "Digital Identity Landing Page"
     pricing_keys: ["digital_identity"]
     target_page: "/intake/digital-identity"

@@ -63,6 +63,22 @@ export const SERVICES_PRICING = {
     description:
       "Done-for-you private AI command center with API integrations, workflow automation, and secure infrastructure, owned by the client.",
   },
+  doneWithYouCore: {
+    name: "Done-With-You AI Implementation, Monthly (Core)",
+    priceUSD: 1000,
+    priceEUR: 850,
+    currency: "USD" as const,
+    description:
+      "Monthly done-with-you AI consulting for established, owner-led businesses. Two 60-minute working sessions, WhatsApp async, one workflow fixed at a time, workflow log and runbook. Month to month, cancel anytime.",
+  },
+  doneWithYouPlus: {
+    name: "Done-With-You AI Implementation, Monthly (Plus)",
+    priceUSD: 1500,
+    priceEUR: 1275,
+    currency: "USD" as const,
+    description:
+      "Everything in Core, plus a build block between sessions where Alex builds the agreed piece on temporary keys, and priority async. Month to month, cancel anytime.",
+  },
   speakingFacilitation: {
     name: "Executive Roundtables & Workshops",
     currency: "USD" as const,
@@ -287,6 +303,18 @@ export const PROGRAM_PRICE_LABEL = formatDualPrice(
 export const DIGITAL_IDENTITY_LABEL = formatDualPrice(
   SERVICES_PRICING.digitalIdentity.priceUSD,
   SERVICES_PRICING.digitalIdentity.priceEUR,
+);
+
+/** Done-With-You Monthly Core price, dual label. */
+export const DONE_WITH_YOU_CORE_LABEL = formatDualPrice(
+  SERVICES_PRICING.doneWithYouCore.priceUSD,
+  SERVICES_PRICING.doneWithYouCore.priceEUR,
+);
+
+/** Done-With-You Monthly Plus price, dual label. */
+export const DONE_WITH_YOU_PLUS_LABEL = formatDualPrice(
+  SERVICES_PRICING.doneWithYouPlus.priceUSD,
+  SERVICES_PRICING.doneWithYouPlus.priceEUR,
 );
 
 /** Custom AI Provisioning range, dual label. */

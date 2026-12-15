@@ -53,6 +53,18 @@ those live in the 8-Week Build Sprint.
 and ranked by payback. Written report and video walkthrough, yours to keep.
 Launch price $297 (€247), normally $497 (€417).
 
+### Done-With-You AI Implementation, Monthly — /done-with-you
+Monthly done-with-you AI consulting for established, owner-led
+businesses and small teams. Two 60-minute working sessions,
+WhatsApp async, one workflow fixed at a time, workflow log and
+runbook. Core $1,000/month (€850), Plus $1,500/month (€1,275)
+with build block between sessions. Month to month, cancel
+anytime. Upgrade path from training packs and the Roadmap
+Audit. Access model: temporary keys, permanent ownership.
+Keywords: done-with-you AI consulting, monthly AI working
+sessions, AI implementation retainer, AI consultant for
+non-technical business owners.
+
 ### 8-Week Build Sprint (AI Self-Sufficiency Program) — /services
 8-week structured program where you ship a launched AI-powered service or
 brand. 10–15 coaching sessions, async support, structured build playbook,
@@ -124,6 +136,7 @@ AI consultant vs AI agency comparison: /blog/ai-consultant-vs-ai-agency
   Community, Speaking, Assessment, FAQ, Contact, and Fit (who this is not for)
 - /about — Alex Myers bio, credentials, expertise
 - /ai-mentoring — Mentoring pricing and packs
+- /done-with-you — Monthly done-with-you AI implementation
 - /custom-ai-provisioning — Done-for-you agent and workflow builds
 - /services — Services hub and build groups
 - /audit — AI Roadmap Audit

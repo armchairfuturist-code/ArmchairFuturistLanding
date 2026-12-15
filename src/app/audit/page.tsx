@@ -50,6 +50,14 @@ export default function AuditPage() {
 
         <AuditIntakeForm />
 
+        <p className="text-base text-charcoal font-sans leading-relaxed mt-10">
+          Want the roadmap worked, one workflow a month?{' '}
+          <a href="/done-with-you" className="underline">
+            Done-With-You, Monthly
+          </a>{' '}
+          is where audit clients land when the roadmap says: start here, then here.
+        </p>
+
         <p className="text-sm text-graphite font-sans mt-10 text-center">
           Not sure the audit is the right fit? The 15-minute call is free
           either way.

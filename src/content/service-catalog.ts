@@ -7,7 +7,8 @@ export type ServicePriceKey =
   | "selfSufficiency"
   | "guidanceRange"
   | "digitalIdentity"
-  | "customAiProvisioning";
+  | "customAiProvisioning"
+  | "doneWithYou";
 
 export interface ServiceTier {
   name: string;
@@ -97,6 +98,25 @@ export const SERVICE_PATHS: ServicePath[] = [
         highlighted: true,
         icon: "Target",
         note: "No lock-in. You leave with a launched service, the playbook, and the skills, and they stay yours.",
+      },
+      {
+        name: "Done-With-You, Monthly",
+        priceKey: "doneWithYou",
+        tag: "One workflow a month",
+        description:
+          "One workflow a month, until the judgment is yours. Two working sessions, WhatsApp async, workflow log. For established, owner-led businesses that finished a pack, or finished guessing.",
+        features: [
+          "Two 60-minute working sessions a month, on your live work",
+          "WhatsApp async between sessions",
+          "One workflow fixed at a time, mapped, cut, then automated",
+          "Workflow log and runbook entries for everything that ships",
+          "Plus tier adds a build block between sessions",
+        ],
+        cta: "See how a month works",
+        ctaLink: "/done-with-you",
+        highlighted: false,
+        icon: "Zap",
+        note: "Month to month, cancel anytime. Temporary keys, permanent ownership.",
       },
     ],
   },
@@ -567,6 +587,7 @@ const PRICE_BY_KEY: Partial<Record<ServicePriceKey, {
   selfSufficiency: SERVICES_PRICING.selfSufficiency,
   digitalIdentity: SERVICES_PRICING.digitalIdentity,
   customAiProvisioning: SERVICES_PRICING.customAiProvisioning,
+  doneWithYou: SERVICES_PRICING.doneWithYouCore,
 };
 
 /** Canonical paid-offer projection shared by the UI catalog and JSON-LD. */

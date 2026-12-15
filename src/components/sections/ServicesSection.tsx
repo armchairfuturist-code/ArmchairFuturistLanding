@@ -5,7 +5,7 @@ import { trackEvent } from '@/lib/analytics';
 import { CardContent, CardHeader, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { motion } from 'motion/react';
-import { AUDIT_PRICE_LABEL, PROGRAM_PRICE_LABEL, GUIDANCE_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL } from '@/lib/pricing';
+import { AUDIT_PRICE_LABEL, PROGRAM_PRICE_LABEL, GUIDANCE_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DONE_WITH_YOU_CORE_LABEL } from '@/lib/pricing';
 import { BlurFade } from '@/components/ui/blur-fade';
 import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
 import { staggerContainer, springStaggerItem } from '@/lib/animation-variants';
@@ -29,6 +29,7 @@ export default function ServicesSection() {
       case "guidanceRange": return GUIDANCE_RANGE_LABEL;
       case "digitalIdentity": return DIGITAL_IDENTITY_LABEL;
       case "customAiProvisioning": return CUSTOM_PROVISIONING_RANGE_LABEL;
+      case "doneWithYou": return `From ${DONE_WITH_YOU_CORE_LABEL}/month`;
       default: {
         const _exhaustive: never = tier.priceKey;
         return _exhaustive;
