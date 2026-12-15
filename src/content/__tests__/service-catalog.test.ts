@@ -32,10 +32,11 @@ describe("Service Path catalog", () => {
     expect(offers.map((offer) => offer.name)).toEqual([
       "AI Roadmap Audit",
       "AI Self-Sufficiency Program",
+      "Done-With-You AI Implementation, Monthly (Core)",
       "Digital Identity Landing Page",
       "Custom AI Provisioning",
     ]);
-    expect(offers[3].priceSpecification).toEqual({
+    expect(offers[4].priceSpecification).toEqual({
       minPrice: "1000",
       maxPrice: "5000",
       priceCurrency: "USD",
