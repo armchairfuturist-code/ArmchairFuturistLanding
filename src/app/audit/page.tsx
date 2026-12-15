@@ -12,6 +12,21 @@ export const metadata: Metadata = {
       AUDIT_FIRST_FIX_LABEL +
       ' with your first workflow fixed live and credited toward monthly done-with-you or a build. No access needed.',
   alternates: { canonical: '/audit' },
+  openGraph: {
+    title: 'AI Roadmap Audit and Assessment for Established Businesses | The Armchair Futurist',
+    description: 'An AI assessment for established, owner-led businesses. 90 minutes, ranked roadmap, written report and video. No access needed.',
+    url: '/audit',
+    siteName: 'The Armchair Futurist',
+    locale: 'en_US',
+    type: 'website',
+    images: ['/og-card.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'AI Roadmap Audit and Assessment for Established Businesses | The Armchair Futurist',
+    description: 'An AI assessment for established, owner-led businesses. 90 minutes, ranked roadmap, written report and video. No access needed.',
+    images: ['/og-card.png'],
+  },
 };
 
 export default function AuditPage() {

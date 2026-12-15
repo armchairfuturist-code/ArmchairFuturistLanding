@@ -16,6 +16,21 @@ export const metadata: Metadata = {
     `1-on-1 AI mentoring with Alex Myers starts at ${SINGLE_SESSION_LABEL} for a single 60-minute session, ` +
     'with 5, 10, and 20-session packs at up to 15% off. Remote, worldwide from Portugal.',
   alternates: { canonical: '/ai-mentoring' },
+  openGraph: {
+    title: '1-on-1 AI Mentoring Cost | The Armchair Futurist',
+    description: '1-on-1 AI mentoring with Alex Myers on your live work. Single sessions and packs, remote worldwide from Portugal.',
+    url: '/ai-mentoring',
+    siteName: 'The Armchair Futurist',
+    locale: 'en_US',
+    type: 'website',
+    images: ['/og-card.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: '1-on-1 AI Mentoring Cost | The Armchair Futurist',
+    description: '1-on-1 AI mentoring with Alex Myers on your live work. Single sessions and packs, remote worldwide from Portugal.',
+    images: ['/og-card.png'],
+  },
 };
 
 const FAQS = [

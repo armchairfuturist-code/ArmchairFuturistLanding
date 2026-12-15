@@ -16,6 +16,21 @@ export const metadata: Metadata = {
     `Done-for-you private AI command center: agent installation, custom workflows, and integrations you own. ` +
     `${CUSTOM_PROVISIONING_RANGE_LABEL} by scope, delivered in 1–2 weeks. Remote, worldwide from Portugal.`,
   alternates: { canonical: '/custom-ai-provisioning' },
+  openGraph: {
+    title: 'Custom AI Provisioning & Agent Installation | The Armchair Futurist',
+    description: 'Done-for-you AI implementation, built done-with-you. Speed-to-lead, knowledge systems, intake triage. You own everything after.',
+    url: '/custom-ai-provisioning',
+    siteName: 'The Armchair Futurist',
+    locale: 'en_US',
+    type: 'website',
+    images: ['/og-card.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Custom AI Provisioning & Agent Installation | The Armchair Futurist',
+    description: 'Done-for-you AI implementation, built done-with-you. Speed-to-lead, knowledge systems, intake triage. You own everything after.',
+    images: ['/og-card.png'],
+  },
 };
 
 const FAQS = [

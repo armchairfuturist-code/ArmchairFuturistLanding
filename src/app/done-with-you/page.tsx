@@ -13,6 +13,21 @@ export const metadata: Metadata = {
   description:
     'Monthly done-with-you AI consulting for established, owner-led businesses. Two working sessions, async support, one workflow fixed at a time. Temporary keys, permanent ownership. From $1,000/month.',
   alternates: { canonical: '/done-with-you' },
+  openGraph: {
+    title: 'Done-With-You AI Implementation, Monthly | The Armchair Futurist',
+    description: 'Monthly done-with-you AI consulting for established, owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
+    url: '/done-with-you',
+    siteName: 'The Armchair Futurist',
+    locale: 'en_US',
+    type: 'website',
+    images: ['/og-card.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Done-With-You AI Implementation, Monthly | The Armchair Futurist',
+    description: 'Monthly done-with-you AI consulting for established, owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
+    images: ['/og-card.png'],
+  },
 };
 
 const FAQS = [

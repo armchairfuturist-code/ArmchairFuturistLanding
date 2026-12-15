@@ -7,6 +7,21 @@ export const metadata: Metadata = {
   description:
     `An interview-ready digital identity site consolidating your LinkedIn, resume, and social links. Delivered in 2–4 days. You own the code and content. ${DIGITAL_IDENTITY_LABEL}.`,
   alternates: { canonical: '/intake/digital-identity' },
+  openGraph: {
+    title: 'Digital Identity Landing Page | The Armchair Futurist',
+    description: 'An interview-ready digital identity site consolidating your LinkedIn, resume, and social links. You own the code and content.',
+    url: '/intake/digital-identity',
+    siteName: 'The Armchair Futurist',
+    locale: 'en_US',
+    type: 'website',
+    images: ['/og-card.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Digital Identity Landing Page | The Armchair Futurist',
+    description: 'An interview-ready digital identity site consolidating your LinkedIn, resume, and social links. You own the code and content.',
+    images: ['/og-card.png'],
+  },
 };
 
 export default function DigitalIdentityIntakePage() {
