@@ -694,7 +694,7 @@ export function getServiceOfferSchemaItems(): ServiceOfferProjection[] {
       price: String(SERVICES_PRICING.roadmapFirstFix.priceUSD),
       priceCurrency: SERVICES_PRICING.roadmapFirstFix.currency,
     },
-    ...EXPANSION_MENU.map((item) => { const p = (SERVICES_PRICING as Record<string, {name:string;description:string;priceUSD:number;currency:string;minPriceUSD?:number;maxPriceUSD?:number}>)[item.pricingKey]; const offer: ServiceOfferProjection = { name: p.name, description: p.description, price: String(p.priceUSD), priceCurrency: p.currency }; if (p.minPriceUSD && p.maxPriceUSD) offer.priceSpecification = { minPrice: String(p.minPriceUSD), maxPrice: String(p.maxPriceUSD), priceCurrency: p.currency }; return offer; }),
+    ...[SERVICES_PRICING.speedToLead, SERVICES_PRICING.intakeTriage, SERVICES_PRICING.knowledgeSystem, SERVICES_PRICING.customSkill, SERVICES_PRICING.processRedesign, SERVICES_PRICING.websiteThatGetsSeen, SERVICES_PRICING.fullProvisioning].map((p) => { const offer: ServiceOfferProjection = { name: p.name, description: p.description, price: String(p.priceUSD), priceCurrency: p.currency }; if ("minPriceUSD" in p && "maxPriceUSD" in p) offer.priceSpecification = { minPrice: String(p.minPriceUSD), maxPrice: String(p.maxPriceUSD), priceCurrency: p.currency }; return offer; }),
   ]);
 }
 
