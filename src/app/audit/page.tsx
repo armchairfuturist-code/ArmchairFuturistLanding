@@ -99,6 +99,10 @@ export default function AuditPage() {
           within 30 days and your $999 First Fix tier is credited in full toward month one.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mt-4">
+          The roadmap ranks into the{' '}
+          <a href="/services#expansion-menu" className="underline">expansion menu</a>: named builds, plain ranges, fixed price after a fit call.
+        </p>
+        <p className="text-base text-charcoal font-sans leading-relaxed mt-4">
           Prefer to learn it yourselves first? Training packs are the other door, and
           they stay exactly as they are.
         </p>

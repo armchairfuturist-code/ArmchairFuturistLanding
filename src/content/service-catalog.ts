@@ -485,6 +485,74 @@ export function getServiceSystem(slug: string): ServiceSystem {
   return system;
 }
 
+
+export interface ExpansionMenuItem { name:string; priceLabel:string; description:string; ships:string; keys:string; fromLabel:string; pricingKey:string; }
+export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
+  {
+    "name": "Speed-to-Lead Reply System",
+    "priceLabel": "$1,000 to $1,500 (\u20ac850 to \u20ac1,275). One system live in 1 to 2 weeks.",
+    "description": "Enquiries answered while they are still warm. Replies drafted in your voice from your own offers and answers, with a human approve step before anything sends. You stay the person replying. You just stop replying three hours late.",
+    "ships": "Ships: one enquiry channel wired, reply drafts in your voice, approve-from-your-phone step, runbook entry, training at handoff.",
+    "keys": "Keys: temporary, named, least-privilege, revocable by you.",
+    "fromLabel": "from $1,000",
+    "pricingKey": "speedToLead"
+  },
+  {
+    "name": "Intake Triage",
+    "priceLabel": "$1,000 to $2,000 (\u20ac850 to \u20ac1,700). One system live in 1 to 2 weeks.",
+    "description": "Intake sorted before it eats your morning. New enquiries, forms, and inbox land classified, routed, and drafted where a draft helps, with checkpoints where a person decides. The exceptions reach you. The routine stops reaching you first.",
+    "ships": "Ships: triage rules on your live intake, routing and draft steps, exception checkpoint, runbook entry, training at handoff.",
+    "keys": "Keys: temporary, named, least-privilege, revocable by you.",
+    "fromLabel": "from $1,000",
+    "pricingKey": "intakeTriage"
+  },
+  {
+    "name": "Knowledge System From Your Documents",
+    "priceLabel": "$1,500 to $3,000 (\u20ac1,275 to \u20ac2,550). Scoped by document mess, scored in the audit first if the mess is large.",
+    "description": "The same customer and team questions, answered from your own documents, with the source shown. Where the documents do not answer, the system says so instead of inventing. That sentence is the difference between a knowledge system and a confident liar with your logo on it.",
+    "ships": "Ships: your documents structured as one source of truth, answer system with citations, gap list of questions your documents cannot answer yet, runbook, training at handoff.",
+    "keys": "Keys: temporary, named, least-privilege, revocable by you. Your documents stay yours. No copy retained after handover.",
+    "fromLabel": "from $1,500",
+    "pricingKey": "knowledgeSystem"
+  },
+  {
+    "name": "Custom Skill",
+    "priceLabel": "$1,500 to $3,000 (\u20ac1,275 to \u20ac2,550). One routine, done properly.",
+    "description": "The copy-paste routine your team repeats weekly, turned into a skill your team owns: inputs, checks, examples, and what done actually means. A prompt is a sentence you rent. A skill is a procedure your business keeps, runs, and improves without me.",
+    "ships": "Ships: one skill file built on your live routine, tested on real work, team training, runbook entry. More skills scope one at a time, or monthly through Done-With-You.",
+    "keys": "Keys: only if the routine touches a system. Same protocol.",
+    "fromLabel": "from $1,500",
+    "pricingKey": "customSkill"
+  },
+  {
+    "name": "Process Redesign, Then Automation",
+    "priceLabel": "$2,000 to $4,000 (\u20ac1,700 to \u20ac3,400).",
+    "description": "Most AI consultants start with the tool. That is the mistake. We map how the work actually moves, cut the steps that should not exist, and automate only what survived. The first automation ships live inside this item, because a redesign that ships nothing is a strategy deck with better manners.",
+    "ships": "Ships: current-state and future-state map in writing, cut list, first automation live, ranked list of what to build next, runbook, training at handoff.",
+    "keys": "Keys: temporary, named, least-privilege, revocable by you.",
+    "fromLabel": "from $2,000",
+    "pricingKey": "processRedesign"
+  },
+  {
+    "name": "Website That Gets Seen",
+    "priceLabel": "From $1,000 (\u20ac850), fixed quote after a fit call. Digital Identity Landing Page stays $233 (\u20ac199), no call required.",
+    "description": "A website that says what you do, in your voice, built to be found by people and cited by AI answers. You own the code, the content, and the keys. No platform rent, no hostage negotiations when you want a change.",
+    "ships": "Ships: scoped in the fit call, fixed price before work starts, handover with repo and runbook, training so you can change it without me. Stephan Kerby called the redesign process effortless. Full reviews at /testimonials.",
+    "keys": "Keys: temporary, named, least-privilege, revocable by you.",
+    "fromLabel": "from $1,000",
+    "pricingKey": "websiteThatGetsSeen"
+  },
+  {
+    "name": "Full Custom AI Provisioning",
+    "priceLabel": "$3,000 to $5,000 (\u20ac2,550 to \u20ac4,250). Multiple systems, 1 to 2 weeks per phase.",
+    "description": "The whole command center: custom workflows, agent installation when the process earns it, calendar, email, and tool integrations on infrastructure you own. Scoped from the audit roadmap or the redesign map, never from a tool list. Bigger than $5,000? We phase it. Phase one fixed inside the band, phase two scoped from what phase one proved on live work.",
+    "ships": "Ships: systems live in phases, open-standard stack, repo, configs, keys, and runbook transferred, training closes every handoff.",
+    "keys": "Keys: temporary, named, least-privilege, time-boxed, revocable by you at any moment, without breaking anything built. Temporary keys, permanent ownership.",
+    "fromLabel": "$3,000 to $5,000",
+    "pricingKey": "fullProvisioning"
+  }
+];
+
 export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
   {
     question: "Where does a build start?",
@@ -499,6 +567,14 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
     question: "What does it cost to run?",
     answer: "Expect $20–80 per month in infra plus model use. Builds reuse your data layer to cut seat spend.",
   },
+  { question: "How much does AI implementation cost for a small business?", answer: "Here, one named system runs $1,000 to $3,000 depending on the leak: speed to lead and intake triage from $1,000, a knowledge system or custom skill from $1,500. Process redesign with the first automation live is $2,000 to $4,000. Full provisioning across multiple systems is $3,000 to $5,000, phased if it grows past that. Every number is fixed after a fit call, before the build starts. The number you approve is the number you pay." },
+  { question: "Which menu item should an established business buy first?", answer: "The boring leak that pays first. Usually that is enquiries answered late, intake eating the morning, or the same questions answered from memory. If you do not know, do not guess with a build. The Roadmap Audit ranks the leaks by payback for $497, or $999 with the first fix live. Agent last, not first." },
+  { question: "Can I buy one menu item without the audit or monthly?", answer: "Yes. If you already know the workflow that hurts, the fit call scopes it at fixed price and we build. The audit is for owners who want the whole business ranked first. Monthly is for owners who want the menu worked one workflow at a time. Neither is a toll booth in front of a build you can already name." },
+  { question: "Do I have to give you the keys to my business for a build?", answer: "Only the keys the build needs, temporarily. You invite a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything built. At handover we remove my access and rotate keys together, on a checklist you keep. Temporary keys, permanent ownership." },
+  { question: "What does it cost to keep a system running after handover?", answer: "Your own tool and model bills, named in the runbook before anything connects, so there are no surprise subscriptions. There is no percentage-of-build maintenance retainer here. If you want me back, Done-With-You Monthly covers upkeep plus the next workflow, month to month, cancel anytime. Your team owns the system either way." },
+  { question: "What if the build needs more than the menu range?", answer: "Then we phase it, in writing, before money moves. Phase one ships live inside the band at fixed price. Phase two scopes from what phase one proved on your live work, not from a sales estimate. If the honest answer is do not build this yet, the fit call or the audit says so first." },
+  { question: "Is a custom skill the same as a prompt pack?", answer: "No. A prompt is a sentence you rent. A skill is a procedure your team owns: inputs, checks, examples, and what done means, tested on your real routine and stored in your repo. When the model changes next quarter, the procedure survives. That is the whole point of building it properly once." },
+  { question: "Will my non-technical team actually use this?", answer: "That is the design constraint, not an afterthought. We build on the live work already on their desks, in plain language, with checkpoints where a person decides. They watch it go in, run it with me, then run it without me. Training closes every handoff. Nobody gets a login and a shrug." },
 ];
 
 export const SERVICE_HUB_HERO = {
@@ -618,6 +694,7 @@ export function getServiceOfferSchemaItems(): ServiceOfferProjection[] {
       price: String(SERVICES_PRICING.roadmapFirstFix.priceUSD),
       priceCurrency: SERVICES_PRICING.roadmapFirstFix.currency,
     },
+    ...EXPANSION_MENU.map((item) => { const p = (SERVICES_PRICING as Record<string, {name:string;description:string;priceUSD:number;currency:string;minPriceUSD?:number;maxPriceUSD?:number}>)[item.pricingKey]; const offer: ServiceOfferProjection = { name: p.name, description: p.description, price: String(p.priceUSD), priceCurrency: p.currency }; if (p.minPriceUSD && p.maxPriceUSD) offer.priceSpecification = { minPrice: String(p.minPriceUSD), maxPrice: String(p.maxPriceUSD), priceCurrency: p.currency }; return offer; }),
   ]);
 }
 

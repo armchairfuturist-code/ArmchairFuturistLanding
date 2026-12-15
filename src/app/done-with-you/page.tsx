@@ -170,7 +170,8 @@ export default function DoneWithYouPage() {
             <Link href="/custom-ai-provisioning" className="underline">
               Custom AI Provisioning
             </Link>{' '}
-            at fixed price.
+            at fixed price, from the{' '}
+            <Link href="/services#expansion-menu" className="underline">expansion menu</Link>.
           </li>
           <li>Not a help desk for every app you own. We fix workflows, not passwords.</li>
           <li>

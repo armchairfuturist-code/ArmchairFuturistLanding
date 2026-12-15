@@ -9,7 +9,7 @@ import { AUDIT_PRICE_LABEL, PROGRAM_PRICE_LABEL, GUIDANCE_RANGE_LABEL, DIGITAL_I
 import { BlurFade } from '@/components/ui/blur-fade';
 import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
 import { staggerContainer, springStaggerItem } from '@/lib/animation-variants';
-import { SERVICE_PATHS, type ServiceTier } from "@/content/service-catalog";
+import { SERVICE_PATHS, EXPANSION_MENU, type ServiceTier } from "@/content/service-catalog";
 
 const ICON_MAP: Record<string, LucideIcon> = {
   Zap,
@@ -151,7 +151,25 @@ export default function ServicesSection() {
           ))}
         </div>
 
-        <BlurFade inView>
+                <BlurFade inView>
+          <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
+            <h3 className="font-display text-2xl font-light text-lc-light mb-2">The expansion menu, plainly priced</h3>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-6">One leak at a time, fixed price after a fit call, temporary keys, permanent ownership.</p>
+            <ul className="space-y-2 mb-6">
+              {EXPANSION_MENU.map((item) => (
+                <li key={item.name} className="flex flex-wrap justify-between gap-x-6 text-base text-lc-ink/90 font-sans border-b border-lc-stroke/20 pb-2">
+                  <span>{item.name}</span><span className="font-mono text-lc-sky">{item.fromLabel}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
+              <Link href="/services#expansion-menu" className="text-lc-sky hover:underline">See the full menu</Link>
+              <Link href="/audit" className="text-lc-sky hover:underline">Not sure which is first? The audit ranks it</Link>
+            </p>
+          </div>
+        </BlurFade>
+
+<BlurFade inView>
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
             <h3 className="font-display text-2xl font-light text-lc-light mb-4">Temporary keys, permanent ownership.</h3>
             <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">To fix a workflow inside your business, I need access to the systems it runs on. That is the honest part nobody puts on the sales page. So: a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything I built. I keep no copy of your data after handover. At exit we remove my access and rotate keys together.</p>

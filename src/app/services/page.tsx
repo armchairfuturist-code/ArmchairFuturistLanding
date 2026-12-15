@@ -17,6 +17,7 @@ import {
   SERVICE_HUB_STEPS,
   SERVICE_HUB_TRAINING,
   SERVICE_SYSTEMS,
+  EXPANSION_MENU,
 } from "@/content/service-catalog";
 
 export const metadata: Metadata = {
@@ -114,6 +115,28 @@ export default function ServicesHubPage() {
               <p className="text-base text-charcoal">Digital Identity pages in 2–4 days or private AI command centers in 1–2 weeks.</p>
             </Link>
           </div>
+          <section id="expansion-menu" className="scroll-mt-24 mb-14">
+            <h2 className="font-heading text-3xl font-light text-ink mb-2">The expansion menu</h2>
+            <p className="text-base text-charcoal mb-4">Plain names, plain ranges. Pick the leak, not the technology.</p>
+            <p className="text-base text-charcoal leading-relaxed mb-4">Most established businesses do not need an AI transformation. They need one leak fixed, live, then the next one. This is the menu owners actually buy from, in the order they usually buy it. Every item is fixed price after a fit call, built done-with-you, and handed over with the repo, the configs, the keys, and a runbook your team keeps.</p>
+            <p className="text-base text-charcoal leading-relaxed mb-8">Process before AI, judgment after AI. Agent last, not first: the agent is only as good as the process and data under it.</p>
+            <div className="grid gap-6 md:grid-cols-2">
+              {EXPANSION_MENU.map((item) => (
+                <article key={item.name} className="lc-card-frame p-6">
+                  <h3 className="font-heading text-xl font-normal text-ink mb-1">{item.name}</h3>
+                  <p className="font-mono text-base text-hp-electric mb-3">{item.priceLabel}</p>
+                  <p className="text-base text-charcoal leading-relaxed mb-3">{item.description}</p>
+                  <p className="text-sm text-charcoal leading-relaxed mb-3">{item.ships}</p>
+                  <p className="text-sm text-charcoal leading-relaxed">{item.keys}</p>
+                </article>
+              ))}
+            </div>
+            <p className="text-base text-charcoal leading-relaxed mt-8 mb-4">Not sure which leak is first? That is what the Roadmap Audit ranks, $497, or $999 with the first fix live and credited toward a build or going monthly. Want the menu worked one item at a time? Done-With-You Monthly is maintenance plus the next workflow, month to month, cancel anytime. No percentage-of-build retainer hiding in the small print. Training packs stay the door for owners who want the judgment first. Every door leads to the same place: systems you own, judgment you keep.</p>
+            <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
+              <Link href="/audit" className="text-primary hover:underline">Start with the audit</Link>
+              <Link href="/done-with-you" className="text-primary hover:underline">Done-With-You Monthly</Link>
+            </p>
+          </section>
           <h2 className="font-heading text-3xl font-light text-ink mb-6">Build groups</h2>
           <div className="grid gap-6 md:grid-cols-2">
             {SERVICE_SYSTEMS.map((system) => (

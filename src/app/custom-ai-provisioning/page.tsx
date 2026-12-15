@@ -163,7 +163,8 @@ export default function CustomAiProvisioningPage() {
           <Link href="/ai-mentoring" className="underline">
             1-on-1 AI mentoring
           </Link>{' '}
-          instead. Want a smaller step first, one workflow a month?{' '}
+          instead. Prefer one named system? See the{' '}
+          <Link href="/services#expansion-menu" className="underline">expansion menu</Link>. Want a smaller step first, one workflow a month?{' '}
           <Link href="/done-with-you" className="underline">
             Done-With-You, Monthly
           </Link>

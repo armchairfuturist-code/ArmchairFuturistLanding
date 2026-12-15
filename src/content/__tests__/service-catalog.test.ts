@@ -36,6 +36,13 @@ describe("Service Path catalog", () => {
       "Digital Identity Landing Page",
       "Custom AI Provisioning",
       "AI Roadmap Audit + First Fix",
+      "Speed-to-Lead Reply System",
+      "Intake Triage",
+      "Knowledge System From Your Documents",
+      "Custom Skill",
+      "Process Redesign, Then Automation",
+      "Website That Gets Seen",
+      "Full Custom AI Provisioning",
     ]);
     expect(offers[4].priceSpecification).toEqual({
       minPrice: "1000",
@@ -49,6 +56,14 @@ describe("Service Path catalog", () => {
       "Where does a build start?",
       "Who owns the system after?",
       "What does it cost to run?",
+      "How much does AI implementation cost for a small business?",
+      "Which menu item should an established business buy first?",
+      "Can I buy one menu item without the audit or monthly?",
+      "Do I have to give you the keys to my business for a build?",
+      "What does it cost to keep a system running after handover?",
+      "What if the build needs more than the menu range?",
+      "Is a custom skill the same as a prompt pack?",
+      "Will my non-technical team actually use this?",
     ]);
   });
 });
