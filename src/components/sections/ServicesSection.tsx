@@ -47,9 +47,14 @@ export default function ServicesSection() {
                 Services &amp; Pricing
               </h2>
             </div>
-            <p className="md:col-span-5 text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed md:text-right">
-              Build with me, or have me build it for you. For established, owner-led businesses and small teams who are good at their business and new to AI. Two paths, one rule: process before AI, judgment after AI. The choice is who does the building.
-            </p>
+            <div className="md:col-span-5 md:text-right">
+              <p className="text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed">
+                I simplify AI for small business owners who don&rsquo;t have time to figure it out. Two ways in: learn it on your real work, or we build it together until your team can run it without me. Process before AI. Judgment after AI.
+              </p>
+              <p className="mt-2 text-sm text-lc-ink/60 font-sans leading-relaxed">
+                For established, owner-led businesses and small teams who are good at their business and new to AI.
+              </p>
+            </div>
           </div>
         </BlurFade>
 
