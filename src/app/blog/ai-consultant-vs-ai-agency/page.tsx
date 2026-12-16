@@ -44,7 +44,7 @@ export default function AiConsultantVsAgencyPage() {
           <h1 className="font-heading text-display font-medium text-ink mb-4">
             AI Consultant vs AI Agency: Which Should a Small Business Hire?
           </h1>
-          <LastUpdated date="2026-11-18" />
+          <LastUpdated date="2026-12-16" />
         </header>
 
         <section
@@ -104,6 +104,37 @@ export default function AiConsultantVsAgencyPage() {
               </tbody>
             </table>
           </div>
+        </section>
+
+        <section className="space-y-6 text-charcoal leading-relaxed mb-12">
+          <h2 className="font-heading text-2xl font-medium text-ink">
+            AI consultant vs AI engineer
+          </h2>
+          <p>
+            An engineer builds the system you specified. A consultant helps you decide what is
+            worth building, in what order, and whether your team can run it after. If the spec is
+            clear, hire the engineer. If the workflow is still fuzzy, start with the{' '}
+            <Link href="/audit" className="underline">roadmap</Link>.
+          </p>
+          <h3 className="font-heading text-xl font-medium text-ink">
+            AI implementation specialist vs AI consultant
+          </h3>
+          <p>
+            A specialist installs a chosen tool well. A consultant questions whether that tool,
+            that workflow, and that order make sense for a small business owner who does not have
+            time to figure it out. Installation is step three, not step one. That is the split
+            between <Link href="/done-with-you" className="underline">done-with-you monthly</Link>{' '}
+            and <Link href="/custom-ai-provisioning" className="underline">custom provisioning</Link>{' '}
+            here: judgment first, then the build.
+          </p>
+          <h3 className="font-heading text-xl font-medium text-ink">
+            What about an AI marketing agency?
+          </h3>
+          <p>
+            An agency can run campaigns and content at volume. I simplify the system underneath:
+            the offer, the workflow, and the judgment to tell good output from plausible output.
+            Different jobs. Sometimes you need both, rarely in that order.
+          </p>
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">

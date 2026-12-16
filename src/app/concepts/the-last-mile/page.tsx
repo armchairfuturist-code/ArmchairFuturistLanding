@@ -193,6 +193,14 @@ const faqItems = [
   },
   {
     "@type": "Question",
+    "name": "What is last mile AI?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The last mile in AI is not access to a model. It is the distance between a tool that can do almost anything and a person with a mental model of what it actually does, what it costs, and what it is allowed to touch."
+    }
+  },
+  {
+    "@type": "Question",
     "name": "Why do capable people get so little from AI tools?",
     "acceptedAnswer": {
       "@type": "Answer",
@@ -212,7 +220,7 @@ const faqItems = [
 export default function TheLastMilePage() {
   return (
     <main id="main-content" className="min-h-[100dvh] bg-background">
-      <LastUpdated date="2026-10-31" />
+      <LastUpdated date="2026-12-16" />
 
       {/* Navigation */}
       <div className="container mx-auto px-4 md:px-6 py-6">
@@ -240,9 +248,9 @@ export default function TheLastMilePage() {
                 The Last Mile
               </h1>
               <p className="text-xl md:text-2xl text-foreground/80 font-sans leading-relaxed mb-8 max-w-2xl">
-                Getting an agent was never the hard part. The hard part is that
-                almost nobody has a mental model of what the thing they are
-                asking actually does.
+                The last mile in AI is not access to a model. It is the distance between a tool
+                that can do almost anything and a person with a mental model of what it actually
+                does, what it costs, and what it is allowed to touch.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button asChild size="lg">
@@ -348,6 +356,15 @@ export default function TheLastMilePage() {
               commercial agents and ran a 31-person study of Operator and Manus,
               and reported capabilities misaligned with user mental models. You
               cannot delegate work to a system you cannot picture.
+            </p>
+
+            <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
+              Last mile difficulties for AI adoption
+            </h2>
+            <p>
+              Context fills and degrades. Model prices vary wildly. Reasoning effort costs
+              money. Parallel agents conflict. Web chat cannot touch your files. Permissions get
+              set after autonomy, if at all. None of these is a prompting problem.
             </p>
 
             <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">

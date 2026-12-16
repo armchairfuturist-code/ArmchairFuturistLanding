@@ -130,6 +130,10 @@ export default function AuditPage() {
       <ConceptFaq
         items={[
           {
+            name: 'Should I hire an AI consultant?',
+            acceptedAnswer: { text: 'Hire one when the same work keeps eating your week and you cannot tell which tool, workflow, or order is right. Do not hire one to bless a tool you already bought. Start with a free 15-minute fit call; if it is not a fit, that call should say so.' },
+          },
+          {
             name: 'How much does an AI audit cost?',
             acceptedAnswer: { text: 'Here, $497 for the roadmap, or $999 for the roadmap plus your first workflow fixed live. Consultants charge more for less depth and call it strategy. The price is fixed before we start, the fit call is free, and if the audit does not map at least three concrete, ranked actions, you do not pay.' },
           },
