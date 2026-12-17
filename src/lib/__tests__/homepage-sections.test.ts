@@ -2,13 +2,12 @@ import { describe, expect, it } from "vitest";
 import { getHomepageSections, getNavigatorItems, SECTION_IDS } from "../homepage-sections";
 
 describe("homepage composition data", () => {
-  it("keeps the approved order, including the permanent newsletter feed", () => {
+  it("keeps proof and services early, including the permanent newsletter feed", () => {
     expect(getHomepageSections().map(({ id }) => id)).toEqual([
       SECTION_IDS.hero,
-      SECTION_IDS.problemCards,
-      SECTION_IDS.services,
-      SECTION_IDS.mentoring,
       SECTION_IDS.caseStudies,
+      SECTION_IDS.services,
+      SECTION_IDS.problemCards,
       SECTION_IDS.lastMile,
       SECTION_IDS.faq,
       SECTION_IDS.assessment,

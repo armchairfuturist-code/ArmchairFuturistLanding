@@ -1,64 +1,16 @@
 "use client";
 
-import { Button } from "@/components/ui/button";
-import { motion, AnimatePresence } from "motion/react";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { motion } from "motion/react";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { BookCallButton } from "@/components/ui/BookCallButton";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
-import { Loader2, CheckCircle2, TriangleAlert } from "lucide-react";
-import { useLeadCapture } from "@/lib/hooks/useLeadCapture";
-import { validateEmailField } from "@/lib/lead-capture";
 import { useFineHover } from "@/lib/pointer";
 import { trackEvent } from "@/lib/analytics";
+import { ContactNoteForm } from "@/components/homepage/ContactNoteForm";
 import { EASE_OUT } from "@/lib/easing";
-
-type ConnectFields = {
-  name: string;
-  email: string;
-  message: string;
-};
-
-function validateConnect(
-  data: ConnectFields,
-): Partial<Record<keyof ConnectFields, string>> | null {
-  const errs: Partial<Record<keyof ConnectFields, string>> = {};
-  if (!data.name.trim()) errs.name = "Please enter your name.";
-  const emailError = validateEmailField(
-    data.email,
-    "Please enter your email.",
-    "That doesn't look like a valid email address.",
-  );
-  if (emailError) errs.email = emailError;
-  if (!data.message.trim())
-    errs.message = "Please tell me a little about what you're working on.";
-  return Object.keys(errs).length > 0 ? errs : null;
-}
 
 export default function ConnectSection() {
   const fineHover = useFineHover();
-  const {
-    values: formData,
-    errors: fieldErrors,
-    setField,
-    isLoading: loading,
-    isSuccess: success,
-    serverError: error,
-    handleSubmit,
-  } = useLeadCapture<ConnectFields>({
-    endpoint: "/api/contact",
-    initialValues: { name: "", email: "", message: "" },
-    validate: validateConnect,
-    buildBody: (v) => v,
-  });
-
-  const handleChange =
-    (field: keyof ConnectFields) =>
-    (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-      setField(field, e.target.value);
-    };
-
   return (
     <section className="py-20 md:py-28 bg-lc-canvas text-lc-ink scroll-mt-20 lc-dark">
       <motion.div
@@ -123,131 +75,9 @@ export default function ConnectSection() {
             <span className="text-base font-mono text-lc-ink/80 group-open:hidden">Expand</span>
             <span className="text-base font-mono text-lc-ink/80 hidden group-open:inline">Collapse</span>
           </summary>
-          <motion.div
-            className="mt-6 w-full lc-dark-frame p-6 md:p-8"
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.24, delay: 0.08 }}
-          >
-            <div role="status" aria-live="polite">
-              <AnimatePresence mode="wait" initial={false}>
-                {success ? (
-                  <motion.div
-                    key="success"
-                    initial={{ opacity: 0, y: 12 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -8 }}
-                    transition={{ duration: 0.24, ease: EASE_OUT }}
-                    className="p-4 text-center"
-                  >
-                    <CheckCircle2 className="mx-auto h-8 w-8 text-lc-sky mb-3" aria-hidden="true" />
-                    <p className="text-lc-light font-medium text-lg">
-                      Message received.
-                    </p>
-                    <p className="mt-1.5 text-base text-lc-ink/85">I reply to every note myself, usually within hours. No pitch.</p>
-                  </motion.div>
-                ) : (
-                  <motion.form
-                    key="form"
-                    onSubmit={handleSubmit}
-                    className="grid gap-4 text-left"
-                    noValidate
-                    initial={{ opacity: 0, y: 12 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -8 }}
-                    transition={{ duration: 0.24, ease: EASE_OUT }}
-                  >
-                    <div>
-                      <label htmlFor="connect-name" className="block font-mono text-base text-lc-ink mb-1.5">Your name</label>
-                      <Input
-                        id="connect-name"
-                        name="name"
-                        placeholder="Jane Silva"
-                        value={formData.name}
-                        onChange={handleChange("name")}
-                        required
-                        autoComplete="name"
-                        aria-invalid={Boolean(fieldErrors.name)}
-                        aria-describedby={fieldErrors.name ? "connect-name-error" : undefined}
-                        className={`bg-lc-canvas border-lc-stroke/45 text-lc-light placeholder:text-lc-ink/55 ${fieldErrors.name ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
-                      />
-                      {fieldErrors.name && (
-                        <p id="connect-name-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
-                          <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
-                          {fieldErrors.name}
-                        </p>
-                      )}
-                    </div>
-                    <div>
-                      <label htmlFor="connect-email" className="block font-mono text-base text-lc-ink mb-1.5">Your email</label>
-                      <Input
-                        id="connect-email"
-                        type="email"
-                        name="email"
-                        placeholder="jane@studio.co"
-                        value={formData.email}
-                        onChange={handleChange("email")}
-                        required
-                        autoComplete="email"
-                        aria-invalid={Boolean(fieldErrors.email)}
-                        aria-describedby={fieldErrors.email ? "connect-email-error" : undefined}
-                        className={`bg-lc-canvas border-lc-stroke/45 text-lc-light placeholder:text-lc-ink/55 ${fieldErrors.email ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
-                      />
-                      {fieldErrors.email && (
-                        <p id="connect-email-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
-                          <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
-                          {fieldErrors.email}
-                        </p>
-                      )}
-                    </div>
-                    <div>
-                      <label htmlFor="connect-message" className="block font-mono text-base text-lc-ink mb-1.5">What&apos;s on your mind?</label>
-                      <Textarea
-                        id="connect-message"
-                        name="message"
-                        placeholder="I run a small consultancy and…"
-                        value={formData.message}
-                        onChange={handleChange("message")}
-                        required
-                        rows={3}
-                        maxLength={2000}
-                        aria-invalid={Boolean(fieldErrors.message)}
-                        aria-describedby={fieldErrors.message ? "connect-message-error" : undefined}
-                        className={`bg-lc-canvas border-lc-stroke/45 text-lc-light placeholder:text-lc-ink/55 resize-none ${fieldErrors.message ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
-                      />
-                      {fieldErrors.message && (
-                        <p id="connect-message-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
-                          <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
-                          {fieldErrors.message}
-                        </p>
-                      )}
-                    </div>
-                    {error && (
-                      <div role="alert" className="text-lc-sky text-base space-y-1">
-                        <p>{error}</p>
-                        <p className="text-lc-ink/80 text-base">Your message is still here. Press Send again, or book a call above.</p>
-                      </div>
-                    )}
-                    <Button
-                      type="submit"
-                      disabled={loading}
-                      variant="navy"
-                      className="w-full disabled:opacity-70 disabled:cursor-not-allowed"
-                    >
-                      {loading ? (
-                        <>
-                          <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
-                          Sending...
-                        </>
-                      ) : (
-                        "Send message"
-                      )}
-                    </Button>
-                  </motion.form>
-                )}
-              </AnimatePresence>
-            </div>
-          </motion.div>
+          <div className="mt-6 w-full lc-dark-frame p-6 md:p-8">
+            <ContactNoteForm />
+          </div>
         </details>
       </motion.div>
     </section>

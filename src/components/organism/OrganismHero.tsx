@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
 
 /* The WebGL engine is 126KB of three.js, and nothing paints it before
@@ -17,7 +17,6 @@ const OrganismCanvas = dynamic(
 import { WHATSAPP_URL } from "@/lib/constants";
 
 import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
-import { TextReveal } from "@/components/motion/text-reveal";
 
 
 /**
@@ -51,15 +50,7 @@ export function OrganismHero() {
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
         <h1>Show me where you got <em>stuck with AI.</em></h1>
-        <TextReveal
-          as="p"
-          className="organism-deck"
-          text="Tell me the task. I'll tell you if I can help. Tools change every month. Judgment, access, and ownership don't. I simplify AI for small business owners who don't have time to figure it out, and I build it so you run it without me."
-          stagger={0.035}
-          delay={0.15}
-          blur={6}
-          yOffset="20%"
-        />
+        <p className="organism-deck">Tell me the task. I’ll tell you if I can help. I help small business owners learn AI on their real work, or build a system you can run without me.</p>
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
               a stranger; a text is a thought you can send in ten seconds.
@@ -79,6 +70,7 @@ export function OrganismHero() {
             Message Alex on WhatsApp{" "}
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
+          <a className="quick-link organism-services" href="#services">See services and pricing <ArrowDown size={16} aria-hidden="true" /></a>
         </div>
         <p className="organism-hint-copy">Free to ask. No call to book.</p>
       </div>

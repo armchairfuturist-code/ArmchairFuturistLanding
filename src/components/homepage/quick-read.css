@@ -1,0 +1,133 @@
+/* Feels: the same blue practice page, with a shorter first read.
+   1. Use the existing LC colors and a 72rem content rail.
+   2. Keep controls at least 2.75rem high and use 1rem control type.
+   3. Give each offer one 18px sentence; put prices inside the row.
+   4. Use 48–88px between major blocks and 8–24px within a block.
+   Swaps: none to brand, palette or type. Avoid: extra cards and entrance motion. */
+:root {
+  --quick-space-1: .25rem;
+  --quick-space-2: .5rem;
+  --quick-space-3: .75rem;
+  --quick-space-4: 1rem;
+  --quick-space-6: 1.5rem;
+  --quick-space-8: 2rem;
+  --quick-space-12: 3rem;
+  --quick-space-16: 4rem;
+  --quick-space-22: 5.5rem;
+  --quick-gap: clamp(var(--quick-space-4), 4vw, var(--quick-space-8));
+  --quick-section-pad: clamp(var(--quick-space-12), 6vw, var(--quick-space-22));
+}
+.quick-read {
+  --quick-ground: var(--lc-light);
+  --quick-ink: var(--lc-canvas);
+  --quick-muted: var(--lc-slate-muted);
+  --quick-action: var(--lc-azure-aa);
+  --quick-line: var(--lc-hairline-light);
+  --quick-hover: var(--lc-tint-light);
+  font-variant-numeric: tabular-nums;
+  font-kerning: normal;
+}
+.quick-read .quick-dark,
+.quick-read .organism-hero {
+  --quick-ground: var(--lc-canvas);
+  --quick-ink: var(--lc-light);
+  --quick-muted: var(--lc-ink);
+  --quick-action: var(--lc-sky);
+  --quick-line: var(--lc-hairline-dark);
+  --quick-hover: var(--lc-tint-dark);
+}
+.quick-read :is(a, button, summary, input, textarea):focus-visible {
+  outline: 2px solid var(--quick-action);
+  outline-offset: var(--quick-space-1);
+}
+.quick-read .quick-section, .quick-read .quick-details[id], .quick-read :is(#stats,#testimonials) { scroll-margin-block-start: var(--quick-space-22); }
+.quick-read .organism-hero__copy > * { animation: none; }
+.quick-read .organism-hero .organism-services { color: var(--lc-light); }
+.quick-section {
+  background: var(--quick-ground);
+  color: var(--quick-ink);
+  container-type: inline-size;
+  padding-block: var(--quick-section-pad);
+}
+.quick-section + .quick-section:not(.quick-dark) { border-block-start: 1px solid var(--quick-line); }
+.quick-rail { inline-size: min(calc(100% - 2 * var(--quick-gap)), 72rem); margin-inline: auto; }
+.quick-rail h2 { max-inline-size: 19ch; margin-block-end: var(--quick-space-6); }
+.quick-section-body, .quick-section-body > div, .quick-answer { min-inline-size: 0; }
+.quick-read .quick-section p { max-inline-size: 62ch; text-wrap: pretty; }
+.quick-muted { color: var(--quick-muted); }
+.quick-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--quick-space-2);
+  min-block-size: 2.75rem;
+  max-inline-size: 100%;
+  color: var(--quick-action);
+  font-family: var(--lc-font-mono);
+  font-size: 1rem;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-underline-offset: .19em;
+  overflow-wrap: anywhere;
+}
+.quick-link svg, .quick-cue svg { flex-shrink: 0; }
+.quick-read :is(.quick-link, .quick-details summary) { touch-action: manipulation; cursor: pointer; }
+.quick-list, .quick-details { border-block-start: 1px solid var(--quick-line); }
+.quick-list { border-block-end: 1px solid var(--quick-line); }
+.quick-list > .quick-details:first-child { border-block-start: 0; }
+.quick-section-body > .quick-list + .quick-link { margin-block-start: var(--quick-space-4); }
+.quick-section-body p + :is(.quick-details,.quick-link,.quick-actions) { margin-block-start: var(--quick-space-3); }
+.quick-details summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--quick-space-3);
+  min-block-size: 3.5rem;
+  padding-block: var(--quick-space-3);
+  list-style: none;
+  font-family: var(--lc-font-sans);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.quick-details summary::-webkit-details-marker { display: none; }
+.quick-summary-copy { display: grid; gap: var(--quick-space-1); min-inline-size: 0; overflow-wrap: anywhere; }
+.quick-summary-copy .quick-muted { font-size: 1.125rem; font-weight: 400; }
+.quick-offers .quick-summary-label { font-size: clamp(1.25rem, 2.4vw, 1.625rem); letter-spacing: -.02em; }
+.quick-cue { display: flex; align-items: center; gap: var(--quick-space-2); color: var(--quick-action); }
+.quick-cue-label { font-family: var(--lc-font-mono); font-weight: 400; font-size: 1rem; }
+.quick-cue-label.quick-cue-small { display: none; color: var(--quick-action); }
+.quick-details[open] summary svg { transform: rotate(180deg); }
+.quick-answer { padding-block: var(--quick-space-1) var(--quick-space-4); }
+.quick-answer p { color: var(--quick-muted); }
+.quick-answer strong { color: var(--quick-ink); font-weight: 500; }
+.quick-answer blockquote { border-inline-start: 1px solid var(--quick-action); padding-inline-start: var(--quick-space-4); }
+.quick-actions { display: flex; flex-wrap: wrap; gap: var(--quick-space-2) var(--quick-space-6); }
+.quick-section-body > .quick-actions + .quick-details { margin-block-start: var(--quick-space-4); }
+.quick-section-body form { max-inline-size: 34rem; }
+.quick-contact-button { text-align: start; justify-content: start; max-inline-size: 100%; white-space: normal; overflow-wrap: anywhere; }
+.quick-news-list { display: grid; }
+.quick-news-list li { border-block-end: 1px solid var(--quick-line); min-inline-size: 0; }
+.quick-news-list a { padding-block: var(--quick-space-2); }
+.quick-feed-state { min-block-size: 1.5em; }
+.quick-retry { border: 0; background: none; cursor: pointer; text-align: start; }
+.quick-retry:disabled { cursor: wait; color: var(--quick-muted); }
+@container (min-width: 48rem) {
+  .quick-split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: var(--quick-space-16); align-items: start; }
+  .quick-split h2 { margin-block-end: 0; }
+  .quick-details summary { padding-block: var(--quick-space-4); }
+}
+@container (max-width: 33rem) {
+  .quick-cue-label.quick-cue-wide { display: none; }
+  .quick-cue-label.quick-cue-small { display: block; }
+}
+@media (hover: hover) {
+  .quick-link:hover { text-decoration-thickness: 2px; }
+  .quick-details summary:hover .quick-summary-label { color: var(--quick-action); text-decoration: underline; text-underline-offset: .19em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quick-details summary, .quick-link { transition: none; }
+}
+@media (forced-colors: active) {
+  .quick-read :is(a, button, summary, input, textarea):focus-visible { outline-color: Highlight; }
+  .quick-details, .quick-list { border-color: CanvasText; }
+}

@@ -1,0 +1,42 @@
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import SubstackSection from "@/components/sections/SubstackSection";
+import { MANNY, MANNY_EXCERPT, QuickServices } from "../QuickReadSections";
+import { CUSTOM_PROVISIONING_RANGE_LABEL, PROGRAM_PRICE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
+
+const latest = { title: "AI Digest: December 17th, 2026", link: "/blog/ai-digest-december-17th-2026", description: "", pubDate: "2026-12-17", imageUrl: "" };
+
+afterEach(() => vi.unstubAllGlobals());
+
+describe("Quick Read", () => {
+  it("keeps the selected proof verbatim", () => {
+    expect(MANNY?.text).toContain(MANNY_EXCERPT);
+  });
+
+  it("keeps canonical prices in closed disclosures and does not conflate the two build offers", () => {
+    const { container } = render(<QuickServices />);
+    expect(container.querySelectorAll("#services details[open]")).toHaveLength(0);
+    expect(container.querySelector("#ai-guidance")).toHaveTextContent(SINGLE_SESSION_LABEL);
+    expect(container.querySelector("#ai-implementation")).toHaveTextContent(CUSTOM_PROVISIONING_RANGE_LABEL);
+    expect(container.querySelector("#build-sprint")).toHaveTextContent(PROGRAM_PRICE_LABEL);
+    expect(container.querySelector("#build-sprint a[href='/done-with-you']")).toBeNull();
+    expect(container.querySelector("a[href='/done-with-you']")).not.toBeNull();
+  });
+
+  it("keeps the archive and subscription paths if the live feed fails, then retries", async () => {
+    const fetchMock = vi.fn().mockResolvedValueOnce({ ok: false }).mockResolvedValueOnce({ ok: true, json: async () => [latest] });
+    vi.stubGlobal("fetch", fetchMock);
+    const { container } = render(<SubstackSection />);
+    const disclosure = container.querySelector("details")!;
+    disclosure.open = true;
+    expect(fetchMock).not.toHaveBeenCalled();
+    const refresh = screen.getByRole("button", { name: "Refresh recent issues" });
+    expect(screen.getByRole("link", { name: "Browse the writing archive" })).toHaveAttribute("href", "/blog");
+    expect(screen.getByRole("link", { name: "Subscribe on Substack" })).toBeInTheDocument();
+    fireEvent.click(refresh);
+    await waitFor(() => expect(screen.getByRole("status")).toHaveTextContent("The feed didn’t load"));
+    fireEvent.click(refresh);
+    await waitFor(() => expect(screen.getByRole("link", { name: latest.title })).toHaveAttribute("href", latest.link));
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+});

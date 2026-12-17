@@ -1,0 +1,37 @@
+# Blue Quick Read: homepage copy contract
+
+**Mode:** Persuade. **Identity:** the existing blue Armchair Futurist site, edited for a first pass at a glance. **Quality:** Find the right next step on a phone without reading the whole homepage.
+
+**Reference:** the approved live site and its `DESIGN.md`; use the retained Field Notes preview and Emil Kowalski’s practice rows for hierarchy only. Keep the brand, current header and footer, familiar icy primary action, Albert Sans for plain reading and JetBrains Mono for controls. Keep the WebGL organism as the single signature; remove the word-by-word reveal, not the art. Do not edit `DESIGN.md` or the site palette.
+
+| Role / existing `:root` token | sRGB | Contrast in use |
+|---|---|---|
+| Dark ground / `--lc-canvas` | `#030710` | 19.10:1 with light |
+| Light ground or dark-band title / `--lc-light` | `#f2faff` | 19.10:1 with dark ground |
+| Dark-band prose / `--lc-ink` | `#cce9ff` | 16.00:1 with dark ground |
+| Dark-band cue / `--lc-sky` | `#7fc8ff` | 11.14:1 with dark ground |
+| Blue action / `--lc-azure` | `#006ddd` | 4.70:1 with light; its existing AA derivative reaches 5.68:1 |
+
+Feels: the same independent practice, with less to read.
+Rules: one sentence per offer before expansion; three offers on the first pass; at least 44px per control; one 72rem content rail below the hero; 16px controls and 18px prose; no disclosure animation.
+Swaps: none to brand, colors, type or art.
+Avoid: generic “read more”, duplicate introductions, comparison tables on the home page, and two links that promise the same result.
+
+Use the owned blue button and native `details` for same-page context. Use links for full reviews, offer pages and assessment. Keep details closed by default and ensure one tap opens each; retain the existing offers and prices behind those paths. The no-issue newsletter state retains a subscribe link and recovery. The contact form stays available under “Send me a note.” Payment, submission backend, and deployment stay untouched.
+
+## Before / after / why
+
+| Before | After | Why |
+|---|---|---|
+| Word-by-word hero deck, then four full symptom cards | One sentence under the existing hero and a direct pricing link. One named client result follows. | Show what I do and give people a next step before they scroll. |
+| Several screens of offers, testimonials and comparison copy | Three one-sentence offers. Open “Price and format” for price and scope. Open “More ways to start” for the audit, monthly build or digital identity page. | Let the first reading pass be short. Keep the sprint distinct from the monthly work. |
+| Long explanations and a second way to navigate via dots | Named HTML disclosures, with links to full reviews, the service menu, concepts, assessment and newsletter. | A chevron opens context; an arrow takes you elsewhere. |
+| Contact, assessment and writing competed with long sections above them | Keep all three. Move the form under “Send me a note” and recent issues under “Read recent issues.” | People can still use these paths without having to read them first. |
+
+## Verification
+
+At 390 × 844 in Chrome, the fully loaded main content with disclosures closed went from 2,933 words to 261, about 91% less. The services heading moved from y=4,015 to y=1,279; the new hero also has a pricing link. Header and footer were excluded from the word count. A cold phone run recorded no layout shift in the preview.
+
+The production-style build passed. The UI checker passed on the homepage and its compiled page styles. Chrome passed 48 checks at widths from 320 to 2,560, plus actual 50% and 200% zoom. axe reported no failures in the tested states. All 307 unit tests and the claims checks passed. The live newsletter rendered recent issues, and its fallback and retry passed a mocked test. The contact form passed keyboard focus, validation, loading, failure, and success checks with mocked responses. No message was sent.
+
+Not verified: physical phones, Safari and Firefox, real messages or bookings, production analytics or conversion, and unrelated internal pages. This is a private preview, with no production release.

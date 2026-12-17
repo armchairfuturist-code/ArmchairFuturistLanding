@@ -1,21 +1,6 @@
-import dynamic from "next/dynamic";
-import SectionSkeleton from "@/components/ui/SectionSkeleton";
-
-/** Stable homepage seam: order, loading, and navigation facts live here. Below-fold section chunks load via DeferredHomepageSection (visibility-triggered); only ProblemCards and Substack keep next/dynamic registrations here. */
-export interface HomepageSection {
-  id: string;
-  label: string;
-  component?: React.ComponentType;
-  /** Show in the floating section navigator. Default true. */
-  navigable?: boolean;
-  /** Render on the homepage. Default true. */
-  homepage?: boolean;
-}
-
+/** Stable home fragment identifiers; detail-only sections keep their existing IDs. */
 export const SECTION_IDS = {
   hero: "hero",
-  /** Replaced the testimonial marquee: two problem cards, each with one
-      client quote. Proof in full stays in ProofSection. */
   problemCards: "problem-cards",
   lastMile: "last-mile",
   whatIsNot: "what-this-is-not",
@@ -32,77 +17,23 @@ export const SECTION_IDS = {
   connect: "connect",
 } as const;
 
+type SectionId = (typeof SECTION_IDS)[keyof typeof SECTION_IDS];
+type HomepageSection = { id: SectionId; label: string; navigable?: boolean };
+
 const sections: readonly HomepageSection[] = [
-  {
-    id: SECTION_IDS.hero,
-    label: "Hero",
-    navigable: false,
-  },
-  {
-    id: SECTION_IDS.problemCards,
-    label: "Problems",
-    navigable: false,
-    homepage: true,
-    component: dynamic(
-      () => import("@/components/sections/ProblemCards"),
-    ) as React.ComponentType,
-  },
-  {
-    id: SECTION_IDS.services,
-    label: "Services",
-    // Conversion funnel (consolidated): offers with prices, then the lane
-    // selector (build-it vs coached), then the coaching offer, then proof.
-  },
-  {
-    id: SECTION_IDS.mentoring,
-    label: "Guidance",
-  },
-  {
-    id: SECTION_IDS.caseStudies,
-    label: "Results",
-  },
-  {
-    id: SECTION_IDS.lastMile,
-    label: "Why",
-  },
-  {
-    id: SECTION_IDS.faq,
-    label: "FAQ",
-  },
-  {
-    id: SECTION_IDS.assessment,
-    label: "Assessment",
-  },
-  {
-    id: SECTION_IDS.substack,
-    label: "Newsletter",
-    // Permanent section, see DESIGN.md "Permanent Sections (No Removal)".
-    component: dynamic(() => import("@/components/sections/SubstackSection"), {
-      loading: () => (
-        <SectionSkeleton minHeight="min-h-[600px]" label="Loading newsletter" />
-      ),
-    }) as React.ComponentType,
-  },
-  {
-    id: SECTION_IDS.connect,
-    label: "Contact",
-  },
+  { id: SECTION_IDS.hero, label: "Hero", navigable: false },
+  { id: SECTION_IDS.caseStudies, label: "Client work" },
+  { id: SECTION_IDS.services, label: "Services" },
+  { id: SECTION_IDS.problemCards, label: "Problems" },
+  { id: SECTION_IDS.lastMile, label: "Method" },
+  { id: SECTION_IDS.faq, label: "Questions" },
+  { id: SECTION_IDS.assessment, label: "Assessment" },
+  { id: SECTION_IDS.substack, label: "Newsletter" },
+  { id: SECTION_IDS.connect, label: "Contact" },
 ];
 
-// Sections consolidated off the homepage into their dedicated routes (all
-// footer-linked): ROI calculator, community, about, speaking. The constants
-// stay exported because pages and links may still reference the ids.
+export function getHomepageSections() { return sections; }
 
-export function getSections(): readonly HomepageSection[] {
-  return sections;
-}
-
-export function getHomepageSections(): readonly HomepageSection[] {
-  return sections.filter((section) => section.homepage !== false);
-}
-
-export function getNavigatorItems(): Array<{ id: string; label: string }> {
-  return sections
-    .filter((section) => section.homepage !== false && section.navigable !== false)
-    .map(({ id, label }) => ({ id, label }));
+export function getNavigatorItems() {
+  return sections.filter(({ navigable }) => navigable !== false).map(({ id, label }) => ({ id, label }));
 }

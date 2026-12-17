@@ -8,6 +8,7 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import {
   Sheet,
   SheetContent,
+  SheetClose,
   SheetTrigger,
   SheetHeader,
   SheetTitle,
@@ -37,7 +38,7 @@ export default function Header() {
               height={32}
               className="shrink-0 rounded-full object-cover outline outline-1 -outline-offset-1 outline-lc-ink/20"
             />
-            <span className="whitespace-nowrap font-display font-medium text-base md:text-lg tracking-tight leading-tight text-lc-light">
+            <span className="font-display font-medium text-base min-[360px]:whitespace-nowrap md:text-lg tracking-tight leading-tight text-lc-light">
               The Armchair Futurist
             </span>
           </Link>
@@ -65,7 +66,7 @@ export default function Header() {
             </WhatsAppButton>
           </div>
 
-          <div className="flex shrink-0 items-center gap-1 min-[1180px]:hidden">
+          <div className="flex shrink-0 items-center gap-2 min-[1180px]:hidden">
             <WhatsAppButton
               location="header_mobile_compact"
               size="sm"
@@ -109,13 +110,14 @@ export default function Header() {
                     </div>
                   </Link>
                   {navItems.map((item) => (
-                    <Link
-                      key={item.label}
-                      href={item.href}
-                      className="inline-flex min-h-[44px] items-center gap-2 font-mono text-base text-lc-ink hover:text-lc-sky transition-colors"
-                    >
-                      {item.label}
-                    </Link>
+                    <SheetClose asChild key={item.label}>
+                      <Link
+                        href={item.href}
+                        className="inline-flex min-h-[44px] items-center gap-2 font-mono text-base text-lc-ink hover:text-lc-sky transition-colors"
+                      >
+                        {item.label}
+                      </Link>
+                    </SheetClose>
                   ))}
                   <a
                     href={WHATSAPP_URL}

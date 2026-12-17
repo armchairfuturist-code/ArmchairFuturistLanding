@@ -15,7 +15,7 @@ import { useEffect } from "react";
 export default function ScrollToHash() {
   useEffect(() => {
     const { hash } = window.location;
-    if (!hash || hash.length < 2) return;
+    if (!hash || hash.length < 2 || document.querySelector(".quick-read")) return;
 
     /* Sections are skipped with content-visibility while off-screen, so the
        heights above the target are estimates until they render. Scrolling to

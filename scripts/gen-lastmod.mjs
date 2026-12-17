@@ -40,6 +40,8 @@ const MAP = {
   '/': [
     'src/app/page.tsx',
     'src/lib/homepage-sections.tsx',
+    'src/components/homepage',
+    'src/components/organism/OrganismHero.tsx',
     'src/lib/pricing.ts',
     'src/components/sections',
     'src/content/case-studies.ts',
