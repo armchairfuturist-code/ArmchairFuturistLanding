@@ -32,9 +32,9 @@ Lead with client testimonials. Keep the proof block short and label the link “
 
 ## Verification
 
-At 390 × 844 in Chrome, the fully loaded main content with disclosures closed went from 2,933 words to 261, about 91% less. The services heading moved from y=4,015 to y=1,279; the new hero also has a pricing link. Header and footer were excluded from the word count. A cold phone run recorded no layout shift in the preview.
+At 390 × 844 in Chrome, the fully loaded main content with disclosures closed went from 2,933 words to 269 after the copy reconciliation, about 91% less. The original Blue Quick Read pass measured 261 before it included the new positioning copy. The services heading moved from y=4,015 to y=1,279; the new hero also has a pricing link. Header and footer were excluded from the word count. A cold phone run recorded no layout shift in the preview.
 
-The production-style build passed. The UI checker passed on the homepage and its compiled page styles. Chrome passed 48 checks at widths from 320 to 2,560, plus actual 50% and 200% zoom. axe reported no failures in the tested states. All 307 unit tests and the claims checks passed. The live newsletter rendered recent issues, and its fallback and retry passed a mocked test. The contact form passed keyboard focus, validation, loading, failure, and success checks with mocked responses. No message was sent.
+The production-style build passed. The UI checker passed on the homepage and its compiled page styles. Chrome passed 48 checks at widths from 320 to 2,560, plus actual 50% and 200% zoom. axe reported no failures in the tested states. All 308 unit tests and the claims checks passed. The live newsletter rendered recent issues, and its fallback and retry passed a mocked test. The contact form passed keyboard focus, validation, loading, failure, and success checks with mocked responses. No message was sent. On the reconciled preview, the full small-text check passed, and the Chrome verification confirmed 48 passing checks. The package link opens the new production page with its $600–$1,200 range.
 
 Not verified: physical phones, Safari and Firefox, real messages or bookings, production analytics or conversion, and unrelated internal pages. This is a private preview, with no production release.
 
