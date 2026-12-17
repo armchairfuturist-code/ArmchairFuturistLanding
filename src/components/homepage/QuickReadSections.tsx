@@ -31,7 +31,7 @@ export function QuickServices() {
     <QuickSection id={SECTION_IDS.services} title="Services and pricing" dark>
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
-        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note="Bring a task. We work through it together." cue="Price and format">
+        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note="Judgment you keep, not tool tricks that expire." cue="Price and format">
           <p>Start with a 60-minute session for <strong>{SINGLE_SESSION_LABEL}</strong>, or book a pack.</p>
           <QuickLink href="/ai-mentoring">See mentoring prices and packs</QuickLink>
         </QuickDisclosure>
@@ -39,19 +39,19 @@ export function QuickServices() {
           <p><strong>{PROGRAM_PRICE_LABEL}</strong> for 10 to 15 coaching sessions, a launch playbook, and support between sessions.</p>
           <BookCallButton bare icon="none" location="homepage_build_sprint" className="quick-link">Book a call about the sprint</BookCallButton>
         </QuickDisclosure>
-        <QuickDisclosure id="ai-implementation" label="Custom AI implementation" note="I build the workflow. You own it and know how to run it." cue="Price and format">
-          <p><strong>{CUSTOM_PROVISIONING_RANGE_LABEL}</strong>, depending on scope. I build in accounts you control and hand over the setup.</p>
+        <QuickDisclosure id="ai-implementation" label="Custom AI provisioning" note="Agent systems with guardrails, built and shipped." cue="Price and format">
+          <p><strong>{CUSTOM_PROVISIONING_RANGE_LABEL}</strong>, depending on scope. I design what your agents can access, then hand over a system you own.</p>
           <QuickLink href="/custom-ai-provisioning">See what a custom build includes</QuickLink>
         </QuickDisclosure>
         <QuickDisclosure label="More ways to start">
           <div className="quick-actions">
-            <QuickLink href="/audit">Find the first workflow with an AI audit</QuickLink>
-            <QuickLink href="/done-with-you">Build one workflow a month</QuickLink>
-            <QuickLink href="/intake/digital-identity">Get a digital identity page</QuickLink>
+            <QuickLink href="/audit">AI Roadmap Audit</QuickLink>
+            <QuickLink href="/done-with-you">Done-With-You Monthly</QuickLink>
+            <QuickLink href="/intake/digital-identity">Landing Page + Visibility Package</QuickLink>
           </div>
         </QuickDisclosure>
       </div>
-      <QuickLink href="/services">See the full service menu</QuickLink>
+      <QuickLink href="/services">See services and pricing</QuickLink>
     </QuickSection>
   );
 }

@@ -26,6 +26,8 @@ describe("Quick Read", () => {
     expect(container.querySelector("#build-sprint")).toHaveTextContent(PROGRAM_PRICE_LABEL);
     expect(container.querySelector("#build-sprint a[href='/done-with-you']")).toBeNull();
     expect(container.querySelector("a[href='/done-with-you']")).not.toBeNull();
+    expect(screen.getByRole("link", { name: "Landing Page + Visibility Package" })).toHaveAttribute("href", "/intake/digital-identity");
+    expect(screen.queryByRole("link", { name: /digital identity/i })).toBeNull();
   });
 
   it("keeps the archive and subscription paths if the live feed fails, then retries", async () => {

@@ -1,6 +1,6 @@
 # Blue Quick Read: homepage copy contract
 
-**Mode:** Persuade. **Identity:** the existing blue Armchair Futurist site, edited for a first pass at a glance. **Quality:** Find the right next step on a phone without reading the whole homepage.
+**Mode:** Persuade. **Identity:** the existing blue Armchair Futurist site, edited for a first pass at a glance. **Production base:** `3632d36`, including the newly published copy. **Quality:** Find the right next step on a phone without reading the whole homepage.
 
 **Reference:** the approved live site and its `DESIGN.md`; use the retained Field Notes preview and Emil Kowalski’s practice rows for hierarchy only. Keep the brand, current header and footer, familiar icy primary action, Albert Sans for plain reading and JetBrains Mono for controls. Keep the WebGL organism as the single signature; remove the word-by-word reveal, not the art. Do not edit `DESIGN.md` or the site palette.
 
@@ -19,14 +19,14 @@ Avoid: generic “read more”, duplicate introductions, comparison tables on th
 
 Use the owned blue button and native `details` for same-page context. Use links for full reviews, offer pages and assessment. Keep details closed by default and ensure one tap opens each; retain the existing offers and prices behind those paths. The no-issue newsletter state retains a subscribe link and recovery. The contact form stays available under “Send me a note.” Payment, submission backend, and deployment stay untouched.
 
-Lead with client testimonials. Keep the proof block short and label the link “Read more client reviews.” Use the existing link style, palette and type.
+Lead with client testimonials. Keep the proof block short and label the link “Read more client reviews.” Use the existing link style, palette and type. Keep the short hero aligned with the published judgment, ownership and small-business language. Show the new “Landing Page + Visibility Package” name and do not quote the retired Digital Identity offer.
 
 ## Before / after / why
 
 | Before | After | Why |
 |---|---|---|
 | Word-by-word hero deck, then four full symptom cards | One sentence under the existing hero and a direct pricing link. One named client result follows. | Show what I do and give people a next step before they scroll. |
-| Several screens of offers, testimonials and comparison copy | Three one-sentence offers. Open “Price and format” for price and scope. Open “More ways to start” for the audit, monthly build or digital identity page. | Let the first reading pass be short. Keep the sprint distinct from the monthly work. |
+| Several screens of offers, testimonials and comparison copy | Three one-sentence offers. Open “Price and format” for price and scope. Open “More ways to start” for the AI Roadmap Audit, Done-With-You Monthly or Landing Page + Visibility Package. | Let the first reading pass be short. Keep the sprint distinct from the monthly work. |
 | Long explanations and a second way to navigate via dots | Named HTML disclosures, with links to full reviews, the service menu, concepts, assessment and newsletter. | A chevron opens context; an arrow takes you elsewhere. |
 | Contact, assessment and writing competed with long sections above them | Keep all three. Move the form under “Send me a note” and recent issues under “Read recent issues.” | People can still use these paths without having to read them first. |
 
@@ -37,3 +37,14 @@ At 390 × 844 in Chrome, the fully loaded main content with disclosures closed w
 The production-style build passed. The UI checker passed on the homepage and its compiled page styles. Chrome passed 48 checks at widths from 320 to 2,560, plus actual 50% and 200% zoom. axe reported no failures in the tested states. All 307 unit tests and the claims checks passed. The live newsletter rendered recent issues, and its fallback and retry passed a mocked test. The contact form passed keyboard focus, validation, loading, failure, and success checks with mocked responses. No message was sent.
 
 Not verified: physical phones, Safari and Firefox, real messages or bookings, production analytics or conversion, and unrelated internal pages. This is a private preview, with no production release.
+
+
+## Reconciled with published copy (2026-12-17)
+
+The production deploy now publishes the three stuck copy commits after commit `3632d36` repaired `formatServicePrice`. The preview keeps their positioning without restoring their length:
+- Hero: shortened to name small business owners and the choice between learning AI on their real work and having a system built they can run without Alex.
+- Services: uses “Judgment you keep, not tool tricks that expire” and “Agent systems with guardrails, built and shipped.” Custom AI keeps its published name.
+- More ways to start: names AI Roadmap Audit, Done-With-You Monthly and Landing Page + Visibility Package. The retired Digital Identity label is gone.
+- Pricing: still sourced from `src/lib/pricing.ts`, so the new $600–$1,200 (€510–€1,020) range stays canonical.
+
+The visual contract, palette, typography and short layout are unchanged from the Blue Quick Read preview.
