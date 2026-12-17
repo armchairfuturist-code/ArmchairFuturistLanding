@@ -33,7 +33,7 @@ describe("Service Path catalog", () => {
       "AI Roadmap Audit",
       "AI Self-Sufficiency Program",
       "Done-With-You AI Implementation, Monthly (Core)",
-      "Digital Identity Landing Page",
+      "Landing Page + Visibility Package",
       "Custom AI Provisioning",
       "AI Roadmap Audit + First Fix",
       "Speed-to-Lead Reply System",

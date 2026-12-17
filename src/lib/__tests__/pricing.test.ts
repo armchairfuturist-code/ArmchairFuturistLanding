@@ -77,9 +77,9 @@ describe('resolveDefaultCurrency', () => {
 });
 
 describe('formatServicePrice', () => {
-  it('shows Digital Identity as $233 by default and €199 in EUR', () => {
-    expect(formatServicePrice(SERVICES_PRICING.digitalIdentity, 'USD')).toBe('$233');
-    expect(formatServicePrice(SERVICES_PRICING.digitalIdentity, 'EUR')).toBe('€199');
+  it('shows Landing + Visibility as a $600-$1,200 range', () => {
+    expect(formatServicePrice(SERVICES_PRICING.digitalIdentity, 'USD')).toBe('$600 – $1,200');
+    expect(formatServicePrice(SERVICES_PRICING.digitalIdentity, 'EUR')).toBe('€510 – €1,020');
   });
 
   it('shows Custom AI as a USD range and a whole-number EUR range', () => {

@@ -131,17 +131,17 @@ export const SERVICE_PATHS: ServicePath[] = [
       {
         name: SERVICES_PRICING.digitalIdentity.name,
         priceKey: "digitalIdentity",
-        tag: "Delivered in 2–4 Days",
+        tag: "Estimate via WhatsApp",
         description:
-          "An interview-ready site that brings your LinkedIn, resume, and social links together in one place you own. Give hiring committees one link to your work, experience, and contact details.",
+          "Anyone can AI-build a website now. Almost nobody gets found. I build the landing page and the visibility layer together: the page buyers land on, and the signals search engines and AI assistants use to cite you.",
         features: [
-          "Custom-designed landing page",
-          "LinkedIn, resume, and social links",
-          "Conversion-focused layout",
-          "Mobile-optimized",
-          "You own the code and content",
+          "First-screen promise-match and answer-first copy",
+          "Entity, schema, and sameAs consistency checks",
+          "Crawler and raw-HTML readability checks",
+          "Buyer-query map and internal links at higher complexity",
+          "You own the code, content, and keys",
         ],
-        cta: "Start the Intake",
+        cta: "See the package",
         ctaLink: "/intake/digital-identity",
         highlighted: false,
         icon: "Globe",
@@ -535,7 +535,7 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
   },
   {
     "name": "Website That Gets Seen",
-    "priceLabel": "From $1,000 (\u20ac850), fixed quote after a fit call. Digital Identity Landing Page stays $233 (\u20ac199), no call required.",
+    "priceLabel": "From $1,000 (\u20ac850), fixed quote after a fit call. A single landing page plus visibility layer is $600 to $1,200 (\u20ac510 to \u20ac1,020) by complexity, estimate via WhatsApp.",
     "description": "A website that says what you do, in your voice, built to be found by people and cited by AI answers. You own the code, the content, and the keys. No platform rent, no hostage negotiations when you want a change.",
     "ships": "Ships: scoped in the fit call, fixed price before work starts, handover with repo and runbook, training so you can change it without me. Stephan Kerby called the redesign process effortless. Full reviews at /testimonials.",
     "keys": "Keys: temporary, named, least-privilege, revocable by you.",
@@ -678,7 +678,7 @@ export function getServiceOfferSchemaItems(): ServiceOfferProjection[] {
         price: String(pricing.priceUSD),
         priceCurrency: pricing.currency,
       };
-      if (tier.priceKey === "customAiProvisioning" && pricing.minPriceUSD && pricing.maxPriceUSD) {
+      if (pricing.minPriceUSD && pricing.maxPriceUSD) {
         item.priceSpecification = {
           minPrice: String(pricing.minPriceUSD),
           maxPrice: String(pricing.maxPriceUSD),

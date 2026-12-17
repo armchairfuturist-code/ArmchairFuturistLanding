@@ -45,14 +45,20 @@ export const SERVICES_PRICING = {
       "An 8-week build sprint where you ship a launched AI-powered service or brand, with 10–15 coaching sessions and async support throughout.",
   },
   digitalIdentity: {
-    name: "Digital Identity Landing Page",
-    // Canonical list price is €199. USD is the whole-dollar equivalent at EUR_USD_RATE.
-    price: 233,
-    priceUSD: 233,
-    priceEUR: 199,
+    // Key name kept for the intake pipeline; offer redefined 2026-12-17.
+    name: "Landing Page + Visibility Package",
+    price: 600,
+    priceUSD: 600,
+    priceEUR: 510,
+    minPrice: 600,
+    maxPrice: 1200,
+    minPriceUSD: 600,
+    maxPriceUSD: 1200,
+    minPriceEUR: 510,
+    maxPriceEUR: 1020,
     currency: "USD" as const,
     description:
-      "An interview-ready site that brings your LinkedIn, resume, and social links together in one place you own. Delivered in 2–4 days.",
+      "Anyone can AI-build a website now. Almost nobody gets found. Landing page and visibility layer built together: the page buyers land on, and the signals search engines and AI assistants use to cite you. Estimate by complexity via WhatsApp.",
   },
   customAiProvisioning: {
     name: "Custom AI Provisioning",
@@ -311,10 +317,12 @@ export const PROGRAM_PRICE_LABEL = formatDualPrice(
   SERVICES_PRICING.selfSufficiency.priceEUR,
 );
 
-/** Digital Identity Landing Page price, dual label. */
-export const DIGITAL_IDENTITY_LABEL = formatDualPrice(
-  SERVICES_PRICING.digitalIdentity.priceUSD,
-  SERVICES_PRICING.digitalIdentity.priceEUR,
+/** Landing Page + Visibility Package range, dual label. */
+export const DIGITAL_IDENTITY_LABEL = formatDualRange(
+  SERVICES_PRICING.digitalIdentity.minPriceUSD,
+  SERVICES_PRICING.digitalIdentity.maxPriceUSD,
+  SERVICES_PRICING.digitalIdentity.minPriceEUR,
+  SERVICES_PRICING.digitalIdentity.maxPriceEUR,
 );
 
 /** Done-With-You Monthly Core price, dual label. */

@@ -64,7 +64,7 @@ function pricingBlock(): string {
     `- 1-on-1 AI mentoring: ${GUIDANCE_RANGE_LABEL} for packs; single session ${SINGLE_SESSION_LABEL}`,
     `- 8-Week Build Sprint (AI Self-Sufficiency Program): ${PROGRAM_PRICE_LABEL}`,
     `- AI Roadmap Audit: ${AUDIT_PRICE_LABEL}`,
-    `- Digital Identity Landing Page: ${DIGITAL_IDENTITY_LABEL}`,
+    `- Landing Page + Visibility Package: ${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp`,
     `- Custom AI Provisioning: ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope`,
     '',
     'Book a free strategy call: https://calendar.app.google/nAHHwNMfhDvXGv7P7',
@@ -224,7 +224,7 @@ const CURATED: Curated[] = [
   { slug: 'research', title: 'Research and Benchmarks', description: 'Original data from 40+ AI deployments, 2022-2026.' },
   { slug: 'blog', title: 'Writing Archive', description: 'Articles and digests by Alex Myers, with attributed original sources.' },
   { slug: 'blog/ai-consultant-vs-ai-agency', title: 'AI Consultant vs AI Agency', description: 'How an AI consultant differs from an AI agency, and how to choose.' },
-  { slug: 'intake/digital-identity', title: 'Digital Identity Intake', description: 'Start the Digital Identity Landing Page intake. One professional link you own.' },
+  { slug: 'intake/digital-identity', title: 'Landing Page + Visibility Package', description: 'Anyone can AI-build a website now. Almost nobody gets found. Landing page and visibility layer together, estimate via WhatsApp.' },
 ];
 
 function bodyFor(slug: string): string {

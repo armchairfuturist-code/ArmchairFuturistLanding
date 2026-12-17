@@ -106,7 +106,7 @@ export const archetypes: Archetype[] = [
       'The good news: you\'re the easiest person to help, because you\'ve already done the hard part. You\'ve made the decision. Now it\'s about execution.',
     ],
     primaryCta: {
-      label: `Claim Your Digital Identity Page (${DIGITAL_IDENTITY_LABEL})`,
+      label: `Landing Page + Visibility (${DIGITAL_IDENTITY_LABEL})`,
       href: '/intake/digital-identity',
     },
     secondaryCta: {
@@ -120,15 +120,15 @@ export const archetypes: Archetype[] = [
       },
       {
         question: 'How can a ready builder take the next step with AI?',
-        answer: `Start with a specific deliverable. The Digital Identity Landing Page (${DIGITAL_IDENTITY_LABEL}) is the fastest way to get a tangible result: a professional site that reflects where you\'re going, delivered in 2–4 days. For larger projects, Custom AI Provisioning builds private AI workflows for your business.`,
+        answer: `Start with a specific deliverable. The Landing Page + Visibility Package (${DIGITAL_IDENTITY_LABEL} by complexity) is the fastest tangible result: a page buyers land on, with the signals search engines and AI assistants use to cite you. For larger projects, Custom AI Provisioning builds private AI workflows for your business.`,
       },
       {
         question: 'What services are available for people ready to build with AI?',
-        answer: `The Digital Identity Landing Page (${DIGITAL_IDENTITY_LABEL}) delivers a professional site in 2–4 days. Custom AI Provisioning (${CUSTOM_PROVISIONING_RANGE_LABEL}) builds private AI command centers with API integrations and workflow automation.`,
+        answer: `The Landing Page + Visibility Package (${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp) builds the page and the visibility layer together. Custom AI Provisioning (${CUSTOM_PROVISIONING_RANGE_LABEL}) builds private AI command centers with API integrations and workflow automation.`,
       },
     ],
     metaTitle: 'AI Readiness: The Ready Builder',
-    metaDescription: 'Your AI readiness assessment shows high clarity and readiness. Alex Myers helps builders execute with Digital Identity pages and custom AI solutions.',
+    metaDescription: 'Your AI readiness assessment shows high clarity and readiness. Alex Myers helps builders execute with landing pages that get found and custom AI solutions.',
   },
   {
     slug: 'overwhelmed-leader',

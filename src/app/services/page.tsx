@@ -111,8 +111,8 @@ export default function ServicesHubPage() {
             </Link>
             <Link href="/custom-ai-provisioning" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Done-For-You Builds</h3>
-              <p className="font-mono text-base text-hp-electric mb-2">{DIGITAL_IDENTITY_LABEL} identity · {CUSTOM_PROVISIONING_RANGE_LABEL} custom</p>
-              <p className="text-base text-charcoal">Digital Identity pages in 2–4 days or private AI command centers in 1–2 weeks.</p>
+              <p className="font-mono text-base text-hp-electric mb-2">{DIGITAL_IDENTITY_LABEL} landing + visibility · {CUSTOM_PROVISIONING_RANGE_LABEL} custom</p>
+              <p className="text-base text-charcoal">A landing page buyers and AI assistants can find, or a private AI command center in 1–2 weeks.</p>
             </Link>
           </div>
           <section id="expansion-menu" className="scroll-mt-24 mb-14">

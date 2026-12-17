@@ -34,7 +34,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How much do services cost?",
     answer:
-      `Two paths. Guidance starts at the 5-session pack (${PACK_5_LABEL}) and scales to 20 (up to 15% savings). The ${PROGRAM_PRICE_LABEL} Self-Sufficiency Program is an 8-week build sprint: 10–15 coaching sessions, a playbook, async support. The Digital Identity Landing Page (${DIGITAL_IDENTITY_LABEL}) is the easiest 'I do it for you' entry. Custom AI Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope.`,
+      `Two paths. Guidance starts at the 5-session pack (${PACK_5_LABEL}) and scales to 20 (up to 15% savings). The ${PROGRAM_PRICE_LABEL} Self-Sufficiency Program is an 8-week build sprint: 10–15 coaching sessions, a playbook, async support. The Landing Page + Visibility Package (${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp) is the easiest 'I do it for you' entry. Custom AI Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope.`,
   },
   {
     question: "How does AI guidance work?",
@@ -87,7 +87,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How do I get started?",
     answer:
-      `Three ways, depending on where you are. The Digital Identity Landing Page (${DIGITAL_IDENTITY_LABEL}) requires no call. Submit the intake. For guidance, browse session packs starting at ${SINGLE_SESSION_LABEL} or apply for the AI Self-Sufficiency Program. For done-for-you builds, request a 30-minute fit call and I'll scope the work.`,
+      `Three ways, depending on where you are. For a landing page plus visibility layer (${DIGITAL_IDENTITY_LABEL} by complexity), message me on WhatsApp for an estimate: what you sell, who buys it, and what proof exists. For guidance, browse session packs starting at ${SINGLE_SESSION_LABEL} or apply for the AI Self-Sufficiency Program. For done-for-you builds, request a 30-minute fit call and I'll scope the work.`,
   },
   /* Novice questions. Researched from what first-time AI users actually ask
      (plans/research/novice-faq-candidates.json), not invented: each one is a

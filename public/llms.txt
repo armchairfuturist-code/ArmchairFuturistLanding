@@ -80,9 +80,15 @@ non-technical business owners.
 brand. 10–15 coaching sessions, async support, structured build playbook,
 lifetime alumni access. $2,497 (€2,147).
 
-### Digital Identity Landing Page — /intake/digital-identity
-Interview-ready site consolidating LinkedIn, resume, and social links into
-one platform you own. Delivered in 2–4 days. $233 (€199). No call required.
+### Landing Page + Visibility Package — /intake/digital-identity
+Anyone can AI-build a website now. Almost nobody gets found. Landing
+page and visibility layer built together: the page buyers land on, and
+the signals search engines and AI assistants use to cite you.
+$600–$1,200 (€510–€1,020) depending on complexity. Estimate via
+WhatsApp after three questions: what you sell, who buys it, what proof
+exists. SEO/GEO training on the full system lives inside 10-session-or-
+more training packs. Keywords: landing page that gets found, AI search
+visibility, get cited by AI assistants, SEO GEO AEO for small business.
 
 ### Custom AI Provisioning — /custom-ai-provisioning
 Done-for-you private AI command center: custom workflows, agent installation,
@@ -111,7 +117,7 @@ reporting dashboards, and ROI observability. Each capability is described on
 its system page above; named builds with plain ranges are on the expansion menu at /services#expansion-menu.
 
 ### Expansion Menu: /services#expansion-menu
-Named done-for-you builds for established, owner-led businesses, fixed price after a fit call, temporary keys, permanent ownership. Speed-to-Lead Reply System $1,000 to $1,500 (€850 to €1,275). Intake Triage $1,000 to $2,000 (€850 to €1,700). Knowledge System From Your Documents $1,500 to $3,000 (€1,275 to €2,550). Custom Skill $1,500 to $3,000 (€1,275 to €2,550). Process Redesign, Then Automation $2,000 to $4,000 (€1,700 to €3,400), first automation live. Website That Gets Seen from $1,000 (€850) fixed quote; Digital Identity Landing Page $233 (€199) unchanged. Full Custom AI Provisioning $3,000 to $5,000 (€2,550 to €4,250), phased above that. No percentage maintenance retainer; Done-With-You Monthly covers upkeep plus the next workflow.
+Named done-for-you builds for established, owner-led businesses, fixed price after a fit call, temporary keys, permanent ownership. Speed-to-Lead Reply System $1,000 to $1,500 (€850 to €1,275). Intake Triage $1,000 to $2,000 (€850 to €1,700). Knowledge System From Your Documents $1,500 to $3,000 (€1,275 to €2,550). Custom Skill $1,500 to $3,000 (€1,275 to €2,550). Process Redesign, Then Automation $2,000 to $4,000 (€1,700 to €3,400), first automation live. Website That Gets Seen from $1,000 (€850) fixed quote for a fuller site; single Landing Page + Visibility Package $600 to $1,200 (€510 to €1,020) by complexity, estimate via WhatsApp. Full Custom AI Provisioning $3,000 to $5,000 (€2,550 to €4,250), phased above that. No percentage maintenance retainer; Done-With-You Monthly covers upkeep plus the next workflow.
 Keywords: AI implementation services, speed to lead automation, AI knowledge system from company documents, intake triage, custom AI skill, process redesign before automation, AI services for established businesses, how much does AI implementation cost.
 
 ## Proof
@@ -163,7 +169,7 @@ AI consultant vs AI agency comparison: /blog/ai-consultant-vs-ai-agency
 - /glossary — Plain-English definitions
 - /research — Research and benchmarks
 - /blog — Writing archive, including the daily AI Digest
-- /intake/digital-identity — Digital Identity intake
+- /intake/digital-identity — Landing Page + Visibility Package
 - /privacy-policy, /terms-of-service — Legal
 
 ## FAQ

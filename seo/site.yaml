@@ -58,10 +58,10 @@ offers:
     pricing_keys: ["done_with_you_core", "done_with_you_plus"]
     target_page: "/done-with-you"
     icp: "established, owner-led businesses and small teams; upgrade path from training packs and the Roadmap Audit"
-  - name: "Digital Identity Landing Page"
+  - name: "Landing Page + Visibility Package"
     pricing_keys: ["digital_identity"]
     target_page: "/intake/digital-identity"
-    icp: "professionals who need one interview-ready link"
+    icp: "owner-led businesses that need a landing page buyers and AI assistants can find and cite"
   - name: "Custom AI Provisioning"
     pricing_keys: ["custom_ai_provisioning"]
     target_page: "/custom-ai-provisioning"

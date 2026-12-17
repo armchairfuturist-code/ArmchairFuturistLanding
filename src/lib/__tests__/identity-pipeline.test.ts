@@ -34,7 +34,7 @@ describe('identity intake pipeline (Plan 010)', () => {
     expect(leadStore.identityCases).toHaveLength(1);
     const c = leadStore.identityCases[0] as unknown as Record<string, unknown>;
     expect(c.offer).toBe('digitalIdentity');
-    expect(c.price).toEqual({ usd: 233, eur: 199 });
+    expect(c.price).toEqual({ usd: 600, eur: 510 });
     expect(emailSender.sent).toHaveLength(2);
     expect(emailSender.sent[0].to).toBe('client@example.com');
     expect(emailSender.sent[1].to).toBe('armchairfuturist@gmail.com');
