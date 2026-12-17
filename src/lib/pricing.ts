@@ -267,18 +267,14 @@ function money(amount: number, currency: CurrencyCode): string {
   return `${symbol}${amount.toLocaleString('en-US')}`;
 }
 
-/** Format a done-for-you service price in the active currency. */
+/** Format a scoped service's price range in the active currency. */
 export function formatServicePrice(
   service: typeof SERVICES_PRICING.digitalIdentity | typeof SERVICES_PRICING.customAiProvisioning,
   currency: CurrencyCode,
 ): string {
-  if ('minPriceUSD' in service) {
-    const min = currency === 'EUR' ? service.minPriceEUR : service.minPriceUSD;
-    const max = currency === 'EUR' ? service.maxPriceEUR : service.maxPriceUSD;
-    return `${money(min, currency)} – ${money(max, currency)}`;
-  }
-  const amount = currency === 'EUR' ? service.priceEUR : service.priceUSD;
-  return money(amount, currency);
+  const min = currency === 'EUR' ? service.minPriceEUR : service.minPriceUSD;
+  const max = currency === 'EUR' ? service.maxPriceEUR : service.maxPriceUSD;
+  return `${money(min, currency)} – ${money(max, currency)}`;
 }
 
 /**
