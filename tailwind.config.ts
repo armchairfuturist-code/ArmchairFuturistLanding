@@ -161,13 +161,13 @@ export default {
         },
       },
       borderRadius: {
-        // HP radius system — two anchors: 4px on buttons/inputs, 16px on cards/photos
-        "hp-xs": "4px",
-        "hp-sm": "6.75px",
-        "hp-md": "6.75px",
-        "hp-lg": "13.5px",
-        "hp-xl": "18px",
-        "hp-pill": "9999px", // category tabs
+        // Gemini-derived scale: 20px small, 28px medium, 32px large, 40px cards.
+        "hp-xs": "20px",
+        "hp-sm": "20px",
+        "hp-md": "28px",
+        "hp-lg": "32px",
+        "hp-xl": "40px",
+        "hp-pill": "9999px", // buttons, tabs
         "hp-full": "9999px", // avatars
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",

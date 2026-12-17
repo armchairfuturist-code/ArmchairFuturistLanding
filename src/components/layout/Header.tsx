@@ -89,7 +89,7 @@ export default function Header() {
               </SheetTrigger>
               <SheetContent
                 side="right"
-                className="w-[280px] sm:w-[320px] bg-lc-canvas text-lc-ink border-l border-lc-stroke/30 overflow-y-auto lc-dark"
+                className="w-[280px] sm:w-[320px] rounded-l-hp-xl bg-lc-canvas text-lc-ink border-l border-lc-stroke/30 overflow-y-auto lc-dark"
               >
                 <SheetHeader>
                   <SheetTitle className="sr-only">Mobile Menu</SheetTitle>

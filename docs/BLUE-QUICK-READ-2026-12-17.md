@@ -48,3 +48,7 @@ The production deploy now publishes the three stuck copy commits after commit `3
 - Pricing: still sourced from `src/lib/pricing.ts`, so the new $600–$1,200 (€510–€1,020) range stays canonical.
 
 The visual contract, palette, typography and short layout are unchanged from the Blue Quick Read preview.
+
+## Rounded corners (2026-12-17)
+
+Radius-only pass, based on the box examples in [Gemini DESIGN.md](https://getdesign.md/gemini/design-md): `20px` / `28px` / `32px` / `40px`, and full pills for buttons. Shared radius tokens, `.organism-button`, `.lc-card-frame`, `.lc-dark-frame`, and the mobile drawer edge are updated. Layout, dark hero, depth, colours, copy, typography and `DESIGN.md` stay as they were.
