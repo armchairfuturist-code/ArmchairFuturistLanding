@@ -3,8 +3,11 @@
    2. Keep controls at least 2.75rem high and use 1rem control type.
    3. Give each offer one 18px sentence; put prices inside the row.
    4. Use 48–88px between major blocks and 8–24px within a block.
-   Swaps: none to brand, palette or type. Avoid: extra cards and entrance motion. */
+   Swaps: none to brand, palette or type. Avoid: extra cards and entrance motion.
+   The hero WhatsApp action is the one brief-approved exception: Meta's 2026
+   official digital glyph SVG uses #25D366. The night label on it is 9.99:1. */
 :root {
+  --lc-whatsapp: #25D366;
   --quick-space-1: .25rem;
   --quick-space-2: .5rem;
   --quick-space-3: .75rem;
@@ -43,6 +46,18 @@
 .quick-read .quick-section, .quick-read .quick-details[id], .quick-read :is(#stats,#testimonials) { scroll-margin-block-start: var(--quick-space-22); }
 .quick-read .organism-hero__copy > * { animation: none; }
 .quick-read .organism-hero .organism-services { color: var(--lc-light); }
+.quick-read .organism-hero .organism-button--whatsapp {
+  background: var(--lc-whatsapp);
+  border-color: var(--lc-whatsapp);
+  color: var(--lc-canvas);
+}
+@media (hover: hover) and (pointer: fine) {
+  .quick-read .organism-hero .organism-button--whatsapp:hover {
+    background: color-mix(in srgb, var(--lc-whatsapp) 86%, var(--lc-light));
+    border-color: color-mix(in srgb, var(--lc-whatsapp) 86%, var(--lc-light));
+    color: var(--lc-canvas);
+  }
+}
 .quick-section {
   background: var(--quick-ground);
   color: var(--quick-ink);

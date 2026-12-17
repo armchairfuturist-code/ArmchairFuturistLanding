@@ -61,13 +61,13 @@ export function OrganismHero() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="organism-button organism-button--primary"
+            className="organism-button organism-button--primary organism-button--whatsapp"
           >
             <WhatsAppGlyph
               className="organism-hero__whatsapp-icon"
               tone="inherit"
             />
-            Message Alex on WhatsApp{" "}
+            Message Alex
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
           <a className="quick-link organism-services" href="#services">See services and pricing <ArrowDown size={16} aria-hidden="true" /></a>

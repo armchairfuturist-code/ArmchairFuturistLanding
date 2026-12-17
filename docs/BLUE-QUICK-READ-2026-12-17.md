@@ -14,7 +14,7 @@
 
 Feels: the same independent practice, with less to read.
 Rules: one sentence per offer before expansion; three offers on the first pass; at least 44px per control; one 72rem content rail below the hero; 16px controls and 18px prose; no disclosure animation.
-Swaps: none to brand, colors, type or art.
+Swaps: none to brand, colors, type or art. The hero WhatsApp action is the brief-approved exception: verified `#25D366` from Meta’s official 2026 WhatsApp brand pack (digital inline green SVG), with the night label `#030710` for 9.99:1 contrast and a lighter hover. Its visible label is “Message Alex”.
 Avoid: generic “read more”, duplicate introductions, comparison tables on the home page, and two links that promise the same result.
 
 Use the owned blue button and native `details` for same-page context. Use links for full reviews, offer pages and assessment. Keep details closed by default and ensure one tap opens each; retain the existing offers and prices behind those paths. The no-issue newsletter state retains a subscribe link and recovery. The contact form stays available under “Send me a note.” Payment, submission backend, and deployment stay untouched.
