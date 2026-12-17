@@ -19,6 +19,8 @@ Avoid: generic “read more”, duplicate introductions, comparison tables on th
 
 Use the owned blue button and native `details` for same-page context. Use links for full reviews, offer pages and assessment. Keep details closed by default and ensure one tap opens each; retain the existing offers and prices behind those paths. The no-issue newsletter state retains a subscribe link and recovery. The contact form stays available under “Send me a note.” Payment, submission backend, and deployment stay untouched.
 
+Lead with client testimonials. Keep the proof block short and label the link “Read more client reviews.” Use the existing link style, palette and type.
+
 ## Before / after / why
 
 | Before | After | Why |

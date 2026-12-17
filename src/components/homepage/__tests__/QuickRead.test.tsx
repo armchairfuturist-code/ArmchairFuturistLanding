@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import SubstackSection from "@/components/sections/SubstackSection";
-import { MANNY, MANNY_EXCERPT, QuickServices } from "../QuickReadSections";
+import { MANNY, MANNY_EXCERPT, QuickProof, QuickServices } from "../QuickReadSections";
 import { CUSTOM_PROVISIONING_RANGE_LABEL, PROGRAM_PRICE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
 
 const latest = { title: "AI Digest: December 17th, 2026", link: "/blog/ai-digest-december-17th-2026", description: "", pubDate: "2026-12-17", imageUrl: "" };
@@ -11,6 +11,11 @@ afterEach(() => vi.unstubAllGlobals());
 describe("Quick Read", () => {
   it("keeps the selected proof verbatim", () => {
     expect(MANNY?.text).toContain(MANNY_EXCERPT);
+  });
+
+  it("sends readers from the homepage proof to the testimonials page", () => {
+    render(<QuickProof />);
+    expect(screen.getByRole("link", { name: "Read more client reviews" })).toHaveAttribute("href", "/testimonials");
   });
 
   it("keeps canonical prices in closed disclosures and does not conflate the two build offers", () => {

@@ -21,7 +21,7 @@ export function QuickProof() {
           <QuickLink href={`/testimonials#${MANNY.slug}`}>Read the full review</QuickLink>
         </QuickDisclosure>
       </div>}
-      <QuickLink href="/case-studies">See more client work</QuickLink>
+      <QuickLink href="/testimonials">Read more client reviews</QuickLink>
     </QuickSection>
   );
 }
