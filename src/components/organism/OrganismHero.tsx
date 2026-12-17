@@ -54,7 +54,7 @@ export function OrganismHero() {
         <TextReveal
           as="p"
           className="organism-deck"
-          text="Tell me the task. I’ll tell you if I can help. Bring any tool. Stop re-explaining, rechecking output, burning limits. Leave with judgment you own."
+          text="Tell me the task. I'll tell you if I can help. Tools change every month. Judgment, access, and ownership don't. I simplify AI for small business owners who don't have time to figure it out, and I build it so you run it without me."
           stagger={0.035}
           delay={0.15}
           blur={6}

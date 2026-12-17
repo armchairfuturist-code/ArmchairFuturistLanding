@@ -44,15 +44,15 @@ export default function ServicesSection() {
           <div className="mb-16 grid md:grid-cols-12 gap-6 items-end">
             <div className="md:col-span-7">
               <h2 className="font-display text-display-lg font-light text-lc-light">
-                Services &amp; Pricing
+                Ready for whatever replaces this month&rsquo;s tool.
               </h2>
             </div>
             <div className="md:col-span-5 md:text-right">
               <p className="text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed">
-                I simplify AI for small business owners who don&rsquo;t have time to figure it out. Two ways in: learn it on your real work, or we build it together until your team can run it without me. Process before AI. Judgment after AI.
+                I transfer judgment, design agent access, and audit what your agents are allowed to do. In plain terms: AI training, done-with-you workflows, and done-for-you systems for established, owner-led businesses. Learn on your real work. Run it without me.
               </p>
               <p className="mt-2 text-sm text-lc-ink/60 font-sans leading-relaxed">
-                For established, owner-led businesses and small teams who are good at their business and new to AI.
+                I simplify AI for small business owners who don&rsquo;t have time to figure it out. Process before AI. Judgment after AI.
               </p>
             </div>
           </div>
@@ -64,6 +64,7 @@ export default function ServicesSection() {
               <BlurFade inView>
                 <div className="mb-8 flex flex-col md:flex-row md:items-end md:justify-between gap-4 border-b border-lc-stroke/25 pb-6">
                   <div>
+                    <p className="font-mono text-sm text-lc-sky/80 mb-2">{path.kicker}</p>
                     <h3 className="font-heading text-2xl md:text-3xl font-light text-lc-sky">
                       {path.title}
                     </h3>
@@ -178,7 +179,7 @@ export default function ServicesSection() {
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
             <h3 className="font-display text-2xl font-light text-lc-light mb-4">Temporary keys, permanent ownership.</h3>
             <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">To fix a workflow inside your business, I need access to the systems it runs on. That is the honest part nobody puts on the sales page. So: a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything I built. I keep no copy of your data after handover. At exit we remove my access and rotate keys together.</p>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">What stays with you is everything: the repo, the configs, the keys, the runbook, and the judgment to run the ship without me standing on the deck.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">What stays with you is everything: the repo, the configs, the keys, the runbook, and the judgment to run the ship without me standing on the deck. I&rsquo;ll still be useful when this month&rsquo;s tool isn&rsquo;t the point. So will you.</p>
             <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Certainty comes from the structure, not from a guarantee I cannot honestly make: scope and price fixed before we start, exit criteria agreed up front, and if it is not a fit, the free 15-minute call says so before money moves.</p>
             <p className="text-sm text-lc-ink/75 font-sans mb-6">Maria, a client in Braga: &quot;taught us to run the tools ourselves. He is helping us not to depend on him in the future.&quot;</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">

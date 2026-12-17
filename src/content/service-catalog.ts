@@ -37,16 +37,16 @@ export const SERVICE_PATHS: ServicePath[] = [
     id: "together",
     label: "Guidance & Education",
     title: "We Do It Together",
-    kicker: "Build the literacy to do it yourself",
+    kicker: "Judgment you keep, not tool tricks that expire",
     description:
-      "Done-with-you AI consulting, on the live work already on your desk, so the learning survives the trip back to the office. Session packs build literacy and judgment. When a pack ends and the work keeps coming, we keep going one workflow at a time until the judgment is yours. You never need me in the room to run what we built.",
+      "We work on the live work already on your desk. You learn the current tools, yes, but what you keep is the judgment to evaluate the next ones: what to automate, what to approve, what to never hand over. Session packs build that judgment. Done-with-you turns it into a business that runs without me in the room.",
     tiers: [
       {
         name: SERVICES_PRICING.roadmapAudit.name,
         priceKey: "roadmapAudit",
         tag: "90-Minute Working Session",
         description:
-          "An AI assessment for established, owner-led businesses: 90 minutes on your actual workflows, ranked by payback. What to automate, what to buy, what to build, what to leave alone. Add the first fix and workflow number one goes live with me, credited toward going monthly.",
+          "Not a tool review. An audit of where agents help, where they create risk, and what to do first, ranked by payback. An AI assessment for established, owner-led businesses: 90 minutes on your actual workflows. What to automate, what to buy, what to build, what to leave alone. Add the first fix and workflow number one goes live with me, credited toward going monthly.",
         features: [
           "90-minute deep discovery call",
           "Scored roadmap mapped to your actual workflows",
@@ -65,7 +65,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "guidanceRange",
         tag: "5, 10 and 20 packs",
         description:
-          "Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room; most clients get there in eight to ten weeks. Most people start with five and scale up once they know what the work asks. Most owners start here, then bring the next workflow.",
+          "Fluency in today's tools, judgment for tomorrow's. Most clients are working without me in eight to ten weeks. Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room. Most people start with five and scale up once they know what the work asks.",
         features: [
           "60-minute 1-on-1 video sessions",
           "From first steps to working on your own",
@@ -124,16 +124,16 @@ export const SERVICE_PATHS: ServicePath[] = [
     id: "foryou",
     label: "Done-For-You Implementation",
     title: "I Do It For You",
-    kicker: "Production-ready AI, built and shipped",
+    kicker: "Agent systems with guardrails, built and shipped",
     description:
-      "Done-for-you AI implementation, built done-with-you. Running a profitable business that predates the AI hype? Good. You are exactly who this works for. We fix the boring leaks first, then hand over a system you own and can run without me.",
+      "When you need a working system, I design what your agents can access, what needs your approval, and what stays human. Then I build it, connect it, and hand over a system you own. Temporary keys, permanent ownership.",
     tiers: [
       {
         name: SERVICES_PRICING.digitalIdentity.name,
         priceKey: "digitalIdentity",
         tag: "Estimate via WhatsApp",
         description:
-          "Anyone can AI-build a website now. Almost nobody gets found. I build the landing page and the visibility layer together: the page buyers land on, and the signals search engines and AI assistants use to cite you.",
+          "Findable in an agent-mediated market: the page buyers land on, and the signals search engines and AI assistants use to cite you. Anyone can AI-build a website now. Almost nobody gets found. I build the landing page and the visibility layer together.",
         features: [
           "First-screen promise-match and answer-first copy",
           "Entity, schema, and sameAs consistency checks",

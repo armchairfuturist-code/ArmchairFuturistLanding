@@ -68,7 +68,9 @@ export default function VisibilityPackagePage() {
           Anyone can AI-build a website now. Almost nobody gets found.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          I build the landing page and the visibility layer together: the page
+          Findable in an agent-mediated market: the page buyers land on, and
+          the signals search engines and AI assistants use to cite you. I
+          build the landing page and the visibility layer together: the page
           buyers land on, and the signals search engines and AI assistants use
           to cite you. $600–$1,200 depending on complexity. Message me on
           WhatsApp for an estimate.
