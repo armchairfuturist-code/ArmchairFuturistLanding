@@ -18,15 +18,15 @@ function validateConnect(
   data: ConnectFields,
 ): Partial<Record<keyof ConnectFields, string>> | null {
   const errs: Partial<Record<keyof ConnectFields, string>> = {};
-  if (!data.name.trim()) errs.name = "Please enter your name.";
+  if (!data.name.trim()) errs.name = "Enter your name.";
   const emailError = validateEmailField(
     data.email,
-    "Please enter your email.",
-    "That doesn't look like a valid email address.",
+    "Enter your email.",
+    "Enter an email like name@company.com.",
   );
   if (emailError) errs.email = emailError;
   if (!data.message.trim())
-    errs.message = "Please tell me a little about what you're working on.";
+    errs.message = "Tell me what you need help with.";
   return Object.keys(errs).length > 0 ? errs : null;
 }
 
@@ -116,7 +116,7 @@ export function ContactNoteForm() {
         )}
       </div>
       <div>
-        <label htmlFor="connect-message" className="block font-mono text-base text-lc-ink mb-1.5">What&apos;s on your mind?</label>
+        <label htmlFor="connect-message" className="block font-mono text-base text-lc-ink mb-1.5">What are you working on?</label>
         <Textarea
           id="connect-message"
           name="message"
@@ -139,7 +139,7 @@ export function ContactNoteForm() {
       {error && (
         <div role="alert" className="text-lc-sky text-base space-y-1">
           <p>{error}</p>
-          <p className="text-lc-ink/80 text-base">Your message is still here. Try sending it again, or use a contact option above.</p>
+          <p className="text-lc-ink/80 text-base">Your message is still here. Try again, or email me directly.</p>
         </div>
       )}
       <Button

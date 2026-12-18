@@ -40,7 +40,10 @@ describe("Header responsive layout", () => {
       within(dialog).getByRole("link", { name: /free assessment/i }),
     ).toBeInTheDocument();
     expect(
-      within(dialog).getByRole("link", { name: /book free strategy call/i }),
+      within(dialog).getByRole("link", { name: /^book a call$/i }),
     ).toBeInTheDocument();
+    expect(
+      within(dialog).queryByRole("link", { name: /whatsapp/i }),
+    ).not.toBeInTheDocument();
   });
 });

@@ -4,7 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { BookCallButton } from "@/components/ui/BookCallButton";
-import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import {
   Sheet,
   SheetContent,
@@ -15,22 +14,20 @@ import {
 } from "@/components/ui/sheet";
 import { Menu } from "lucide-react";
 import Image from "next/image";
-import { WHATSAPP_URL } from "@/lib/constants";
-import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
 
 export default function Header() {
   const navItems = [
-    { href: "/#services", label: "Services & Pricing" },
+    { href: "/#services", label: "Services & pricing" },
     { href: "/concepts", label: "Concepts" },
     { href: "/about", label: "About" },
-    { href: "/assessment", label: "Free Assessment" },
+    { href: "/assessment", label: "Free assessment" },
   ];
 
   return (
     <header className="sticky top-0 z-50 w-full bg-lc-canvas/95 backdrop-blur-sm text-lc-ink lc-dark">
       <div className="border-b border-lc-stroke/20">
         <div className="container max-w-screen-2xl mx-auto px-4 h-[72px] flex items-center justify-between gap-3">
-          <Link href="/" className="flex min-h-[44px] min-w-0 items-center gap-2.5">
+          <Link href="/" aria-label="The Armchair Futurist" className="flex min-h-[44px] min-w-[44px] items-center gap-2.5">
             <Image
               src="/img-64.webp"
               alt=""
@@ -38,7 +35,7 @@ export default function Header() {
               height={32}
               className="shrink-0 rounded-full object-cover outline outline-1 -outline-offset-1 outline-lc-ink/20"
             />
-            <span className="font-display font-medium text-base min-[360px]:whitespace-nowrap md:text-lg tracking-tight leading-tight text-lc-light">
+            <span className="hidden font-display font-medium text-base min-[420px]:inline min-[420px]:whitespace-nowrap md:text-lg tracking-tight leading-tight text-lc-light">
               The Armchair Futurist
             </span>
           </Link>
@@ -56,26 +53,26 @@ export default function Header() {
           </nav>
 
           <div className="hidden min-[1180px]:flex shrink-0 items-center gap-3">
-            <WhatsAppButton
+            <BookCallButton
               location="header_desktop"
               size="default"
               variant="navy"
               className="px-4 xl:px-5"
             >
-              Text me
-            </WhatsAppButton>
+              Book a call
+            </BookCallButton>
           </div>
 
           <div className="flex shrink-0 items-center gap-2 min-[1180px]:hidden">
-            <WhatsAppButton
+            <BookCallButton
               location="header_mobile_compact"
               size="sm"
               variant="navy"
               icon="none"
               className="px-3.5 h-11 min-h-[44px]"
             >
-              Text
-            </WhatsAppButton>
+              Book call
+            </BookCallButton>
             <Sheet>
               <SheetTrigger asChild>
                 <Button
@@ -119,22 +116,13 @@ export default function Header() {
                       </Link>
                     </SheetClose>
                   ))}
-                  <a
-                    href={WHATSAPP_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[44px] items-center gap-2 font-mono text-base text-lc-sky hover:text-lc-light transition-colors mt-2"
-                  >
-                    <WhatsAppGlyph className="h-4 w-4" />
-                    WhatsApp
-                  </a>
                   <BookCallButton
                     location="header_mobile"
                     size="default"
                     variant="navy"
                     className="w-full mt-2"
                   >
-                    Book Free Strategy Call
+                    Book a call
                   </BookCallButton>
                 </div>
               </SheetContent>

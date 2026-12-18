@@ -50,7 +50,7 @@ export function OrganismHero() {
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
         <h1>Show me where you got <em>stuck with AI.</em></h1>
-        <p className="organism-deck">Tell me the task. I’ll tell you if I can help. I help small business owners learn AI on their real work, or build a system you can run without me.</p>
+        <p className="organism-deck">Tell me the task. I’ll tell you if I can help. I help small business owners learn AI on their real work. When you need a new system, I build it and show you how to run it.</p>
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
               a stranger; a text is a thought you can send in ten seconds.

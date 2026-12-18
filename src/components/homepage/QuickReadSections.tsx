@@ -12,7 +12,7 @@ export const MANNY_EXCERPT = "The best part: Alex teaches you to run and underst
 
 export function QuickProof() {
   return (
-    <QuickSection id={SECTION_IDS.caseStudies} title="Manny approves outreach from his phone" split>
+    <QuickSection id={SECTION_IDS.caseStudies} title="Manny approves his HubSpot outreach from his phone" split>
       {MANNY && <div id="testimonials">
         <OpenOnHash id="full-testimonials" />
         <p>I helped Manny Toribio set up HubSpot outreach in his own voice. He decides what gets sent.</p>
@@ -31,19 +31,19 @@ export function QuickServices() {
     <QuickSection id={SECTION_IDS.services} title="Services and pricing" dark>
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
-        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note="Judgment you keep, not tool tricks that expire." cue="Price and format">
+        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note="One-to-one sessions on your own work." cue="Price and details">
           <p>Start with a 60-minute session for <strong>{SINGLE_SESSION_LABEL}</strong>, or book a pack.</p>
           <QuickLink href="/ai-mentoring">See mentoring prices and packs</QuickLink>
         </QuickDisclosure>
-        <QuickDisclosure id="build-sprint" label="8-week build sprint" note="Work with me to launch an AI-powered service or brand." cue="Price and format">
+        <QuickDisclosure id="build-sprint" label="8-week build sprint" note="Launch a service or brand built with AI." cue="Price and details">
           <p><strong>{PROGRAM_PRICE_LABEL}</strong> for 10 to 15 coaching sessions, a launch playbook, and support between sessions.</p>
           <BookCallButton bare icon="none" location="homepage_build_sprint" className="quick-link">Book a call about the sprint</BookCallButton>
         </QuickDisclosure>
-        <QuickDisclosure id="ai-implementation" label="Custom AI provisioning" note="Agent systems with guardrails, built and shipped." cue="Price and format">
-          <p><strong>{CUSTOM_PROVISIONING_RANGE_LABEL}</strong>, depending on scope. I design what your agents can access, then hand over a system you own.</p>
+        <QuickDisclosure id="ai-implementation" label="Custom AI provisioning" note="I build the workflow, set what the AI can access, and hand over the keys." cue="Price and details">
+          <p><strong>{CUSTOM_PROVISIONING_RANGE_LABEL}</strong> depending on scope. I decide what your agents can access, build the workflow, and hand over a system you own.</p>
           <QuickLink href="/custom-ai-provisioning">See what a custom build includes</QuickLink>
         </QuickDisclosure>
-        <QuickDisclosure label="More ways to start">
+        <QuickDisclosure label="Other ways to start">
           <div className="quick-actions">
             <QuickLink href="/audit">AI Roadmap Audit</QuickLink>
             <QuickLink href="/done-with-you">Done-With-You Monthly</QuickLink>
@@ -51,16 +51,16 @@ export function QuickServices() {
           </div>
         </QuickDisclosure>
       </div>
-      <QuickLink href="/services">See services and pricing</QuickLink>
+      <QuickLink href="/services">See all services and prices</QuickLink>
     </QuickSection>
   );
 }
 
 export const QUICK_PROBLEMS = [
-  ["It forgets my instructions", "Keep the project facts and rules in one place. Test whether the next session can use them without a reminder."],
-  ["It says it’s done. Nobody checked", "Decide what the AI can do alone and what needs your sign-off. Put that check where you can see it."],
-  ["I keep running out of usage", "Use the strongest model where it matters. Move routine jobs to a cheaper one that passes the same test."],
-  ["The answer doesn’t fit my business", "Start with an example of your work. Give the AI the missing context and compare its answer with your standard."],
+  ["It forgets what I told it", "Put your rules and project facts in one file. Start a new chat and check it uses them without a reminder."],
+  ["It says it’s done. Nobody checked", "Decide what the AI can do alone and what needs your approval. Make that approval step visible before it acts."],
+  ["I keep running out of usage", "Use the strongest model for hard tasks. Move routine jobs to a cheaper model after you check it gives the same answer."],
+  ["The answer doesn’t fit my business", "Start with an example from your work. Give the AI the files and context it is missing, then compare its answer with the one you would give."],
 ] as const;
 
 export function QuickProblems() {
@@ -75,15 +75,15 @@ export function QuickProblems() {
 
 export function QuickMethod() {
   return (
-    <QuickSection id={SECTION_IDS.lastMile} title="Done means you can run it without me" split>
-      <p id="stats">I’ve deployed 40+ AI systems. Useful ones have a clear job and a person who knows when to take over.</p>
+    <QuickSection id={SECTION_IDS.lastMile} title="When we’re done, you can run it without me" split>
+      <p id="stats">I’ve deployed 40+ AI systems. The useful ones have a clear job and someone who knows when to step in.</p>
       <QuickLink href="/concepts/the-last-mile">Read about the last mile</QuickLink>
     </QuickSection>
   );
 }
 
 export const QUICK_FAQ = [
-  ["Do I need to know how to code?", "No. Start with something you already do. We’ll check the result together so you can repeat it next time."],
+  ["Do I need to know how to code?", "No. Bring a task you already do. We’ll go through the result together so you can run it again without me."],
   ["Do I need to switch tools?", "Bring what you use now. If another tool would help, I’ll explain what it changes and what it costs."],
   ["Who owns what we build?", "You own the data and the setup. I work in accounts you control and leave instructions you can use without me."],
 ] as const;
@@ -113,7 +113,7 @@ export function QuickAssessment() {
 export function QuickContact() {
   return (
     <QuickSection id={SECTION_IDS.connect} title="Bring me one task" dark split>
-      <p>Tell me where it stopped working. I’ll tell you if I can help.</p>
+      <p>Tell me what you tried and where it went wrong.</p>
       <div className="quick-actions">
         <WhatsAppButton bare location="connect_whatsapp" className="organism-button organism-button--primary quick-contact-button">Message me on WhatsApp</WhatsAppButton>
         <QuickLink href="mailto:armchairfuturist@gmail.com">Email me</QuickLink>

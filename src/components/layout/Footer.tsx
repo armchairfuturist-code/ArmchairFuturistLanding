@@ -33,7 +33,7 @@ export default function Footer() {
                 href="/services"
                 className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
               >
-                Services &amp; Pricing
+                Services &amp; pricing
               </Link>
               <Link
                 href="/concepts"
@@ -51,13 +51,13 @@ export default function Footer() {
                 href="/case-studies"
                 className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
               >
-                Case Studies
+                Case studies
               </Link>
               <Link
                 href="/how-i-work"
                 className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
               >
-                How I Work
+                How I work
               </Link>
               <Link
                 href="/assessment"
@@ -111,7 +111,7 @@ export default function Footer() {
               iconClassName="h-4 w-4"
               className="inline-flex items-center gap-2 min-h-[44px] px-2 font-mono text-base text-lc-sky hover:text-lc-light transition-colors duration-150"
             >
-              Book Free Strategy Call
+              Book a call
             </BookCallButton>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <a

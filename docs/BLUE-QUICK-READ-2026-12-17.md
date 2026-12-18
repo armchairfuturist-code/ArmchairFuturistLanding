@@ -52,3 +52,9 @@ The visual contract, palette, typography and short layout are unchanged from the
 ## Rounded corners (2026-12-17)
 
 Radius-only pass, based on the box examples in [Gemini DESIGN.md](https://getdesign.md/gemini/design-md): `20px` / `28px` / `32px` / `40px`, and full pills for buttons. Shared radius tokens, `.organism-button`, `.lc-card-frame`, `.lc-dark-frame`, and the mobile drawer edge are updated. Layout, dark hero, depth, colours, copy, typography and `DESIGN.md` stay as they were.
+
+## Booking header and humanizer pass (2026-12-17)
+
+- **Header:** both compact WhatsApp CTAs and the drawer WhatsApp link are removed. Desktop says “Book a call” and mobile says “Book call”, both pointing to the calendar booking URL. The hero keeps the only first-screen WhatsApp action, the verified green “Message Alex”. The brand text hides below 420px, where the logo keeps a 44px target so the booking and menu controls do not overlap.
+- **Humanizer pass:** reviewed 11 visible sections against blader/humanizer v5.0.0 (hero, proof, services, problems, method, FAQ, assessment, newsletter, contact, contact form, shared header/footer). Removed paired slogans and stock phrasing, replaced vague advice with concrete steps, cut the duplicate hero/contact line, and shortened form errors. Prices, names, links, claims, section order, and all testimonial quotes are unchanged. Header/footer labels use sentence case.
+- **Verified:** 308 Vitest tests, claim/pricing checks, 38 Chrome copy/header checks across 1440, 1024, 768, 390, and 320px, clean axe scans, and `ui-protocol-check` PASS. Production remains unchanged.
