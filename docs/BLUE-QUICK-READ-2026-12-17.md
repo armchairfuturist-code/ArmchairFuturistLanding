@@ -58,3 +58,17 @@ Radius-only pass, based on the box examples in [Gemini DESIGN.md](https://getdes
 - **Header:** both compact WhatsApp CTAs and the drawer WhatsApp link are removed. Desktop says “Book a call” and mobile says “Book call”, both pointing to the calendar booking URL. The hero keeps the only first-screen WhatsApp action, the verified green “Message Alex”. The brand text hides below 420px, where the logo keeps a 44px target so the booking and menu controls do not overlap.
 - **Humanizer pass:** reviewed 11 visible sections against blader/humanizer v5.0.0 (hero, proof, services, problems, method, FAQ, assessment, newsletter, contact, contact form, shared header/footer). Removed paired slogans and stock phrasing, replaced vague advice with concrete steps, cut the duplicate hero/contact line, and shortened form errors. Prices, names, links, claims, section order, and all testimonial quotes are unchanged. Header/footer labels use sentence case.
 - **Verified:** 308 Vitest tests, claim/pricing checks, 38 Chrome copy/header checks across 1440, 1024, 768, 390, and 320px, clean axe scans, and `ui-protocol-check` PASS. Production remains unchanged.
+
+## Middle version (2026-12-17)
+
+Compromise between the original long homepage and the short Blue Quick Read, after reading [Best Coach Websites 2026](https://inminutes.app/blog/best-coach-websites-2026). It keeps the WebGL hero, dark/light bands, blue palette, Albert Sans / JetBrains Mono, rounded corners, green “Message Alex”, and booking-only header.
+
+- **Proof:** three real client results (Manny, Shannon, Brenda) in 40px rounded cards. Summaries lead with the problem and end with the reported outcome; quotations stay verbatim. Each has a full-review link and an avatar.
+- **Hero:** keeps the headline and green WhatsApp action. Adds a “Book a call” link and an outcome-focused deck for small business owners.
+- **Pricing:** prices now show on the service row before opening: $120 (€100) a session, $2,497 (€2,147) for the sprint, $1,000–$5,000 (€850–€4,250) for provisioning; the other-options list shows the audit, monthly, and visibility prices too. All prices still come from `src/lib/pricing.ts`.
+- **Process map:** “How it works” now has three steps: send one task, pick the first fix, run it without me. The 40+ systems claim and last-mile link stay.
+- **Fit filter:** the first FAQ asks who this is for and who it is not for.
+- **CTA:** “Book a call” is repeated in the header, hero, service details, contact section, and footer. The green “Message Alex” remains the sole first-screen WhatsApp option.
+- **Guide items intentionally omitted:** video intro (no video asset) and live availability (no calendar API). The newsletter archive remains the content proof engine.
+
+Visible main-content copy with disclosures closed: 547 words, versus 269 in Blue Quick Read and 2,933 in the original. Verified with 308 tests, claim checks, 48 Chrome checks, clean axe scans, and `ui-protocol-check` PASS. Production unchanged.

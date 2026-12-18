@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
 
 /* The WebGL engine is 126KB of three.js, and nothing paints it before
@@ -15,6 +15,7 @@ const OrganismCanvas = dynamic(
   { ssr: false },
 );
 import { WHATSAPP_URL } from "@/lib/constants";
+import { BookCallButton } from "@/components/ui/BookCallButton";
 
 import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
 
@@ -50,7 +51,7 @@ export function OrganismHero() {
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
         <h1>Show me where you got <em>stuck with AI.</em></h1>
-        <p className="organism-deck">Tell me the task. I’ll tell you if I can help. I help small business owners learn AI on their real work. When you need a new system, I build it and show you how to run it.</p>
+        <p className="organism-deck">I help small business owners get AI work done without losing control of it. Bring one task. We’ll fix it together, or I’ll build the system and show you how to run it.</p>
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
               a stranger; a text is a thought you can send in ten seconds.
@@ -70,9 +71,9 @@ export function OrganismHero() {
             Message Alex
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
-          <a className="quick-link organism-services" href="#services">See services and pricing <ArrowDown size={16} aria-hidden="true" /></a>
+          <BookCallButton bare icon="none" location="homepage_hero_booking" className="quick-link organism-services">Book a call</BookCallButton>
         </div>
-        <p className="organism-hint-copy">Free to ask. No call to book.</p>
+        <p className="organism-hint-copy">Free to ask. Or book a call.</p>
       </div>
     </motion.section>
   );
