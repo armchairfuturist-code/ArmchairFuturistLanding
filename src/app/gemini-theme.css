@@ -5,12 +5,14 @@
   --lc-ink: #cce9ff;
   --lc-sky: #7fc8ff;
   --lc-azure: #006ddd;
+  --lc-whatsapp: #25D366;
   font-variant-numeric: tabular-nums;
 }
 
 html {
   --lc-primary: color-mix(in srgb, var(--lc-light) 92%, var(--lc-sky));
   --lc-primary-hover: color-mix(in srgb, var(--lc-light) 72%, var(--lc-sky));
+  --lc-whatsapp-hover: color-mix(in srgb, var(--lc-whatsapp) 86%, var(--lc-light));
   --lc-canvas-alt: color-mix(in srgb, var(--lc-canvas) 96%, var(--lc-sky));
   --lc-navy: color-mix(in srgb, var(--lc-canvas) 92%, var(--lc-azure));
   --lc-slate: color-mix(in srgb, var(--lc-canvas) 84%, var(--lc-sky));

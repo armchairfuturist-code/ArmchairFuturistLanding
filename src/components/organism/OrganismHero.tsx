@@ -61,7 +61,7 @@ export function OrganismHero() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="organism-button organism-button--primary organism-button--whatsapp"
+            className="organism-button organism-button--primary organism-button--whatsapp whatsapp-button"
           >
             <WhatsAppGlyph
               className="organism-hero__whatsapp-icon"

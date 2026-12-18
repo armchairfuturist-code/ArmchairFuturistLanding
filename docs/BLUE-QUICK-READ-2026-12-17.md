@@ -94,3 +94,7 @@ Visible main-content copy with disclosures closed: 547 words, versus 269 in Blue
 - Quotes, prices, offer names, links, and claims were protected. The cold read was done in this session (warm context, no independent reader).
 
 **Verification:** 309 Vitest tests, claim checks, 60 Chrome checks across 1440, 1024, 768, 390, 320, and 2560px, clean axe scans, and `ui-protocol-check` PASS. A five-person target-reader test was not run. Production remains unchanged.
+
+## WhatsApp green throughout (2026-12-17)
+
+The verified `#25D366` green with the night label (`#030710`, 9.99:1) is now one shared style on every WhatsApp action: the hero, the shared `WhatsAppButton`, the estimate CTA and build CTA, and the footer WhatsApp link. Hover lightens the green. The header still contains only the calendar “Book a call” CTA. Verified on the homepage, `/intake/digital-identity`, `/custom-ai-provisioning`, `/services`, and `/testimonials`; axe clean and 309 tests pass.

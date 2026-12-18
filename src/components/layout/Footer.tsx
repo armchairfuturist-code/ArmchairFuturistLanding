@@ -125,7 +125,7 @@ export default function Footer() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 min-h-[44px] px-2 font-mono text-base text-lc-ink/80 hover:text-lc-sky transition-colors duration-150"
+                className="whatsapp-link inline-flex items-center gap-1.5 min-h-[44px] px-2 font-mono text-base text-lc-ink/80 hover:text-lc-sky transition-colors duration-150"
               >
                 <WhatsAppGlyph className="h-4 w-4" />
                 WhatsApp

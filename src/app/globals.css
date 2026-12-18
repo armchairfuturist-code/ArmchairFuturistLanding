@@ -295,3 +295,21 @@
     animation: none !important;
   }
 }
+
+/* WhatsApp brand action: verified #25D366 with the night label (9.99:1). */
+a.whatsapp-button,
+button.whatsapp-button {
+  background-color: var(--lc-whatsapp);
+  border-color: var(--lc-whatsapp);
+  color: var(--lc-canvas);
+}
+a.whatsapp-link, footer a.whatsapp-link { color: var(--lc-whatsapp); }
+@media (hover: hover) and (pointer: fine) {
+  a.whatsapp-button:hover,
+  button.whatsapp-button:hover {
+    background-color: var(--lc-whatsapp-hover);
+    border-color: var(--lc-whatsapp-hover);
+    color: var(--lc-canvas);
+  }
+  a.whatsapp-link:hover, footer a.whatsapp-link:hover { color: var(--lc-whatsapp-hover); }
+}

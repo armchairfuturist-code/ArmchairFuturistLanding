@@ -139,6 +139,7 @@ export default function ServicesSection() {
                         >
                           <a
                             href={tier.ctaLink}
+                            className={tier.ctaLink.includes('wa.me') ? 'whatsapp-button' : undefined}
                             {...(tier.ctaLink.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                           >
                             {tier.cta}

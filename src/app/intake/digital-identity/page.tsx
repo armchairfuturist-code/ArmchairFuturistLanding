@@ -114,7 +114,7 @@ export default function VisibilityPackagePage() {
         </p>
         <a
           href={ESTIMATE_HREF}
-          className="inline-block rounded-full bg-ink px-6 py-3 text-base font-sans text-canvas"
+          className="whatsapp-button inline-block rounded-full bg-ink px-6 py-3 text-base font-sans text-canvas"
         >
           Message me on WhatsApp for an estimate
         </a>

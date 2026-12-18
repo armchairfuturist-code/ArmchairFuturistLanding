@@ -113,9 +113,9 @@ export default function ProblemCards() {
                   href={buildWhatsAppHref(card.message)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-flex min-h-11 items-center gap-2 self-start font-mono text-base text-hp-electric underline-offset-4 hover:underline"
+                  className="whatsapp-link mt-6 inline-flex min-h-11 items-center gap-2 self-start font-mono text-base text-hp-electric underline-offset-4 hover:underline"
                 >
-                  <WhatsAppGlyph className="h-4 w-4" tone="inherit" />
+                  <WhatsAppGlyph className="h-4 w-4" tone="brand" />
                   Ask me about this
                   <ArrowUpRight size={16} aria-hidden="true" />
                 </a>

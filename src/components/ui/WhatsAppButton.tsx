@@ -115,7 +115,7 @@ export const WhatsAppButton = React.forwardRef<
         rel="noopener noreferrer"
         aria-label={ariaLabel}
         onClick={handleClick}
-        className={cn(className)}
+        className={cn("whatsapp-button", className)}
       >
         {glyph}
         {children}
@@ -130,7 +130,7 @@ export const WhatsAppButton = React.forwardRef<
       variant={variant}
       size={size}
       onClick={handleClick}
-      className={cn(className)}
+      className={cn("whatsapp-button", className)}
       {...rest}
     >
       <a
