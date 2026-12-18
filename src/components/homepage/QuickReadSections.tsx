@@ -19,26 +19,26 @@ const PROOF = [
   {
     client: MANNY,
     headline: "Manny approves his HubSpot outreach from his phone",
-    summary: "Manny had chatted with AI for a year and still could not get it to work on his own business. A few sessions in, his Claude setup handled repetitive work, and his HubSpot outreach ran in his voice.",
+    summary: "Manny had used AI for a year and still could not make it work in his business. Claude handled repetitive work and HubSpot outreach ran in his voice.",
     excerpt: MANNY_EXCERPT,
   },
   {
     client: SHANNON,
     headline: "Shannon reports $10,000 a year saved and 10–20 hours a week back",
-    summary: "Shannon was doing every job in her business herself. I found the bottleneck, updated her technology training, and built a site that gets seen.",
+    summary: "Shannon did every job herself. I found the bottleneck, updated her training, and built a site that gets seen.",
     excerpt: SHANNON_EXCERPT,
   },
   {
     client: BRENDA,
     headline: "Brenda went from unsure where to start to building her own AI tools",
-    summary: "Brenda did not know what training to ask for. Four months in, she was using AI at work and at home and building her own productivity tools.",
+    summary: "Brenda did not know what to ask for. Four months in, she was using AI at work and home and building her own tools.",
     excerpt: BRENDA_EXCERPT,
   },
 ].filter((item) => item.client !== undefined);
 
 export function QuickProof() {
   return (
-    <QuickSection id={SECTION_IDS.caseStudies} title="What clients get back" split>
+    <QuickSection id={SECTION_IDS.caseStudies} title="Client results" split>
       <div id="testimonials" className="quick-proof-list">
         <div id="full-testimonials">
           {PROOF.map(({ client, headline, summary, excerpt }) => client && (
@@ -65,19 +65,19 @@ export function QuickServices() {
     <QuickSection id={SECTION_IDS.services} title="Services and pricing" dark>
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
-        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note={`From ${SINGLE_SESSION_LABEL} a session.`} cue="What's included">
-          <p>One 60-minute session on your own work, or a pack of five, ten, or twenty. We pick one bottleneck, work it live, and leave with a step you can repeat.</p>
-          <QuickLink href="/ai-mentoring">See mentoring prices and packs</QuickLink>
+        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note={`From ${SINGLE_SESSION_LABEL} a session.`} cue="Details">
+          <p>One 60-minute session or a pack of five, ten, or twenty. We pick one bottleneck, work it live, and leave you a repeatable step. Most clients are working without me in 8–10 weeks.</p>
+          <QuickLink href="/ai-mentoring">See mentoring prices</QuickLink>
         </QuickDisclosure>
-        <QuickDisclosure id="build-sprint" label="8-week build sprint" note={`${PROGRAM_PRICE_LABEL} for 10 to 15 sessions.`} cue="What's included">
-          <p>Ten to fifteen coaching sessions, a launch playbook, and support between sessions. You leave with a launched service or brand.</p>
-          <BookCallButton bare icon="none" location="homepage_build_sprint" className="quick-link">Book a call about the sprint</BookCallButton>
+        <QuickDisclosure id="build-sprint" label="8-week build sprint" note={`${PROGRAM_PRICE_LABEL} for 10 to 15 sessions.`} cue="Details">
+          <p>Launch a service or brand built with AI by week eight. Playbook and support included.</p>
+          <BookCallButton bare icon="none" location="homepage_build_sprint" className="quick-link">Book a call</BookCallButton>
         </QuickDisclosure>
-        <QuickDisclosure id="ai-implementation" label="Custom AI provisioning" note={`${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope.`} cue="What's included">
-          <p>I decide what your agents can access, build the workflow, and hand over a system you own.</p>
-          <QuickLink href="/custom-ai-provisioning">See what a custom build includes</QuickLink>
+        <QuickDisclosure id="ai-implementation" label="Custom AI provisioning" note={`${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope.`} cue="Details">
+          <p>Live in 1–2 weeks after we scope it. I set what your agents can access, build the workflow, and hand over the system you own.</p>
+          <QuickLink href="/custom-ai-provisioning">See a custom build</QuickLink>
         </QuickDisclosure>
-        <QuickDisclosure label="Other ways to start">
+        <QuickDisclosure label="More options">
           <ul className="quick-other-list">
             <li><QuickLink href="/audit">AI Roadmap Audit</QuickLink><span className="quick-price">{AUDIT_PRICE_LABEL}</span></li>
             <li><QuickLink href="/done-with-you">Done-With-You Monthly</QuickLink><span className="quick-price">from {DONE_WITH_YOU_CORE_LABEL} a month</span></li>
@@ -85,16 +85,16 @@ export function QuickServices() {
           </ul>
         </QuickDisclosure>
       </div>
-      <QuickLink href="/services">See all services and prices</QuickLink>
+      <QuickLink href="/services">All services and prices</QuickLink>
     </QuickSection>
   );
 }
 
 export const QUICK_PROBLEMS = [
-  ["It forgets what I told it", "Put your rules and project facts in one file. Start a new chat and check it uses them without a reminder."],
-  ["It says it’s done. Nobody checked", "Decide what the AI can do alone and what needs your approval. Make that approval step visible before it acts."],
-  ["I keep running out of usage", "Use the strongest model for hard tasks. Move routine jobs to a cheaper model after you check it gives the same answer."],
-  ["The answer doesn’t fit my business", "Start with an example from your work. Give the AI the files and context it is missing, then compare its answer with the one you would give."],
+  ["It forgets what I told it", "Put your rules and project facts in one file. Start a new chat and check it uses them."],
+  ["It says it’s done. Nobody checked", "Decide what the AI can do alone and what needs your approval. Show that step first."],
+  ["I keep running out of usage", "Use the strongest model for hard tasks. Move routine jobs to a cheaper model with the same answer."],
+  ["The answer doesn’t fit my business", "Start with a real example. Give the AI the missing files and context, then compare its answer with yours."],
 ] as const;
 
 export function QuickProblems() {
@@ -113,9 +113,9 @@ export function QuickMethod() {
       <div className="quick-steps">
         <p id="stats">I’ve deployed 40+ AI systems. The useful ones have a clear job and someone who knows when to step in.</p>
         <ol>
-          <li><strong>Send me one task.</strong> Use WhatsApp or book a call. Tell me what you tried and where it stopped.</li>
-          <li><strong>Pick the first fix.</strong> We choose the smallest useful change and agree on how to check it.</li>
-          <li><strong>Run it without me.</strong> You get the setup and the notes, and we test that you can do it again.</li>
+          <li><strong>Send one task.</strong> Use WhatsApp or book a call. Tell me what you tried and what failed.</li>
+          <li><strong>Pick the first fix.</strong> Choose the smallest useful change and how to check it.</li>
+          <li><strong>Run it without me.</strong> You get the setup and notes. We test that you can do it again.</li>
         </ol>
         <QuickLink href="/concepts/the-last-mile">Read about the last mile</QuickLink>
       </div>
@@ -124,10 +124,10 @@ export function QuickMethod() {
 }
 
 export const QUICK_FAQ = [
-  ["Who is this for?", "Owner-led businesses and small teams who will use the tools themselves. If you want a slide deck about AI and never touch it, I’m not your consultant."],
-  ["Do I need to know how to code?", "No. Bring a task you already do. We’ll go through the result together so you can run it again without me."],
-  ["Do I need to switch tools?", "Bring what you use now. If another tool would help, I’ll explain what it changes and what it costs."],
-  ["Who owns what we build?", "You own the data and the setup. I work in accounts you control and leave instructions you can use without me."],
+  ["Who is this for?", "Executives, entrepreneurs, and small business owners who will use the tools themselves. If you only want a slide deck, I’m not your consultant."],
+  ["Do I need to know how to code?", "No. Bring a task you already do. We’ll check the result so you can repeat it without me."],
+  ["Do I need to switch tools?", "Bring what you use now. If another tool helps, I’ll explain the change and cost."],
+  ["Who owns what we build?", "You own the data and the setup. I work in your accounts and leave instructions you can use without me."],
 ] as const;
 
 export function QuickFaq() {

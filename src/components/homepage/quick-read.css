@@ -170,3 +170,8 @@
   .quick-proof-item { padding: var(--quick-space-4); }
   .quick-proof-byline .quick-link { margin-inline-start: 0; flex-basis: 100%; }
 }
+
+.quick-read .organism-hint-copy a { color: var(--lc-sky); text-decoration: underline; text-underline-offset: .18em; }
+@media (hover: hover) and (pointer: fine) {
+  .quick-read .organism-hint-copy a:hover { color: var(--lc-light); }
+}

@@ -50,7 +50,7 @@ export function OrganismHero() {
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
         <h1>Show me where you got <em>stuck with AI.</em></h1>
-        <p className="organism-deck">I help small business owners get AI work done without losing control of it. Bring one task. We’ll fix it together, or I’ll build the system and show you how to run it.</p>
+        <p className="organism-deck">I help executives, entrepreneurs, and small business owners get AI work done without losing control. We’ll fix one task together, or I’ll build the system and show you how to run it.</p>
         <div className="organism-actions">
           {/* WhatsApp is the primary action. A call is a scheduled event with
               a stranger; a text is a thought you can send in ten seconds.
@@ -72,7 +72,7 @@ export function OrganismHero() {
           </a>
           <a className="quick-link organism-services" href="#services">See services and pricing <ArrowDown size={16} aria-hidden="true" /></a>
         </div>
-        <p className="organism-hint-copy">Free to ask. No call to book.</p>
+        <p className="organism-hint-copy">Free to ask. <a href="/assessment">Or take the free assessment.</a></p>
       </div>
     </motion.section>
   );

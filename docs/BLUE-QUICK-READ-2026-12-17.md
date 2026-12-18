@@ -72,3 +72,25 @@ Compromise between the original long homepage and the short Blue Quick Read, aft
 - **Guide items intentionally omitted:** video intro (no video asset) and live availability (no calendar API). The newsletter archive remains the content proof engine.
 
 Visible main-content copy with disclosures closed: 547 words, versus 269 in Blue Quick Read and 2,933 in the original. Verified with 308 tests, claim checks, 48 Chrome checks, clean axe scans, and `ui-protocol-check` PASS. Production unchanged.
+
+## Audience and slop-editor pass (2026-12-17)
+
+**slop-think brief**
+- **Core claim:** Executives, entrepreneurs, and small business owners can get AI work done without losing control. One task is enough: Alex coaches the work or builds the system and shows them how to run it.
+- **Audience & stakes:** executives, entrepreneurs, and small business owners who use AI on real work. They risk wasting time or money and losing control to tools or agencies.
+- **Desired outcome:** book a call, message Alex, or take the free assessment; recognize this is for doers, not slide decks.
+- **Sharpest counterarguments to answer:** another AI consultant; not technical; team will not use it; losing control of data; unclear cost.
+
+**Applied copy changes**
+- **Hero:** “I help executives, entrepreneurs, and small business owners get AI work done without losing control. We’ll fix one task together, or I’ll build the system and show you how to run it.” The hint now links to the free assessment.
+- **Fit filter:** the first FAQ names executives, entrepreneurs, and small business owners, then excludes slide-deck-only buyers.
+- **Page metadata:** description, Open Graph, and Twitter now name the same three audiences.
+- **Approved timelines:** mentoring says most clients are working without Alex in 8–10 weeks; the sprint launches by week eight; custom provisioning goes live in 1–2 weeks after scoping.
+- **Guide paths already present:** booking CTA in header and contact, transparent prices, three-step process, three outcome-led proof cards, and the newsletter archive. Video and live availability were deliberately left out.
+
+**slop-cut evidence**
+- Expanded copy: 891 → 802 words (89 cut, 10.0%; target ≤ 802).
+- Closed disclosures: 557 → 515 words.
+- Quotes, prices, offer names, links, and claims were protected. The cold read was done in this session (warm context, no independent reader).
+
+**Verification:** 309 Vitest tests, claim checks, 60 Chrome checks across 1440, 1024, 768, 390, 320, and 2560px, clean axe scans, and `ui-protocol-check` PASS. A five-person target-reader test was not run. Production remains unchanged.

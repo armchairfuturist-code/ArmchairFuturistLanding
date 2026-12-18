@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import SubstackSection from "@/components/sections/SubstackSection";
-import { BRENDA, BRENDA_EXCERPT, MANNY, MANNY_EXCERPT, QuickProof, QuickServices, SHANNON, SHANNON_EXCERPT } from "../QuickReadSections";
+import { BRENDA, BRENDA_EXCERPT, MANNY, MANNY_EXCERPT, QUICK_FAQ, QuickProof, QuickServices, SHANNON, SHANNON_EXCERPT } from "../QuickReadSections";
 import { CUSTOM_PROVISIONING_RANGE_LABEL, PROGRAM_PRICE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
 
 const latest = { title: "AI Digest: December 17th, 2026", link: "/blog/ai-digest-december-17th-2026", description: "", pubDate: "2026-12-17", imageUrl: "" };
@@ -13,6 +13,10 @@ describe("Quick Read", () => {
     expect(MANNY?.text).toContain(MANNY_EXCERPT);
     expect(SHANNON?.text).toContain(SHANNON_EXCERPT);
     expect(BRENDA?.text).toContain(BRENDA_EXCERPT);
+  });
+
+  it("names all three audiences in the fit filter", () => {
+    expect(QUICK_FAQ[0][1]).toContain("Executives, entrepreneurs, and small business owners");
   });
 
   it("sends readers from the homepage proof to the testimonials page", () => {
