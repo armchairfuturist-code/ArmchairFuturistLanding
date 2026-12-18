@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import dynamic from "next/dynamic";
 
 /* The WebGL engine is 126KB of three.js, and nothing paints it before
@@ -15,7 +15,6 @@ const OrganismCanvas = dynamic(
   { ssr: false },
 );
 import { WHATSAPP_URL } from "@/lib/constants";
-import { BookCallButton } from "@/components/ui/BookCallButton";
 
 import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
 
@@ -71,9 +70,9 @@ export function OrganismHero() {
             Message Alex
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
-          <BookCallButton bare icon="none" location="homepage_hero_booking" className="quick-link organism-services">Book a call</BookCallButton>
+          <a className="quick-link organism-services" href="#services">See services and pricing <ArrowDown size={16} aria-hidden="true" /></a>
         </div>
-        <p className="organism-hint-copy">Free to ask. Or book a call.</p>
+        <p className="organism-hint-copy">Free to ask. No call to book.</p>
       </div>
     </motion.section>
   );

@@ -64,11 +64,11 @@ Radius-only pass, based on the box examples in [Gemini DESIGN.md](https://getdes
 Compromise between the original long homepage and the short Blue Quick Read, after reading [Best Coach Websites 2026](https://inminutes.app/blog/best-coach-websites-2026). It keeps the WebGL hero, dark/light bands, blue palette, Albert Sans / JetBrains Mono, rounded corners, green “Message Alex”, and booking-only header.
 
 - **Proof:** three real client results (Manny, Shannon, Brenda) in 40px rounded cards. Summaries lead with the problem and end with the reported outcome; quotations stay verbatim. Each has a full-review link and an avatar.
-- **Hero:** keeps the headline and green WhatsApp action. Adds a “Book a call” link and an outcome-focused deck for small business owners.
+- **Hero:** keeps the headline and green WhatsApp action. Its secondary link jumps directly to the services section. The deck is outcome-focused for small business owners.
 - **Pricing:** prices now show on the service row before opening: $120 (€100) a session, $2,497 (€2,147) for the sprint, $1,000–$5,000 (€850–€4,250) for provisioning; the other-options list shows the audit, monthly, and visibility prices too. All prices still come from `src/lib/pricing.ts`.
 - **Process map:** “How it works” now has three steps: send one task, pick the first fix, run it without me. The 40+ systems claim and last-mile link stay.
 - **Fit filter:** the first FAQ asks who this is for and who it is not for.
-- **CTA:** “Book a call” is repeated in the header, hero, service details, contact section, and footer. The green “Message Alex” remains the sole first-screen WhatsApp option.
+- **CTA:** “Book a call” is repeated in the header, service details, contact section, and footer. The hero’s secondary link goes to services. The green “Message Alex” remains the sole first-screen WhatsApp option.
 - **Guide items intentionally omitted:** video intro (no video asset) and live availability (no calendar API). The newsletter archive remains the content proof engine.
 
 Visible main-content copy with disclosures closed: 547 words, versus 269 in Blue Quick Read and 2,933 in the original. Verified with 308 tests, claim checks, 48 Chrome checks, clean axe scans, and `ui-protocol-check` PASS. Production unchanged.
