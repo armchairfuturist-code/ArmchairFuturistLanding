@@ -46,18 +46,17 @@ Published offers only. Anything not listed here is not a current offer.
 - 5-Session Pack: $570 (€475), $114 (€95) per session, save $30 (€25), 5% discount
 - 10-Session Pack: $1,100 (€900), $110 (€90) per session, save $100 (€100), 10% discount
 - 20-Session Pack: $2,000 (€1,700), $100 (€85) per session, save $400 (€300), 15% discount
-Coaching only: no build work, structured playbook, or launch accountability —
-those live in the 8-Week Build Sprint.
+Judgment for supervising agent teams: evals, permissions,
+exception-handling. Coaching only: no build work.
 
-### AI Roadmap Audit — /audit
-AI assessment for established, owner-led businesses and small
-teams. 90-minute working session that maps what to automate,
-buy, build, or leave alone, scored and ranked by payback.
-Written report and video walkthrough, yours to keep. Roadmap
-Audit $497 (€417). Roadmap + First Fix $999 (€849): first
-ranked workflow fixed live within 14 days, full $999 credited
-toward first month of Done-With-You Monthly or a Custom AI
-Provisioning build started within 30 days. Three ranked actions
+### Agent Permission Audit — /audit
+What your agents can touch, what is revocable and logged, and where a
+literal-minded agent does damage. Ranked roadmap second. 90-minute
+working session, written report and video walkthrough, yours to keep.
+Agent Permission Audit $497 (€417). Permission Audit + First Fix $999
+(€849): first ranked workflow fixed live within 14 days, full $999
+credited toward first month of Done-With-You Monthly or an Agent
+Department Provisioning build started within 30 days. Three ranked actions
 or no pay. No access needed for the audit; temporary keys,
 permanent ownership if a fix or build follows. Keywords: AI
 assessment for small business, AI audit for established
@@ -65,13 +64,13 @@ owner-led businesses, how much does an AI audit cost, AI tools
 assessment.
 
 ### Done-With-You AI Implementation, Monthly — /done-with-you
-Monthly done-with-you AI consulting for established, owner-led
-businesses and small teams. Two 60-minute working sessions,
-WhatsApp async, one workflow fixed at a time, workflow log and
-runbook. Core $1,000/month (€850), Plus $1,500/month (€1,275)
-with build block between sessions. Month to month, cancel
-anytime. Upgrade path from training packs and the Roadmap
-Audit. Access model: temporary keys, permanent ownership.
+Department building for established, owner-led businesses and small
+teams. Core: one virtual agent department, permission list and
+verifier, supervised by exception. Plus: two departments, or one
+plus the eval suite. Two 60-minute working sessions, WhatsApp async,
+department log and runbook. Core $1,000/month (€850), Plus
+$1,500/month (€1,275). Month to month, cancel
+anytime. Upgrade path from training packs and the Agent Permission Audit. Access model: temporary keys, permanent ownership.
 Keywords: done-with-you AI consulting, monthly AI working
 sessions, AI implementation retainer, AI consultant for
 non-technical business owners.
@@ -82,22 +81,24 @@ brand. 10–15 coaching sessions, async support, structured build playbook,
 lifetime alumni access. $2,497 (€2,147).
 
 ### Landing Page + Visibility Package — /intake/digital-identity
-Findable in an agent-mediated market: the page buyers land on, and the signals search engines and AI assistants use to cite you. Anyone can AI-build a website now. Almost nobody gets found. Landing
-page and visibility layer built together: the page buyers land on, and
-the signals search engines and AI assistants use to cite you.
+Operable in an agent-mediated market: booking, intake, and docs your
+customers' agents can transact with, plus the visibility layer search
+engines and AI assistants use to cite you. Anyone can AI-build a
+website now. Almost nobody is operable by an agent.
 $600–$1,200 (€510–€1,020) depending on complexity. Estimate via
 WhatsApp after three questions: what you sell, who buys it, what proof
 exists. SEO/GEO training on the full system lives inside 10-session-or-
 more training packs. Keywords: landing page that gets found, AI search
 visibility, get cited by AI assistants, SEO GEO AEO for small business.
 
-### Custom AI Provisioning — /custom-ai-provisioning
-Done-for-you private AI command center: custom workflows, agent installation,
-API, calendar, and email integrations on secure infrastructure. You own the
+### Agent Department Provisioning — /custom-ai-provisioning
+Done-for-you virtual agent department: workers on named permissions, a
+verifier, evals, API, calendar, and email integrations. Custom skills
+and process redesign included where they earn their place. You own the
 code, data, and infrastructure. $1,000–$5,000 (€850–€4,250) by scope,
 delivered in 1–2 weeks after a fit call finalizes scope and price.
 - Access model: temporary keys, permanent ownership. Named, least-privilege, time-boxed access, revocable by the client at any time, no shared passwords, no data retained after handover. Client owns repo, configs, keys, and runbook.
-- Keywords buyers use: AI assessment for small business, AI audit for established owner-led businesses, done-with-you AI consulting, done-for-you AI implementation, speed to lead automation, AI knowledge system from company documents, intake triage, process redesign before automation.
+- Keywords buyers use: AI assessment for small business, AI audit for established owner-led businesses, done-with-you AI consulting, done-for-you AI implementation, speed to lead automation, AI knowledge system from company documents, intake triage, agent department provisioning, agent permissions, guardrails, evals.
 
 ### Executive Roundtables & Workshops — /speaking
 Facilitated AI strategy sessions for leadership teams. Price on request via
@@ -118,8 +119,8 @@ reporting dashboards, and ROI observability. Each capability is described on
 its system page above; named builds with plain ranges are on the expansion menu at /services#expansion-menu.
 
 ### Expansion Menu: /services#expansion-menu
-Named done-for-you builds for established, owner-led businesses, fixed price after a fit call, temporary keys, permanent ownership. Speed-to-Lead Reply System $1,000 to $1,500 (€850 to €1,275). Intake Triage $1,000 to $2,000 (€850 to €1,700). Knowledge System From Your Documents $1,500 to $3,000 (€1,275 to €2,550). Custom Skill $1,500 to $3,000 (€1,275 to €2,550). Process Redesign, Then Automation $2,000 to $4,000 (€1,700 to €3,400), first automation live. Website That Gets Seen from $1,000 (€850) fixed quote for a fuller site; single Landing Page + Visibility Package $600 to $1,200 (€510 to €1,020) by complexity, estimate via WhatsApp. Full Custom AI Provisioning $3,000 to $5,000 (€2,550 to €4,250), phased above that. No percentage maintenance retainer; Done-With-You Monthly covers upkeep plus the next workflow.
-Keywords: AI implementation services, speed to lead automation, AI knowledge system from company documents, intake triage, custom AI skill, process redesign before automation, AI services for established businesses, how much does AI implementation cost.
+Named done-for-you builds for established, owner-led businesses, fixed price after a fit call, temporary keys, permanent ownership. Speed-to-Lead Reply System $1,000 to $1,500 (€850 to €1,275). Intake Triage $1,000 to $2,000 (€850 to €1,700). Knowledge System From Your Documents $1,500 to $3,000 (€1,275 to €2,550). Full Agent Department Provisioning (custom skills and process redesign included where they earn their place) $3,000 to $5,000 (€2,550 to €4,250), phased above that. No percentage maintenance retainer; Done-With-You Monthly covers upkeep plus the next department.
+Keywords: AI implementation services, speed to lead automation, AI knowledge system from company documents, intake triage, agent department provisioning, AI services for established businesses, how much does AI implementation cost.
 
 ## Proof
 Named client reports (full text: /testimonials):
@@ -160,7 +161,7 @@ AI consultant vs AI agency comparison: /blog/ai-consultant-vs-ai-agency
 - /done-with-you — Monthly done-with-you AI implementation
 - /custom-ai-provisioning — Done-for-you agent and workflow builds
 - /services — Services hub and build groups
-- /audit — AI Roadmap Audit
+- /audit — Agent Permission Audit
 - /assessment — Free AI readiness diagnostic
 - /concepts — Core concept deep-dives
 - /case-studies — Client transformation stories

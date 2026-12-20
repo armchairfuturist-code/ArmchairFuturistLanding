@@ -79,7 +79,7 @@ export function QuickServices() {
         </QuickDisclosure>
         <QuickDisclosure label="More options">
           <ul className="quick-other-list">
-            <li><QuickLink href="/audit">AI Roadmap Audit</QuickLink><span className="quick-price">{AUDIT_PRICE_LABEL}</span></li>
+            <li><QuickLink href="/audit">Agent Permission Audit</QuickLink><span className="quick-price">{AUDIT_PRICE_LABEL}</span></li>
             <li><QuickLink href="/done-with-you">Done-With-You Monthly</QuickLink><span className="quick-price">from {DONE_WITH_YOU_CORE_LABEL} a month</span></li>
             <li><QuickLink href="/intake/digital-identity">Landing Page + Visibility Package</QuickLink><span className="quick-price">{DIGITAL_IDENTITY_LABEL} by complexity</span></li>
           </ul>

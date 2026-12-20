@@ -320,33 +320,6 @@ export default function MentoringSection() {
                 </tbody>
               </table>
             </div>
-            <div className="border-t border-hairline px-6 py-5 bg-hp-soft/50">
-              <p className="text-base font-mono text-hp-electric mb-2">
-                Only in the 8-Week Build Sprint
-              </p>
-              <p className="text-base text-charcoal leading-relaxed mb-3">
-                These come with the{" "}
-                <Link href="#services" className="font-mono text-hp-electric underline underline-offset-2">
-                  Build Sprint
-                </Link>
-                , beyond any session pack:
-              </p>
-              <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5">
-                {[
-                  "Structured build playbook",
-                  "Hands-on co-building",
-                  "Launch accountability",
-                  "Async build support (not just Q&A)",
-                  "Infrastructure migration help",
-                  "Personal brand framework",
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-base text-charcoal">
-                    <CheckCircle2 className="h-4 w-4 text-hp-electric shrink-0 mt-1" aria-hidden="true" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
           </details>
         </BlurFade>
       </div>

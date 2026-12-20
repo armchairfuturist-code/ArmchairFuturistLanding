@@ -30,19 +30,16 @@ describe("Service Path catalog", () => {
   it("projects paid offers from Service Path records and pricing", () => {
     const offers = getServiceOfferSchemaItems();
     expect(offers.map((offer) => offer.name)).toEqual([
-      "AI Roadmap Audit",
+      "Agent Permission Audit",
       "AI Self-Sufficiency Program",
       "Done-With-You AI Implementation, Monthly (Core)",
       "Landing Page + Visibility Package",
-      "Custom AI Provisioning",
-      "AI Roadmap Audit + First Fix",
+      "Agent Department Provisioning",
+      "Agent Permission Audit + First Fix",
       "Speed-to-Lead Reply System",
       "Intake Triage",
       "Knowledge System From Your Documents",
-      "Custom Skill",
-      "Process Redesign, Then Automation",
-      "Website That Gets Seen",
-      "Full Custom AI Provisioning",
+      "Full Agent Department Provisioning",
     ]);
     expect(offers[4].priceSpecification).toEqual({
       minPrice: "1000",

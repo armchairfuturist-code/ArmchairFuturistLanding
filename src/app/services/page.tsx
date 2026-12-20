@@ -100,7 +100,7 @@ export default function ServicesHubPage() {
               <p className="text-base text-charcoal">60-minute sessions on your live work. Build judgment you keep.</p>
             </Link>
             <Link href="/audit" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
-              <h3 className="font-heading text-xl font-normal text-ink mb-1">AI Roadmap Audit</h3>
+              <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Permission Audit</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{AUDIT_PRICE_LABEL}</p>
               <p className="text-base text-charcoal">90-minute working session with a scored roadmap and written report.</p>
             </Link>
@@ -131,7 +131,7 @@ export default function ServicesHubPage() {
                 </article>
               ))}
             </div>
-            <p className="text-base text-charcoal leading-relaxed mt-8 mb-4">Not sure which leak is first? That is what the Roadmap Audit ranks, $497, or $999 with the first fix live and credited toward a build or going monthly. Want the menu worked one item at a time? Done-With-You Monthly is maintenance plus the next workflow, month to month, cancel anytime. No percentage-of-build retainer hiding in the small print. Training packs stay the door for owners who want the judgment first. Every door leads to the same place: systems you own, judgment you keep.</p>
+            <p className="text-base text-charcoal leading-relaxed mt-8 mb-4">Not sure which leak is first? That is what the Agent Permission Audit ranks, $497, or $999 with the first fix live and credited toward a build or going monthly. Want the menu worked one item at a time? Done-With-You Monthly is maintenance plus the next workflow, month to month, cancel anytime. No percentage-of-build retainer hiding in the small print. Training packs stay the door for owners who want the judgment first. Every door leads to the same place: systems you own, judgment you keep.</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
               <Link href="/audit" className="text-primary hover:underline">Start with the audit</Link>
               <Link href="/done-with-you" className="text-primary hover:underline">Done-With-You Monthly</Link>
@@ -172,7 +172,7 @@ export default function ServicesHubPage() {
               {SERVICE_HUB_TRAINING.linkLabel}
             </Link>
             <p className="text-foreground/80 text-sm leading-relaxed mt-3">
-              Or go monthly, one workflow at a time:{' '}
+              Or go monthly, one department at a time:{' '}
               <Link href="/done-with-you" className="font-semibold text-primary hover:underline">
                 Done-With-You, Monthly
               </Link>

@@ -49,10 +49,10 @@ export default function ServicesSection() {
             </div>
             <div className="md:col-span-5 md:text-right">
               <p className="text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed">
-                I transfer judgment, design agent access, and audit what your agents are allowed to do. In plain terms: AI training, done-with-you workflows, and done-for-you systems for established, owner-led businesses. Learn on your real work. Run it without me.
+                I simplify AI for small business owners who don&rsquo;t have time to figure it out. Your competitors&rsquo; agents are already working. Yours are still chatting. I close that deployment gap: agent teams with guardrails, evals, and a permission list, handed over so you run them without me.
               </p>
               <p className="mt-2 text-sm text-lc-ink/60 font-sans leading-relaxed">
-                I simplify AI for small business owners who don&rsquo;t have time to figure it out. Process before AI. Judgment after AI.
+                Process before AI. Judgment after AI. Guardrails before autonomy.
               </p>
             </div>
           </div>
@@ -171,7 +171,7 @@ export default function ServicesSection() {
             </ul>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
               <Link href="/services#expansion-menu" className="text-lc-sky hover:underline">See the full menu</Link>
-              <Link href="/audit" className="text-lc-sky hover:underline">Not sure which is first? The audit ranks it</Link>
+              <Link href="/audit" className="text-lc-sky hover:underline">Not sure which is first? The permission audit ranks it</Link>
             </p>
           </div>
         </BlurFade>

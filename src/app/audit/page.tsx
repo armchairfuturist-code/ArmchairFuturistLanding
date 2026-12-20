@@ -4,17 +4,17 @@ import ConceptFaq from '@/components/concepts/ConceptFaq';
 import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL } from '@/lib/pricing';
 
 export const metadata: Metadata = {
-  title: 'AI Roadmap Audit and Assessment for Established Businesses | The Armchair Futurist',
+  title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
   description:
-    'An AI assessment for established, owner-led businesses. 90 minutes, ranked roadmap, written report and video. ' +
+    'An agent permission audit for established, owner-led businesses. 90 minutes: what your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Ranked roadmap second. Written report and video. ' +
       AUDIT_PRICE_LABEL +
       ', or ' +
       AUDIT_FIRST_FIX_LABEL +
       ' with your first workflow fixed live and credited toward monthly done-with-you or a build. No access needed.',
   alternates: { canonical: '/audit' },
   openGraph: {
-    title: 'AI Roadmap Audit and Assessment for Established Businesses | The Armchair Futurist',
-    description: 'An AI assessment for established, owner-led businesses. 90 minutes, ranked roadmap, written report and video. No access needed.',
+    title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
+    description: 'An agent permission audit for established, owner-led businesses. 90 minutes: what your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Ranked roadmap second. Written report and video. No access needed.',
     url: '/audit',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Roadmap Audit and Assessment for Established Businesses | The Armchair Futurist',
-    description: 'An AI assessment for established, owner-led businesses. 90 minutes, ranked roadmap, written report and video. No access needed.',
+    title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
+    description: 'An agent permission audit for established, owner-led businesses. 90 minutes: what your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Ranked roadmap second. Written report and video. No access needed.',
     images: ['/og-card.png'],
   },
 };
@@ -35,20 +35,21 @@ export default function AuditPage() {
       <div className="max-w-2xl mx-auto px-4 md:px-6 py-16 md:py-24">
         {/* Pitch header */}
         <p className="font-mono text-sm  text-hp-electric mb-4">
-          AI Roadmap Audit
+          Agent Permission Audit
         </p>
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
-          Your roadmap, mapped.
+          What can your agents touch?
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          An AI assessment for established, owner-led businesses and small teams who want a
-          ranked plan, not a tool catalogue. Which tools should your business actually use,
-          what to automate first, and what to leave alone.
+          An agent permission audit for established, owner-led businesses and small teams.
+          What your agents can touch, what is revocable and logged, and where a
+          literal-minded agent does damage. The ranked roadmap comes second.
         </p>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          The Audit is 90 minutes with your actual workflows, your actual tools, and the
-          work eating your week. We rank what to automate, what to buy, and what to build.
-          In that order. Process before AI, judgment after AI.
+          The audit is 90 minutes with your actual workflows, your actual tools, and every
+          permission you have handed an agent, on purpose or by accident. Then we rank
+          what to automate, what to buy, and what to build. Process before AI, judgment
+          after AI, guardrails before autonomy.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
           Most AI consultants start with the tool. That is the mistake. Throw AI at a
@@ -58,19 +59,19 @@ export default function AuditPage() {
         </p>
         <div className="grid md:grid-cols-2 gap-4 mb-8">
           <section className="rounded-hp-xl border border-hairline-strong p-6">
-            <h2 className="font-display text-xl font-medium text-ink mb-2">Roadmap Audit: {AUDIT_PRICE_LABEL}</h2>
+            <h2 className="font-display text-xl font-medium text-ink mb-2">Agent Permission Audit: {AUDIT_PRICE_LABEL}</h2>
             <p className="text-base text-charcoal font-sans leading-relaxed">
-              90-minute working session, scored and ranked roadmap, written report and
-              video walkthrough, yours to keep. Three concrete actions minimum, ranked by
-              payback: what to automate, what to buy, what to build, what to leave alone.
+              90-minute working session. Permission map first: access, revocability, logging,
+              damage points. Ranked roadmap second, written report and video walkthrough,
+              yours to keep. Three concrete actions minimum, ranked by payback.
             </p>
           </section>
           <section className="rounded-hp-xl border border-hairline-strong p-6">
-            <h2 className="font-display text-xl font-medium text-ink mb-2">Roadmap + First Fix: {AUDIT_FIRST_FIX_LABEL}</h2>
+            <h2 className="font-display text-xl font-medium text-ink mb-2">Permission Audit + First Fix: {AUDIT_FIRST_FIX_LABEL}</h2>
             <p className="text-base text-charcoal font-sans leading-relaxed">
-              Everything in the Roadmap Audit, plus your first ranked workflow fixed live
+              Everything in the Agent Permission Audit, plus your first ranked workflow fixed live
               with me within 14 days, and the full $999 credited toward your first month of
-              Done-With-You or a Custom AI Provisioning build if you start within 30 days.
+              Done-With-You or an Agent Department Provisioning build if you start within 30 days.
             </p>
           </section>
         </div>
@@ -90,7 +91,7 @@ export default function AuditPage() {
           <li>Audit session, 90 minutes, on your live workflows. No keys, no installs, no tool catalogue.</li>
           <li>Report and video walkthrough land with the ranked roadmap.</li>
           <li>First Fix tier: we fix workflow number one together, live, within 14 days.</li>
-          <li>Then you choose: run it yourselves, go monthly one workflow at a time, or scope a build at fixed price. The roadmap is yours either way. So is the judgment.</li>
+          <li>Then you choose: run it yourselves, go monthly with an agent department, or scope a build at fixed price. The roadmap is yours either way. So is the judgment.</li>
         </ol>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
           Certainty comes from the structure, not from a guarantee I cannot honestly
@@ -106,7 +107,7 @@ export default function AuditPage() {
         <AuditIntakeForm />
 
         <p className="text-base text-charcoal font-sans leading-relaxed mt-10">
-          Want the roadmap worked, one workflow a month?{' '}
+          Want a virtual agent department built and supervised by exception?{' '}
           <a href="/done-with-you" className="underline">
             Done-With-You, Monthly
           </a>{' '}
@@ -135,15 +136,15 @@ export default function AuditPage() {
           },
           {
             name: 'How much does an AI audit cost?',
-            acceptedAnswer: { text: 'Here, $497 for the roadmap, or $999 for the roadmap plus your first workflow fixed live. Consultants charge more for less depth and call it strategy. The price is fixed before we start, the fit call is free, and if the audit does not map at least three concrete, ranked actions, you do not pay.' },
+            acceptedAnswer: { text: 'Here, $497 for the permission audit and ranked roadmap, or $999 for both plus your first workflow fixed live. Consultants charge more for less depth and call it strategy. The price is fixed before we start, the fit call is free, and if the audit does not map at least three concrete, ranked actions, you do not pay.' },
           },
           {
             name: 'Why is there a $999 tier? Is the $497 audit incomplete?',
-            acceptedAnswer: { text: 'No. The $497 roadmap is complete: ranked, written, yours to run without me. The $999 tier exists because plans die in the gap between the call and Tuesday. It fixes workflow number one live with you, then credits the full $999 toward going monthly or a build, so acting on the roadmap never means paying twice.' },
+            acceptedAnswer: { text: 'No. The $497 audit is complete: permission map, ranked roadmap, written, yours to run without me. The $999 tier exists because plans die in the gap between the call and Tuesday. It fixes workflow number one live with you, then credits the full $999 toward going monthly or a build, so acting on the roadmap never means paying twice.' },
           },
           {
             name: 'How does the credit work, exactly?',
-            acceptedAnswer: { text: 'Start Done-With-You Monthly or a Custom AI Provisioning build within 30 days of our review call and the full $999 comes off month one or the build deposit. One credit per business, no cash value, and it does not apply to training packs or website work. Those doors keep their own pricing because they work.' },
+            acceptedAnswer: { text: 'Start Done-With-You Monthly or an Agent Department Provisioning build within 30 days of our review call and the full $999 comes off month one or the build deposit. One credit per business, no cash value, and it does not apply to training packs or website work. Those doors keep their own pricing because they work.' },
           },
           {
             name: 'Do I have to give you the keys to my business for the audit?',

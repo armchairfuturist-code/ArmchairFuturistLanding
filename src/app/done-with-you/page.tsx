@@ -11,7 +11,7 @@ import { DONE_WITH_YOU_CORE_LABEL, DONE_WITH_YOU_PLUS_LABEL } from '@/lib/pricin
 export const metadata: Metadata = {
   title: 'Done-With-You AI Implementation, Monthly | The Armchair Futurist',
   description:
-    'Monthly done-with-you AI consulting for established, owner-led businesses. Two working sessions, async support, one workflow fixed at a time. Temporary keys, permanent ownership. From $1,000/month.',
+    'Monthly done-with-you AI consulting for established, owner-led businesses. Two working sessions, async support, one agent department, supervised by exception. Temporary keys, permanent ownership. From $1,000/month.',
   alternates: { canonical: '/done-with-you' },
   openGraph: {
     title: 'Done-With-You AI Implementation, Monthly | The Armchair Futurist',
@@ -34,7 +34,7 @@ const FAQS = [
   {
     name: 'Is this just mentoring with a new name?',
     acceptedAnswer: {
-      text: 'No. Mentoring teaches judgment on your work, session by session. This fixes one workflow a month, live, with async support and a log, until the systems and the judgment are both yours. Pack clients graduate into it; audit clients start it with a ranked roadmap.',
+      text: 'No. Mentoring teaches judgment on your work, session by session. This builds one virtual agent department in Core, two or one plus the eval suite in Plus, with a permission list, a verifier, and supervision by exception, until the systems and the judgment are both yours.',
     },
   },
   {
@@ -58,7 +58,7 @@ const FAQS = [
   {
     name: 'What if my team is not technical?',
     acceptedAnswer: {
-      text: 'Most owners and teams I work with are good at their business and new to AI. That is the right starting point. We build on live work, in plain language, one workflow at a time. Nobody gets a login and a shrug.',
+      text: 'Most owners and teams I work with are good at their business and new to AI. That is the right starting point. We build on live work, in plain language, one department at a time. Nobody gets a login and a shrug.',
     },
   },
   {
@@ -70,7 +70,7 @@ const FAQS = [
   {
     name: 'What if we need a bigger build mid-month?',
     acceptedAnswer: {
-      text: 'Then we scope it as Custom AI Provisioning, fixed price set before the build starts, and the monthly work continues around it. No surprise invoices hiding inside a retainer.',
+      text: 'Then we scope it as Agent Department Provisioning, fixed price set before the build starts, and the monthly work continues around it. No surprise invoices hiding inside a retainer.',
     },
   },
   {
@@ -92,23 +92,24 @@ export default function DoneWithYouPage() {
           Done-With-You AI Implementation, Monthly
         </p>
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
-          One workflow a month, until the judgment is yours.
+          One agent department, until the judgment is yours.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
-          Done-with-you AI implementation for established, owner-led businesses and small
-          teams. This is hands-on work rather than a course or an open-ended retainer: we fix real
-          workflows together, live, until your team runs them without me.
+          Done-with-you department building for established, owner-led businesses and small
+          teams. Core spins up one virtual agent department: permission list, verifier,
+          supervised by exception. Plus runs two departments, or one plus the eval suite.
+          Until your team runs them without me.
         </p>
 
         <p className={p}>Most AI advice dies in the gap between the call and Tuesday.</p>
         <p className={p}>
-          Another tool list will not help. What helps is one workflow fixed, live, in your
-          business, then the next one. Twice a month we sit down with your actual work. We map
-          the process, cut the steps that should not exist, and turn what is left into a skill
-          your team can run without me.
+          Another tool list will not help. What helps is one agent department working live in your business: workers on
+          named permissions, a verifier checking output, you reading exceptions instead of
+          everything. Twice a month we sit down with your actual work, map the process, cut
+          the steps that should not exist, and harden what the department is allowed to do.
         </p>
         <p className={p}>
-          Between sessions you get me on WhatsApp. Every workflow we build goes in a log you
+          Between sessions you get me on WhatsApp. Every department we build goes in a log you
           can read: what shipped, what it replaced, what to watch. That log is yours, like
           everything else here.
         </p>
@@ -129,7 +130,7 @@ export default function DoneWithYouPage() {
             Non-technical owners welcome.
           </li>
           <li>
-            Owners who finished a training pack and want the next workflow, then the next,
+            Owners who finished a training pack and want an agent department, then a second,
             without re-deciding every month.
           </li>
           <li>Teams where the same work repeats weekly and still lives in one person&apos;s head.</li>
@@ -141,8 +142,8 @@ export default function DoneWithYouPage() {
 
         <h2 className={h2}>What a month looks like</h2>
         <p className={p}>
-          Week 1: working session one, 60 minutes. Pick the workflow, map how it actually
-          moves, cut before we automate.
+          Week 1: working session one, 60 minutes. Pick the department, map how the work
+          actually moves, write the permission list before anything runs.
         </p>
         <p className={p}>
           Between: you run the draft on live work. I am on WhatsApp for the stuck points. (Plus
@@ -150,12 +151,12 @@ export default function DoneWithYouPage() {
           live.)
         </p>
         <p className={p}>
-          Week 3: working session two, 60 minutes. Harden what shipped, train whoever runs it,
-          update the runbook, pick the next leak.
+          Week 3: working session two, 60 minutes. Harden what shipped, tune the verifier and
+          evals, train whoever supervises exceptions, update the runbook.
         </p>
         <p className={p}>
-          All month: the workflow log stays current. One workflow at a time, finished, beats
-          five pilots. Pilot-itis is how AI budgets die.
+          All month: the department log stays current. One department supervised by exception
+          beats five pilots nobody checks. Pilot-itis is how AI budgets die.
         </p>
         <p className={p}>
           The boring leaks usually go first, because they pay first: speed to lead, a knowledge
@@ -166,7 +167,7 @@ export default function DoneWithYouPage() {
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>Two 60-minute working sessions a month, on your live work</li>
           <li>WhatsApp async between sessions, answered in plain language</li>
-          <li>One workflow fixed at a time, mapped, cut, then automated</li>
+          <li>One virtual agent department in Core: permission list, verifier, exception review</li>
           <li>Workflow log and runbook entries for everything that ships</li>
           <li>
             Training built in: your team watches it go in, runs it with me, then runs it without
@@ -181,9 +182,9 @@ export default function DoneWithYouPage() {
         <h2 className={h2}>What is not included</h2>
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>
-            Not unlimited building. One workflow at a time is the deal; bigger builds scope into{' '}
+            Not unlimited building. One department in Core, two in Plus; bigger builds scope into{' '}
             <Link href="/custom-ai-provisioning" className="underline">
-              Custom AI Provisioning
+              Agent Department Provisioning
             </Link>{' '}
             at fixed price, from the{' '}
             <Link href="/services#expansion-menu" className="underline">expansion menu</Link>.
@@ -222,8 +223,9 @@ export default function DoneWithYouPage() {
               Core: {DONE_WITH_YOU_CORE_LABEL}/month
             </h3>
             <p className="text-charcoal font-sans leading-relaxed">
-              Two working sessions, WhatsApp async, one workflow at a time, workflow log and
-              runbook.
+              One virtual agent department spun up, permission list and verifier included,
+              supervised by exception. Two working sessions, WhatsApp async, department log
+              and runbook.
             </p>
           </section>
           <section className="lc-card-frame p-6">
@@ -231,8 +233,8 @@ export default function DoneWithYouPage() {
               Plus: {DONE_WITH_YOU_PLUS_LABEL}/month
             </h3>
             <p className="text-charcoal font-sans leading-relaxed">
-              Everything in Core, plus a build block between sessions where I build the agreed
-              piece for you, and priority async.
+              Two departments, or one department plus the eval suite that proves it works.
+              Everything in Core, plus a build block between sessions and priority async.
             </p>
           </section>
         </div>
@@ -243,9 +245,9 @@ export default function DoneWithYouPage() {
         <p className={p}>
           Start with the free 15-minute call, or the{' '}
           <Link href="/audit" className="underline">
-            Roadmap Audit
+            Agent Permission Audit
           </Link>{' '}
-          if you want the ranked plan first. Started with Roadmap + First Fix in the
+          if you want the ranked plan first. Started with Permission Audit + First Fix in the
           last 30 days? Your $999 is credited toward month one.
         </p>
 

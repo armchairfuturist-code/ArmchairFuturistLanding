@@ -9,12 +9,12 @@ const ESTIMATE_HREF = buildWhatsAppHref(
 export const metadata: Metadata = {
   title: 'Landing Page + Visibility Package | The Armchair Futurist',
   description:
-    `Anyone can AI-build a website now. Almost nobody gets found. Landing page and visibility layer together. ${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp.`,
+    `Anyone can AI-build a website now. Almost nobody is operable by their customers' agents. Agent-operability and visibility layer together. ${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp.`,
   alternates: { canonical: '/intake/digital-identity' },
   openGraph: {
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I build the landing page and the visibility layer together: the page buyers land on, and the signals search engines and AI assistants use to cite you.',
+      'I make your booking, intake, and docs operable by your customers' agents, plus the visibility layer search engines and AI assistants use to cite you.',
     url: '/intake/digital-identity',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I build the landing page and the visibility layer together: the page buyers land on, and the signals search engines and AI assistants use to cite you.',
+      'I make your booking, intake, and docs operable by your customers' agents, plus the visibility layer search engines and AI assistants use to cite you.',
     images: ['/og-card.png'],
   },
 };
@@ -37,6 +37,7 @@ const CHECKS = [
   'Crawler taxonomy: search bots, user-triggered fetch, and training bots handled separately.',
   'Entity consistency: same name, same one-line description, sameAs links everywhere.',
   'Raw-HTML readability: the answer ships in the page, not only after scripts run.',
+  'Agent-operability: booking, intake, and docs an agent can complete without a human rescue.',
 ];
 
 const TIERS = [
@@ -65,14 +66,13 @@ export default function VisibilityPackagePage() {
           I simplify AI for small business owners who don&apos;t have time to figure it out.
         </p>
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
-          Anyone can AI-build a website now. Almost nobody gets found.
+          Anyone can AI-build a website now. Almost nobody is operable by an agent.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          Findable in an agent-mediated market: the page buyers land on, and
-          the signals search engines and AI assistants use to cite you. I
-          build the landing page and the visibility layer together: the page
-          buyers land on, and the signals search engines and AI assistants use
-          to cite you. $600–$1,200 depending on complexity. Message me on
+          Operable in an agent-mediated market: your booking, intake, and docs
+          work when a customer's agent comes to transact, not just when a human
+          clicks. Plus the visibility layer: the signals search engines and AI
+          assistants use to cite you. Good for humans, effortless for agents. $600–$1,200 depending on complexity. Message me on
           WhatsApp for an estimate.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
@@ -81,12 +81,12 @@ export default function VisibilityPackagePage() {
           me after.
         </p>
 
-        <h2 className="font-heading text-2xl text-ink mb-4">AI search is shelf space</h2>
+        <h2 className="font-heading text-2xl text-ink mb-4">Agents are becoming the buyer</h2>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
-          Buyers ask an assistant who to hire. The assistant searches an index,
-          fetches pages it can read, and cites some of them. If your page cannot
-          be crawled, parsed, or trusted, you are not on the shelf. These are the
-          checks I run before anyone talks about ranking:
+          Buyers ask an assistant who to hire, and soon the assistant books, fills
+          the intake, and reads the docs itself. If your business cannot be
+          crawled, parsed, trusted, or transacted with by an agent, you are not
+          on the shelf and not in the workflow. These are the checks I run:
         </p>
         <ul className="space-y-3 mb-10">
           {CHECKS.map((check) => (
@@ -122,7 +122,7 @@ export default function VisibilityPackagePage() {
         <p className="text-sm text-graphite font-sans mt-10">
           Want the whole business ranked first?{' '}
           <a href="/audit" className="text-hp-electric underline underline-offset-4">
-            Take the Roadmap Audit
+            Take the Agent Permission Audit
           </a>
           . Want to learn the full SEO/GEO system yourself? That training lives
           inside 10-session-or-more packs, on your real work.

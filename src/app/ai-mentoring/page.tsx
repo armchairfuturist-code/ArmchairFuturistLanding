@@ -95,7 +95,7 @@ export default function AiMentoringPage() {
         </div>
 
         <p className="text-charcoal font-sans leading-relaxed mb-8">
-          Finished a pack? Keep going monthly, one workflow at a time:{' '}
+          Finished a pack? Keep going monthly, one department at a time:{' '}
           <Link href="/done-with-you" className="underline">
             Done-With-You, Monthly
           </Link>
@@ -106,11 +106,11 @@ export default function AiMentoringPage() {
           Coaching builds your judgment; it does not include build work. If you want a system
           built for you, see{' '}
           <Link href="/custom-ai-provisioning" className="underline">
-            Custom AI Provisioning
+            Agent Department Provisioning
           </Link>
           . If you are not sure where to start, the{' '}
           <Link href="/audit" className="underline">
-            AI Roadmap Audit
+            Agent Permission Audit
           </Link>{' '}
           ranks what to automate, buy, or build first. The thinking behind the mentoring is in{' '}
           <Link href="/concepts/the-last-mile" className="underline">

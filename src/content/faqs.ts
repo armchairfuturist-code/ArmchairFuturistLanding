@@ -34,7 +34,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How much do services cost?",
     answer:
-      `Two paths. Guidance starts at the 5-session pack (${PACK_5_LABEL}) and scales to 20 (up to 15% savings). The ${PROGRAM_PRICE_LABEL} Self-Sufficiency Program is an 8-week build sprint: 10–15 coaching sessions, a playbook, async support. The Landing Page + Visibility Package (${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp) is the easiest 'I do it for you' entry. Custom AI Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope.`,
+      `Two paths. Guidance starts at the 5-session pack (${PACK_5_LABEL}) and scales to 20 (up to 15% savings). The ${PROGRAM_PRICE_LABEL} Self-Sufficiency Program is an 8-week build sprint: 10–15 coaching sessions, a playbook, async support. The Landing Page + Visibility Package (${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp) is the easiest 'I do it for you' entry. Agent Department Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope.`,
   },
   {
     question: "How does AI guidance work?",
@@ -67,7 +67,7 @@ export const FAQ_ITEMS: FaqItem[] = [
       "Most consultants sell you a tool. I sell you the judgment to outlast them. Procedural skill is deflating as AI absorbs it, so I build judgment first, then systems. Adoption fails on the human side first, so strategy is psychology-led. The stack is open standard: you own your data, logic, and infrastructure.",
   },
   {
-    question: "What is Custom AI Provisioning?",
+    question: "What is Agent Department Provisioning?",
     answer:
       `A done-for-you service where I build you a private AI command center: custom business workflows, agent installation (OpenClaw, Hermes), API integrations, calendar/email sync, and secure infrastructure. Pricing ranges ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope, delivered in 1–2 weeks. You own everything: code, data, infrastructure.`,
   },

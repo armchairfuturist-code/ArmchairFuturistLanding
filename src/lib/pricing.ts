@@ -20,7 +20,7 @@ export type CurrencyCode = 'EUR' | 'USD';
 
 export const SERVICES_PRICING = {
   roadmapAudit: {
-    name: "AI Roadmap Audit",
+    name: "Agent Permission Audit",
     priceUSD: 497,
     priceEUR: 417,
     currency: "USD" as const,
@@ -28,12 +28,12 @@ export const SERVICES_PRICING = {
       "A 90-minute working session that maps what to automate, buy, or build, scored against current-generation agents and tooling. Written report and video walkthrough, yours to keep.",
   },
   roadmapFirstFix: {
-    name: "AI Roadmap Audit + First Fix",
+    name: "Agent Permission Audit + First Fix",
     priceUSD: 999,
     priceEUR: 849,
     currency: "USD" as const,
     description:
-      "Everything in the Roadmap Audit, plus the first ranked workflow fixed live within 14 days. Full $999 credited toward the first month of Done-With-You Monthly or a Custom AI Provisioning build started within 30 days.",
+      "Everything in the Agent Permission Audit, plus the first ranked workflow fixed live within 14 days. Full $999 credited toward the first month of Done-With-You Monthly or a Agent Department Provisioning build started within 30 days.",
   },
   selfSufficiency: {
     name: "AI Self-Sufficiency Program",
@@ -61,7 +61,7 @@ export const SERVICES_PRICING = {
       "Anyone can AI-build a website now. Almost nobody gets found. Landing page and visibility layer built together: the page buyers land on, and the signals search engines and AI assistants use to cite you. Estimate by complexity via WhatsApp.",
   },
   customAiProvisioning: {
-    name: "Custom AI Provisioning",
+    name: "Agent Department Provisioning",
     price: 1000,
     priceUSD: 1000,
     minPrice: 1000,
@@ -80,7 +80,7 @@ export const SERVICES_PRICING = {
     priceEUR: 850,
     currency: "USD" as const,
     description:
-      "Monthly done-with-you AI consulting for established, owner-led businesses. Two 60-minute working sessions, WhatsApp async, one workflow fixed at a time, workflow log and runbook. Month to month, cancel anytime.",
+      "Monthly done-with-you AI consulting for established, owner-led businesses. Two 60-minute working sessions, WhatsApp async, one agent department, supervised by exception, workflow log and runbook. Month to month, cancel anytime.",
   },
   doneWithYouPlus: {
     name: "Done-With-You AI Implementation, Monthly (Plus)",
@@ -96,7 +96,7 @@ export const SERVICES_PRICING = {
   customSkill: { name: "Custom Skill", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "One repeat routine turned into a skill file the team owns: inputs, checks, examples, and what done means." },
   processRedesign: { name: "Process Redesign, Then Automation", priceUSD: 2000, maxPriceUSD: 4000, minPriceUSD: 2000, minPriceEUR: 1700, maxPriceEUR: 3400, priceEUR: 1700, currency: "USD" as const, description: "Map how work actually moves, cut steps that should not exist, and automate what survived until the first automation is live." },
   websiteThatGetsSeen: { name: "Website That Gets Seen", priceUSD: 1000, priceEUR: 850, currency: "USD" as const, description: "A website that says what you do, in your voice, built to be found by people and cited by AI answers. Fixed quote after a fit call." },
-  fullProvisioning: { name: "Full Custom AI Provisioning", priceUSD: 3000, maxPriceUSD: 5000, minPriceUSD: 3000, minPriceEUR: 2550, maxPriceEUR: 4250, priceEUR: 2550, currency: "USD" as const, description: "Multiple systems and integrations, with agent installation when the process earns it. Larger builds are phased above $5,000." },
+  fullProvisioning: { name: "Full Agent Department Provisioning", priceUSD: 3000, maxPriceUSD: 5000, minPriceUSD: 3000, minPriceEUR: 2550, maxPriceEUR: 4250, priceEUR: 2550, currency: "USD" as const, description: "Multiple systems and integrations, with agent installation when the process earns it. Larger builds are phased above $5,000." },
   speakingFacilitation: {
     name: "Executive Roundtables & Workshops",
     currency: "USD" as const,
@@ -295,7 +295,7 @@ export function formatDualRange(
   return `$${minUSD.toLocaleString('en-US')}–$${maxUSD.toLocaleString('en-US')} (€${minEUR.toLocaleString('en-US')}–€${maxEUR.toLocaleString('en-US')})`;
 }
 
-/** Roadmap Audit price, dual label. */
+/** Agent Permission Audit price, dual label. */
 export const AUDIT_PRICE_LABEL = formatDualPrice(
   SERVICES_PRICING.roadmapAudit.priceUSD,
   SERVICES_PRICING.roadmapAudit.priceEUR,
@@ -333,7 +333,7 @@ export const DONE_WITH_YOU_PLUS_LABEL = formatDualPrice(
   SERVICES_PRICING.doneWithYouPlus.priceEUR,
 );
 
-/** Custom AI Provisioning range, dual label. */
+/** Agent Department Provisioning range, dual label. */
 export const CUSTOM_PROVISIONING_RANGE_LABEL = formatDualRange(
   SERVICES_PRICING.customAiProvisioning.minPriceUSD,
   SERVICES_PRICING.customAiProvisioning.maxPriceUSD,

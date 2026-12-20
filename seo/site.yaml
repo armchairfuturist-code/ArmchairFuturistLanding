@@ -50,19 +50,19 @@ offers:
     pricing_keys: ["self_sufficiency_program"]
     target_page: "/services"
     icp: "professionals who want to launch an AI-powered service or brand"
-  - name: "AI Roadmap Audit"
+  - name: "Agent Permission Audit"
     pricing_keys: ["roadmap_audit", "roadmap_first_fix"]
     target_page: "/audit"
     icp: "established, owner-led businesses and small teams that need a scored automate / buy / build roadmap"
   - name: "Done-With-You AI Implementation, Monthly"
     pricing_keys: ["done_with_you_core", "done_with_you_plus"]
     target_page: "/done-with-you"
-    icp: "established, owner-led businesses and small teams; upgrade path from training packs and the Roadmap Audit"
+    icp: "established, owner-led businesses and small teams; upgrade path from training packs and the Agent Permission Audit"
   - name: "Landing Page + Visibility Package"
     pricing_keys: ["digital_identity"]
     target_page: "/intake/digital-identity"
     icp: "owner-led businesses that need a landing page buyers and AI assistants can find and cite"
-  - name: "Custom AI Provisioning"
+  - name: "Agent Department Provisioning"
     pricing_keys: ["custom_ai_provisioning"]
     target_page: "/custom-ai-provisioning"
     icp: "small teams that need a private AI command center built for them"

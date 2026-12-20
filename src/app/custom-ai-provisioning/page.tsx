@@ -7,17 +7,17 @@ import { CUSTOM_PROVISIONING_RANGE_LABEL } from '@/lib/pricing';
 
 /**
  * Commercial target for seo/queries.yaml q18/q19 (install AI agents /
- * Custom AI Provisioning cost). Price renders from src/lib/pricing.ts;
+ * Agent Department Provisioning cost). Price renders from src/lib/pricing.ts;
  * scope copy matches the service catalog tier on the homepage.
  */
 export const metadata: Metadata = {
-  title: 'Custom AI Provisioning & Agent Installation | The Armchair Futurist',
+  title: 'Agent Department Provisioning & Agent Installation | The Armchair Futurist',
   description:
     `Done-for-you private AI command center: agent installation, custom workflows, and integrations you own. ` +
     `${CUSTOM_PROVISIONING_RANGE_LABEL} by scope, delivered in 1–2 weeks. Remote, worldwide from Portugal.`,
   alternates: { canonical: '/custom-ai-provisioning' },
   openGraph: {
-    title: 'Custom AI Provisioning & Agent Installation | The Armchair Futurist',
+    title: 'Agent Department Provisioning & Agent Installation | The Armchair Futurist',
     description: 'Done-for-you AI implementation, built done-with-you. Speed-to-lead, knowledge systems, intake triage. You own everything after.',
     url: '/custom-ai-provisioning',
     siteName: 'The Armchair Futurist',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Custom AI Provisioning & Agent Installation | The Armchair Futurist',
+    title: 'Agent Department Provisioning & Agent Installation | The Armchair Futurist',
     description: 'Done-for-you AI implementation, built done-with-you. Speed-to-lead, knowledge systems, intake triage. You own everything after.',
     images: ['/og-card.png'],
   },
@@ -37,13 +37,13 @@ const FAQS = [
   {
     name: 'Can you install AI agents for my business?',
     acceptedAnswer: {
-      text: 'Yes. Installation is the easy part; the work is deciding what the agent owns, structuring its workflow with human checkpoints, and measuring whether it returns time worth having. Custom AI Provisioning covers all three: one owned task, a defined workflow, and a measurement loop.',
+      text: 'Yes. Installation is the easy part; the work is deciding what the agent owns, structuring its workflow with human checkpoints, and measuring whether it returns time worth having. Agent Department Provisioning covers all three: named permissions, a verifier, and evals that prove the department works. Custom skills and process redesign live inside the build where they earn their place.',
     },
   },
   {
-    name: 'What does Custom AI Provisioning cost?',
+    name: 'What does Agent Department Provisioning cost?',
     acceptedAnswer: {
-      text: `Custom AI Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope. Scope and final price are set in a 30-minute fit call before any build starts, so the number you approve is the number you pay. Audit First Fix credit applies to build deposits within 30 days.`,
+      text: `Agent Department Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope. Scope and final price are set in a 30-minute fit call before any build starts, so the number you approve is the number you pay. Audit First Fix credit applies to build deposits within 30 days.`,
     },
   },
   {
@@ -85,7 +85,7 @@ const FAQS = [
   {
     name: 'My team is not technical. Will they resist, or look stupid?',
     acceptedAnswer: {
-      text: 'Most owners and teams I work with are good at their business and new to AI. That is the right starting point, not a problem to hide. We build on the live work already on their desks, in plain language, one workflow at a time. Nobody gets a tool dropped on them with a login and a shrug. They watch it go in, they run it with me, then they run it without me.',
+      text: 'Most owners and teams I work with are good at their business and new to AI. That is the right starting point, not a problem to hide. We build on the live work already on their desks, in plain language, one department at a time. Nobody gets a tool dropped on them with a login and a shrug. They watch it go in, they run it with me, then they run it without me.',
     },
   },
   {
@@ -109,13 +109,14 @@ export default function CustomAiProvisioningPage() {
   return (
     <main id="main-content" className="min-h-[100dvh] bg-canvas">
       <div className="max-w-3xl mx-auto px-4 md:px-6 py-16 md:py-24">
-        <p className="font-mono text-sm text-hp-electric mb-4">Custom AI Provisioning</p>
+        <p className="font-mono text-sm text-hp-electric mb-4">Agent Department Provisioning</p>
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
           AI agents installed, owned, and measured.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
-          Custom AI Provisioning is a done-for-you build for small teams: a private AI command
-          center with agents installed, workflows structured, and integrations connected, for{' '}
+          Agent Department Provisioning is a done-for-you build for small teams: a virtual
+          agent department with named permissions, a verifier, evals, and integrations
+          connected, for{' '}
           {CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Alex Myers builds it remotely from
           Portugal, and you own the system afterwards.
         </p>
@@ -179,7 +180,7 @@ export default function CustomAiProvisioningPage() {
             1-on-1 AI mentoring
           </Link>{' '}
           instead. Prefer one named system? See the{' '}
-          <Link href="/services#expansion-menu" className="underline">expansion menu</Link>. Want a smaller step first, one workflow a month?{' '}
+          <Link href="/services#expansion-menu" className="underline">expansion menu</Link>. Want a smaller step first, one department monthly?{' '}
           <Link href="/done-with-you" className="underline">
             Done-With-You, Monthly
           </Link>

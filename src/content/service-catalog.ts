@@ -44,17 +44,17 @@ export const SERVICE_PATHS: ServicePath[] = [
       {
         name: SERVICES_PRICING.roadmapAudit.name,
         priceKey: "roadmapAudit",
-        tag: "90-Minute Working Session",
+        tag: "Agent Permission Audit",
         description:
-          "Not a tool review. An audit of where agents help, where they create risk, and what to do first, ranked by payback. An AI assessment for established, owner-led businesses: 90 minutes on your actual workflows. What to automate, what to buy, what to build, what to leave alone. Add the first fix and workflow number one goes live with me, credited toward going monthly.",
+          "What your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Then the ranked roadmap: what to automate, buy, build, or leave alone. 90 minutes on your actual workflows. Add the first fix and workflow number one goes live with me, credited toward going monthly.",
         features: [
           "90-minute deep discovery call",
-          "Scored roadmap mapped to your actual workflows",
+          "Permission map: access, revocability, logging, damage points",
           "Ranked by time saved and revenue impact",
           "Written report + video walkthrough, yours to keep",
           "Includes current-generation agent and tooling review",
         ],
-        cta: "Get the Roadmap Audit",
+        cta: "Get the Agent Permission Audit",
         ctaLink: "/audit",
         highlighted: false,
         icon: "Compass",
@@ -65,10 +65,10 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "guidanceRange",
         tag: "5, 10 and 20 packs",
         description:
-          "Fluency in today's tools, judgment for tomorrow's. Most clients are working without me in eight to ten weeks. Three packs: five sessions, ten, or twenty. They carry you from a first understanding of the tools to working without me in the room. Most people start with five and scale up once they know what the work asks.",
+          "Judgment for supervising agent teams: evals, permissions, exception-handling. Not tool fluency, which expires monthly. Three packs: five sessions, ten, or twenty, on your live work, until you supervise agents without me in the room.",
         features: [
           "60-minute 1-on-1 video sessions",
-          "From first steps to working on your own",
+          "Evals, permissions, and exception-handling on live work",
           "Custom to your role and goals",
           "Recording + follow-up notes",
           "Flexible scheduling",
@@ -80,36 +80,16 @@ export const SERVICE_PATHS: ServicePath[] = [
         note: "5, 10, and 20-session packs save up to 15%",
       },
       {
-        name: SERVICES_PRICING.selfSufficiency.name,
-        priceKey: "selfSufficiency",
-        tag: "8-Week Build Sprint",
-        description:
-          "The 8-week Build Sprint. You launch an AI-powered service or brand by week eight, from a proven playbook, with 10 to 15 coaching sessions and async support between them. You finish with something you can sell.",
-        features: [
-          "Your own AI-powered service, designed & launched by week 8",
-          "Structured build playbook (not open coaching)",
-          "Coaching that guides each phase of your build",
-          "Async support between sessions, never stuck waiting a week",
-          "Personal brand & service framework",
-          "Lifetime alumni access",
-        ],
-        cta: "Book Free Strategy Call",
-        ctaLink: CALENDAR_URL,
-        highlighted: true,
-        icon: "Target",
-        note: "No lock-in. You leave with a launched service, the playbook, and the skills, and they stay yours.",
-      },
-      {
         name: "Done-With-You, Monthly",
         priceKey: "doneWithYou",
-        tag: "One workflow a month",
+        tag: "One agent department",
         description:
-          "One workflow a month, until the judgment is yours. Two working sessions, WhatsApp async, workflow log. For established, owner-led businesses that finished a pack, or finished guessing.",
+          "One virtual agent department in Core, two or one plus the eval suite in Plus. Permission list, verifier, supervised by exception. Two working sessions, WhatsApp async, department log.",
         features: [
           "Two 60-minute working sessions a month, on your live work",
           "WhatsApp async between sessions",
-          "One workflow fixed at a time, mapped, cut, then automated",
-          "Workflow log and runbook entries for everything that ships",
+          "Permission list, verifier, and evals included from day one",
+          "Department log and runbook entries for everything that ships",
           "Plus tier adds a build block between sessions",
         ],
         cta: "See how a month works",
@@ -133,7 +113,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "digitalIdentity",
         tag: "Estimate via WhatsApp",
         description:
-          "Findable in an agent-mediated market: the page buyers land on, and the signals search engines and AI assistants use to cite you. Anyone can AI-build a website now. Almost nobody gets found. I build the landing page and the visibility layer together.",
+          "Operable in an agent-mediated market: booking, intake, and docs your customers' agents can transact with, plus the visibility layer AI assistants use to cite you. Anyone can AI-build a website now. Almost nobody is operable by an agent.",
         features: [
           "First-screen promise-match and answer-first copy",
           "Entity, schema, and sameAs consistency checks",
@@ -151,7 +131,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "customAiProvisioning",
         tag: "1–2 Weeks",
         description:
-          "One system live in 1 to 2 weeks, starting where established businesses actually leak: enquiries answered while they are still warm (speed to lead), the same customer questions answered from your own documents (knowledge system), intake sorted before it eats your morning. Agent last, not first: the agent is only as good as the process and data under it. Open standard, so nothing locks you in.",
+          "A virtual agent department live in phases, starting where established businesses actually leak: speed to lead, knowledge from your own documents, intake triage. Custom skills and process redesign live inside the build where they earn their place. Named permissions, a verifier, evals. Open standard, so nothing locks you in.",
         features: [
           "Speed-to-lead replies, in your voice, human approved",
           "Knowledge system from your own documents",
@@ -516,36 +496,9 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
     "pricingKey": "knowledgeSystem"
   },
   {
-    "name": "Custom Skill",
-    "priceLabel": "$1,500 to $3,000 (\u20ac1,275 to \u20ac2,550). One routine, done properly.",
-    "description": "The copy-paste routine your team repeats weekly, turned into a skill your team owns: inputs, checks, examples, and what done actually means. A prompt is a sentence you rent. A skill is a procedure your business keeps, runs, and improves without me.",
-    "ships": "Ships: one skill file built on your live routine, tested on real work, team training, runbook entry. More skills scope one at a time, or monthly through Done-With-You.",
-    "keys": "Keys: only if the routine touches a system. Same protocol.",
-    "fromLabel": "from $1,500",
-    "pricingKey": "customSkill"
-  },
-  {
-    "name": "Process Redesign, Then Automation",
-    "priceLabel": "$2,000 to $4,000 (\u20ac1,700 to \u20ac3,400).",
-    "description": "Most AI consultants start with the tool. That is the mistake. We map how the work actually moves, cut the steps that should not exist, and automate only what survived. The first automation ships live inside this item, because a redesign that ships nothing is a strategy deck with better manners.",
-    "ships": "Ships: current-state and future-state map in writing, cut list, first automation live, ranked list of what to build next, runbook, training at handoff.",
-    "keys": "Keys: temporary, named, least-privilege, revocable by you.",
-    "fromLabel": "from $2,000",
-    "pricingKey": "processRedesign"
-  },
-  {
-    "name": "Website That Gets Seen",
-    "priceLabel": "From $1,000 (\u20ac850), fixed quote after a fit call. A single landing page plus visibility layer is $600 to $1,200 (\u20ac510 to \u20ac1,020) by complexity, estimate via WhatsApp.",
-    "description": "A website that says what you do, in your voice, built to be found by people and cited by AI answers. You own the code, the content, and the keys. No platform rent, no hostage negotiations when you want a change.",
-    "ships": "Ships: scoped in the fit call, fixed price before work starts, handover with repo and runbook, training so you can change it without me. Stephan Kerby called the redesign process effortless. Full reviews at /testimonials.",
-    "keys": "Keys: temporary, named, least-privilege, revocable by you.",
-    "fromLabel": "from $1,000",
-    "pricingKey": "websiteThatGetsSeen"
-  },
-  {
-    "name": "Full Custom AI Provisioning",
+    "name": "Full Agent Department Provisioning",
     "priceLabel": "$3,000 to $5,000 (\u20ac2,550 to \u20ac4,250). Multiple systems, 1 to 2 weeks per phase.",
-    "description": "The whole command center: custom workflows, agent installation when the process earns it, calendar, email, and tool integrations on infrastructure you own. Scoped from the audit roadmap or the redesign map, never from a tool list. Bigger than $5,000? We phase it. Phase one fixed inside the band, phase two scoped from what phase one proved on live work.",
+    "description": "The whole agent department: workers on named permissions, a verifier, evals, calendar, email, and tool integrations on infrastructure you own. Custom skills and process redesign included where they earn their place. Scoped from the audit roadmap or the redesign map, never from a tool list. Bigger than $5,000? We phase it. Phase one fixed inside the band, phase two scoped from what phase one proved on live work.",
     "ships": "Ships: systems live in phases, open-standard stack, repo, configs, keys, and runbook transferred, training closes every handoff.",
     "keys": "Keys: temporary, named, least-privilege, time-boxed, revocable by you at any moment, without breaking anything built. Temporary keys, permanent ownership.",
     "fromLabel": "$3,000 to $5,000",
@@ -568,8 +521,8 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
     answer: "Expect $20–80 per month in infra plus model use. Builds reuse your data layer to cut seat spend.",
   },
   { question: "How much does AI implementation cost for a small business?", answer: "Here, one named system runs $1,000 to $3,000 depending on the leak: speed to lead and intake triage from $1,000, a knowledge system or custom skill from $1,500. Process redesign with the first automation live is $2,000 to $4,000. Full provisioning across multiple systems is $3,000 to $5,000, phased if it grows past that. Every number is fixed after a fit call, before the build starts. The number you approve is the number you pay." },
-  { question: "Which menu item should an established business buy first?", answer: "The boring leak that pays first. Usually that is enquiries answered late, intake eating the morning, or the same questions answered from memory. If you do not know, do not guess with a build. The Roadmap Audit ranks the leaks by payback for $497, or $999 with the first fix live. Agent last, not first." },
-  { question: "Can I buy one menu item without the audit or monthly?", answer: "Yes. If you already know the workflow that hurts, the fit call scopes it at fixed price and we build. The audit is for owners who want the whole business ranked first. Monthly is for owners who want the menu worked one workflow at a time. Neither is a toll booth in front of a build you can already name." },
+  { question: "Which menu item should an established business buy first?", answer: "The boring leak that pays first. Usually that is enquiries answered late, intake eating the morning, or the same questions answered from memory. If you do not know, do not guess with a build. The Agent Permission Audit ranks the leaks by payback for $497, or $999 with the first fix live. Agent last, not first." },
+  { question: "Can I buy one menu item without the audit or monthly?", answer: "Yes. If you already know the workflow that hurts, the fit call scopes it at fixed price and we build. The audit is for owners who want the whole business ranked first. Monthly is for owners who want the menu worked one department at a time. Neither is a toll booth in front of a build you can already name." },
   { question: "Do I have to give you the keys to my business for a build?", answer: "Only the keys the build needs, temporarily. You invite a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything built. At handover we remove my access and rotate keys together, on a checklist you keep. Temporary keys, permanent ownership." },
   { question: "What does it cost to keep a system running after handover?", answer: "Your own tool and model bills, named in the runbook before anything connects, so there are no surprise subscriptions. There is no percentage-of-build maintenance retainer here. If you want me back, Done-With-You Monthly covers upkeep plus the next workflow, month to month, cancel anytime. Your team owns the system either way." },
   { question: "What if the build needs more than the menu range?", answer: "Then we phase it, in writing, before money moves. Phase one ships live inside the band at fixed price. Phase two scopes from what phase one proved on your live work, not from a sales estimate. If the honest answer is do not build this yet, the fit call or the audit says so first." },
@@ -616,7 +569,7 @@ export const SERVICE_HUB_STEPS = [
 
 export const SERVICE_HUB_CTA = {
   title: "Map it before you build it",
-  description: "The Roadmap Audit costs {price}, or $999 (€849) with your first workflow fixed live and credited. If it names fewer than three ranked actions, you do not pay.",
+  description: "The Agent Permission Audit costs {price}, or $999 (€849) with your first workflow fixed live and credited. If it names fewer than three ranked actions, you do not pay.",
 } as const;
 
 export const SERVICE_HUB_DESCRIPTION =
