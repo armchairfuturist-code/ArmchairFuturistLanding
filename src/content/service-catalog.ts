@@ -1,4 +1,4 @@
-import { CALENDAR_URL, buildWhatsAppHref } from "@/lib/constants";
+import { buildWhatsAppHref } from "@/lib/constants";
 import { AUDIT_FIRST_FIX_LABEL, SERVICES_PRICING } from "@/lib/pricing";
 
 /** Service path content and the icon-key seam consumed by the homepage adapter. */
