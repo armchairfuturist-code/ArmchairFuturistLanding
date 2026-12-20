@@ -5,7 +5,7 @@ import { ClientAvatar } from "@/components/ui/ClientAvatar";
 import { BookCallButton } from "@/components/ui/BookCallButton";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { TESTIMONIALS } from "@/content/testimonials";
-import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, DONE_WITH_YOU_CORE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
+import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, DONE_WITH_YOU_CORE_LABEL, MENTORING_AS_LOW_AS_LABEL } from "@/lib/pricing";
 import { SECTION_IDS } from "@/lib/homepage-sections";
 
 export const MANNY = TESTIMONIALS.find(({ slug }) => slug === "manny-toribio");
@@ -65,7 +65,7 @@ export function QuickServices() {
     <QuickSection id={SECTION_IDS.services} title="Services and pricing" dark>
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
-        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note={`From ${SINGLE_SESSION_LABEL} a session.`} cue="Details">
+        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note={`As low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack.`} cue="Details">
           <p>One 60-minute session or a pack of five, ten, or twenty. Judgment for supervising agent teams: evals, permissions, exception-handling, on your live work.</p>
           <QuickLink href="/ai-mentoring">See mentoring prices</QuickLink>
         </QuickDisclosure>

@@ -1,4 +1,4 @@
-import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, PACK_5_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
+import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, MENTORING_AS_LOW_AS_LABEL, PACK_5_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
 
 /** FAQ Item content, presentation-free. */
 export interface FaqItem {
@@ -87,7 +87,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How do I get started?",
     answer:
-      `Three ways, depending on where you are. For a landing page plus visibility layer (${DIGITAL_IDENTITY_LABEL} by complexity), message me on WhatsApp for an estimate: what you sell, who buys it, and what proof exists. For guidance, browse session packs starting at ${SINGLE_SESSION_LABEL} or apply for the AI Self-Sufficiency Program. For done-for-you builds, request a 30-minute fit call and I'll scope the work.`,
+      `Three ways, depending on where you are. For a landing page plus visibility layer (${DIGITAL_IDENTITY_LABEL} by complexity), message me on WhatsApp for an estimate: what you sell, who buys it, and what proof exists. For guidance, browse session packs, as low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack or apply for the AI Self-Sufficiency Program. For done-for-you builds, request a 30-minute fit call and I'll scope the work.`,
   },
   /* Novice questions. Researched from what first-time AI users actually ask
      (plans/research/novice-faq-candidates.json), not invented: each one is a
@@ -142,7 +142,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What does it cost to fix these?",
     answer:
-      `A 20-minute call or a WhatsApp message costs nothing. ${SINGLE_SESSION_LABEL}. The roadmap audit is ${AUDIT_PRICE_LABEL}, with a written plan you keep. A full build runs ${CUSTOM_PROVISIONING_RANGE_LABEL} over one to two weeks.`,
+      `A 20-minute call or a WhatsApp message costs nothing. Mentoring is as low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack; a single session is ${SINGLE_SESSION_LABEL}. The roadmap audit is ${AUDIT_PRICE_LABEL}, with a written plan you keep. A full build runs ${CUSTOM_PROVISIONING_RANGE_LABEL} over one to two weeks.`,
   },
   {
     question: "I broke something in my AI. Can it be fixed?",

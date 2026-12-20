@@ -3,7 +3,7 @@ import Link from 'next/link';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import TestimonialProofBlock from '@/components/sections/TestimonialProofBlock';
 import { CALENDAR_URL } from '@/lib/constants';
-import { COACHING_PACKAGES, packLabel, SINGLE_SESSION_LABEL } from '@/lib/pricing';
+import { COACHING_PACKAGES, MENTORING_AS_LOW_AS_LABEL, packLabel, SINGLE_SESSION_LABEL } from '@/lib/pricing';
 
 /**
  * Commercial target for seo/queries.yaml q03 ("How much does 1-on-1 AI
@@ -13,7 +13,7 @@ import { COACHING_PACKAGES, packLabel, SINGLE_SESSION_LABEL } from '@/lib/pricin
 export const metadata: Metadata = {
   title: '1-on-1 AI Mentoring Cost | The Armchair Futurist',
   description:
-    `1-on-1 AI mentoring with Alex Myers starts at ${SINGLE_SESSION_LABEL} for a single 60-minute session, ` +
+    `1-on-1 AI mentoring with Alex Myers is as low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack; a single 60-minute session is ${SINGLE_SESSION_LABEL}, ` +
     'with 5, 10, and 20-session packs at up to 15% off. Remote, worldwide from Portugal.',
   alternates: { canonical: '/ai-mentoring' },
   openGraph: {
@@ -37,7 +37,7 @@ const FAQS = [
   {
     name: 'How much does 1-on-1 AI mentoring cost?',
     acceptedAnswer: {
-      text: `A single 60-minute session is ${SINGLE_SESSION_LABEL}. Packs cost less per session: the 5-session pack is ${packLabel('pack-5')}, the 10-session pack is ${packLabel('pack-10')}, and the 20-session pack is ${packLabel('pack-20')}. Prices show USD and EUR; you pay in the currency that suits you.`,
+      text: `As low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack. A single 60-minute session is ${SINGLE_SESSION_LABEL}. Packs cost less per session: the 5-session pack is ${packLabel('pack-5')}, the 10-session pack is ${packLabel('pack-10')}, and the 20-session pack is ${packLabel('pack-20')}. Prices show USD and EUR; you pay in the currency that suits you.`,
     },
   },
   {
@@ -69,8 +69,9 @@ export default function AiMentoringPage() {
           How much does 1-on-1 AI mentoring cost?
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
-          A single 60-minute session with Alex Myers is {SINGLE_SESSION_LABEL}. Session packs
-          bring the per-session price down by up to 15%. Mentoring is remote and worldwide from
+          Mentoring is as low as {MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack. A single
+          60-minute session with Alex Myers is {SINGLE_SESSION_LABEL}, and packs bring the
+          per-session price down by up to 15%. Mentoring is remote and worldwide from
           Portugal, built for founders, creators, and independents who want AI skills they own.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">

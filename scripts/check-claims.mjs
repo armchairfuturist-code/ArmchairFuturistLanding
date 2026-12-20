@@ -106,7 +106,7 @@ ok(
 // Mirror formatSchemaPriceRange(): min/max over service + coaching USD prices.
 const rangePool = [
   ...num(/priceUSD:\s*(\d+)/g),
-  ...num(/totalPriceUSD:\s*(\d+)/g),
+  ...num(/pricePerSessionUSD:\s*(\d+)/g),
   ...num(/maxPriceUSD:\s*(\d+)/g),
 ];
 const fmt = (n) => n.toLocaleString('en-US');

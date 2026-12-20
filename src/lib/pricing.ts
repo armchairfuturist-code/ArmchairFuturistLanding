@@ -363,6 +363,12 @@ export function packLabel(id: string): string {
 /** Single Session price, dual label, reads from COACHING_PACKAGES. */
 export const SINGLE_SESSION_LABEL = packLabel('single');
 
+/** Cheapest mentoring per-session price (20-pack volume pricing), dual label. */
+export const MENTORING_AS_LOW_AS_LABEL = (() => {
+  const pack = COACHING_PACKAGES_BY_ID['pack-20'];
+  return formatDualPrice(pack.pricePerSessionUSD, pack.pricePerSession);
+})();
+
 /** 5-Session Pack price, dual label, reads from COACHING_PACKAGES. */
 export const PACK_5_LABEL = packLabel('pack-5');
 
@@ -381,7 +387,7 @@ export function formatSchemaPriceRange(): string {
     ...Object.values(SERVICES_PRICING)
       .filter((svc) => 'priceUSD' in svc)
       .map((svc) => (svc as { priceUSD: number }).priceUSD),
-    ...COACHING_PACKAGES.map((p) => p.totalPriceUSD),
+    ...COACHING_PACKAGES.map((p) => p.pricePerSessionUSD),
     SERVICES_PRICING.customAiProvisioning.maxPriceUSD,
   ];
   return `$${Math.min(...usdPrices).toLocaleString('en-US')} - $${Math.max(...usdPrices).toLocaleString('en-US')}`;

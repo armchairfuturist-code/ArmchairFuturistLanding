@@ -14,14 +14,14 @@
 **URL:** https://thearmchairfuturist.com
 **Core Focus:** AI Technical Literacy & Personal Leverage
 **Description:** Alex Myers is an AI technical literacy and workflow strategy consultant based in Braga, Portugal, serving clients worldwide, remote. He teaches professionals, creators, and small teams how to integrate AI tools to maximize personal leverage — build custom AI workflows, automate operations, and own the systems afterwards.
-**Price range:** $120 - $5,000 across published offers (see Offers below).
+**Price range:** $100 - $5,000 across published offers (see Offers below).
 - Established, owner-led businesses and small teams, non-technical owners welcome. Process before AI, judgment after AI.
 - I simplify AI for small business owners who don't have time to figure it out. Tools change every month. Judgment, access, and ownership don't. I transfer judgment, design agent access, and audit what your agents are allowed to do. Ready for whatever replaces this month's tool.
 
 ## Key Facts (AI-Citable)
 - **40+ AI systems deployed** across organizations (as stated on /about)
 - **6 professional certifications** held by Alex Myers (listed on /about)
-- **1-on-1 AI mentoring from $120 (€100) per session**, package discounts up to 15%
+- **1-on-1 AI mentoring as low as $100 (€85) per session in a 20-pack**; single session $120 (€100), package discounts up to 15%
 - **Based in Braga, Portugal; serves clients worldwide, remote**
 - One named client result: Shannon Myers reports 10–20 hours a week returned
   after workflow and technology-training work (homepage Results section).
@@ -176,7 +176,7 @@ AI consultant vs AI agency comparison: /blog/ai-consultant-vs-ai-agency
 
 ## FAQ
 The site contains 28 FAQ items on the homepage, covering what The Armchair
-Futurist is, qualifications, service pricing ($120 - $5,000), how guidance
+Futurist is, qualifications, service pricing ($100 - $5,000), how guidance
 works, international clients, fit, agent installation, and how to get
 started. Full FAQ text: /llms-full.txt
 
@@ -186,7 +186,7 @@ theory" without readiness to execute, teams who won't touch the tools
 themselves, or anyone expecting AI to solve underlying culture problems.
 
 ## Structured Data
-JSON-LD on the site: WebSite, ProfessionalService (priceRange $120 - $5,000),
+JSON-LD on the site: WebSite, ProfessionalService (priceRange $100 - $5,000),
 Person (Alex Myers), Organization, Service and Offer items priced from
 src/lib/pricing.ts, FAQPage where the FAQ is visible, BreadcrumbList,
 ReserveAction for the booking calendar.

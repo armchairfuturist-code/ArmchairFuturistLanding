@@ -90,7 +90,7 @@ export const archetypes: Archetype[] = [
       },
       {
         question: 'What services help professionals who feel overwhelmed by AI?',
-        answer: 'AI Guidance and Mindset Coaching sessions range from $120 (€100) for a single session to customized packages, and focus on building your personal framework for making sense of AI. The weekly Substack newsletter provides ongoing high-signal insights without the noise.',
+        answer: 'AI Guidance and Mindset Coaching sessions are as low as $100 (€85) a session in a 20-pack, $120 (€100) for a single session, with customized packages beyond that, and focus on building your personal framework for making sense of AI. The weekly Substack newsletter provides ongoing high-signal insights without the noise.',
       },
     ],
     metaTitle: 'AI Readiness: The Curious Professional',
