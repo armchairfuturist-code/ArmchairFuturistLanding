@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I make your booking, intake, and docs operable by your customers' agents, plus the visibility layer search engines and AI assistants use to cite you.',
+      'I make your booking, intake, and docs operable by the agents your customers use, plus the visibility layer search engines and AI assistants use to cite you.',
     url: '/intake/digital-identity',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I make your booking, intake, and docs operable by your customers' agents, plus the visibility layer search engines and AI assistants use to cite you.',
+      'I make your booking, intake, and docs operable by the agents your customers use, plus the visibility layer search engines and AI assistants use to cite you.',
     images: ['/og-card.png'],
   },
 };
