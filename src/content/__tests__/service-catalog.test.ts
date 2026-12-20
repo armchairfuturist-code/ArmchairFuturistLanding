@@ -31,7 +31,6 @@ describe("Service Path catalog", () => {
     const offers = getServiceOfferSchemaItems();
     expect(offers.map((offer) => offer.name)).toEqual([
       "Agent Permission Audit",
-      "AI Self-Sufficiency Program",
       "Done-With-You AI Implementation, Monthly (Core)",
       "Landing Page + Visibility Package",
       "Agent Department Provisioning",
@@ -41,7 +40,7 @@ describe("Service Path catalog", () => {
       "Knowledge System From Your Documents",
       "Full Agent Department Provisioning",
     ]);
-    expect(offers[4].priceSpecification).toEqual({
+    expect(offers[3].priceSpecification).toEqual({
       minPrice: "1000",
       maxPrice: "5000",
       priceCurrency: "USD",
