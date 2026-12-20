@@ -5,7 +5,7 @@ import { ClientAvatar } from "@/components/ui/ClientAvatar";
 import { BookCallButton } from "@/components/ui/BookCallButton";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { TESTIMONIALS } from "@/content/testimonials";
-import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, DONE_WITH_YOU_CORE_LABEL, PROGRAM_PRICE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
+import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, DONE_WITH_YOU_CORE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
 import { SECTION_IDS } from "@/lib/homepage-sections";
 
 export const MANNY = TESTIMONIALS.find(({ slug }) => slug === "manny-toribio");
@@ -66,14 +66,10 @@ export function QuickServices() {
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
         <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note={`From ${SINGLE_SESSION_LABEL} a session.`} cue="Details">
-          <p>One 60-minute session or a pack of five, ten, or twenty. We pick one bottleneck, work it live, and leave you a repeatable step. Most clients are working without me in 8–10 weeks.</p>
+          <p>One 60-minute session or a pack of five, ten, or twenty. Judgment for supervising agent teams: evals, permissions, exception-handling, on your live work.</p>
           <QuickLink href="/ai-mentoring">See mentoring prices</QuickLink>
         </QuickDisclosure>
-        <QuickDisclosure id="build-sprint" label="8-week build sprint" note={`${PROGRAM_PRICE_LABEL} for 10 to 15 sessions.`} cue="Details">
-          <p>Launch a service or brand built with AI by week eight. Playbook and support included.</p>
-          <BookCallButton bare icon="none" location="homepage_build_sprint" className="quick-link">Book a call</BookCallButton>
-        </QuickDisclosure>
-        <QuickDisclosure id="ai-implementation" label="Custom AI provisioning" note={`${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope.`} cue="Details">
+        <QuickDisclosure id="ai-implementation" label="Agent department provisioning" note={`${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope.`} cue="Details">
           <p>Live in 1–2 weeks after we scope it. I set what your agents can access, build the workflow, and hand over the system you own.</p>
           <QuickLink href="/custom-ai-provisioning">See a custom build</QuickLink>
         </QuickDisclosure>
