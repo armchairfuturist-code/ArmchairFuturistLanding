@@ -2,7 +2,7 @@ import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import SubstackSection from "@/components/sections/SubstackSection";
 import { BRENDA, BRENDA_EXCERPT, MANNY, MANNY_EXCERPT, QUICK_FAQ, QuickProof, QuickServices, SHANNON, SHANNON_EXCERPT } from "../QuickReadSections";
-import { CUSTOM_PROVISIONING_RANGE_LABEL, PROGRAM_PRICE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
+import { CUSTOM_PROVISIONING_RANGE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
 
 const latest = { title: "AI Digest: December 17th, 2026", link: "/blog/ai-digest-december-17th-2026", description: "", pubDate: "2026-12-17", imageUrl: "" };
 
@@ -35,8 +35,7 @@ describe("Quick Read", () => {
     expect(container.querySelectorAll("#services details[open]")).toHaveLength(0);
     expect(container.querySelector("#ai-guidance")).toHaveTextContent(SINGLE_SESSION_LABEL);
     expect(container.querySelector("#ai-implementation")).toHaveTextContent(CUSTOM_PROVISIONING_RANGE_LABEL);
-    expect(container.querySelector("#build-sprint")).toHaveTextContent(PROGRAM_PRICE_LABEL);
-    expect(container.querySelector("#build-sprint a[href='/done-with-you']")).toBeNull();
+    expect(container.querySelector("#build-sprint")).toBeNull();
     expect(container.querySelector("a[href='/done-with-you']")).not.toBeNull();
     expect(screen.getByRole("link", { name: "Landing Page + Visibility Package" })).toHaveAttribute("href", "/intake/digital-identity");
     expect(screen.queryByRole("link", { name: /digital identity/i })).toBeNull();
