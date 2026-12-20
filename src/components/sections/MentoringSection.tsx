@@ -87,7 +87,7 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
               href="#services"
               className="font-mono text-hp-electric underline underline-offset-2 hover:text-hp-deep"
             >
-              See the Build Sprint →
+              See done-with-you departments →
             </Link>
           </p>
         )}
@@ -171,7 +171,7 @@ export default function MentoringSection() {
                 you are. If you want systems built alongside the
                 guidance, start with the{" "}
                 <Link href="#services" className="font-mono text-hp-electric underline underline-offset-4 hover:text-hp-deep transition-colors">
-                  Build Sprint
+                  agent department
                 </Link>
                 .
               </p>

@@ -1,4 +1,4 @@
-import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, PACK_5_LABEL, PROGRAM_PRICE_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
+import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, PACK_5_LABEL, SINGLE_SESSION_LABEL } from "@/lib/pricing";
 
 /** FAQ Item content, presentation-free. */
 export interface FaqItem {
@@ -34,7 +34,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How much do services cost?",
     answer:
-      `Two paths. Guidance starts at the 5-session pack (${PACK_5_LABEL}) and scales to 20 (up to 15% savings). The ${PROGRAM_PRICE_LABEL} Self-Sufficiency Program is an 8-week build sprint: 10–15 coaching sessions, a playbook, async support. The Landing Page + Visibility Package (${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp) is the easiest 'I do it for you' entry. Agent Department Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope.`,
+      `Two paths. Guidance starts at the 5-session pack (${PACK_5_LABEL}) and scales to 20 (up to 15% savings). The Landing Page + Visibility Package (${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp) is the easiest 'I do it for you' entry. Agent Department Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope.`,
   },
   {
     question: "How does AI guidance work?",
