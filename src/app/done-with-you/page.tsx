@@ -163,6 +163,37 @@ export default function DoneWithYouPage() {
           system from your own documents, intake triage. Agent last, not first.
         </p>
 
+        <h2 className={h2}>What a few sessions in can look like</h2>
+        <p className={p}>
+          Talk is cheap now. Judgment on your actual work is the product. Manny Toribio came
+          in on a training package, which is where a lot of this work starts:
+        </p>
+        <blockquote className="border-l-2 border-hp-electric pl-4 my-6">
+          <p className={p}>
+            &quot;We set up Claude with history from ALL my other chatbots, connected cloud
+            storage, and skills that handle repetitive work for me. He helped me clean and
+            import hundreds of companies and thousands of contacts into HubSpot - automating
+            outreach in my own voice that I approve from my phone. The best part: Alex teaches
+            you to run and understand the tools yourself instead of depending on him.&quot;
+          </p>
+          <footer className="text-charcoal font-sans">
+            — Manny Toribio, MPA, VP of Business Development
+          </footer>
+        </blockquote>
+        <p className={p}>
+          Notice the shape: the system does the repetitive work, the human approves what
+          leaves the building. (That approval step is not a bottleneck. It is the whole
+          design.) Done-With-You Monthly builds that shape on purpose, one agent department
+          at a time, until your team runs it without me. Full testimonials, unedited except
+          for length: <Link href="/testimonials" className="underline">thearmchairfuturist.com/testimonials</Link>
+        </p>
+        <p className={p}>
+          I simplify AI for small business owners who don&apos;t have time to figure it out:{' '}
+          <Link href="/done-with-you" className="underline">
+            thearmchairfuturist.com/done-with-you
+          </Link>
+        </p>
+
         <h2 className={h2}>What is included</h2>
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>Two 60-minute working sessions a month, on your live work</li>
