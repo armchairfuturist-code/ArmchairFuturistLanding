@@ -89,6 +89,12 @@ const FAQS = [
     },
   },
   {
+    name: 'Freelancer or agency for a bespoke agent, which is safer?',
+    acceptedAnswer: {
+      text: 'Safety is not the label. It is named least-privilege access, revocable keys, your repo, your configs, and a runbook your team can follow. If they cannot explain handover, they are selling dependency.',
+    },
+  },
+  {
     name: 'How do I know costs will not spiral? Where is the exit?',
     acceptedAnswer: {
       text: 'Scope and final price are set before any build starts, so the number you approve is the number you pay. The audit ranks actions before you commit to building any of them. Exit criteria are agreed up front: what ships, what you own, what gets revoked at handover. If it is not a fit, the free 15-minute call says so before money moves. Certainty comes from the structure, not from a guarantee I cannot honestly make.',

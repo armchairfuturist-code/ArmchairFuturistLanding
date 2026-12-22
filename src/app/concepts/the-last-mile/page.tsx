@@ -481,9 +481,27 @@ export default function TheLastMilePage() {
             <h2 className="font-heading text-3xl font-bold text-primary mb-4">
               Stuck at the last mile?
             </h2>
+            <p className="text-lg text-foreground/80 mb-4">
+              You do not need another tool. (You probably have a drawer full already.)
+            </p>
+            <p className="text-lg text-foreground/80 mb-4">
+              You need someone to look at your actual week and say: automate this,
+              buy that, leave the rest alone.
+            </p>
+            <p className="text-lg text-foreground/80 mb-4">
+              That is the{' '}
+              <Link href="/audit" className="underline">
+                90-minute Agent Permission Audit
+              </Link>
+              : $497, no system access needed, fixes ranked by payback.
+            </p>
             <p className="text-lg text-foreground/80 mb-8">
-              The gap closes faster with someone who has walked it. Book a free
-              15-minute call and we will find where you are stuck.
+              Want me in the work monthly instead?{' '}
+              <Link href="/done-with-you" className="underline">
+                Done-with-you
+              </Link>{' '}
+              starts at $1,000/month. Temporary keys, permanent ownership: you run
+              it without me.
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">

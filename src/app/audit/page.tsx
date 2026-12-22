@@ -135,6 +135,14 @@ export default function AuditPage() {
             acceptedAnswer: { text: 'Hire one when the same work keeps eating your week and you cannot tell which tool, workflow, or order is right. Do not hire one to bless a tool you already bought. Start with a free 15-minute fit call; if it is not a fit, that call should say so.' },
           },
           {
+            name: 'What does it cost versus hiring AI talent?',
+            acceptedAnswer: { text: 'Here the numbers are plain: audit $497, first fix $999 credited, done-with-you from $1,000 a month, builds $1,000 to $5,000 fixed price. Compare that with a salary, management time, and a tool stack nobody owns.' },
+          },
+          {
+            name: 'Consultant first or internal centre of excellence?',
+            acceptedAnswer: { text: 'For most small teams, a centre of excellence is a meeting in search of a workflow. Fix one workflow, learn the mental models on real work, then decide what deserves a permanent internal owner.' },
+          },
+          {
             name: 'How much does an AI audit cost?',
             acceptedAnswer: { text: 'Here, $497 for the permission audit and ranked roadmap, or $999 for both plus your first workflow fixed live. Consultants charge more for less depth and call it strategy. The price is fixed before we start, the fit call is free, and if the audit does not map at least three concrete, ranked actions, you do not pay.' },
           },
