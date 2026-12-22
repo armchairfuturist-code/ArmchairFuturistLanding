@@ -153,7 +153,7 @@ export default function AiMentoringPage() {
           href={CALENDAR_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-md hover:bg-lc-navy transition-colors"
+          className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors"
         >
           Book a free 15-minute strategy call
         </a>

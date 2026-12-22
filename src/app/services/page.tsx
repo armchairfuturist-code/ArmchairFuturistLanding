@@ -143,7 +143,7 @@ export default function ServicesHubPage() {
               <div key={system.href}>
                 <Link
                   href={system.href}
-                  className="type-card group block p-6 rounded-hp-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
+                  className="type-card group block p-6 rounded-hp-xl border border-border/60 bg-card hover:border-primary/30 transition-colors h-full"
                 >
                   <h2 className="type-card-title text-foreground group-hover:underline mb-2">
                     {system.label}

@@ -4,18 +4,19 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-	// LangChain-inspired controls: JetBrains Mono, full-pill radius, crisp contrast on dark and light bands.
+	// Controls: JetBrains Mono. Three CTA grammars only — pill primary,
+	// 16px quiet (secondary/outline/ghost), underline text link.
 	"inline-flex items-center justify-center gap-2 font-mono text-base font-normal ring-offset-background transition-[background-color,color,border-color,box-shadow,transform] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:not-disabled:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 btn-hp-smooth",
 	{
 		variants: {
 			variant: {
 				default: "bg-lc-canvas text-lc-ink border border-lc-canvas hover:bg-lc-navy rounded-hp-pill",
 				navy: "bg-sky-action text-lc-canvas border border-transparent hover:bg-sky-hover rounded-hp-pill",
-				pillGhost: "bg-transparent border border-hp-electric text-hp-electric hover:bg-hp-soft rounded-hp-pill",
-				secondary: "bg-lc-slate text-lc-light border border-lc-stroke/40 hover:bg-lc-navy rounded-hp-pill",
-				outline: "bg-transparent border border-hairline-strong text-ink hover:bg-hp-soft hover:border-hp-electric rounded-hp-pill",
+				pillGhost: "bg-transparent border border-hp-electric text-hp-electric hover:bg-hp-soft rounded-hp-md",
+				secondary: "bg-lc-slate text-lc-light border border-lc-stroke/40 hover:bg-lc-navy rounded-hp-md",
+				outline: "bg-transparent border border-hairline-strong text-ink hover:bg-hp-soft hover:border-hp-electric rounded-hp-md",
 				destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90 rounded-hp-pill",
-				ghost: "bg-transparent text-current hover:bg-lc-slate/60 hover:text-lc-light rounded-hp-pill",
+				ghost: "bg-transparent text-current hover:bg-lc-slate/60 hover:text-lc-light rounded-hp-md",
 				link: "text-hp-electric underline-offset-4 hover:underline",
 			},
 			size: {

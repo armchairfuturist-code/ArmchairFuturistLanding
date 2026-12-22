@@ -29,7 +29,7 @@ export default function ScoreChart({ clarity, readiness, urgency }: ScoreChartPr
             <span className="text-sm font-medium text-charcoal font-sans">
               {dim.label}
             </span>
-            <span className="text-sm font-mono text-graphite tabular-nums">
+            <span className="text-sm font-mono text-charcoal tabular-nums">
               {scores[dim.key]}%
             </span>
           </div>

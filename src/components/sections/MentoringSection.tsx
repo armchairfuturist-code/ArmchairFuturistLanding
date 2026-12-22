@@ -50,17 +50,17 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
           <span className="type-value text-ink tabular-nums">
             ${usd.total.toLocaleString()}
           </span>
-          <span className="text-lg text-graphite tabular-nums">
+          <span className="text-lg text-charcoal tabular-nums">
             or €{eur.total.toLocaleString()}
           </span>
-          <span className="text-base text-graphite tabular-nums">
+          <span className="text-base text-charcoal tabular-nums">
             {pkg.sessions > 1
               ? `($${usd.perSession.toLocaleString()} or €${eur.perSession} a session)`
               : "a session"}
           </span>
         </div>
 
-        <p className="text-base text-graphite mb-3 tabular-nums font-mono">
+        <p className="text-base text-charcoal mb-3 tabular-nums font-mono">
           {pkg.sessions} {pkg.sessions === 1 ? "session" : "sessions"}, 60 min each
         </p>
 
@@ -81,7 +81,7 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
         </ul>
 
         {pkg.upgradeNote && (
-          <p className="text-base text-graphite leading-relaxed mb-5 border-l-2 border-hp-electric/40 pl-3">
+          <p className="text-base text-charcoal leading-relaxed mb-5 border-l-2 border-hp-electric/40 pl-3">
             {pkg.upgradeNote}{" "}
             <Link
               href="#services"
@@ -220,7 +220,7 @@ export default function MentoringSection() {
                 Collapse
               </span>
             </summary>
-            <p className="md:hidden px-6 pb-2 text-base font-mono text-graphite">
+            <p className="md:hidden px-6 pb-2 text-base font-mono text-charcoal">
               Scroll to compare →
             </p>
             <div

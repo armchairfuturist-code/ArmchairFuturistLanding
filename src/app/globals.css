@@ -23,11 +23,11 @@
     --border: var(--lc-divider-light);
     --input: var(--lc-hairline-light);
     --ring: var(--lc-azure-aa);
-    --radius: 32px;
-    --radius-sm: 20px;
-    --radius-md: 28px;
-    --radius-lg: 32px;
-    --radius-xl: 40px;
+    --radius: 20px;
+    --radius-sm: 12px;
+    --radius-md: 16px;
+    --radius-lg: 20px;
+    --radius-xl: 20px;
     --radius-pill: 9999px;
     --org-ink: var(--lc-canvas);
     --org-paper: var(--lc-light);
@@ -54,7 +54,7 @@
     color: var(--foreground);
     font-family: var(--lc-font-sans);
     font-size: 18px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.45;
   }
 
@@ -121,7 +121,7 @@
 .organism-hero__copy > :not(:first-child) { animation-delay: calc((sibling-index() - 1) * .06s); }
 @media (prefers-reduced-motion: reduce) { .organism-hero__copy > * { animation: none; } }
 
-.organism-hero h1 { max-width: 1000px; margin: 0; font-size: clamp(2.75rem, 6.2vw, 5.75rem); font-weight: 200; letter-spacing: -.03em; line-height: 1.04; color: var(--lc-light); text-wrap: balance; }
+.organism-hero h1 { max-width: 1000px; margin: 0; font-size: clamp(2.75rem, 6.2vw, 5.75rem); font-weight: 300; letter-spacing: -.03em; line-height: 1.04; color: var(--lc-light); text-wrap: balance; }
 .organism-hero h1 em { color: var(--lc-sky); font-style: normal; }
 .organism-deck { max-width: 46ch; margin: 20px 0 0; color: var(--lc-ink); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.45; text-wrap: balance; }
 .organism-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
@@ -236,26 +236,26 @@
 
 /* Strict 3-size body discipline + architectural display scale */
 :root body :is(p, li, blockquote) {
-  font-weight: 300;
+  font-weight: 400;
   font-style: normal;
   text-wrap: pretty;
 }
 :root body :is(h1, h2, h3, h4, h5, h6), :root body .type-card-title {
   font-family: var(--lc-font-sans);
-  font-weight: 300;
+  font-weight: 450;
   font-style: normal;
   letter-spacing: -0.03em;
   text-wrap: balance;
 }
 :root body :is(h1, h2, h3, h4, h5, h6) :is(em, i) { font-style: normal; }
-:root body h1 { font-size: clamp(2.5rem, 5.5vw, 4.5rem); font-weight: 200; line-height: 1.06; }
-:root body h2 { font-size: clamp(2rem, 4vw, 3.375rem); font-weight: 300; line-height: 1.1; }
-:root body h3 { font-size: 27px; font-weight: 300; line-height: 1.15; }
+:root body h1 { font-size: clamp(2.5rem, 5.5vw, 4.5rem); font-weight: 300; line-height: 1.06; }
+:root body h2 { font-size: clamp(2rem, 4vw, 3.375rem); font-weight: 450; line-height: 1.1; }
+:root body h3 { font-size: 27px; font-weight: 450; line-height: 1.15; }
 :root body :is(h4, h5, h6), :root body .type-card-title { font-size: 20px; font-weight: 400; line-height: 1.25; letter-spacing: -0.015em; }
-:root body .type-card { font-family: var(--lc-font-sans); font-size: 18px; font-weight: 300; }
+:root body .type-card { font-family: var(--lc-font-sans); font-size: 18px; font-weight: 400; }
 :root body .type-card :is(p, li, blockquote) { font-size: 18px; line-height: 1.45; }
 :root body .type-card :is(h2, h3, h4, h5, h6) { font-size: 22px; font-weight: 400; letter-spacing: -0.02em; line-height: 1.2; }
-:root body .type-value { font-family: var(--lc-font-sans); font-size: 36px; font-weight: 300; line-height: 1.08; letter-spacing: -0.03em; }
+:root body .type-value { font-family: var(--lc-font-sans); font-size: 36px; font-weight: 400; line-height: 1.08; letter-spacing: -0.03em; }
 :root body :is(button, [data-variant]) {
   font-family: var(--lc-font-mono);
   font-size: 16px;

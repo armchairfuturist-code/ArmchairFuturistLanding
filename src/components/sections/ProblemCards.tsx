@@ -69,7 +69,7 @@ function Client({ client }: { client: Testimonial }) {
       <div className="min-w-0">
         <p className="font-medium text-ink">{client.name}</p>
         {client.title ? (
-          <p className="text-base text-graphite">{client.title}</p>
+          <p className="text-base text-charcoal">{client.title}</p>
         ) : null}
       </div>
     </div>
@@ -93,7 +93,7 @@ export default function ProblemCards() {
           {CARDS.map((card, index) => (
             <BlurFade inView key={card.id} delay={index * 0.08}>
               <article className="lc-card-frame flex h-full flex-col p-7 md:p-8">
-                <p aria-hidden="true" className="font-mono text-sm text-graphite">
+                <p aria-hidden="true" className="font-mono text-sm text-charcoal">
                   0{index + 1}
                 </p>
                 <h3 className="mt-3 font-display text-2xl font-normal leading-snug text-ink">

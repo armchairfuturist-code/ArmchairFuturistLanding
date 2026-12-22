@@ -24,7 +24,7 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
           <Link
             href="/assessment"
-            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-hp-md bg-lc-canvas text-lc-ink font-mono text-base hover:bg-lc-navy transition-colors"
+            className="inline-flex items-center justify-center min-h-[48px] px-6 rounded-hp-pill bg-lc-canvas text-lc-ink font-mono text-base hover:bg-lc-navy transition-colors"
           >
             <Brain className="mr-2 h-4 w-4" />
             Take the Free Assessment

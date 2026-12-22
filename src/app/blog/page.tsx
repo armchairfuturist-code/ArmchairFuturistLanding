@@ -59,14 +59,14 @@ export default function BlogPage() {
             {Array.from(months, ([month, entries], index) => (
               <details key={month} open={index === 0} className="border-b border-hairline">
                 <summary className="cursor-pointer py-4 font-heading text-xl font-medium">
-                  {monthName.format(new Date(`${month}-01T00:00:00Z`))} <span className="text-sm text-graphite">({entries.length})</span>
+                  {monthName.format(new Date(`${month}-01T00:00:00Z`))} <span className="text-sm text-charcoal">({entries.length})</span>
                 </summary>
                 <ul className="mb-4 divide-y divide-hairline">
                   {entries.map((entry) => (
                     <li key={entry.href}>
                       <a href={entry.href} className="group block py-3">
                         <span className={`font-medium ${linkClass}`}>{stripTitleDecor(entry.title)}</span>
-                        <span className="block text-sm text-graphite">
+                        <span className="block text-sm text-charcoal">
                           <time dateTime={entry.date}>{entry.date.slice(0, 10)}</time> – {entry.kind === 'article' ? 'Read here' : 'Original only'}
                         </span>
                       </a>

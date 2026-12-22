@@ -67,7 +67,7 @@ export default function EmailCapture({
       </BlurFade>
 
       <BlurFade inView delay={0.3}>
-        <p className="text-graphite text-sm md:text-base mb-8 leading-relaxed">
+        <p className="text-charcoal text-sm md:text-base mb-8 leading-relaxed">
           Your profile is ready below. Add your email and we&apos;ll also send
           it to you, with a concrete first step.
         </p>
@@ -139,7 +139,7 @@ export default function EmailCapture({
           <button
             type="button"
             onClick={onSkip}
-            className="mt-4 inline-flex items-center min-h-11 text-xs text-graphite hover:text-ink transition-[color,transform] duration-150 active:scale-[0.97] underline-offset-2 hover:underline"
+            className="mt-4 inline-flex items-center min-h-11 text-xs text-charcoal hover:text-ink transition-[color,transform] duration-150 active:scale-[0.97] underline-offset-2 hover:underline"
           >
             Skip and show results without email
           </button>

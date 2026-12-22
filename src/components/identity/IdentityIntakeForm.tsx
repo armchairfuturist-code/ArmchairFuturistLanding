@@ -81,7 +81,7 @@ export default function IdentityIntakeForm() {
           <p><span className="font-bold text-ink">2.</span> You get a payment request. {PRICE}, one-time. No subscription.</p>
           <p><span className="font-bold text-ink">3.</span> Your page is built and delivered in 2–4 days with a handoff doc. You own the code and content.</p>
         </div>
-        <p className="text-sm text-graphite font-sans">
+        <p className="text-sm text-charcoal font-sans">
           Questions in the meantime?{" "}
           <Link href="/#connect" className="text-hp-electric underline underline-offset-4">
             Ask directly
@@ -186,7 +186,7 @@ export default function IdentityIntakeForm() {
 
       <div>
         <label htmlFor="di-resume" className="block text-sm font-medium text-ink mb-1">Resume link</label>
-        <p className="text-xs text-graphite font-sans mb-2">A shareable link, Google Docs, Drive, Dropbox, or your site.</p>
+        <p className="text-xs text-charcoal font-sans mb-2">A shareable link, Google Docs, Drive, Dropbox, or your site.</p>
         <input
           id="di-resume"
           name="resumeUrl"
@@ -202,7 +202,7 @@ export default function IdentityIntakeForm() {
 
       <div>
         <label htmlFor="di-social" className="block text-sm font-medium text-ink mb-1">Other social or portfolio links</label>
-        <p className="text-xs text-graphite font-sans mb-2">Optional. Comma-separated.</p>
+        <p className="text-xs text-charcoal font-sans mb-2">Optional. Comma-separated.</p>
         <input
           id="di-social"
           name="socialLinks"
@@ -215,7 +215,7 @@ export default function IdentityIntakeForm() {
 
       <div>
         <label htmlFor="di-headline" className="block text-sm font-medium text-ink mb-1">What should the page say you do?</label>
-        <p className="text-xs text-graphite font-sans mb-2">One line. The headline of the page and the pitch.</p>
+        <p className="text-xs text-charcoal font-sans mb-2">One line. The headline of the page and the pitch.</p>
         <input
           id="di-headline"
           name="headline"
@@ -230,7 +230,7 @@ export default function IdentityIntakeForm() {
 
       <div>
         <label htmlFor="di-notes" className="block text-sm font-medium text-ink mb-1">Anything else?</label>
-        <p className="text-xs text-graphite font-sans mb-2">Optional. Color preferences, examples you like, deadlines.</p>
+        <p className="text-xs text-charcoal font-sans mb-2">Optional. Color preferences, examples you like, deadlines.</p>
         <textarea id="di-notes" name="notes" rows={3} value={values.notes} onChange={(e) => setField("notes", e.target.value)} className={inputCls} />
       </div>
 
@@ -248,7 +248,7 @@ export default function IdentityIntakeForm() {
           </>
         )}
       </Button>
-      <p className="text-xs text-graphite font-sans text-center">
+      <p className="text-xs text-charcoal font-sans text-center">
         No payment now. You get a payment request after Alex confirms the fit.
       </p>
     </form>

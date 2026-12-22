@@ -11,20 +11,20 @@ export default function SameAgentTwice() {
         <div className="pb-5 grid gap-4 sm:grid-cols-[1fr_auto_1fr_auto_1.15fr] sm:items-start">
           <div>
             <p className="text-base text-ink">Paste CSV, type a prompt, retry five times.</p>
-            <p className="mt-1.5 font-mono text-base text-graphite">ad-hoc, unlogged</p>
+            <p className="mt-1.5 font-mono text-base text-charcoal">ad-hoc, unlogged</p>
           </div>
-          <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-graphite shrink-0" aria-hidden="true" />
+          <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-charcoal shrink-0" aria-hidden="true" />
           <div>
             <p className="text-base text-ink">Frontier only</p>
-            <p className="mt-1.5 font-mono text-base text-graphite">full price, no route</p>
+            <p className="mt-1.5 font-mono text-base text-charcoal">full price, no route</p>
           </div>
-          <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-graphite shrink-0" aria-hidden="true" />
+          <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-charcoal shrink-0" aria-hidden="true" />
           <div>
             <p className="text-base text-ink">Looks fine, no major risks</p>
             <p className="mt-1.5 rounded-hp-xs bg-hp-soft px-2.5 py-1 text-base text-hp-electric">
               two falls missed, again
             </p>
-            <p className="mt-1.5 font-mono text-base tabular-nums text-graphite">$0.42, 45 min, varies</p>
+            <p className="mt-1.5 font-mono text-base tabular-nums text-charcoal">$0.42, 45 min, varies</p>
           </div>
         </div>
 

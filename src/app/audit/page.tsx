@@ -100,7 +100,7 @@ export default function AuditPage() {
           anything builds, and an exit that is designed in, not negotiated later.
         </p>
 
-        <p className="text-sm text-graphite font-sans mb-3">
+        <p className="text-sm text-charcoal font-sans mb-3">
           11 questions, about 5 minutes.
         </p>
 
@@ -123,7 +123,7 @@ export default function AuditPage() {
           they stay exactly as they are.
         </p>
 
-        <p className="text-sm text-graphite font-sans mt-10 text-center">
+        <p className="text-sm text-charcoal font-sans mt-10 text-center">
           Not sure the audit is the right fit? The 15-minute call is free
           either way.
         </p>

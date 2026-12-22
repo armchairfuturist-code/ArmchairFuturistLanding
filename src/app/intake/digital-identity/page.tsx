@@ -119,7 +119,7 @@ export default function VisibilityPackagePage() {
           Message me on WhatsApp for an estimate
         </a>
 
-        <p className="text-sm text-graphite font-sans mt-10">
+        <p className="text-sm text-charcoal font-sans mt-10">
           Want the whole business ranked first?{' '}
           <a href="/audit" className="text-hp-electric underline underline-offset-4">
             Take the Agent Permission Audit

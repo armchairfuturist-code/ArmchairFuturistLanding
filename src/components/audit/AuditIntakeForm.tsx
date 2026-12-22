@@ -81,9 +81,9 @@ function Field({
     <div>
       <label htmlFor={htmlFor} className="block text-sm font-medium text-ink mb-1">
         {label}
-        {optional && <span className="font-normal text-graphite"> (optional)</span>}
+        {optional && <span className="font-normal text-charcoal"> (optional)</span>}
       </label>
-      {helper && <p className="text-base text-graphite font-sans mb-2">{helper}</p>}
+      {helper && <p className="text-base text-charcoal font-sans mb-2">{helper}</p>}
       {children}
       {error && (
         <p role="alert" className="text-xs text-bloom-deep mt-1">
@@ -170,7 +170,7 @@ export default function AuditIntakeForm() {
             right move, and if it is, you get the payment link there.{" "}
             {AUDIT_PRICE_LABEL} for the roadmap, or {AUDIT_FIRST_FIX_LABEL} with first fix credited, if we proceed. The blueprint is yours either way.
           </p>
-          <p className="text-xs text-graphite font-sans mt-4">
+          <p className="text-xs text-charcoal font-sans mt-4">
             Questions first?{" "}
             <Link href="/#connect" className="text-hp-electric underline underline-offset-4">
               Ask directly
@@ -476,7 +476,7 @@ export default function AuditIntakeForm() {
           </>
         )}
       </Button>
-      <p className="text-xs text-graphite font-sans text-center">
+      <p className="text-xs text-charcoal font-sans text-center">
         No payment now. The 15-minute fit call comes first.
       </p>
     </form>

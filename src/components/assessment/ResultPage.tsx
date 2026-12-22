@@ -196,7 +196,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                 time saved and revenue impact. Written report and video
                 walkthrough, yours to keep. Implement it yourself, or with me.
               </p>
-              <p className="text-sm text-graphite font-sans mb-6">
+              <p className="text-sm text-charcoal font-sans mb-6">
                 <span className="font-bold text-ink">{AUDIT_PRICE_LABEL}</span>, or{" "}
                 {AUDIT_FIRST_FIX_LABEL} with your first workflow fixed live and credited
                 toward going monthly or a build. Three ranked actions or you do not pay.
@@ -234,7 +234,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           ))}
         </div>
       </BlurFade>
-      <p className="text-graphite text-sm font-sans text-center mb-8">
+      <p className="text-charcoal text-sm font-sans text-center mb-8">
         You can stop anytime. No locked-in commitment.
       </p>
       {/* Retake */}
@@ -246,7 +246,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
       >
         <Link
           href="/assessment"
-          className="inline-flex items-center gap-2 text-sm text-graphite hover:text-ink transition-colors"
+          className="inline-flex items-center gap-2 text-sm text-charcoal hover:text-ink transition-colors"
         >
           <RotateCcw className="h-3 w-3" />
           Retake the assessment

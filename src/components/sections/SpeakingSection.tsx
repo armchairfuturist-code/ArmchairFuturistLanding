@@ -145,7 +145,7 @@ export function HostBio({ className = "" }: { className?: string }) {
           <a href="https://www.linkedin.com/in/alex-myers-34572a10/" target="_blank" rel="noopener noreferrer" className="text-hp-electric hover:underline underline-offset-4">alex-myers-34572a10</a>
         </li>
       </ul>
-      <p className="mt-4 text-xs text-graphite font-mono">
+      <p className="mt-4 text-xs text-charcoal font-mono">
         Copy this bio and these links verbatim for show notes, programs,
         and event pages.
       </p>

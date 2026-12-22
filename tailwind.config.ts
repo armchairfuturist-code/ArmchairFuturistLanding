@@ -38,7 +38,7 @@ export default {
         ui: ["var(--lc-font-mono)"],
         mono: ["var(--lc-font-mono)"],
       },
-      fontWeight: { light: "300", normal: "300", medium: "400", semibold: "500", bold: "600" },
+      fontWeight: { light: "300", normal: "400", medium: "400", semibold: "500", bold: "600" },
       letterSpacing: {
         // HP button signature: uppercase +0.7px tracking
         "hp-button": "0.7px",
@@ -60,7 +60,7 @@ export default {
         "display-lg": ["clamp(2.25rem, 4.8vw, 3.9375rem)", { lineHeight: "1.08", letterSpacing: "-0.03em" }],
         display: ["clamp(1.875rem, 3.8vw, 3.375rem)", { lineHeight: "1.1", letterSpacing: "-0.03em" }],
         "display-sm": ["clamp(1.5rem, 2.8vw, 2.25rem)", { lineHeight: "1.12", letterSpacing: "-0.025em" }],
-        xs: ["1rem", { lineHeight: "1.4" }],
+        xs: ["0.875rem", { lineHeight: "1.4" }],
         sm: ["1rem", { lineHeight: "1.45" }],
       },
       colors: {
@@ -82,28 +82,15 @@ export default {
         "lc-azure": token("lc-azure-aa"),
         "lc-stroke": token("lc-stroke-sky"),
         ink: token("lc-canvas"),
-        "ink-deep": token("lc-canvas"),
         "ink-soft": token("lc-slate-muted"),
         canvas: token("lc-light"),
         cloud: token("lc-white"),
-        fog: token("lc-divider-light"),
-        steel: token("lc-hairline-light"),
-        graphite: token("lc-slate-muted"),
         charcoal: token("lc-slate-muted"),
         hairline: token("lc-divider-light"),
         "hairline-strong": token("lc-hairline-light"),
 
-        // Accent library (reserved)
-        "bloom-coral": "oklch(68.5% 0.217 12.6)", // #ff5050 — Sale urgency
-        "bloom-rose": "oklch(89.9% 0.044 16.5)", // #f9d4d2 — Soft coral
+        // Accent: error/destructive only (reserved library removed 2026-12-22)
         "bloom-deep": "oklch(43.4% 0.183 27.5)", // #b3262b — Error, destructive
-        "bloom-wine": "oklch(22.2% 0.108 18.4)", // #5a1313 — Error text
-        "storm-mist": "oklch(80.3% 0.047 213.2)", // #8ebdce — Cool photo frame
-        "storm-sea": "oklch(71.4% 0.055 220.5)", // #7fadbe — Cool photo frame
-        "storm-deep": "oklch(46.2% 0.062 224.3)", // #356373 — Cool photo frame
-
-        // Semantic surfaces (HP paper = off-white soft section background)
-        paper: token("lc-light"),
 
         // Shadcn/ui CSS variable colors
         background: token("background"),
@@ -161,12 +148,13 @@ export default {
         },
       },
       borderRadius: {
-        // Gemini-derived scale: 20px small, 28px medium, 32px large, 40px cards.
-        "hp-xs": "20px",
-        "hp-sm": "20px",
-        "hp-md": "28px",
-        "hp-lg": "32px",
-        "hp-xl": "40px",
+        // Radius scale (impeccable quick win 2026-12-22): cards cap at 20px,
+        // pill reserved for primary CTA and avatars.
+        "hp-xs": "12px",
+        "hp-sm": "12px",
+        "hp-md": "16px",
+        "hp-lg": "20px",
+        "hp-xl": "20px",
         "hp-pill": "9999px", // buttons, tabs
         "hp-full": "9999px", // avatars
         lg: "var(--radius)",

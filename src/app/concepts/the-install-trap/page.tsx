@@ -101,7 +101,7 @@ export default function TheInstallTrapPage() {
         <Breadcrumbs items={[{ label: 'Concepts', href: '/concepts' }, { label: 'The Install Trap', href: '/concepts/the-install-trap' }]} />
         <Link
           href="/concepts"
-          className="inline-flex items-center gap-2 text-sm text-graphite hover:text-hp-electric transition-colors"
+          className="inline-flex items-center gap-2 text-sm text-charcoal hover:text-hp-electric transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           All Concepts
@@ -113,7 +113,7 @@ export default function TheInstallTrapPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-graphite/70 font-mono ">
+              <span className="text-xs text-charcoal/70 font-mono ">
                 Core Concept
               </span>
             </div>
@@ -155,7 +155,7 @@ export default function TheInstallTrapPage() {
             {statistics.map((stat) => (
               <div key={stat.label} className="text-center p-6 rounded-hp-lg bg-cloud border border-hairline">
                 <p className="text-3xl md:text-4xl font-medium font-display text-hp-electric mb-2">{stat.value}</p>
-                <p className="text-sm text-graphite">{stat.label}</p>
+                <p className="text-sm text-charcoal">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -214,9 +214,9 @@ export default function TheInstallTrapPage() {
                       <h4 className="font-display font-medium text-ink group-hover:text-hp-electric transition-colors">
                         {concept.title}
                       </h4>
-                      <p className="text-sm text-graphite">{concept.description}</p>
+                      <p className="text-sm text-charcoal">{concept.description}</p>
                     </div>
-                    <ExternalLink className="w-4 h-4 text-graphite group-hover:text-hp-electric" />
+                    <ExternalLink className="w-4 h-4 text-charcoal group-hover:text-hp-electric" />
                   </div>
                 </Link>
               ))}
