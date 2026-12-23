@@ -119,6 +119,43 @@ export default function DoneWithYouPage() {
           here.
         </p>
 
+        <h2 className={h2}>Process before AI. Judgment after.</h2>
+        <p className={p}>
+          I simplify AI for small business owners who don&apos;t have time to figure it out.
+          Most of the owners I meet have already tried ChatGPT or Claude. Then they stalled.
+        </p>
+        <p className={p}>
+          Usually the tool wasn&apos;t the problem. The process was. They automated the mess
+          they already had, and all that did was make the mess faster.
+        </p>
+        <p className={p}>So we work in order:</p>
+        <ol className="list-decimal pl-5 text-charcoal font-sans space-y-2 mb-4">
+          <li>
+            <strong>Audit.</strong> We map the manual process on your screen, together. Where
+            does work wait, where does it get copied from one place to another, where do you
+            become the bottleneck? I also check what an agent would be allowed to touch,
+            because access you can&apos;t revoke is access you don&apos;t control.
+          </li>
+          <li>
+            <strong>Cut.</strong> We remove the steps that shouldn&apos;t exist. Half the steps
+            in most small businesses are there because someone needed them in 2019. An agent
+            doesn&apos;t fix that. It inherits it.
+          </li>
+          <li>
+            <strong>Build.</strong> What&apos;s left becomes a skill your agent runs, with a
+            permission list and a verifier, supervised by exception. Temporary keys while we
+            build. Permanent ownership when we finish. You run it without me.
+          </li>
+        </ol>
+        <p className={p}>
+          Audit and cut are 80% of the work. Building is the 20%. You have to earn the right
+          to build, and so do I.
+        </p>
+        <p className={p}>
+          That&apos;s the deployment gap, closed in the order it actually closes. Tools change
+          every month. Judgment, access, and ownership don&apos;t.
+        </p>
+
         <h2 className={h2}>Who this is for</h2>
         <p className={p}>
           Running a profitable business that predates the AI hype? Good. You are exactly who

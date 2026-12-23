@@ -54,6 +54,13 @@ export default function ServicesSection() {
               <p className="mt-2 text-sm text-lc-ink/60 font-sans leading-relaxed">
                 Process before AI. Judgment after AI. Guardrails before autonomy.
               </p>
+              <p className="mt-4 text-base text-lc-ink/85 font-sans leading-relaxed">
+                Most owners tried ChatGPT or Claude and stalled, because they automated a
+                broken process and only made the mess faster. We audit the process first, cut
+                the steps that shouldn&rsquo;t exist, then build what&rsquo;s left into an
+                agent department you own. Audit and cut are 80% of the work. You have to earn
+                the right to build.
+              </p>
             </div>
           </div>
         </BlurFade>
