@@ -63,6 +63,7 @@ export function QuickProof() {
 export function QuickServices() {
   return (
     <QuickSection id={SECTION_IDS.services} title="Services and pricing" dark>
+      <p>Most owners tried ChatGPT or Claude and stalled, because they automated a broken process and only made the mess faster. We audit the process first, cut the steps that shouldn’t exist, then build what’s left into an agent department you own. Audit and cut are 80% of the work. You have to earn the right to build.</p>
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
         <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note={`As low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack.`} cue="Details">
