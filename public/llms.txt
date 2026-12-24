@@ -105,7 +105,7 @@ Facilitated AI strategy sessions for leadership teams. Price on request via
 the booking calendar; no published price.
 
 ## Services Hub (Build Groups)
-- **Hub:** /services - Work built with you, systems you own. Starts with ROI Blueprint.
+- **Hub:** /services - Work built with you, systems you own. Starts with Agent Permission Audit.
 - **/services/data-foundation** - One source of truth for the workflows your team and AI share.
 - **/services/revenue-operations** - The handoffs, documents, and reporting between sale and renewal.
 - **/services/visibility** - The source-traceable view of performance, workload, and margin.

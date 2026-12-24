@@ -93,7 +93,7 @@ export default function ServiceSystemPage({ system }: { system: ServiceSystem })
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg">
-                <Link href="/audit">Get the ROI Blueprint</Link>
+                <Link href="/audit">Start with the Agent Permission Audit</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
                 <Link href="/services">All systems</Link>
@@ -176,7 +176,7 @@ export default function ServiceSystemPage({ system }: { system: ServiceSystem })
               {AUDIT_PRICE_LABEL}. Ranked actions and wiring order. Fewer than three ranked actions, you do not pay.
             </p>
             <Button asChild size="lg" className="font-bold">
-              <Link href="/audit">Get the ROI Blueprint</Link>
+              <Link href="/audit">Start with the Agent Permission Audit</Link>
             </Button>
           </div>
         </div>

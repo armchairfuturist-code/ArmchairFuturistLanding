@@ -13,7 +13,7 @@ import { CUSTOM_PROVISIONING_RANGE_LABEL } from '@/lib/pricing';
 export const metadata: Metadata = {
   title: 'Agent Department Provisioning & Agent Installation | The Armchair Futurist',
   description:
-    `Done-for-you private AI command center: agent installation, custom workflows, and integrations you own. ` +
+    `Done-for-you agent department: named permissions, a verifier, custom workflows, and integrations you own. ` +
     `${CUSTOM_PROVISIONING_RANGE_LABEL} by scope, delivered in 1–2 weeks. Remote, worldwide from Portugal.`,
   alternates: { canonical: '/custom-ai-provisioning' },
   openGraph: {
@@ -105,7 +105,7 @@ const FAQS = [
 const INCLUDED = [
   'Custom business workflows, built around your actual work',
   'Agent installation (OpenClaw, Hermes) with a named owner for each agent',
-  'Private AI command center on secure infrastructure',
+  'Your systems, your infrastructure, no lock-in',
   'Calendar, email, and tool integrations',
   'Open-standard stack, no lock-in; you own the infrastructure',
   'Training at handoff, plus a runbook your team keeps',
@@ -120,16 +120,15 @@ export default function CustomAiProvisioningPage() {
           AI agents installed, owned, and measured.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
-          Agent Department Provisioning is a done-for-you build for small teams: a virtual
-          agent department with named permissions, a verifier, evals, and integrations
-          connected, for{' '}
-          {CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Alex Myers builds it remotely from
-          Portugal, and you own the system afterwards.
+          I simplify AI for small business owners who don&rsquo;t have time to figure it out.
+          Provisioning is the done-for-you door: one agent department, built on your actual
+          work, live in 1 to 2 weeks, owned by you after. {CUSTOM_PROVISIONING_RANGE_LABEL}{' '}
+          by scope, fixed before we start.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          Done-for-you AI implementation, built done-with-you: you watch every connection go
-          in, you own the system after. For established, owner-led businesses that want AI
-          implemented without becoming technical.
+          Start with the boring leak that pays first. Enquiries answered while they are still
+          warm. The same customer questions answered from your documents. Intake sorted
+          before it eats your morning. Agent last, not first.
         </p>
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">What is included</h2>

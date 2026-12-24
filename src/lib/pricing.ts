@@ -139,7 +139,7 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 0,
     savingsUSD: 0,
     description:
-      "One session, no commitment. Bring a question or a mixed scope and we work it together. Good for discovery, or while you work out what you need.",
+      "Bring the stuck task. Leave with it running and a summary you can repeat without me.",
     features: [
       'One 60-minute video session',
       'Focused on your specific challenge or question',
@@ -160,9 +160,9 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 25,
     savingsUSD: 30,
     description:
-      'Five sessions with progress tracking and priority scheduling, sized for the first month of work',
+      'A month of live work, one bottleneck at a time, until the tools stop feeling like weather.',
     features: [
-      'Personal AI mindset coaching',
+      'Judgment coaching on your live work',
       'Priority scheduling',
       'Progress tracking between sessions',
       'Personalized learning roadmap',
@@ -181,7 +181,7 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 100,
     savingsUSD: 100,
     description:
-      'Ten sessions for the deeper work, with sustained support and someone to be accountable to',
+      'Deeper work with async support between sessions. This is where owners stop asking what AI can do and start deciding what it should own.',
     features: [
       'Everything in 5-Session Pack',
       'Custom AI literacy curriculum',
@@ -202,7 +202,7 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 300,
     savingsUSD: 400,
     description:
-      'The longest track we offer, for building independent AI judgment over a full quarter',
+      'A quarter of judgment transfer, as low as $100 a session. Supervise agent teams, set permissions, handle exceptions. Run it without me.',
     features: [
       'Everything in 10-Session Pack',
       'Between-session follow-up on session-related topics (WhatsApp)',

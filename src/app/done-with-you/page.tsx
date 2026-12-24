@@ -339,7 +339,7 @@ export default function DoneWithYouPage() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors"
           >
-            Book the free 15-minute call
+            Book a free 15-minute call
           </a>
           <Link
             href="/audit"

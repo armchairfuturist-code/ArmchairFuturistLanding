@@ -22,7 +22,7 @@ import {
 
 export const metadata: Metadata = {
   title: "AI Systems That Pay Off | The Armchair Futurist",
-  description: `Work I build with you, systems you own. ROI Blueprint, data groundwork, revenue ops, reporting, and front-line agents. Starts with a ${AUDIT_PRICE_LABEL} audit.`,
+  description: `Work I build with you, systems you own. Agent Permission Audit, data groundwork, revenue ops, reporting, and front-line agents. Starts with a ${AUDIT_PRICE_LABEL} audit.`,
   alternates: { canonical: "/services" },
   openGraph: {
     images: ['/og-card.png'],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Systems That Pay Off | The Armchair Futurist",
-    description: "Work I build with you, systems you own. Starts with the ROI Blueprint.",
+    description: "Work I build with you, systems you own. Starts with the Agent Permission Audit.",
   },
 };
 
@@ -61,7 +61,7 @@ export default function ServicesHubPage() {
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" variant="navy">
-                <Link href="/audit">Get the ROI Blueprint</Link>
+                <Link href="/audit">Start with the Agent Permission Audit</Link>
               </Button>
               <Button asChild variant="ghost" size="lg" className="border border-lc-stroke/40 text-lc-ink hover:border-lc-sky hover:bg-lc-slate hover:text-lc-light">
                 <Link href="/assessment">{SERVICE_HUB_HERO.assessmentCta}</Link>
@@ -204,7 +204,7 @@ export default function ServicesHubPage() {
               {SERVICE_HUB_CTA.description.replace("{price}", AUDIT_PRICE_LABEL)}
             </p>
             <Button asChild size="lg" className="font-bold">
-              <Link href="/audit">Get the ROI Blueprint</Link>
+              <Link href="/audit">Start with the Agent Permission Audit</Link>
             </Button>
           </div>
         </div>

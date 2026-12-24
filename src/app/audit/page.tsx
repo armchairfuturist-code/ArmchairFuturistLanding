@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import AuditIntakeForm from '@/components/audit/AuditIntakeForm';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL } from '@/lib/pricing';
+import { CALENDAR_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
@@ -41,10 +42,29 @@ export default function AuditPage() {
           What can your agents touch?
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          An agent permission audit for established, owner-led businesses and small teams.
-          What your agents can touch, what is revocable and logged, and where a
-          literal-minded agent does damage. The ranked roadmap comes second.
+          I simplify AI for small business owners who don&rsquo;t have time to figure it out.
+          This audit is where that starts: what your agents can touch, what you can revoke,
+          and where a literal-minded agent does damage.
         </p>
+        <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
+          Two doors, both fixed price. Roadmap {AUDIT_PRICE_LABEL}. Roadmap + First Fix{' '}
+          {AUDIT_FIRST_FIX_LABEL}, credited in full toward month one or a build started within
+          30 days. Three ranked actions or you do not pay. No access needed for the audit itself.
+        </p>
+        <blockquote className="border-l-2 border-hairline-strong pl-4 mb-6">
+          <p className="text-base text-charcoal font-sans leading-relaxed">
+            Proof, Manny Toribio: Claude set up with skills connected, hundreds of companies
+            and thousands of contacts cleaned into HubSpot, outreach in his voice approved
+            from his phone. In his words, Alex teaches you to run and understand the tools
+            yourself instead of depending on him.
+          </p>
+        </blockquote>
+        <p className="mb-2">
+          <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
+            Book the free 15-minute fit call
+          </a>
+        </p>
+        <p className="text-sm text-charcoal font-sans mb-8">One problem, honest answer on fit, before money moves.</p>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
           The audit is 90 minutes with your actual workflows, your actual tools, and every
           permission you have handed an agent, on purpose or by accident. Then we rank

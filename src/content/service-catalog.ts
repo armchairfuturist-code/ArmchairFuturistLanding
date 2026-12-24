@@ -510,7 +510,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
   {
     question: "Where does a build start?",
     answer:
-      "With the ROI Blueprint. We map your workflows, rank each fix by hours back and cash protected, and hand you the plan in writing.",
+      "With the Agent Permission Audit. We map your workflows, rank each fix by hours back and cash protected, and hand you the plan in writing.",
   },
   {
     question: "Who owns the system after?",
@@ -520,7 +520,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
     question: "What does it cost to run?",
     answer: "Expect $20–80 per month in infra plus model use. Builds reuse your data layer to cut seat spend.",
   },
-  { question: "How much does AI implementation cost for a small business?", answer: "Here, one named system runs $1,000 to $3,000 depending on the leak: speed to lead and intake triage from $1,000, a knowledge system or custom skill from $1,500. Process redesign with the first automation live is $2,000 to $4,000. Full provisioning across multiple systems is $3,000 to $5,000, phased if it grows past that. Every number is fixed after a fit call, before the build starts. The number you approve is the number you pay." },
+  { question: "How much does AI implementation cost for a small business?", answer: "Here, the menu is plain: Speed-to-Lead $1,000 to $1,500, Intake Triage $1,000 to $2,000, Knowledge System $1,500 to $3,000, Full Agent Department Provisioning $3,000 to $5,000, phased if it grows past that. Every number is fixed after a fit call, before the build starts. The number you approve is the number you pay." },
   { question: "Which menu item should an established business buy first?", answer: "The boring leak that pays first. Usually that is enquiries answered late, intake eating the morning, or the same questions answered from memory. If you do not know, do not guess with a build. The Agent Permission Audit ranks the leaks by payback for $497, or $999 with the first fix live. Agent last, not first." },
   { question: "Can I buy one menu item without the audit or monthly?", answer: "Yes. If you already know the workflow that hurts, the fit call scopes it at fixed price and we build. The audit is for owners who want the whole business ranked first. Monthly is for owners who want the menu worked one department at a time. Neither is a toll booth in front of a build you can already name." },
   { question: "Do I have to give you the keys to my business for a build?", answer: "Only the keys the build needs, temporarily. You invite a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything built. At handover we remove my access and rotate keys together, on a checklist you keep. Temporary keys, permanent ownership." },
@@ -533,7 +533,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
 export const SERVICE_HUB_HERO = {
   title: "Work I build with you. Systems you own.",
   lead:
-    "I install the system with you. You run it after. Every build starts with the ROI Blueprint. You keep the code, the docs, and the keys.",
+    "I install the system with you. You run it after. Every build starts with the Agent Permission Audit. You keep the code, the docs, and the keys.",
   support:
     "Four build groups. One starting audit. Team training closes every handoff, so logins turn into daily use.",
   assessmentCta: "Take the Free Assessment",
@@ -554,7 +554,7 @@ export const SERVICE_HUB_TRAINING = {
 
 export const SERVICE_HUB_STEPS = [
   {
-    title: "ROI Blueprint",
+    title: "Agent Permission Audit",
     description: "We map your workflows and rank each fix by hours back and cash protected.",
   },
   {
@@ -573,10 +573,10 @@ export const SERVICE_HUB_CTA = {
 } as const;
 
 export const SERVICE_HUB_DESCRIPTION =
-  "Work built with you, systems you own. Four build groups plus ROI Blueprint and adoption training.";
+  "Work built with you, systems you own. Four build groups plus Agent Permission Audit and adoption training.";
 
 export const SERVICE_HUB_COLLECTION_DESCRIPTION =
-  "The Armchair Futurist builds AI systems with clients who keep full ownership. Groups: data groundwork, revenue operations, visibility, front-line help. Every build starts with the ROI Blueprint audit. Team adoption training closes each handoff.";
+  "The Armchair Futurist builds AI systems with clients who keep full ownership. Groups: data groundwork, revenue operations, visibility, front-line help. Every build starts with the Agent Permission Audit. Team adoption training closes each handoff.";
 
 /** Compact discovery projection for crawler-facing files and tests. */
 export function getServiceSystemDiscoveryLines(): string[] {
