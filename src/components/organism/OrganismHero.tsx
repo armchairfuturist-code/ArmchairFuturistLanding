@@ -14,7 +14,7 @@ const OrganismCanvas = dynamic(
     import("@/components/organism/OrganismCanvas").then((m) => m.OrganismCanvas),
   { ssr: false },
 );
-import { CALENDAR_URL } from "@/lib/constants";
+import { CALENDAR_URL, buildWhatsAppHref } from "@/lib/constants";
 
 
 /**
@@ -56,6 +56,7 @@ export function OrganismHero() {
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
           <a className="quick-link organism-services" href="/audit">Or start with the $497 Agent Permission Audit <ArrowDown size={16} aria-hidden="true" /></a>
+          <a className="quick-link organism-services" href={buildWhatsAppHref("Hi Alex, quick question about AI for my business:")} target="_blank" rel="noopener noreferrer">Text me a question on WhatsApp</a>
         </div>
       </div>
     </motion.section>

@@ -11,7 +11,7 @@ export default function Footer() {
   const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
   const analyticsEnabled = Boolean(gaId && gaId !== "G-XXXXXXXXXX");
   return (
-    <footer className="bg-lc-canvas text-lc-ink lc-dark">
+    <footer className="bg-lc-canvas text-lc-ink lc-dark pb-20 md:pb-0">
       <div className="relative">
         <div className="h-px bg-lc-stroke/25" />
       </div>

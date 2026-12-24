@@ -118,14 +118,7 @@ export default function AuditIntakeForm() {
         if (!v.name.trim()) errs.name = "Name is required";
         const emailError = validateEmailField(v.email);
         if (emailError) errs.email = emailError;
-        if (!v.role.trim()) errs.role = "Tell me what you do, one sentence is enough";
-        if (!v.scope) errs.scope = "Pick one, the roadmap differs";
-        if (!v.aiMaturity) errs.aiMaturity = "Pick the closest one";
-        if (!v.paidTools.trim()) errs.paidTools = "Rough is fine, but I need something";
         if (!v.weekEaters.trim()) errs.weekEaters = "This is the raw material of your roadmap";
-        if (!v.win90d.trim()) errs.win90d = "Hours or money, what would a win look like?";
-        if (!v.biggestQuestion.trim()) errs.biggestQuestion = "Alex answers this first on the call";
-        if (!v.availability.trim()) errs.availability = "Timezone plus rough windows";
         return Object.keys(errs).length ? errs : null;
       },
       buildBody: (v) => ({
@@ -233,6 +226,28 @@ export default function AuditIntakeForm() {
         </Field>
       </div>
 
+
+      <Field
+        label="What work eats your week that shouldn't?"
+        helper="The more specific, the better the roadmap."
+        htmlFor="audit-weekEaters"
+        error={errors.weekEaters}
+      >
+        <textarea
+          id="audit-weekEaters"
+          name="weekEaters"
+          rows={3}
+          maxLength={MAX_LENGTHS.weekEaters}
+          value={values.weekEaters}
+          onChange={(e) => setField("weekEaters", e.target.value)}
+          aria-invalid={!!errors.weekEaters}
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
+        />
+      </Field>
+
+      <details className="rounded-hp-lg border border-hairline p-4">
+        <summary className="min-h-[44px] cursor-pointer font-mono text-base text-ink">Add context if you want (optional, 2 minutes)</summary>
+        <div className="mt-6 space-y-6">
       <Field
         label="What do you do, and who do you serve?"
         helper="One or two sentences. The roadmap is specific to your work, so this matters."
@@ -339,23 +354,6 @@ export default function AuditIntakeForm() {
         />
       </Field>
 
-      <Field
-        label="What work eats your week that shouldn't?"
-        helper="The more specific, the better the roadmap."
-        htmlFor="audit-weekEaters"
-        error={errors.weekEaters}
-      >
-        <textarea
-          id="audit-weekEaters"
-          name="weekEaters"
-          rows={3}
-          maxLength={MAX_LENGTHS.weekEaters}
-          value={values.weekEaters}
-          onChange={(e) => setField("weekEaters", e.target.value)}
-          aria-invalid={!!errors.weekEaters}
-          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
-        />
-      </Field>
 
       <Field
         label="What would a win in 90 days look like?"
@@ -455,6 +453,9 @@ export default function AuditIntakeForm() {
         />
       </Field>
 
+        </div>
+      </details>
+
       {serverError && (
         <p role="alert" className="text-sm text-bloom-deep">
           {serverError}
@@ -471,7 +472,7 @@ export default function AuditIntakeForm() {
           <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
         ) : (
           <>
-            Send my briefing
+            Send. Book my teardown next
             <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
           </>
         )}

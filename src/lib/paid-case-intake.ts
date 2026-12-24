@@ -110,18 +110,9 @@ export async function submitPaidCaseIntake<TInput, TPayload>(
   return { ok: true, data: { emailId: confirmationId, caseId, storageFailed } };
 }
 
-const AUDIT_REQUIRED_FIELDS = [
-  "name",
-  "email",
-  "role",
-  "aiMaturity",
-  "paidTools",
-  "weekEaters",
-  "win90d",
-  "triedFailed",
-  "biggestQuestion",
-  "availability",
-] as const;
+/* Friction rule: 3 required questions. Everything else is optional
+   context, asked on the call if missing. */
+const AUDIT_REQUIRED_FIELDS = ["name", "email", "weekEaters"] as const;
 const AI_MATURITY_VALUES = ["chat", "automations", "agents", "unsure"] as const;
 
 export const AUDIT_PAID_CASE: PaidCaseDefinition<AuditIntakeInput, ReturnType<typeof buildAuditCase>> = {
@@ -129,8 +120,8 @@ export const AUDIT_PAID_CASE: PaidCaseDefinition<AuditIntakeInput, ReturnType<ty
   requiredFields: AUDIT_REQUIRED_FIELDS,
   validate: (input) => {
     const maturity = input.aiMaturity as (typeof AI_MATURITY_VALUES)[number];
-    if (!AI_MATURITY_VALUES.includes(maturity)) return "Invalid AI maturity value.";
-    if (input.scope !== "individual" && input.scope !== "organization") return "Invalid scope value.";
+    if (input.aiMaturity && !AI_MATURITY_VALUES.includes(maturity)) return "Invalid AI maturity value.";
+    if (input.scope && input.scope !== "individual" && input.scope !== "organization") return "Invalid scope value.";
     return null;
   },
   buildCase: (input, context) => {
@@ -139,8 +130,8 @@ export const AUDIT_PAID_CASE: PaidCaseDefinition<AuditIntakeInput, ReturnType<ty
       { name: context.name, email: input.email },
       {
         role: cleanField(input.role, 500),
-        scope: input.scope as "individual" | "organization",
-        aiMaturity: maturity,
+        scope: (input.scope || "individual") as "individual" | "organization",
+        aiMaturity: maturity || "unsure",
         paidTools: cleanField(input.paidTools, 500),
         weekEaters: cleanField(input.weekEaters, 2000),
         win90d: cleanField(input.win90d, 500),
@@ -213,7 +204,7 @@ export const IDENTITY_PAID_CASE: PaidCaseDefinition<IdentityIntakeInput, ReturnT
     buildIdentityCase(
       { name: context.name, email: input.email },
       {
-        scope: input.scope as "individual" | "organization",
+        scope: (input.scope || "individual") as "individual" | "organization",
         linkedinUrl: cleanField(input.linkedinUrl, 300),
         resumeUrl: cleanField(input.resumeUrl, 300),
         socialLinks: cleanField(input.socialLinks, 500),

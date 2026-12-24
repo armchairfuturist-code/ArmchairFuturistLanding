@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import TestimonialProofBlock from '@/components/sections/TestimonialProofBlock';
-import { CALENDAR_URL } from '@/lib/constants';
+import { CALENDAR_URL, buildWhatsAppHref } from '@/lib/constants';
 import { COACHING_PACKAGES, MENTORING_AS_LOW_AS_LABEL, packLabel, SINGLE_SESSION_LABEL } from '@/lib/pricing';
 
 /**
@@ -77,6 +77,7 @@ export default function AiMentoringPage() {
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
             Book a free 15-minute teardown
           </a>
+          <a href={buildWhatsAppHref('Hi Alex, question about AI mentoring:')} target="_blank" rel="noopener noreferrer" className="ml-4 inline-flex min-h-[48px] items-center font-mono text-base underline underline-offset-4">Text a question instead</a>
         </p>
 
         <div className="space-y-4 mb-10">

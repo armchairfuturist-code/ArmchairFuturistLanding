@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import AuditIntakeForm from '@/components/audit/AuditIntakeForm';
+import PermissionChecklist from '@/components/audit/PermissionChecklist';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL } from '@/lib/pricing';
-import { CALENDAR_URL } from '@/lib/constants';
+import { CALENDAR_URL, buildWhatsAppHref } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
@@ -56,6 +57,7 @@ export default function AuditPage() {
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
             Book a free 15-minute teardown
           </a>
+          <a href={buildWhatsAppHref('Hi Alex, question about the $497 Agent Permission Audit:')} target="_blank" rel="noopener noreferrer" className="ml-4 inline-flex min-h-[48px] items-center font-mono text-base underline underline-offset-4">Text a question instead</a>
         </p>
         <div className="grid md:grid-cols-2 gap-4 mb-8">
           <section className="rounded-hp-xl border border-hairline-strong p-6">
@@ -96,9 +98,10 @@ export default function AuditPage() {
         </p>
 
         <p className="text-sm text-charcoal font-sans mb-3">
-          11 questions, about 5 minutes.
+          3 questions, about 1 minute. Rest optional.
         </p>
 
+        <PermissionChecklist />
         <AuditIntakeForm />
 
         <p className="text-base text-charcoal font-sans leading-relaxed mt-10">

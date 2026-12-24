@@ -4,6 +4,7 @@ import Head from "next/head";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
+import StickyMobileCta from "@/components/layout/StickyMobileCta";
 import { MotionProvider } from "@/components/ui/MotionProvider";
 import ScrollProgress from "@/components/ui/ScrollProgress";
 import ScrollToHash from "@/components/ui/ScrollToHash";
@@ -127,6 +128,7 @@ export default function RootLayout({
               <Header />
               {children}
               <Footer />
+              <StickyMobileCta />
             </MotionProvider>
           </SmoothScrollProvider>
         </ErrorBoundary>
