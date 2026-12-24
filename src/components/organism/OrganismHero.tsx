@@ -47,14 +47,15 @@ export function OrganismHero() {
       <OrganismCanvas className="organism-canvas" />
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
-        <h1>I simplify AI for small business owners who don&rsquo;t have time to figure it out.</h1>
-        <p className="organism-deck">Most owners automated a broken process and made the mess faster. We audit, cut, then build what you own.</p>
+        <p className="organism-eyebrow">From LinkedIn &middot; Braga &amp; Remote</p>
+        <h1>Turn stalled AI experiments into agent workflows you own.</h1>
+        <p className="organism-deck">We audit broken ops first, cut what should not exist, and wire up the rest. Manny approves HubSpot outreach by phone; Shannon got 10 to 20 hours a week back, saved 10k</p>
         <div className="organism-actions">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="organism-button organism-button--primary">
-            Book a free 15-minute call
+            Book a free 15-minute teardown
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
-          <a className="quick-link organism-services" href="/audit">$497 audit <ArrowDown size={16} aria-hidden="true" /></a>
+          <a className="quick-link organism-services" href="/audit">Or start with the $497 Agent Permission Audit <ArrowDown size={16} aria-hidden="true" /></a>
         </div>
       </div>
     </motion.section>
