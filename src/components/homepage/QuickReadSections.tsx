@@ -62,26 +62,30 @@ export function QuickProof() {
 
 export function QuickServices() {
   return (
-    <QuickSection id={SECTION_IDS.services} title="Services and pricing" dark>
-      <p>Most owners tried ChatGPT or Claude and stalled, because they automated a broken process and only made the mess faster. We audit the process first, cut the steps that shouldn’t exist, then build what’s left into an agent department you own. Audit and cut are 80% of the work. You have to earn the right to build.</p>
+    <QuickSection id={SECTION_IDS.services} title="Pick your door. Prices in the open." dark>
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
-        <QuickDisclosure id={SECTION_IDS.mentoring} label="AI mentoring" note={`As low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack.`} cue="Details">
-          <p>One 60-minute session or a pack of five, ten, or twenty. Judgment for supervising agent teams: evals, permissions, exception-handling, on your live work.</p>
+        <QuickDisclosure label="Stuck, not sure where AI fits" note={`Agent Permission Audit, ${AUDIT_PRICE_LABEL}.`} cue="Details">
+          <p>Ninety minutes, permission map, ranked roadmap. Three ranked actions or you do not pay.</p>
+          <QuickLink href="/audit">Agent Permission Audit</QuickLink>
+        </QuickDisclosure>
+        <QuickDisclosure label="Want it built with you, monthly" note={`Done-With-You, from ${DONE_WITH_YOU_CORE_LABEL} a month.`} cue="Details">
+          <p>One agent department, permission list and verifier, supervised by exception.</p>
+          <QuickLink href="/done-with-you">Done-With-You Monthly</QuickLink>
+        </QuickDisclosure>
+        <QuickDisclosure id={SECTION_IDS.mentoring} label="Want to learn it yourself" note={`AI mentoring. As low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack.`} cue="Details">
+          <p>Judgment for supervising agent teams, on your live work.</p>
           <QuickLink href="/ai-mentoring">See mentoring prices</QuickLink>
         </QuickDisclosure>
-        <QuickDisclosure id="ai-implementation" label="Agent department provisioning" note={`${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope.`} cue="Details">
-          <p>Live in 1–2 weeks after we scope it. I set what your agents can access, build the workflow, and hand over the system you own.</p>
+        <QuickDisclosure id="ai-implementation" label="Want it built for you" note={`Agent Department Provisioning, ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope, fixed before we start.`} cue="Details">
+          <p>You own the system after.</p>
           <QuickLink href="/custom-ai-provisioning">See a custom build</QuickLink>
         </QuickDisclosure>
-        <QuickDisclosure label="More options">
-          <ul className="quick-other-list">
-            <li><QuickLink href="/audit">Agent Permission Audit</QuickLink><span className="quick-price">{AUDIT_PRICE_LABEL}</span></li>
-            <li><QuickLink href="/done-with-you">Done-With-You Monthly</QuickLink><span className="quick-price">from {DONE_WITH_YOU_CORE_LABEL} a month</span></li>
-            <li><QuickLink href="/intake/digital-identity">Landing Page + Visibility Package</QuickLink><span className="quick-price">{DIGITAL_IDENTITY_LABEL} by complexity</span></li>
-          </ul>
+        <QuickDisclosure label="Need a page buyers and agents can find" note={`${DIGITAL_IDENTITY_LABEL} by complexity.`} cue="Details">
+          <QuickLink href="/intake/digital-identity">Landing Page + Visibility Package</QuickLink>
         </QuickDisclosure>
       </div>
+      <p>Audit and cut are 80% of the work. You have to earn the right to build.</p>
       <QuickLink href="/services">All services and prices</QuickLink>
     </QuickSection>
   );
@@ -152,7 +156,7 @@ export function QuickAssessment() {
 export function QuickContact() {
   return (
     <QuickSection id={SECTION_IDS.connect} title="Bring me one task" dark split>
-      <p>Tell me what you tried and where it went wrong.</p>
+      <p>Show me where you got stuck with AI. Tell me what you tried and where it went wrong.</p>
       <div className="quick-actions">
         <WhatsAppButton bare location="connect_whatsapp" className="organism-button organism-button--primary quick-contact-button">Message me on WhatsApp</WhatsAppButton>
         <QuickLink href="mailto:armchairfuturist@gmail.com">Email me</QuickLink>
