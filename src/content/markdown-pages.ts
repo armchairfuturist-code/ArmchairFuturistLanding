@@ -199,7 +199,7 @@ interface Curated {
 
 const CURATED: Curated[] = [
   { slug: '', title: 'The Armchair Futurist: Alex Myers', description: 'Your Last AI Consultant. AI Technical Literacy & Workflow Strategy for founders, creators and small teams, worldwide from Portugal.' },
-  { slug: 'about', title: 'About Alex Myers', description: 'Alex Myers, AI Consultant & Instructor. Six certifications, 40+ AI systems deployed, based in Portugal, serving worldwide.' },
+  { slug: 'about', title: 'About Alex Myers', description: 'Alex Myers, AI Consultant & Instructor. Six certifications, clients own the systems we build, based in Portugal, serving worldwide.' },
   { slug: 'assessment', title: 'AI Readiness Assessment', description: 'Free 9-question AI readiness assessment. See where you stand before you buy tools or hire help.' },
   { slug: 'audit', title: 'Agent Permission Audit', description: 'A 90-minute working session that maps what to automate, buy or build, ranked by payback.' },
   { slug: 'concepts', title: 'Core Concepts', description: 'The Accountability Gap, Psychology-Led Adoption, Results Thinkers and related concepts for AI adoption.' },
@@ -221,7 +221,7 @@ const CURATED: Curated[] = [
   { slug: 'speaking', title: 'Speaking, Roundtables and Workshops', description: 'Facilitated AI strategy sessions for leadership teams. Move from AI discussion to AI decisions.' },
   { slug: 'how-i-work', title: 'How I Work', description: 'The method: psychology-led adoption, human-first execution, and ownership of outcomes.' },
   { slug: 'glossary', title: 'Glossary', description: 'Plain-English definitions of AI adoption terms used on this site.' },
-  { slug: 'research', title: 'Research and Benchmarks', description: 'Original data from 40+ AI deployments, 2022-2026.' },
+  { slug: 'research', title: 'Research and Benchmarks', description: 'Original data from AI deployments, 2022-2026.' },
   { slug: 'blog', title: 'Writing Archive', description: 'Articles and digests by Alex Myers, with attributed original sources.' },
   { slug: 'blog/ai-consultant-vs-ai-agency', title: 'AI Consultant vs AI Agency', description: 'How an AI consultant differs from an AI agency, and how to choose.' },
   { slug: 'intake/digital-identity', title: 'Landing Page + Visibility Package', description: 'Anyone can AI-build a website now. Almost nobody gets found. Landing page and visibility layer together, estimate via WhatsApp.' },

@@ -192,7 +192,7 @@ export default function CaseStudiesPage() {
         <span itemProp="headline">Case Studies: AI Adoption Results</span>
         <span itemProp="author">Alex Myers</span>
         <span itemProp="description">
-          Case studies from AI adoption implementations across consulting, SaaS, healthcare, e-commerce, financial services, and higher education. 15 hours/week reclaimed per consultant, 85% adoption rate in 14 weeks, 40% support operations automated, 92% voluntary adoption in healthcare, 4x content velocity in DTC retail, 75% RFP turnaround reduction in asset management, 78% faculty adoption in higher ed. Results from 40+ client implementations across professional services, technology, healthcare, retail, financial services, and higher education.
+          Case studies from AI adoption implementations across consulting, SaaS, healthcare, e-commerce, financial services, and higher education. 15 hours/week reclaimed per consultant, 85% adoption rate in 14 weeks, 40% support operations automated, 92% voluntary adoption in healthcare, 4x content velocity in DTC retail, 75% RFP turnaround reduction in asset management, 78% faculty adoption in higher ed. Results from client implementations across professional services, technology, healthcare, retail, financial services, and higher education.
         </span>
       </div>
 
@@ -320,7 +320,7 @@ export default function CaseStudiesPage() {
               className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Pilot-itis</h4>
-              <p className="text-sm text-muted-foreground">Why 67% of AI pilots never scale to production</p>
+              <p className="text-sm text-muted-foreground">Why AI pilots never scale to production</p>
             </Link>
           </div>
           <p className="mt-6 text-sm text-muted-foreground">

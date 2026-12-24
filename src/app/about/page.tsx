@@ -13,13 +13,13 @@ const siteUrl = 'https://thearmchairfuturist.com';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'About Alex Myers | AI Consultant & Instructor',
-  description: 'Alex Myers is an AI consultant in Portugal who teaches small business owners to build AI services they can run themselves. 6 certifications and 40+ AI systems deployed.',
+  description: 'Alex Myers is an AI consultant in Portugal who teaches small business owners to build AI services they can run themselves. 6 certifications. Clients leave owning systems they run themselves.',
   alternates: {
     canonical: '/about',
   },
   openGraph: {
     title: 'About Alex Myers - AI Guide',
-    description: 'I\'m Alex Myers, a Certified Futurist and AI guide. I teach owners to build AI-powered services they own outright. 40+ AI systems deployed.',
+    description: 'I\'m Alex Myers, a Certified Futurist and AI guide. I teach owners to build AI-powered services they own outright and run themselves.',
     url: '/about',
     siteName: 'The Armchair Futurist',
     images: [
@@ -152,7 +152,7 @@ export default function AboutPage() {
                   I&apos;m Alex Myers. I teach you to build AI-powered services you own and can sell, and I set them up so you don&apos;t need me (or a retainer) to keep them running.
                 </p>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-8">
-                  Certified Futurist &amp; AI Guide with <strong className="text-primary">6 professional certifications</strong> and <strong className="text-primary">40+ AI systems deployed</strong>. Based in <strong className="text-primary">Portugal</strong>, serving clients <strong className="text-primary">worldwide</strong>.
+                  Certified Futurist &amp; AI Guide with <strong className="text-primary">6 professional certifications</strong> and clients who <strong className="text-primary">own the systems we build</strong>. Based in <strong className="text-primary">Portugal</strong>, serving clients <strong className="text-primary">worldwide</strong>.
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <BookCallButton
@@ -182,10 +182,10 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
             {[
-              { value: "40+", label: "AI Systems Deployed" },
-              { value: "10–20h", label: "Reclaimed Per Week" },
+              { value: "Manny", label: "Approves HubSpot outreach by phone" },
+              { value: "Shannon", label: "Reports 10–20 hours a week back" },
               { value: "6", label: "Certifications" },
-              { value: "4.9/5", label: "Client Rating" },
+              { value: "Brenda", label: "Builds her own AI tools now" },
             ].map((stat, i) => (
               <BlurFade inView key={stat.label} delay={i * 0.1}>
                 <div className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
@@ -287,7 +287,7 @@ export default function AboutPage() {
                   I hold six certifications. The ones that matter most here are
                   Certified Futurist (FLTA) and Change Management Professional
                   (CCMP); GenAI Academy Expert is the third I lean on weekly.
-                  40+ AI systems have gone into production since I opened the
+                  AI systems have gone into production since I opened the
                   practice in 2024, and the rule hasn&apos;t changed: you leave
                   able to do the work without me.
                 </p>

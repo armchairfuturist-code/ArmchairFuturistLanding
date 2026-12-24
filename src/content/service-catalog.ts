@@ -539,7 +539,7 @@ export const SERVICE_HUB_HERO = {
 } as const;
 
 export const SERVICE_HUB_STATS = {
-  proof: "40+ AI systems deployed.",
+  proof: "AI systems clients own and run themselves.",
   result: "Shannon Myers reports 10–20 hours a week handed back.",
 } as const;
 

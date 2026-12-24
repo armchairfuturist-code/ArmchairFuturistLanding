@@ -9,6 +9,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
+import NamedProof from '@/components/concepts/NamedProof';
 import ConceptDeepDive from '@/components/concepts/ConceptDeepDive';
 import { CONCEPT_DEPTH } from '@/content/concept-depth';
 
@@ -65,11 +66,6 @@ const keyPoints = [
   },
 ];
 
-const statistics = [
-  { value: '67%', label: 'Of AI pilots never scale to production; the same pattern, one agent at a time' },
-  { value: '72%', label: 'Cite workflow redesign, not technology, as the top barrier to AI value' },
-  { value: '10–20 hrs', label: 'Reclaimed per week when agents are given owned, structured workflows' },
-];
 
 const faqItems = [
   {
@@ -147,20 +143,7 @@ export default function TheInstallTrapPage() {
           The Install Trap is the belief that value arrives when an agent runs. Work-automation agents like Hermes, Grok, and OpenClaw made installation easy; value comes from deciding what the agent owns, structuring its workflow, and measuring reclaimed hours. The cure: one owned task, a defined workflow, an eight-week measurement loop.
         </span>
       </div>
-
-      {/* Key Statistics */}
-      <section className="py-12 bg-canvas">
-        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-hp-lg bg-cloud border border-hairline">
-                <p className="text-3xl md:text-4xl font-medium font-display text-hp-electric mb-2">{stat.value}</p>
-                <p className="text-sm text-charcoal">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <NamedProof />
 
       {/* Main Content */}
       <section className="py-12 md:py-16">

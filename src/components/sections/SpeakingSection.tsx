@@ -126,8 +126,8 @@ export function HostBio({ className = "" }: { className?: string }) {
       </p>
       <p className="text-charcoal text-sm md:text-base leading-relaxed max-w-xl">
         Alex Myers is a consultant in AI Technical Literacy and Workflow
-        Strategy, and the founder of The Armchair Futurist. He has deployed
-        40+ AI systems since 2022 and helps professionals build AI skills
+        Strategy, and the founder of The Armchair Futurist. He builds
+        AI systems clients own, and helps professionals build AI skills
         they own instead of rent. Most clients are self-sufficient in 8
         to 10 weeks.
       </p>

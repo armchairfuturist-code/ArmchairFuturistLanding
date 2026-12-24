@@ -48,7 +48,7 @@ export const CONCEPTS: Concept[] = [
       "The belief that value arrives when an agent runs. Work-automation agents made installation a weekend task; deciding what they own and whether they pay off is still the work.",
     icon: Brain,
     stats: [
-      "67% of pilots never scale, same pattern",
+      "Pilots stall before production, same pattern",
       "72% cite workflow redesign as the barrier",
       "10–20 hrs/week when structured right",
     ],
@@ -63,7 +63,7 @@ export const CONCEPTS: Concept[] = [
     icon: Brain,
     stats: [
       "72% cite workflow redesign as top barrier",
-      "67% pilot-only failure rate",
+      "Pilots stall before production",
       "14 weeks avg. to 80% adoption",
     ],
   },
@@ -87,10 +87,10 @@ export const CONCEPTS: Concept[] = [
     title: "Pilot-itis",
     summary: "Why AI pilots succeed in isolation and die before production.",
     description:
-      "The disease where AI pilots succeed in isolation and never scale to production. 67% of AI initiatives never make it past pilot stage.",
+      "The disease where AI pilots succeed in isolation and never scale to production. Most AI initiatives I see never make it past pilot stage.",
     icon: BookOpen,
     stats: [
-      "67% never scale to production",
+      "Most never scale to production",
       "4–6 weeks to value if designed right",
       "14 weeks avg. to 80% adoption",
     ],

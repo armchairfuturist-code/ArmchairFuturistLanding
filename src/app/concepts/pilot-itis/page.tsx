@@ -9,19 +9,20 @@ import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
+import NamedProof from '@/components/concepts/NamedProof';
 import ConceptDeepDive from '@/components/concepts/ConceptDeepDive';
 import { CONCEPT_DEPTH } from '@/content/concept-depth';
 
 export const metadata: Metadata = {
   title: 'Pilot-itis: Why AI Pilots Die in Production',
-  description: 'Pilot-itis is the organizational pattern where AI pilots show value in isolation and never scale. 67% of AI initiatives never make it past pilot stage.',
+  description: 'Pilot-itis is the organizational pattern where AI pilots show value in isolation and never scale. Most AI initiatives I see never make it past pilot stage.',
   alternates: {
     canonical: '/concepts/pilot-itis',
   },
   openGraph: {
     images: ['/og-card.png'],
     title: 'Pilot-itis: Why AI Pilots Die in Production',
-    description: 'The disease where AI pilots launch, demonstrate value, and never scale. 67% of AI initiatives never make it past pilot stage.',
+    description: 'The disease where AI pilots launch, demonstrate value, and never scale. Most AI initiatives I see never make it past pilot stage.',
     url: '/concepts/pilot-itis',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
   title: 'Pilot-itis: Why AI Pilots Die in Production',
-    description: 'The disease that keeps 67% of AI pilots from ever scaling. What causes it and what fixes it.',
+    description: 'The disease that keeps most AI pilots from ever scaling. What causes it and what fixes it.',
   },
 };
 
@@ -58,11 +59,6 @@ const keyPoints = [
   }
 ];
 
-const statistics = [
-  { value: '67%', label: 'Of AI pilots never scale to production (industry average)' },
-  { value: '4–6 wks', label: 'Time to see real value when pilot is designed for production' },
-  { value: '14 weeks', label: 'Average time to 80% team adoption after production handoff' },
-];
 
 const faqItems = [
   {
@@ -78,7 +74,7 @@ const faqItems = [
     "name": "What is Pilot-itis?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Pilot-itis is the organizational pattern where AI initiatives stay permanently in pilot mode. 67% of pilot-only initiatives never scale. The disease is structural: no decision rights, no workflow change, no one accountable for the result."
+      "text": "Pilot-itis is the organizational pattern where AI initiatives stay permanently in pilot mode. Pilot-only initiatives rarely scale. The disease is structural: no decision rights, no workflow change, no one accountable for the result."
     }
   },
   {
@@ -123,7 +119,7 @@ export default function PilotItisPage() {
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
               The disease where AI pilots launch, prove value in isolation,
-              and never scale. 67% of AI initiatives never make it past the pilot stage.
+              and never scale. most AI initiatives I see never make it past the pilot stage.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg">
@@ -142,7 +138,7 @@ export default function PilotItisPage() {
             <div className="rounded-hp-xl border-2 border-hp-electric bg-surface p-5">
               <span className="font-mono text-sm  text-hp-electric mb-2 block">Quick Answer</span>
               <p className="text-ink text-base md:text-lg leading-relaxed">
-                67% of AI pilots never reach production because they are designed to minimize risk while
+                Most AI pilots never reach production because they are designed to minimize risk while
                 production is designed to maximize reliability. The cure: name the production owner before
                 launch, design the pilot with real constraints, and fund the transition separately.
               </p>
@@ -159,23 +155,10 @@ export default function PilotItisPage() {
         <span itemProp="publisher">The Armchair Futurist</span>
         <span itemProp="datePublished">2026-06-14</span>
         <span itemProp="description">
-          Pilot-itis is the disease where AI pilots succeed in isolation and never scale to production. 67% of AI initiatives never make it past pilot stage. Root cause: no production owner at pilot launch, no transition funding, no Human Architect. The cure: design pilots for production from day one.
+          Pilot-itis is the disease where AI pilots succeed in isolation and never scale to production. Most AI initiatives I see never make it past pilot stage. Root cause: no production owner at pilot launch, no transition funding, no Human Architect. The cure: design pilots for production from day one.
         </span>
       </div>
-
-      {/* Key Statistics */}
-      <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
-                <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
-                <p className="text-sm text-muted-foreground">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <NamedProof />
 
       {/* Main Content */}
       <section className="py-12 md:py-16">
@@ -205,7 +188,7 @@ export default function PilotItisPage() {
                 <li>A failure of the AI tool: the pilot proved the tool works</li>
                 <li>A budget problem: most stalled pilots had funding; they lacked an owner</li>
                 <li>A technical integration issue: integration is solvable with the right Human Architect</li>
-                <li>A unique problem: 67% of organizations hit this same pattern with the same cause</li>
+                <li>A unique problem: organizations keep hitting this same pattern with the same cause</li>
               </ul>
             </div>
           </BlurFade>
@@ -272,7 +255,7 @@ export default function PilotItisPage() {
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-06-14",
             "dateModified": "2026-06-14",
-            "description": "Pilot-itis is the disease where AI pilots succeed in isolation and never scale. 67% of AI initiatives never make it past pilot stage. The cure: design pilots for production from day one and name the Human Architect before launch.",
+            "description": "Pilot-itis is the disease where AI pilots succeed in isolation and never scale. Most AI initiatives I see never make it past pilot stage. The cure: design pilots for production from day one and name the Human Architect before launch.",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://thearmchairfuturist.com/concepts/pilot-itis"

@@ -9,6 +9,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
+import NamedProof from '@/components/concepts/NamedProof';
 import ConceptDeepDive from '@/components/concepts/ConceptDeepDive';
 import { CONCEPT_DEPTH } from '@/content/concept-depth';
 
@@ -57,11 +58,6 @@ const keyPoints = [
   }
 ];
 
-const statistics = [
-  { value: '72%', label: 'Cite workflow redesign as top barrier, not technology' },
-  { value: '67%', label: 'Pilot-only initiatives that never scale' },
-  { value: '14 weeks', label: 'Average time to 80% team adoption with proper ownership' },
-];
 
 const faqItems = [
   {
@@ -77,7 +73,7 @@ const faqItems = [
     "name": "Why do AI pilots fail to reach production?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Because nobody owns the outcome. 72% of stalled AI projects cite workflow redesign as the top barrier, and 67% of pilot-only initiatives never scale. The failure is structural, not technical."
+      "text": "Because nobody owns the outcome. 72% of stalled AI projects cite workflow redesign as the top barrier, and Pilot-only initiatives rarely scale. The failure is structural, not technical."
     }
   },
   {
@@ -160,24 +156,11 @@ export default function AccountabilityGapPage() {
         <span itemProp="description">
           The Accountability Gap is the space between AI outputs and business results. 
           It occurs when companies deploy AI without assigning ownership for outcomes. 
-          72% cite workflow redesign as the top barrier. 67% of pilot-only initiatives fail to scale. 
+          72% cite workflow redesign as the top barrier. pilot-only initiatives rarely scale. 
           The fix: assign a Human Architect to bridge AI outputs to business outcomes.
         </span>
       </div>
-
-      {/* Key Statistics */}
-      <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
-                <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
-                <p className="text-sm text-muted-foreground">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <NamedProof />
 
       {/* Main Content */}
       <section className="py-12 md:py-16">

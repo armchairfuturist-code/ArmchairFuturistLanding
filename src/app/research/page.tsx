@@ -8,16 +8,16 @@ import { CALENDAR_URL } from '@/lib/constants';
 import { ExternalLink, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'AI Adoption Research & Benchmarks (2022–2026) | The Armchair Futurist',
+  title: 'AI Adoption Field Notes | The Armchair Futurist',
   description:
-    'Original data from 40+ AI deployments: 67% pilot-only failure rate, 72% cite workflow redesign as top barrier, and 14 weeks average time to 80% adoption.',
+    'Field notes on why AI pilots stall, what owners actually need, and named client outcomes: Manny, Shannon, and Brenda.',
   alternates: {
     canonical: '/research',
   },
   openGraph: {
-    title: 'AI Adoption Research & Benchmarks (2022–2026)',
+    title: 'AI Adoption Field Notes',
     description:
-      'Empirical benchmarks from 40+ organizational AI deployments by Alex Myers (The Armchair Futurist).',
+      'Why pilots stall, who owns the outcome, and named client results instead of aggregate percentages.',
     url: '/research',
     siteName: 'The Armchair Futurist',
     images: ['/og-card.png'],
@@ -27,29 +27,29 @@ export const metadata: Metadata = {
 
 const benchmarks = [
   {
-    metric: '40+ AI systems deployed',
-    finding: 'Verified production systems shipped across consulting, SaaS, healthcare, e-commerce, and higher ed (2022–2026).',
-    source: '/case-studies',
-  },
-  {
-    metric: '67% pilot-only failure rate',
-    finding: 'Two-thirds of AI pilots succeed in isolation but never reach production because no single owner holds authority.',
+    metric: 'Pilots stall before production',
+    finding: 'Pilots succeed in isolation, then die at the handoff because no single owner holds authority. Name the owner before the pilot starts.',
     source: '/concepts/pilot-itis',
   },
   {
-    metric: '72% cite workflow redesign as top barrier',
-    finding: 'Stalled AI projects fail on process, incentives, and messy data, not model intelligence.',
+    metric: 'Workflow first, model second',
+    finding: 'Stalled projects fail on process, incentives, and messy data. The model is rarely the limiting factor.',
     source: '/concepts/accountability-gap',
   },
   {
-    metric: '14 weeks to 80% team adoption',
-    finding: 'Organizations that identify and support their top 5% Results Thinkers reach 80% voluntary adoption 3x faster.',
-    source: '/concepts/psychology-led-adoption',
+    metric: 'Manny approves outreach by phone',
+    finding: 'HubSpot cleaned up, outreach in his voice, approved from his phone. He runs the tools himself now.',
+    source: '/testimonials',
   },
   {
-    metric: '10–20 hours/week reclaimed',
-    finding: 'Average weekly time saved per operator when workflows are redesigned before automation.',
-    source: '/services',
+    metric: 'Shannon reports 10–20 hours back',
+    finding: 'Her reported result after workflow and training work, plus over $10,000 a year saved. Named, not averaged.',
+    source: '/testimonials',
+  },
+  {
+    metric: 'Brenda builds her own tools',
+    finding: 'From unsure what to ask for to coding her own productivity skills. Judgment transferred, not rented.',
+    source: '/testimonials',
   },
 ];
 
@@ -66,10 +66,10 @@ export default function ResearchPage() {
 
         <header className="mt-6 mb-10">
           <p className="font-mono text-sm  text-hp-electric mb-3">
-            Original research, 2022–2026
+            Field notes, named proof
           </p>
           <h1 className="font-heading text-display font-medium text-ink mb-4">
-            AI Adoption Benchmarks: Why 67% of Pilots Stall and How Teams Reach 80% Adoption
+            Why AI Pilots Stall, and What Named Clients Got Instead
           </h1>
           <LastUpdated date="2026-11-18" />
         </header>
@@ -82,27 +82,24 @@ export default function ResearchPage() {
             Quick Summary
           </p>
           <p className="text-ink text-base md:text-lg leading-relaxed">
-            Across 40+ AI deployments (2022–2026), <strong>67% of AI pilots never reach production</strong>{' '}
-            and <strong>72% of stalled projects</strong> lack a clear outcome owner. Teams that pair
-            workflow redesign with internal Results Thinkers reach <strong>80% adoption in 14 weeks</strong>{' '}
-            and reclaim <strong>10–20 hours per week</strong>.
+            Most pilots I see never reach production, and the reason is boring: nobody owns the outcome. I simplify AI for small business owners who don&apos;t have time to figure it out, with temporary keys while we build and permanent ownership when I leave. Manny approves outreach by phone. Shannon reports 10–20 hours a week back. Brenda builds her own tools.
           </p>
         </section>
 
         <section className="mb-12">
           <h2 className="font-heading text-2xl font-medium text-ink mb-4">
-            Key Benchmarks (2022–2026)
+            Patterns and named outcomes
           </h2>
           <div
             role="region"
-            aria-label="Key benchmarks, 2022 to 2026"
+            aria-label="Patterns and named outcomes"
             tabIndex={0}
             className="overflow-x-auto rounded-hp-xl border border-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric"
           >
             <table className="w-full text-left text-sm">
               <thead className="bg-surface text-ink">
                 <tr>
-                  <th className="p-3 font-medium">Benchmark</th>
+                  <th className="p-3 font-medium">Pattern</th>
                   <th className="p-3 font-medium">Observed Pattern</th>
                 </tr>
               </thead>
@@ -124,12 +121,10 @@ export default function ResearchPage() {
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
           <h2 className="font-heading text-2xl font-medium text-ink">
-            Methodology &amp; Field Observations
+            How I read this
           </h2>
           <p>
-            These figures come from 40+ hands-on consulting and implementation engagements led by
-            Alex Myers (The Armchair Futurist) between 2022 and 2026 across North America and Europe,
-            including management consulting, B2B SaaS, healthcare, e-commerce, and higher education.
+            No aggregate percentages here. Earlier versions of this page carried numbers I could not source cleanly, so they are gone. What stays is what named clients report and the patterns I keep seeing in owner-led businesses.
           </p>
           <p>
             Just as early factories bolted electric motors onto steam-era floor plans for decades

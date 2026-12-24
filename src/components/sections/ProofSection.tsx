@@ -96,9 +96,9 @@ export default function ProofSection() {
           <h3 className="font-display text-2xl leading-tight font-light text-lc-sky">Across the work</h3>
           <dl className="mt-6 grid gap-6 md:grid-cols-2 md:gap-8">
             <div>
-              <dt className="text-base text-lc-ink/85">AI systems deployed</dt>
-              <dd className="mt-2 font-display text-5xl leading-none font-light tabular-nums text-lc-light">40+</dd>
-              <dd className="mt-3 text-base leading-relaxed text-lc-ink/80">From response pipelines to meeting-to-action workflows.</dd>
+              <dt className="text-base text-lc-ink/85">Ownership</dt>
+              <dd className="mt-2 font-display text-5xl leading-none font-light tabular-nums text-lc-light">Yours</dd>
+              <dd className="mt-3 text-base leading-relaxed text-lc-ink/80">Temporary keys while we build. You keep the system, the docs, and the keys when I leave.</dd>
             </div>
             <div>
               <dt className="text-base text-lc-ink/85">Time to self-sufficiency</dt>

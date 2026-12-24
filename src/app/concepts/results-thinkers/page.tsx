@@ -8,6 +8,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
+import NamedProof from '@/components/concepts/NamedProof';
 import ConceptDeepDive from '@/components/concepts/ConceptDeepDive';
 import { CONCEPT_DEPTH } from '@/content/concept-depth';
 import LastUpdated from '@/components/ui/last-updated';
@@ -45,7 +46,7 @@ const keyPoints = [
   },
   {
     title: 'The Pattern',
-    content: 'In every AI deployment Alex has led (40+ as of 2026), the same pattern appears: a small subset of people adopt AI quickly, experiment without being asked, and find creative applications. These are Results Thinkers. They\'re not early adopters in the technology sense; they\'re outcome-obsessed in any context.'
+    content: 'In the AI deployments Alex has led, the same pattern appears: a small subset of people adopt AI quickly, experiment without being asked, and find creative applications. These are Results Thinkers. They\'re not early adopters in the technology sense; they\'re outcome-obsessed in any context.'
   },
   {
     title: 'The Opportunity',
@@ -57,11 +58,6 @@ const keyPoints = [
   }
 ];
 
-const statistics = [
-  { value: '5%', label: 'Of staff are natural Results Thinkers' },
-  { value: '3x', label: 'Faster adoption when change flows through Results Thinkers' },
-  { value: '15–20h', label: 'Weekly time savings for Results Thinkers after adoption' },
-];
 
 const traits = [
   { trait: 'Ask "What outcome do I need?"', not: 'Ask "What can AI do?"' },
@@ -151,20 +147,7 @@ export default function ResultsThinkersPage() {
           Psychology-Led Adoption identifies and equips these Results Thinkers to lead change.
         </span>
       </div>
-
-      {/* Key Statistics */}
-      <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
-                <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
-                <p className="text-sm text-muted-foreground">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <NamedProof />
 
       {/* Traits Table */}
       <section className="py-8 bg-background">

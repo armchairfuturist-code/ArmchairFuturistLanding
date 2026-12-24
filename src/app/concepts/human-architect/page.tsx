@@ -9,6 +9,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
+import NamedProof from '@/components/concepts/NamedProof';
 import ConceptDeepDive from '@/components/concepts/ConceptDeepDive';
 import { CONCEPT_DEPTH } from '@/content/concept-depth';
 
@@ -57,11 +58,6 @@ const keyPoints = [
   }
 ];
 
-const statistics = [
-  { value: '1 role', label: 'Required to close the Accountability Gap per AI investment' },
-  { value: '15–25%', label: 'Of one operator\'s time needed to make AI stick' },
-  { value: '6 months', label: 'Typical runway to embed the role before scaling' },
-];
 
 const faqItems = [
   {
@@ -170,20 +166,7 @@ export default function HumanArchitectPage() {
           The Human Architect is the role that bridges AI output and business outcome. Without it, AI investments stall in the Accountability Gap. Found through Psychology-Led Adoption profiling, set up with clear ownership, 15–25% protected time, and executive air cover. Six months is typical runway before scaling.
         </span>
       </div>
-
-      {/* Key Statistics */}
-      <section className="py-12 bg-background">
-        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {statistics.map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-hp-xl bg-card border border-border/60">
-                <p className="text-3xl md:text-4xl font-black text-primary mb-2">{stat.value}</p>
-                <p className="text-sm text-muted-foreground">{stat.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <NamedProof />
 
       {/* Main Content */}
       <section className="py-12 md:py-16">

@@ -113,7 +113,7 @@ export function QuickMethod() {
   return (
     <QuickSection id={SECTION_IDS.lastMile} title="Starting is boring, on purpose" split>
       <div className="quick-steps">
-        <p id="stats">I’ve deployed 40+ AI systems. The ones still running have a clear job and a human who knows when to step in. The rest were demos.</p>
+        <p id="stats">The systems still running are the ones clients own. have a clear job and a human who knows when to step in. The rest were demos.</p>
         <ol>
           <li><strong>Send one task.</strong> WhatsApp is fine, a call works too, and either way tell me what you tried before it broke.</li>
           <li><strong>We pick the smallest fix worth doing</strong> and agree how you'll know it worked, before anyone writes a six-month roadmap.</li>

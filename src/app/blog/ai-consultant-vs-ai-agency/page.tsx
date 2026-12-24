@@ -152,7 +152,7 @@ export default function AiConsultantVsAgencyPage() {
             incentive for both of us.
           </p>
           <p>
-            Across 40+ deployments, I keep finding the same waste. Teams pay frontier-model
+            Across client deployments, I keep finding the same waste. Teams pay frontier-model
             prices for simple tasks. Automations run on messy folders nobody has cleaned up
             since 2019. Fix the foundation first (plan on a strong model, route the execution
             to fast, cheap ones) and you&apos;ll usually see results in 4–6 weeks, with no

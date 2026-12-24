@@ -26,7 +26,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What qualifications do you have?",
     answer:
-      "I hold six certifications: Certified Futurist and Long-Term Analyst (FLTA), Certified Change Management Professional (CCMP), GenAI Academy Expert, Certified Enterprise Blockchain Professional (CEBP), Professional Scrum Master (PSM), and Professional Agile Leadership (PAL). I've deployed 40+ AI systems. My organizational work uses data-driven team profiling; my change management is certified CCMP.",
+      "I hold six certifications: Certified Futurist and Long-Term Analyst (FLTA), Certified Change Management Professional (CCMP), GenAI Academy Expert, Certified Enterprise Blockchain Professional (CEBP), Professional Scrum Master (PSM), and Professional Agile Leadership (PAL). I build AI systems clients own and run without me. My organizational work uses data-driven team profiling; my change management is certified CCMP.",
     hasLink: true,
     linkText: "Full bio & certifications →",
     linkHref: "/about",

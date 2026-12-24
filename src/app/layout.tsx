@@ -20,7 +20,7 @@ const siteUrl = "https://thearmchairfuturist.com";
 
 const title = "The Armchair Futurist | AI literacy & implementation";
 const description =
-  "Alex Myers, consultant in AI Technical Literacy and Workflow Strategy. 40+ AI systems deployed. 1:1 coaching that makes you self-sufficient in 8–10 weeks.";
+  "Alex Myers, consultant in AI Technical Literacy and Workflow Strategy. Clients own the systems we build. 1:1 coaching that makes you self-sufficient in 8–10 weeks.";
 
 // The link preview leads with the hero, not the SEO title: a card that repeats
 // the H1 reads as one idea, where a tagline under a different headline reads as
