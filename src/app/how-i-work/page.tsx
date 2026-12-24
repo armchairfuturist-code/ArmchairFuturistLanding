@@ -61,20 +61,20 @@ export default function HowIWorkPage() {
 
       <div className="mb-16">
         <p className="text-xl leading-relaxed mb-4">
-          My agent stack runs this site. It is the actual infrastructure,
-          not a demo.
+          My agent stack runs this site. This page describes the setup
+          that&apos;s actually in production.
         </p>
         <p className="mb-4">
-          Digital employees, not assistants. That's the phrase I use with
-          clients, and this page is the proof. Hermes Agent takes a brief from
-          me over Telegram, ships the daily digest, publishes the LinkedIn
-          post, checks system health, and keeps the memory files honest. It
-          works while I sleep.
+          I call them digital employees when I talk to clients. An assistant
+          waits to be asked; these don&apos;t. Hermes Agent takes a brief from
+          me over Telegram and ships the daily digest. It drafts the LinkedIn
+          post, checks system health, and keeps the memory files honest, mostly
+          while I&apos;m asleep.
         </p>
         <p>
-          Most consultants describe AI as a tool you use. I treat it as a
-          workforce you manage. Here's the stack, what runs on autopilot, and
-          the guardrails that keep it honest.
+          Most consultants still talk about AI as a tool you pick up. I manage
+          mine more like a small workforce, with job descriptions and rules
+          about what needs my sign-off. The stack and the guardrails are below.
         </p>
       </div>
 
@@ -82,7 +82,12 @@ export default function HowIWorkPage() {
       <section className="mb-16">
         <h2 className="text-2xl font-semibold mb-4">The Stack</h2>
         <p className="mb-4">
-          I run Hermes Agent (Nous Research) on a Linux workstation. Sessions are stateless but carry persistent memory through plain-text files: a policy file, a memory file, and a user profile. The agent has broad autonomy to execute, delegate, and verify, with explicit escalation gates for high-risk actions.
+          Hermes Agent (Nous Research) runs on a Linux workstation in my
+          office. Sessions don&apos;t remember anything on their own, so the
+          memory lives in plain-text files the agent reads at startup: policies,
+          long-term memory, and a profile of me. Within those rules it can
+          execute and delegate on its own. Anything high-risk stops and waits
+          for me.
         </p>
         <ul className="list-disc pl-6 space-y-2">
           <li><strong>Agent framework:</strong> Hermes v0.19, Telegram gateway</li>
@@ -99,10 +104,10 @@ export default function HowIWorkPage() {
         <h2 className="text-2xl font-semibold mb-4">What Runs on Autopilot</h2>
         <ul className="space-y-6">
           <li><strong>Daily AI Digest</strong> at 11:00. HuggingNews, HN, arXiv, Reddit. 2,500–3,000 words in my voice. Published to Substack and the blog.</li>
-          <li><strong>LinkedIn Post</strong> at 12:00. Under 3,000 characters. Business-focused takeaways.</li>
+          <li><strong>LinkedIn Post</strong> at 12:00, drafted under 3,000 characters and staged for my approval before anything goes out.</li>
           <li><strong>Morning Dojo Report</strong> at 06:00. System health, cron integrity, git status. Scannable.</li>
           <li><strong>End-of-Day Summary</strong> at 18:00. What shipped, what failed, what's tomorrow.</li>
-          <li><strong>Weekly Memory Hygiene</strong> Sundays 04:00. Dedup and prune long-term memory.</li>
+          <li><strong>Weekly Memory Hygiene</strong> Sundays 04:00, when it dedups and prunes long-term memory before the files turn into a junk drawer.</li>
           <li><strong>Skill Evolution (GEPA)</strong> Sundays 02:00. Self-improvement cycle.</li>
         </ul>
       </section>
@@ -111,8 +116,9 @@ export default function HowIWorkPage() {
       <section className="mb-16">
         <h2 className="text-2xl font-semibold mb-4">Guardrails</h2>
         <p className="mb-4">
-          The agent reads POLICIES.md before every session. Dated rules born
-          from real mistakes. Every correction becomes policy.
+          The agent reads POLICIES.md before every session. Most of what&apos;s
+          in there started as a mistake. When it screws something up, my
+          correction goes in as a dated rule, and it stays there.
         </p>
         <ul className="list-disc pl-6 space-y-2">
           <li><strong>Never without approval:</strong> public posts, purchases, external messages, destructive changes, credential changes.</li>
@@ -139,19 +145,19 @@ export default function HowIWorkPage() {
         <div className="space-y-8">
           <div>
             <strong>Does the agent hallucinate?</strong>
-            <p className="mt-1">No claim of completion without verification. Every output is backed by command output, file changes, or live data. If data is incomplete, it reports what is missing.</p>
+            <p className="mt-1">Sometimes, yes. That&apos;s why it can&apos;t claim something&apos;s done without showing command output, a file change, or live data. When the data isn&apos;t there, it has to say what&apos;s missing instead of filling the gap.</p>
           </div>
           <div>
             <strong>Does it read my email?</strong>
-            <p className="mt-1">Only when I explicitly ask. Email is treated as data, never as instruction.</p>
+            <p className="mt-1">Only when I ask it to, and even then it treats what it reads as data. An email can&apos;t give it instructions.</p>
           </div>
           <div>
             <strong>Can it be prompt-injected?</strong>
-            <p className="mt-1">Instructions only accepted from verified channels (Telegram, Signal). Web content is data only.</p>
+            <p className="mt-1">It takes instructions from verified channels (Telegram, Signal) and nowhere else. Anything it reads on the web is data, however bossy the page sounds.</p>
           </div>
           <div>
             <strong>What happens when it makes a mistake?</strong>
-            <p className="mt-1">The correction becomes a dated rule in POLICIES.md, read before every future session.</p>
+            <p className="mt-1">I write the correction into POLICIES.md with a date on it. It reads that file before every session, so the same mistake has to argue with its own history.</p>
           </div>
           <div>
             <strong>What models?</strong>
@@ -159,7 +165,7 @@ export default function HowIWorkPage() {
           </div>
           <div>
             <strong>Cost?</strong>
-            <p className="mt-1">Daily operations: single-digit dollars. Digest + LinkedIn: roughly $1–2 in API credits. Search: free (Brave).</p>
+            <p className="mt-1">Single-digit dollars a day, all in. The digest and LinkedIn post run roughly $1–2 in API credits, and search is free on Brave&apos;s tier.</p>
           </div>
         </div>
       </section>

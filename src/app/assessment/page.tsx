@@ -37,16 +37,16 @@ export default function AssessmentPage() {
 
           <BlurFade inView delay={0.3}>
             <p className="text-lg text-foreground/70 font-sans leading-relaxed mb-4 max-w-xl mx-auto">
-              10 honest questions. 3 minutes. A personalized diagnosis of where
-              you stand and what to do next.
+              Ten questions, about 3 minutes. You&apos;ll get a diagnosis of
+              where you stand, plus what I&apos;d do next if I were you.
             </p>
           </BlurFade>
 
           <BlurFade inView delay={0.35}>
             <p className="text-base text-charcoal font-sans mb-8 max-w-lg mx-auto">
-              No trick questions, no sales pitch baked into the scoring. A
-              clear read on your AI clarity, readiness, and urgency, with a
-              recommendation that matches where you are.
+              There are no trick questions, and the scoring isn&apos;t rigged to
+              sell you something. It reads your clarity and readiness, weighs
+              what waiting is costing you, and recommends a next step that fits.
             </p>
           </BlurFade>
 
@@ -70,21 +70,23 @@ export default function AssessmentPage() {
           <BlurFade inView delay={0.65}>
             <div className="mt-12 max-w-xl mx-auto text-left text-sm text-charcoal leading-relaxed space-y-3">
               <p>
-                The assessment scores three things. Clarity is how well you can
-                describe what AI should change in your own work. Readiness is
-                whether the people and the data around you can carry that change.
-                Urgency is what the delay costs you each month you wait.
+                It scores clarity first: can you say, in plain words, what AI
+                should change in your work? Then readiness, which is about the
+                people and data around you and whether they can carry that
+                change. Urgency comes last, and it&apos;s simply what another
+                month of delay costs.
               </p>
               <p>
-                Most people arrive overconfident on one axis and blind on another,
-                which is why tool purchases stall six weeks after the invoice. The
-                ten questions are written to separate those axes instead of
-                blending them into one flattering number.
+                Most people are overconfident on one of those and blind on
+                another. That mismatch is usually why a tool purchase stalls six
+                weeks after the invoice arrives. So the questions keep the axes
+                separate instead of blending them into one flattering number.
               </p>
               <p>
-                You get a profile, the weak axis named in plain words, and one next
-                step sized to it. Every result is one of four profiles, and you can
-                read all four before you start.
+                At the end you get one of four profiles. It names your weak
+                axis in plain words and sizes the next step to it. You can read
+                all four profiles before you start, if you&apos;d rather know
+                where you might land.
               </p>
             </div>
           </BlurFade>

@@ -16,14 +16,14 @@ describe("Quick Read", () => {
   });
 
   it("names all three audiences in the fit filter", () => {
-    expect(QUICK_FAQ[0][1]).toContain("Executives, entrepreneurs, and small business owners");
+    expect(QUICK_FAQ[0][1]).toContain("Small business owners, mostly, plus executives and entrepreneurs");
   });
 
   it("sends readers from the homepage proof to the testimonials page", () => {
     render(<QuickProof />);
     expect(screen.getByRole("link", { name: "Read more client reviews" })).toHaveAttribute("href", "/testimonials");
-    expect(screen.getByRole("heading", { name: "Shannon reports $10,000 a year saved and 10–20 hours a week back" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Brenda went from unsure where to start to building her own AI tools" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Shannon: $10,000 a year saved, 10–20 hours a week back" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Brenda, four months later: building her own AI tools" })).toBeInTheDocument();
     const reviewLinks = screen.getAllByRole("link", { name: "Read the full review" });
     expect(reviewLinks.map((link) => link.getAttribute("href"))).toEqual([
       "/testimonials#manny-toribio", "/testimonials#shannon-myers", "/testimonials#brenda-fonseca",

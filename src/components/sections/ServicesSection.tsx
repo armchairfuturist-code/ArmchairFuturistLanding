@@ -49,17 +49,17 @@ export default function ServicesSection() {
             </div>
             <div className="md:col-span-5 md:text-right">
               <p className="text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed">
-                I simplify AI for small business owners who don&rsquo;t have time to figure it out. Your competitors&rsquo; agents are already working. Yours are still chatting. I close that deployment gap: agent teams with guardrails, evals, and a permission list, handed over so you run them without me.
+                I simplify AI for small business owners who don&rsquo;t have time to figure it out. In practice that means agent teams working inside your business, on a permission list you approved, with checks on the output and guardrails that hold when I&rsquo;m not in the room, all handed over so you run them yourself. Plenty of your competitors already have some version of this running.
               </p>
               <p className="mt-2 text-sm text-lc-ink/60 font-sans leading-relaxed">
-                Process before AI. Judgment after AI. Guardrails before autonomy.
+                Process first, then judgment about what the output means. Autonomy comes last, if it earns it.
               </p>
               <p className="mt-4 text-base text-lc-ink/85 font-sans leading-relaxed">
-                Most owners tried ChatGPT or Claude and stalled, because they automated a
-                broken process and only made the mess faster. We audit the process first, cut
-                the steps that shouldn&rsquo;t exist, then build what&rsquo;s left into an
-                agent department you own. Audit and cut are 80% of the work. You have to earn
-                the right to build.
+                Most owners I meet tried ChatGPT or Claude, got a faster version of a broken
+                process, and stalled there (automating a mess just gives you the mess sooner).
+                So we look at the process before any building starts, cut the steps that
+                shouldn&rsquo;t exist, and what&rsquo;s left becomes an agent department you
+                own. About 80% of the work is that auditing and cutting.
               </p>
             </div>
           </div>
@@ -167,8 +167,8 @@ export default function ServicesSection() {
 
                 <BlurFade inView>
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
-            <h3 className="font-display text-2xl font-light text-lc-light mb-2">The expansion menu, plainly priced</h3>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-6">One leak at a time, fixed price after a fit call, temporary keys, permanent ownership.</p>
+            <h3 className="font-display text-2xl font-light text-lc-light mb-2">Extra builds, priced up front</h3>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-6">Pick one leak. We agree a fixed price on a fit call before anything starts, I work with temporary keys, and ownership stays with you.</p>
             <ul className="space-y-2 mb-6">
               {EXPANSION_MENU.map((item) => (
                 <li key={item.name} className="flex flex-wrap justify-between gap-x-6 text-base text-lc-ink/90 font-sans border-b border-lc-stroke/20 pb-2">
@@ -186,9 +186,9 @@ export default function ServicesSection() {
 <BlurFade inView>
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
             <h3 className="font-display text-2xl font-light text-lc-light mb-4">Temporary keys, permanent ownership.</h3>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">To fix a workflow inside your business, I need access to the systems it runs on. That is the honest part nobody puts on the sales page. So: a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything I built. I keep no copy of your data after handover. At exit we remove my access and rotate keys together.</p>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">What stays with you is everything: the repo, the configs, the keys, the runbook, and the judgment to run the ship without me standing on the deck. I&rsquo;ll still be useful when this month&rsquo;s tool isn&rsquo;t the point. So will you.</p>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Certainty comes from the structure, not from a guarantee I cannot honestly make: scope and price fixed before we start, exit criteria agreed up front, and if it is not a fit, the free 15-minute call says so before money moves.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Fixing a workflow means getting inside the systems it runs on, and I&rsquo;d rather say that plainly than bury it under a sales page. You give me a named account (never a shared password), scoped to the least access the job needs, time-boxed, and revocable by you at any moment without breaking what I built. I keep no copy of your data after handover. When we finish, we remove my access and rotate the keys together.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Everything stays on your side of the fence: the repo, the configs, the keys, a runbook your team can actually follow. The judgment transfers too, because that&rsquo;s the part that still works when this month&rsquo;s tool gets replaced.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">I won&rsquo;t guarantee outcomes I don&rsquo;t control. What I can fix in advance is the scope, the price, and what &ldquo;done&rdquo; means, and if the free 15-minute call shows we&rsquo;re a bad fit, you&rsquo;ll hear that before any money moves.</p>
             <p className="text-sm text-lc-ink/75 font-sans mb-6">Maria, a client in Braga: &quot;taught us to run the tools ourselves. He is helping us not to depend on him in the future.&quot;</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
               <Link href="/custom-ai-provisioning" className="text-lc-sky hover:underline">How a build runs</Link>
@@ -220,16 +220,16 @@ export default function ServicesSection() {
         <BlurFade inView>
           <div className="mx-auto mt-14 max-w-2xl space-y-4 text-center">
             <p className="text-base text-lc-ink/80 font-sans">
-              Not sure where to start? The{" "}
+              Not sure where to start? Start with the{" "}
               <Link href="/audit" className="font-mono text-lc-sky hover:underline">audit</Link>
-              {" "}ranks it before you commit to building anything. Or browse the{" "}
+              {" "}, it ranks the options before you commit to building anything. Or browse the{" "}
               <Link href="/services" className="font-mono text-lc-sky hover:underline">
                 build catalog
               </Link>
-              : data, revenue ops, visibility, front-line help.
+               if you already know the leak is in your data, your revenue ops, your visibility, or the front line.
             </p>
             <p className="text-base text-lc-ink/80 font-sans">
-              I also run roundtables and strategy sessions.{" "}
+              I also run roundtables and strategy sessions, for teams who want the argument in the room rather than in a deck.{" "}
               <a
                 href="/speaking"
                 className="font-mono text-lc-sky hover:underline underline-offset-4"

@@ -14,7 +14,7 @@ import Sources from '@/components/concepts/Sources';
 export const metadata: Metadata = {
   title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
   description:
-    'Personal AI agents are available to everyone. The remaining gap is mental models: what the tool remembers, what it costs, and what it is allowed to touch.',
+    'Personal AI agents are available to everyone now. What people are missing is a mental model of the tool: its memory, its price tag, and what it should be allowed to touch.',
   alternates: {
     canonical: '/concepts/the-last-mile',
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     images: ['/og-card.png'],
     title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
     description:
-      'The agents arrived. The mental models did not. Why capable people get little from AI and conclude it does not work for them.',
+      'The agents arrived, but most people still can\'t picture what the tool is doing. That\'s why capable people get so little from AI.',
     url: '/concepts/the-last-mile',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
     description:
-      'Access to AI stopped being the hard part. Directing it well did not.',
+      'Getting access to AI is easy now. Directing it well is where people get stuck.',
   },
 };
 
@@ -39,7 +39,7 @@ const relatedConcepts = [
   {
     title: 'The Install Trap',
     href: '/concepts/the-install-trap',
-    description: 'Why having an agent running is not the same as getting a return',
+    description: 'Your agent runs. So why hasn\'t it paid for itself yet?',
   },
   {
     title: 'The Accountability Gap',
@@ -78,7 +78,7 @@ const assumptions = [
     assume: 'The chat remembers everything',
     truth:
       'Context is finite and degrades as it fills. Across 18 models, accuracy fell as inputs grew, and needle-in-haystack tests overstate what long context really does.',
-    action: 'Restate your constraints near the end, and split work that will not fit.',
+    action: 'Restate your constraints near the end, and split anything that won\'t fit.',
   },
   {
     assume: 'One model for every job',
@@ -90,7 +90,7 @@ const assumptions = [
     assume: 'More thinking is always better',
     truth:
       '16,000 reasoning tokens cost 32x more than 500. Stopping near 6,000 cut compute by half for about 6% accuracy loss.',
-    action: 'Match reasoning effort to the task. Sizing that is a skill, not a setting.',
+    action: 'Match reasoning effort to the task. You learn the sizing by watching where it wastes time.',
   },
   {
     assume: 'More agents, more throughput',
@@ -101,7 +101,7 @@ const assumptions = [
   {
     assume: 'Desktop and web chat are the same tool',
     truth:
-      'Local steps, the built-in browser and the Agent SDK are desktop or CLI only. Web chat cannot see your files.',
+      'Local steps, the built-in browser and the Agent SDK only exist on desktop or CLI. Web chat can\'t see your files at all.',
     action:
       'Do the work in the harness that can touch the work. Web chat is for questions.',
   },
@@ -110,7 +110,7 @@ const assumptions = [
     truth:
       'One GraphQL mutation deleted a production database and every backup in nine seconds. Only 5% of tech leaders are confident they can see what runs in production.',
     action:
-      'Set permissions and sandboxing before you grant autonomy, not after.',
+      'Set permissions and sandboxing first. Grant autonomy after, once you\'ve seen what it can reach.',
   },
 ];
 
@@ -188,7 +188,7 @@ const faqItems = [
     "name": "What is the last mile in AI adoption?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The last mile is the distance between an agent that can do almost anything and a person who has a mental model of what it actually does. Access stopped being the barrier in 2026. Section found 97% of workers still use AI poorly or not at all, and only 2% of 4,500 logged use cases were advanced. The gap is models of the tool, not access to it."
+      "text": "The last mile is the distance between an agent that can do almost anything and a person who can picture what it actually does. Access stopped being the barrier in 2026: Section found 97% of workers still use AI poorly or not at all, and only 2% of 4,500 logged use cases were advanced. People have the tool. What they don't have is a model of it."
     }
   },
   {
@@ -196,7 +196,7 @@ const faqItems = [
     "name": "What is last mile AI?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The last mile in AI is not access to a model. It is the distance between a tool that can do almost anything and a person with a mental model of what it actually does, what it costs, and what it is allowed to touch."
+      "text": "Last mile AI is about the distance between a tool that can do almost anything and the person directing it. You need a working picture of what it does and what it costs, and you need to decide what it's allowed to touch. Access to a model is the easy part now."
     }
   },
   {
@@ -204,7 +204,7 @@ const faqItems = [
     "name": "Why do capable people get so little from AI tools?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The interface hides the work. People do not know that context is finite, that models differ in price by more than 30,000 times, that reasoning effort has a cost curve, or that a desktop harness can touch files a web chat cannot see. So they rewrite the same request, get plausible but wrong output, and conclude the tool does not work. Workday found a third of users lose at least half their time savings to rework."
+      "text": "The interface hides the work, so people guess. They don't know context is finite. They don't know model prices differ by more than 30,000 times, or that a desktop harness can touch files a web chat can't see. So they rewrite the same request, get output that sounds right and isn't, and conclude the tool doesn't work for them. Workday found a third of users lose at least half their time savings to rework."
     }
   },
   {
@@ -212,7 +212,7 @@ const faqItems = [
     "name": "What mental models do I need to use agents well?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Six cover most of it: context is finite and degrades as it fills; models are priced and capable across a huge range, so routing matters; reasoning effort costs, and sizing it is a skill; parallel agents multiply tokens and conflict, so writes stay single-threaded; desktop harnesses do things web chat cannot; and permissions come before autonomy. None of these are programming skills. They are literacy, and they are trainable in weeks, not years."
+      "text": "Six cover most of it. Context is finite and degrades as it fills. Models vary wildly in price and capability, so routing matters. Reasoning effort costs money, and sizing it takes practice. Parallel agents multiply tokens and step on each other, so writes stay single-threaded. Desktop harnesses do things web chat can't. And permissions come before autonomy. None of that is programming. It's literacy, and most people pick it up in weeks."
     }
   }
 ];
@@ -248,9 +248,9 @@ export default function TheLastMilePage() {
                 The Last Mile
               </h1>
               <p className="text-xl md:text-2xl text-foreground/80 font-sans leading-relaxed mb-8 max-w-2xl">
-                The last mile in AI is not access to a model. It is the distance between a tool
-                that can do almost anything and a person with a mental model of what it actually
-                does, what it costs, and what it is allowed to touch.
+                Everyone can get an AI agent now. The hard part is the distance between a tool
+                that can do almost anything and a person who can picture what it&apos;s actually
+                doing, roughly what it costs, and what it should be allowed to touch.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button asChild size="lg">
@@ -272,7 +272,7 @@ export default function TheLastMilePage() {
               />
               <p className="mt-3 text-sm text-muted-foreground">
                 Alex Myers. I build these systems with individuals and small
-                teams, and this page is what I keep having to explain.
+                teams. This page is the explanation I keep giving, written down.
               </p>
             </BlurFade>
           </div>
@@ -327,10 +327,10 @@ export default function TheLastMilePage() {
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="max-w-xl space-y-6 text-base leading-relaxed text-foreground/85">
             <p>
-              I work with individuals and small teams, and the pattern is the
-              same at every skill level. The tools are not the problem, and
-              access is not the problem. What is missing is a mental model of
-              what the machine in front of you actually does.
+              I work with individuals and small teams, and I see the same
+              pattern at every skill level. The tools work. Access is easy.
+              What&apos;s missing is a mental model of what the machine in
+              front of you is actually doing when you ask it for something.
             </p>
 
             <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
@@ -345,26 +345,32 @@ export default function TheLastMilePage() {
             </p>
             <p>
               Google and Ipsos measured the same gap from the other side a month
-              later: 40% of employees use AI at work, 5% are fluent, and 14%
-              were offered training. Workday found in October that only 38% of
-              workers can explain what an AI agent is, and that a third of users
-              lose at least half of the time AI saves them to rework. Rework is
-              what a missing mental model costs, measured in hours.
+              later. 40% of employees use AI at work, but only 5% are fluent,
+              and just 14% were offered any training. Workday found in October
+              that only 38% of workers can explain what an AI agent is. A third
+              of users lose at least half the time AI saves them to rework,
+              which is what a missing mental model costs when you measure it in
+              hours.
             </p>
             <p>
-              This is not a prompting-skill problem. Researchers reviewed 102
+              Prompting tips don&apos;t fix this. Researchers reviewed 102
               commercial agents and ran a 31-person study of Operator and Manus,
-              and reported capabilities misaligned with user mental models. You
-              cannot delegate work to a system you cannot picture.
+              and found the capabilities misaligned with what users pictured the
+              tools doing. It&apos;s hard to delegate to a system you can&apos;t
+              picture. Mostly, people just stop delegating.
             </p>
 
             <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
               Last mile difficulties for AI adoption
             </h2>
             <p>
-              Context fills and degrades. Model prices vary wildly. Reasoning effort costs
-              money. Parallel agents conflict. Web chat cannot touch your files. Permissions get
-              set after autonomy, if at all. None of these is a prompting problem.
+              Context fills up and quietly degrades while you&apos;re still
+              typing into it. Model prices vary so wildly that routing a job to
+              the wrong one can cost a hundred times more than it should.
+              Reasoning effort bills you by the thought. Parallel agents step
+              on each other&apos;s work, web chat can&apos;t touch your files,
+              and permissions usually get set after autonomy, if they get set
+              at all. Better prompts fix none of that.
             </p>
 
             <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
@@ -372,8 +378,8 @@ export default function TheLastMilePage() {
             </h2>
             <p>
               Almost every failure I see in client work starts as one of these.
-              None of them shows up in the interface, which is why rephrasing a
-              request never fixes them.
+              The interface hides all six, which is why rephrasing the request
+              (the thing everyone tries first) never fixes them.
             </p>
             <BlurFade inView>
               <div
@@ -428,18 +434,18 @@ export default function TheLastMilePage() {
             </p>
             <p>
               That exchange is the whole problem in miniature. She had to know
-              what the output was for, and no model could supply that for her.
-              The six assumptions above are the same thing at a different scale:
-              each one is a fact about the tool you have to hold in your head
-              before you can ask it for anything well.
+              what the output was for. No model could supply that part for her,
+              and the six assumptions above work the same way: each is a fact
+              about the tool you have to hold in your head before you can ask it
+              for anything well.
             </p>
             <p>
-              For a one-person shop or a small team this is cheap to fix and
-              expensive to skip. Literacy takes ongoing attention, since the
-              tools move under you. The
-              people I see get value are not the ones with the best access. They
-              are the ones who can say what the model is doing, roughly what it
-              costs, and what it is allowed to touch.
+              For a one-person shop or a small team, fixing this costs far less
+              than skipping it. It does take ongoing attention, because the
+              tools keep moving under you. But the people I see getting value
+              rarely have better access than anyone else. They can just say what
+              the model is doing, roughly what it costs, and what it&apos;s
+              allowed to touch.
             </p>
           </div>
           <Sources items={sources} />
@@ -482,11 +488,12 @@ export default function TheLastMilePage() {
               Stuck at the last mile?
             </h2>
             <p className="text-lg text-foreground/80 mb-4">
-              You do not need another tool. (You probably have a drawer full already.)
+              You don&apos;t need another tool. You probably have a drawer full already.
             </p>
             <p className="text-lg text-foreground/80 mb-4">
-              You need someone to look at your actual week and say: automate this,
-              buy that, leave the rest alone.
+              What helps is someone looking at your actual week with you and
+              sorting it out loud. Automate this. Buy that. Leave the rest
+              alone, it&apos;s fine.
             </p>
             <p className="text-lg text-foreground/80 mb-4">
               That is the{' '}
@@ -496,7 +503,7 @@ export default function TheLastMilePage() {
               : $497, no system access needed, fixes ranked by payback.
             </p>
             <p className="text-lg text-foreground/80 mb-8">
-              Want me in the work monthly instead?{' '}
+              Rather have me in the work monthly?{' '}
               <Link href="/done-with-you" className="underline">
                 Done-with-you
               </Link>{' '}

@@ -13,13 +13,13 @@ const siteUrl = 'https://thearmchairfuturist.com';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'About Alex Myers | AI Consultant & Instructor',
-  description: 'Alex Myers is an AI consultant who teaches you to design, launch, and sell your own AI services. 6 certifications and 40+ AI systems deployed.',
+  description: 'Alex Myers is an AI consultant in Portugal who teaches small business owners to build AI services they can run themselves. 6 certifications and 40+ AI systems deployed.',
   alternates: {
     canonical: '/about',
   },
   openGraph: {
     title: 'About Alex Myers - AI Guide',
-    description: 'Alex Myers is an AI guide who teaches you to design, launch, and sell your own AI-powered services. Certified Futurist with 40+ AI systems deployed.',
+    description: 'I\'m Alex Myers, a Certified Futurist and AI guide. I teach owners to build AI-powered services they own outright. 40+ AI systems deployed.',
     url: '/about',
     siteName: 'The Armchair Futurist',
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'About Alex Myers',
-    description: 'AI guide who teaches you to design, launch, and sell your own AI-powered services.',
+    description: 'AI guide in Portugal. I teach small business owners to build AI services they can actually run without me.',
     images: ['/alexheadshot-nobg.png'],
   },
 };
@@ -118,7 +118,7 @@ const inTheRoom = [
   {
     src: "/marketing1.webp",
     alt: "Alex working with a group on AI strategy",
-    caption: "Group strategy session: ending in a decision, not a deck",
+    caption: "Group strategy session: we left with a decision",
   },
 ];
 
@@ -149,7 +149,7 @@ export default function AboutPage() {
                   AI Guide
                 </h1>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-6">
-                  Alex Myers teaches you to design, launch, and sell your own AI-powered services. No dependency. No retainer. The understanding runs deep enough that you never need another expert.
+                  I&apos;m Alex Myers. I teach you to build AI-powered services you own and can sell, and I set them up so you don&apos;t need me (or a retainer) to keep them running.
                 </p>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-8">
                   Certified Futurist &amp; AI Guide with <strong className="text-primary">6 professional certifications</strong> and <strong className="text-primary">40+ AI systems deployed</strong>. Based in <strong className="text-primary">Portugal</strong>, serving clients <strong className="text-primary">worldwide</strong>.
@@ -207,7 +207,7 @@ export default function AboutPage() {
                 Professional Certifications
               </h2>
               <p className="text-lg text-foreground/80 font-sans max-w-2xl mx-auto">
-                Six professional certifications spanning futures thinking, change management, AI implementation, and agile leadership.
+                Six of them, covering futures thinking and change management on one side and generative AI on the other. The cards say which is which.
               </p>
             </div>
           </BlurFade>
@@ -264,7 +264,7 @@ export default function AboutPage() {
               </h2>
             </div>
             <p className="text-charcoal md:col-span-5 md:text-right">
-              Workshops, strategy sessions, and build sprints are the work. This is what it looks like.
+              Most of my work happens in rooms like these. Workshops, mostly. Sometimes it&apos;s one client, one table, and a workflow that&apos;s been stuck for months.
             </p>
           </div>
 
@@ -281,13 +281,15 @@ export default function AboutPage() {
             <div className="grid items-start gap-10 md:grid-cols-12">
               <div className="md:col-span-6">
                 <h2 className="font-display text-3xl font-medium text-ink md:text-4xl">
-                  Certified across futures, change, and generative AI.
+                  The certifications, briefly.
                 </h2>
                 <p className="mt-5 text-base leading-relaxed text-charcoal md:text-lg">
-                  Six certifications, including Certified Futurist (FLTA), Change
-                  Management Professional (CCMP), and GenAI Academy Expert. 40+ AI
-                  systems in production since. The practice opened in 2024 and has
-                  run on one rule since: you leave able to do the work without me.
+                  I hold six certifications. The ones that matter most here are
+                  Certified Futurist (FLTA) and Change Management Professional
+                  (CCMP); GenAI Academy Expert is the third I lean on weekly.
+                  40+ AI systems have gone into production since I opened the
+                  practice in 2024, and the rule hasn&apos;t changed: you leave
+                  able to do the work without me.
                 </p>
               </div>
 
@@ -308,8 +310,8 @@ export default function AboutPage() {
                       />
                     </span>
                     <span className="mt-1 block text-sm leading-relaxed text-charcoal">
-                      Client wins, objections, and the messy middle of adoption: posted
-                      as they happen, not polished into case studies.
+                      What clients are actually doing with this stuff, posted
+                      while it&apos;s still messy.
                     </span>
                   </span>
                 </a>
@@ -350,9 +352,10 @@ export default function AboutPage() {
                 A free 15-minute call about where AI fits in your work.
               </p>
               <p className="text-sm text-charcoal mb-6 max-w-xl mx-auto">
-                Or read first: <a href="/speaking" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">how I run executive roundtables</a>,
-                the <a href="/glossary" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">glossary of the terms I use</a>,
-                and <a href="/case-studies" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">what the work shipped</a>.
+                Or read first: <a href="/speaking" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">how I run executive roundtables</a>.
+                There&apos;s a <a href="/glossary" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">glossary</a> if
+                the terms get in the way, and <a href="/case-studies" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">what the work shipped</a> if
+                you&apos;d rather see outcomes.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <BookCallButton

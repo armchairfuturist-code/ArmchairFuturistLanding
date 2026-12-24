@@ -39,14 +39,14 @@ export const SERVICE_PATHS: ServicePath[] = [
     title: "We Do It Together",
     kicker: "Judgment you keep, not tool tricks that expire",
     description:
-      "We work on the live work already on your desk. You learn the current tools, yes, but what you keep is the judgment to evaluate the next ones: what to automate, what to approve, what to never hand over. Session packs build that judgment. Done-with-you turns it into a business that runs without me in the room.",
+      "We work on what's already on your desk. Tools change monthly. What you keep is judgment: what to automate, what to approve, what never to hand over. Packs build that judgment. Done-with-you turns it into a department your team runs without me.",
     tiers: [
       {
         name: SERVICES_PRICING.roadmapAudit.name,
         priceKey: "roadmapAudit",
         tag: "Agent Permission Audit",
         description:
-          "What your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Then the ranked roadmap: what to automate, buy, build, or leave alone. 90 minutes on your actual workflows. Add the first fix and workflow number one goes live with me, credited toward going monthly.",
+          "See what your agents can touch, what's revocable and logged, and where a literal-minded agent does damage. Then get the ranked roadmap: automate, buy, build, or leave alone. 90 minutes on your actual workflows. Add the first fix and workflow #1 goes live with me, credited toward monthly.",
         features: [
           "90-minute deep discovery call",
           "Permission map: access, revocability, logging, damage points",
@@ -65,7 +65,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "guidanceRange",
         tag: "5, 10 and 20 packs",
         description:
-          "Judgment for supervising agent teams: evals, permissions, exception-handling. Not tool fluency, which expires monthly. Three packs: five sessions, ten, or twenty, on your live work, until you supervise agents without me in the room.",
+          "Learn to supervise agent teams: evals, permissions, exception-handling, on your live work. Tool fluency expires monthly. Judgment doesn't. Five, ten, or twenty sessions, until you run agents without me in the room.",
         features: [
           "60-minute 1-on-1 video sessions",
           "Evals, permissions, and exception-handling on live work",
@@ -84,7 +84,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "doneWithYou",
         tag: "One agent department",
         description:
-          "One virtual agent department in Core, two or one plus the eval suite in Plus. Permission list, verifier, supervised by exception. Two working sessions, WhatsApp async, department log.",
+          "One agent department in Core. Two in Plus, or one plus the eval suite. Permission list, verifier, supervision by exception. Two sessions a month, WhatsApp between them, department log throughout.",
         features: [
           "Two 60-minute working sessions a month, on your live work",
           "WhatsApp async between sessions",
@@ -106,14 +106,14 @@ export const SERVICE_PATHS: ServicePath[] = [
     title: "I Do It For You",
     kicker: "Agent systems with guardrails, built and shipped",
     description:
-      "When you need a working system, I design what your agents can access, what needs your approval, and what stays human. Then I build it, connect it, and hand over a system you own. Temporary keys, permanent ownership.",
+      "Need a working system? I design what agents can access, what needs your approval, and what stays human. Then I build it and hand it over. Temporary keys, permanent ownership.",
     tiers: [
       {
         name: SERVICES_PRICING.digitalIdentity.name,
         priceKey: "digitalIdentity",
         tag: "Estimate via WhatsApp",
         description:
-          "Operable in an agent-mediated market: booking, intake, and docs your customers' agents can transact with, plus the visibility layer AI assistants use to cite you. Anyone can AI-build a website now. Almost nobody is operable by an agent.",
+          "Get found, and get transacted with. Booking, intake, and docs your customers' agents can use, plus the visibility layer AI assistants cite. Anyone can AI-build a website now. Almost nobody is operable by an agent.",
         features: [
           "First-screen promise-match and answer-first copy",
           "Entity, schema, and sameAs consistency checks",
@@ -131,7 +131,7 @@ export const SERVICE_PATHS: ServicePath[] = [
         priceKey: "customAiProvisioning",
         tag: "1–2 Weeks",
         description:
-          "A virtual agent department live in phases, starting where established businesses actually leak: speed to lead, knowledge from your own documents, intake triage. Custom skills and process redesign live inside the build where they earn their place. Named permissions, a verifier, evals. Open standard, so nothing locks you in.",
+          "One agent department, live in phases, starting where you leak: speed to lead, answers from your own documents, intake triage. Named permissions, a verifier, evals. Open standard, so you're never locked in. Custom skills and process redesign go in where they earn their place.",
         features: [
           "Speed-to-lead replies, in your voice, human approved",
           "Knowledge system from your own documents",
@@ -210,7 +210,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     },
     heroTitle: "One place your AI tells the truth from.",
     heroDescription:
-      "Sheets, inbox threads, and SOPs join into one queryable system. AI answers from that system, not from memory. Audits pass faster.",
+      "Sheets, inbox threads, and SOPs in one queryable system. AI answers from that, with sources, instead of guessing from memory.",
     schemaName: "Data Foundation",
     schemaDescription:
       "Context Layer, consolidation pipelines, and SOP knowledge base in one queryable system. You keep repo, configs, store, keys, and runbook.",
@@ -218,26 +218,26 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Context Layer",
         content:
-          "One place for data, SOPs, and workflows, replacing 20 disconnected tools as the reference point. Staff check here first. When a question arises, the team searches the knowledge base before asking a person or guessing from memory, so one system becomes the record for every process decision.",
+          "Data, SOPs, and workflows in one place, replacing 20 disconnected tools as the reference point. Staff check here first, before asking a person or guessing.",
       },
       {
         title: "Data Consolidation",
         content:
-          "Pipelines pull scattered sheets and inbox threads into one system you can query. Nightly sync. Dedupe rules you can read. We map your existing Drive folders and Sheets so nothing is migrated, only connected.",
+          "Pipelines pull scattered sheets and inbox threads into one queryable system. Nightly sync, dedupe rules you can read. We connect your Drive and Sheets. Nothing migrates.",
       },
       {
         title: "Company Rollout",
         content:
-          "Once the foundation is live, we connect it to your CRM, shared drives, and internal SOPs so every team member works from the same source. Staff stop putting client data into personal accounts because the company account has what they need and the guardrails to keep it safe. This is where most companies stall: they build a great pilot but can't get their team to adopt it consistently. We handle both the technology and the change management.",
+          "We connect the foundation to your CRM, shared drives, and SOPs, so everyone works from the same source and client data stops landing in personal accounts. Pilots stall on adoption, not technology. We handle both.",
       },
       {
         title: "Internal Knowledge Base",
         content:
-          "AI reads your SOPs directly and attaches a source link to every answer. Your team stops asking the same question twice because the answer is always available, up-to-date, and verified against the latest version of your procedures. New hires ramp three times faster than with scattered drive folders.",
+          "AI reads your SOPs and attaches a source link to every answer. Your team stops asking the same question twice. New hires find verified answers instead of hunting through drive folders.",
       },
     ],
     keep:
-      "Repo, pipeline configs, vector store, access keys, 2-page runbook. Running cost runs $20–80 per month plus model use. One named owner and one hour per week keeps it clean.",
+      "Repo, pipeline configs, vector store, keys, 2-page runbook. Running cost: $20–80 a month plus model use. One named owner, one hour a week, keeps it clean.",
     notFor: [
       "No one can own it. The system needs one named owner and one hour a week.",
       "You want a migration project. This wires the tools you already have.",
@@ -260,7 +260,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     ctaDescription: "We pick the top 20 SOPs first, then wire the rest.",
     hubSummary: "One source of truth for the workflows your team and AI share.",
     hubDescription:
-      "One place for data, SOPs, and workflows. Pipelines pull scattered sheets and inbox threads into one system you can query. AI answers from your SOPs and cites the source.",
+      "Data, SOPs, and workflows in one queryable system. AI answers from your SOPs and cites the source.",
     covers: "Context Layer, Data Consolidation, Company Rollout, Internal Knowledge Base",
   },
   {
@@ -275,7 +275,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     },
     heroTitle: "Money in, money out, nothing stuck.",
     heroDescription:
-      "Five flows that leak cash when run by hand. We wire them to your CRM and books, then hand you the keys.",
+      "Five flows leak cash when you run them by hand. We wire them to your CRM and books, then hand you the keys.",
     schemaName: "Revenue Operations Automation",
     schemaDescription:
       "Onboarding, pipeline, document, reporting, and billing automation wired to CRM and books. Owner approves before anything sends.",
@@ -283,32 +283,32 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Client Onboarding Automation",
         content:
-          "Account setup, kickoff routing, and intake run without a hand on the keyboard. New client in, welcome out, tasks assigned.",
+          "Account setup, kickoff routing, and intake run themselves. New client in, welcome out, tasks assigned.",
       },
       {
         title: "Pipeline Automation",
         content:
-          "New deals enter, get enriched, and flag when they sit too long. Nothing goes untouched.",
+          "New deals get enriched on entry and flag when they sit too long. Nothing goes untouched.",
       },
       {
         title: "Document Generation",
         content:
-          "Proposals, quotes, contracts, and memos draft from structured data and past projects. Pricing knowledge gets extracted from the owner's head so drawings and specs turn into accurate quotes the same day. You approve before anything sends.",
+          "Proposals, quotes, contracts, and memos draft from your data and past projects. Pricing knowledge comes out of the owner's head, so drawings and specs turn into quotes the same day. You approve before anything sends.",
       },
       {
         title: "Client Portal",
         content:
-          "One login where clients see project status, files, invoices, and reports instead of emailing the team for updates. They get what they need without interrupting your staff. The portal pulls from your CRM, project tools, and accounting system, no manual updates required.",
+          "Clients check status, files, invoices, and reports in one login instead of emailing your team. It pulls from your CRM, project tools, and accounting. Nobody updates it by hand.",
       },
       {
         title: "Automated Reporting",
         content:
-          "Dashboards and client reports pull from CRM, ad platforms, and books. No copy-paste at month end.",
+          "Dashboards and client reports pull straight from CRM, ad platforms, and books. Month end stops meaning copy-paste.",
       },
       {
         title: "Billing Reconciliation",
         content:
-          "The system matches actual work delivered against contracted scope before invoices go out. You see exactly what to bill and why, line by line. This catches scope creep and duplicate charges before they leak revenue, and produces a reconciliation report clients can check against their own records.",
+          "Work delivered gets matched against contracted scope before invoices go out. You see what to bill and why, line by line. Scope creep and duplicate charges surface before they leak revenue.",
       },
     ],
     keep:
@@ -332,7 +332,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     ctaDescription: "The Blueprint ranks which flow pays back fastest.",
     hubSummary: "The handoffs, documents, and reporting between sale and renewal.",
     hubDescription:
-      "Onboarding, pipeline, documents, reporting, and billing that run without copy-paste. Deals get touched. Reports build themselves. Invoices match the work.",
+      "Onboarding, pipeline, documents, reporting, and billing without copy-paste. Deals get touched, reports build themselves, invoices match the work.",
     covers: "Onboarding, Pipeline, Quoting, Client Portal, Reporting, Billing",
   },
   {
@@ -347,7 +347,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     },
     heroTitle: "See the week as it is.",
     heroDescription:
-      "Reports and capacity pull from live sources. No month-end scramble. No silent overload.",
+      "Reports and capacity pull from live sources, so overload shows up before month end does.",
     schemaName: "Reporting and Capacity Visibility",
     schemaDescription:
       "Automated reporting and capacity tracking from CRM, ad platforms, and financials. Client-ready reports with zero manual input.",
@@ -355,17 +355,17 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Automated Reporting",
         content:
-          "Dashboards and client-ready reports pull from CRM, ad platforms, and financials. Sources listed on each page. Refresh times stamped.",
+          "Dashboards and client-ready reports pull from CRM, ad platforms, and financials. Every page lists its sources and refresh time.",
       },
       {
         title: "Capacity Tracking",
         content:
-          "Live view of who holds too much and who has room. Assignments move before burnout. History stays for planning.",
+          "See who holds too much and who has room, live. Assignments move before burnout. History stays for planning.",
       },
       {
         title: "ROI Observability",
         content:
-          "We measure baselines before the build and give you a live dashboard after. Leadership sees what each AI dollar returns, with source-traced numbers from CRM, ERP, and accounting.",
+          "We baseline before the build, then show you a live dashboard. You see what each AI dollar returns, traced to CRM, ERP, and accounting sources.",
       },
     ],
     keep:
@@ -390,7 +390,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     ctaDescription: "We wire your three sources first. The rest follows.",
     hubSummary: "The source-traceable view of performance, workload, and margin.",
     hubDescription:
-      "Dashboards and capacity views pull from CRM, ad platforms, and books. You see who holds too much and what pays before month end.",
+      "Dashboards and capacity views from CRM, ad platforms, and books. You see who holds too much, and what pays, before month end.",
     covers: "Automated Reporting, Capacity Tracking, ROI Observability",
   },
   {
@@ -405,7 +405,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     },
     heroTitle: "Agents take the repeat work.",
     heroDescription:
-      "Intake, scheduling, and Tier-1 support run on rails. Scope stays tight. Handoff to humans stays one tap away.",
+      "Intake, scheduling, and Tier-1 support run on rails. Handoff to a human stays one tap away.",
     schemaName: "Front-Line AI Help",
     schemaDescription:
       "Tier-1 agents, SaaS consolidation, and model routing. Scoped pilots with human handoff. Client owns the stack.",
@@ -413,12 +413,12 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "Inbound Voice & Chat Agents",
         content:
-          "Tier-1 agents take inbound calls, texts, forms, and repeat customer questions around the clock. They handle about 60–70% of inbound volume using your knowledge base so humans only touch exceptions. Every response links back to its source document. When an agent hits its limit it hands the full conversation to a human with one click and zero context loss.",
+          "Tier-1 agents take calls, texts, forms, and repeat questions around the clock, answering from your knowledge base. Humans touch only exceptions. Every response links its source, and at its limit the agent hands the full conversation to a human. No context lost.",
       },
       {
         title: "Ops Agents",
         content:
-          "Agents working inside email, Slack, and your CRM triage requests, chase updates, and keep records current without waiting for a person. Outbound follow-ups, status checks, and data entry happen on rails while your team focuses on decisions that need judgment.",
+          "Agents inside email, Slack, and your CRM triage requests, chase updates, and keep records current. Follow-ups, status checks, and data entry run on rails. Your team handles decisions that need judgment.",
       },
       {
         title: "SaaS Consolidation",
@@ -428,7 +428,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
       {
         title: "AI Cost Reduction",
         content:
-          "Every query is routed to the cheapest language model that still meets your quality threshold. Complex tasks go to strong models; simple ones use fast, cheap ones. Monthly reports show cost-per-query and output volume side by side so you can verify spend without sacrificing accuracy.",
+          "Simple queries go to fast, cheap models. Complex work goes to strong ones. Monthly reports put cost per query next to output volume, so you check spend against quality.",
       },
     ],
     keep:
@@ -452,7 +452,7 @@ export const SERVICE_SYSTEMS: readonly ServiceSystem[] = [
     ctaDescription: "One intake or support flow. Measured for two weeks. Then decide.",
     hubSummary: "Repeat intake and support with a clean human handoff.",
     hubDescription:
-      "Agents take scheduling, intake, and repeat support questions. Overlapping seats go. Model spend drops while output holds.",
+      "Agents take scheduling, intake, and repeat questions. Overlapping seats go, model spend drops, output holds.",
     covers: "Inbound Voice & Chat Agents, Ops Agents, SaaS Consolidation, Cost Reduction",
   },
 ] as const;
@@ -471,8 +471,8 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
   {
     "name": "Speed-to-Lead Reply System",
     "priceLabel": "$1,000 to $1,500 (\u20ac850 to \u20ac1,275). One system live in 1 to 2 weeks.",
-    "description": "Enquiries answered while they are still warm. Replies drafted in your voice from your own offers and answers, with a human approval step before anything sends. You stay the person replying. You just stop replying three hours late.",
-    "ships": "Ships: one enquiry channel wired, reply drafts in your voice, approval from your phone, runbook entry, training at handoff.",
+    "description": "Enquiries get answered while they're still warm. Replies draft in your voice from your offers and answers. You approve before anything sends. Same person replying, just not three hours late.",
+    "ships": "Ships: one enquiry channel wired, drafts in your voice, approval from your phone, runbook entry, handoff training.",
     "keys": "Keys: temporary, named, least-privilege, revocable by you.",
     "fromLabel": "from $1,000",
     "pricingKey": "speedToLead"
@@ -480,8 +480,8 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
   {
     "name": "Intake Triage",
     "priceLabel": "$1,000 to $2,000 (\u20ac850 to \u20ac1,700). One system live in 1 to 2 weeks.",
-    "description": "Intake sorted before it eats your morning. New enquiries, forms, and inbox land classified, routed, and drafted where a draft helps, with checkpoints where a person decides. The exceptions reach you. The routine stops reaching you first.",
-    "ships": "Ships: triage rules on your live intake, routing and draft steps, exception checkpoint, runbook entry, training at handoff.",
+    "description": "Intake gets sorted before it eats your morning. Enquiries, forms, and inbox arrive classified and routed, drafted where a draft helps. Exceptions reach you. Routine doesn't reach you first.",
+    "ships": "Ships: triage rules on your live intake, routing and draft steps, an exception checkpoint, runbook entry, handoff training.",
     "keys": "Keys: temporary, named, least-privilege, revocable by you.",
     "fromLabel": "from $1,000",
     "pricingKey": "intakeTriage"
@@ -489,8 +489,8 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
   {
     "name": "Knowledge System From Your Documents",
     "priceLabel": "$1,500 to $3,000 (\u20ac1,275 to \u20ac2,550). Scoped by document mess, scored in the audit first if the mess is large.",
-    "description": "The same customer and team questions, answered from your own documents, with the source shown. Where the documents do not answer, the system says so instead of inventing. That is the difference between a knowledge system and a confident liar with your logo on it.",
-    "ships": "Ships: your documents structured as one source of truth, answer system with citations, gap list of questions your documents cannot answer yet, runbook, training at handoff.",
+    "description": "Customer and team questions get answered from your own documents, source shown. No answer in the documents? The system says so. It doesn't invent one.",
+    "ships": "Ships: documents structured as one source of truth, answers with citations, a gap list of questions your documents can't answer yet, runbook, handoff training.",
     "keys": "Keys: temporary, named, least-privilege, revocable by you. Your documents stay yours. No copy retained after handover.",
     "fromLabel": "from $1,500",
     "pricingKey": "knowledgeSystem"
@@ -498,8 +498,8 @@ export const EXPANSION_MENU: readonly ExpansionMenuItem[] = [
   {
     "name": "Full Agent Department Provisioning",
     "priceLabel": "$3,000 to $5,000 (\u20ac2,550 to \u20ac4,250). Multiple systems, 1 to 2 weeks per phase.",
-    "description": "The whole agent department: workers on named permissions, a verifier, evals, calendar, email, and tool integrations on infrastructure you own. Custom skills and process redesign included where they earn their place. Scoped from the audit roadmap or the redesign map, never from a tool list. Bigger than $5,000? We phase it. Phase one fixed inside the band, phase two scoped from what phase one proved on live work.",
-    "ships": "Ships: systems live in phases, open-standard stack, repo, configs, keys, and runbook transferred, training closes every handoff.",
+    "description": "The whole department: workers on named permissions, a verifier, evals, and calendar, email, and tool integrations on infrastructure you own. Scoped from your audit roadmap, never from a tool list. Past $5,000, we phase it. Phase one ships fixed inside the band. Phase two scopes from what phase one proved live.",
+    "ships": "Ships: systems live in phases, open-standard stack, repo, configs, keys, and runbook transferred. Training closes every handoff.",
     "keys": "Keys: temporary, named, least-privilege, time-boxed, revocable by you at any moment, without breaking anything built. Temporary keys, permanent ownership.",
     "fromLabel": "$3,000 to $5,000",
     "pricingKey": "fullProvisioning"
@@ -510,7 +510,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
   {
     question: "Where does a build start?",
     answer:
-      "With the Agent Permission Audit. We map your workflows, rank each fix by hours back and cash protected, and hand you the plan in writing.",
+      "With the Agent Permission Audit. We map your workflows, rank each fix by payback, and hand you the plan in writing.",
   },
   {
     question: "Who owns the system after?",
@@ -520,14 +520,14 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
     question: "What does it cost to run?",
     answer: "Expect $20–80 per month in infra plus model use. Builds reuse your data layer to cut seat spend.",
   },
-  { question: "How much does AI implementation cost for a small business?", answer: "Here, the menu is plain: Speed-to-Lead $1,000 to $1,500, Intake Triage $1,000 to $2,000, Knowledge System $1,500 to $3,000, Full Agent Department Provisioning $3,000 to $5,000, phased if it grows past that. Every number is fixed after a fit call, before the build starts. The number you approve is the number you pay." },
-  { question: "Which menu item should an established business buy first?", answer: "The boring leak that pays first. Usually that is enquiries answered late, intake eating the morning, or the same questions answered from memory. If you do not know, do not guess with a build. The Agent Permission Audit ranks the leaks by payback for $497, or $999 with the first fix live. Agent last, not first." },
-  { question: "Can I buy one menu item without the audit or monthly?", answer: "Yes. If you already know the workflow that hurts, the fit call scopes it at fixed price and we build. The audit is for owners who want the whole business ranked first. Monthly is for owners who want the menu worked one department at a time. Neither is a toll booth in front of a build you can already name." },
-  { question: "Do I have to give you the keys to my business for a build?", answer: "Only the keys the build needs, temporarily. You invite a named account, never a shared password. Least privilege, time-boxed, revocable by you at any moment without breaking anything built. At handover we remove my access and rotate keys together, on a checklist you keep. Temporary keys, permanent ownership." },
-  { question: "What does it cost to keep a system running after handover?", answer: "Your own tool and model bills, named in the runbook before anything connects, so there are no surprise subscriptions. There is no percentage-of-build maintenance retainer here. If you want me back, Done-With-You Monthly covers upkeep plus the next workflow, month to month, cancel anytime. Your team owns the system either way." },
-  { question: "What if the build needs more than the menu range?", answer: "Then we phase it, in writing, before money moves. Phase one ships live inside the band at fixed price. Phase two scopes from what phase one proved on your live work, not from a sales estimate. If the honest answer is do not build this yet, the fit call or the audit says so first." },
-  { question: "Is a custom skill the same as a prompt pack?", answer: "No. A prompt is a sentence you rent. A skill is a procedure your team owns: inputs, checks, examples, and what done means, tested on your real routine and stored in your repo. When the model changes next quarter, the procedure survives." },
-  { question: "Will my non-technical team actually use this?", answer: "That is the design constraint, not an afterthought. We build on the live work already on their desks, in plain language, with checkpoints where a person decides. They watch it go in, run it with me, then run it without me. Training closes every handoff. Nobody gets a login and a shrug." },
+  { question: "How much does AI implementation cost for a small business?", answer: "Speed-to-Lead $1,000 to $1,500. Intake Triage $1,000 to $2,000. Knowledge System $1,500 to $3,000. Full Agent Department Provisioning $3,000 to $5,000, phased past that. Your number locks after a fit call, before the build starts. The number you approve is the number you pay." },
+  { question: "Which menu item should an established business buy first?", answer: "The boring leak that pays first: enquiries answered late, intake eating the morning, the same questions answered from memory. Don't know which? Don't guess with a build. The Agent Permission Audit ranks them by payback for $497, or $999 with the first fix live." },
+  { question: "Can I buy one menu item without the audit or monthly?", answer: "Yes. Know which workflow hurts? The fit call scopes it at a fixed price and we build. The audit is for owners who want the whole business ranked first. Monthly works the menu one department at a time. Neither blocks a build you can already name." },
+  { question: "Do I have to give you the keys to my business for a build?", answer: "Only what the build needs, temporarily. You invite a named account, never a shared password. Least privilege, time-boxed, revocable anytime without breaking anything built. At handover we remove my access and rotate keys together. Temporary keys, permanent ownership." },
+  { question: "What does it cost to keep a system running after handover?", answer: "Your own tool and model bills, named in the runbook before anything connects. No surprise subscriptions, no percentage-of-build retainer. Want me back? Done-With-You Monthly covers upkeep plus the next workflow, month to month. Your team owns the system either way." },
+  { question: "What if the build needs more than the menu range?", answer: "We phase it, in writing, before money moves. Phase one ships live inside the band at a fixed price. Phase two scopes from what phase one proved on your live work. And if the honest answer is don't build this yet, the fit call or audit says so first." },
+  { question: "Is a custom skill the same as a prompt pack?", answer: "No. A prompt is a sentence you rent. A skill is a procedure your team owns: inputs, checks, examples, what done means, tested on your real routine and stored in your repo. Models change next quarter. The procedure survives." },
+  { question: "Will my non-technical team actually use this?", answer: "That's the design constraint. We build on the work already on their desks, in plain language, with checkpoints where a person decides. They watch it go in, run it with me, then run it without me. Training closes every handoff." },
 ];
 
 export const SERVICE_HUB_HERO = {
@@ -546,7 +546,7 @@ export const SERVICE_HUB_STATS = {
 export const SERVICE_HUB_TRAINING = {
   title: "Team Adoption Training",
   description:
-    "Staff learn the system on live work, not in a slide deck. A login counts for nothing until the work moves to the new system, so training runs inside every build.",
+    "Staff learn on live work, not slides. A login means nothing until the work moves, so training runs inside every build.",
   href: "/how-i-work",
   linkLabel: "How I work",
 } as const;
@@ -554,11 +554,11 @@ export const SERVICE_HUB_TRAINING = {
 export const SERVICE_HUB_STEPS = [
   {
     title: "Agent Permission Audit",
-    description: "We map your workflows and rank each fix by hours back and cash protected.",
+    description: "We map your workflows and rank each fix by payback.",
   },
   {
     title: "One system live",
-    description: "One group ships in 1–2 weeks. You watch each connection go in.",
+    description: "One system ships in 1–2 weeks. You watch each connection go in.",
   },
   {
     title: "Handoff",
@@ -568,14 +568,14 @@ export const SERVICE_HUB_STEPS = [
 
 export const SERVICE_HUB_CTA = {
   title: "Map it before you build it",
-  description: "The Agent Permission Audit costs {price}, or $999 (€849) with your first workflow fixed live and credited. If it names fewer than three ranked actions, you do not pay.",
+  description: "The Agent Permission Audit is {price}, or $999 (€849) with your first workflow fixed live and credited. Fewer than three ranked actions? You do not pay.",
 } as const;
 
 export const SERVICE_HUB_DESCRIPTION =
   "Work built with you, systems you own. Four build groups plus Agent Permission Audit and adoption training.";
 
 export const SERVICE_HUB_COLLECTION_DESCRIPTION =
-  "The Armchair Futurist builds AI systems with clients who keep full ownership. Groups: data groundwork, revenue operations, visibility, front-line help. Every build starts with the Agent Permission Audit. Team adoption training closes each handoff.";
+  "AI systems built with clients who keep full ownership: data groundwork, revenue operations, visibility, front-line help. Every build starts with the Agent Permission Audit, and training closes each handoff.";
 
 /** Compact discovery projection for crawler-facing files and tests. */
 export function getServiceSystemDiscoveryLines(): string[] {

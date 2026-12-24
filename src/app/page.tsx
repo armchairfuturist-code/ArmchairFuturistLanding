@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { HomepageComposition } from "@/components/homepage/HomepageComposition";
 
 const pageDescription =
-  "AI coaching and implementation for executives, entrepreneurs, and small business owners. Bring one task. Alex Myers helps you get AI work done without losing control of it.";
+  "AI coaching and implementation for small business owners, executives, and entrepreneurs who want agent workflows they own, starting with one real task and keeping control of the accounts, data, and decisions.";
 const pageImage = { url: "/og-card.png", width: 1200, height: 630, alt: "Your Last AI Consultant | The Armchair Futurist" } as const;
 
 export const metadata: Metadata = {

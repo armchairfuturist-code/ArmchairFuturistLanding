@@ -128,13 +128,13 @@ export default function ServiceSystemPage({ system }: { system: ServiceSystem })
 
       <section className="py-12 md:py-16">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-          <h2 className="font-heading text-2xl font-bold text-foreground mb-6">Not for you if</h2>
+          <h2 className="font-heading text-2xl font-bold text-foreground mb-6">Skip this if</h2>
           <div className="p-6 rounded-hp-xl border border-border/60 bg-card mb-10">
             <ul className="list-disc space-y-2 pl-5 text-foreground/80 text-sm leading-relaxed marker:text-muted-foreground">
               {system.notFor.map((item) => <li key={item}>{item}</li>)}
             </ul>
           </div>
-          <h2 className="font-heading text-2xl font-bold text-foreground mb-6">Asked before an audit</h2>
+          <h2 className="font-heading text-2xl font-bold text-foreground mb-6">Questions owners ask</h2>
           <div className="grid grid-cols-1 gap-4">
             {system.faqs.map((faq) => (
               <details key={faq.question} className="p-5 rounded-hp-xl border border-border/60 bg-card">
@@ -148,7 +148,7 @@ export default function ServiceSystemPage({ system }: { system: ServiceSystem })
 
       <section className="py-12 md:py-16 border-t border-border/60">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-          <h2 className="font-heading text-2xl font-bold text-foreground mb-6">The other systems</h2>
+          <h2 className="font-heading text-2xl font-bold text-foreground mb-6">Other systems</h2>
           <ul className="grid gap-3 sm:grid-cols-3">
             {SERVICE_SYSTEMS.filter((other) => other.slug !== system.slug).map((other) => (
               <li key={other.slug}>
@@ -173,7 +173,7 @@ export default function ServiceSystemPage({ system }: { system: ServiceSystem })
             <h2 className="font-heading text-3xl font-bold text-foreground mb-4">{system.ctaTitle}</h2>
             <p className="text-lg text-foreground/80 mb-4">{system.ctaDescription}</p>
             <p className="text-sm text-foreground/70 mb-8">
-              {AUDIT_PRICE_LABEL}. Ranked actions and wiring order. Fewer than three ranked actions, you do not pay.
+              {AUDIT_PRICE_LABEL}. You get ranked actions and a wiring order. Fewer than three ranked actions? You do not pay.
             </p>
             <Button asChild size="lg" className="font-bold">
               <Link href="/audit">Start with the Agent Permission Audit</Link>

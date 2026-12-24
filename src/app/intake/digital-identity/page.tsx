@@ -9,12 +9,12 @@ const ESTIMATE_HREF = buildWhatsAppHref(
 export const metadata: Metadata = {
   title: 'Landing Page + Visibility Package | The Armchair Futurist',
   description:
-    `Anyone can AI-build a website now. Almost nobody is operable by their customers' agents. Agent-operability and visibility layer together. ${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp.`,
+    `Anyone can AI-build a website now. Almost nobody's site works when a customer's agent shows up to book or buy. I fix that, plus the visibility layer. ${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp.`,
   alternates: { canonical: '/intake/digital-identity' },
   openGraph: {
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I make your booking, intake, and docs operable by the agents your customers use, plus the visibility layer search engines and AI assistants use to cite you.',
+      'I make your booking and intake work for the agents your customers use, and I build the visibility layer search engines and AI assistants cite from.',
     url: '/intake/digital-identity',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -25,36 +25,36 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I make your booking, intake, and docs operable by the agents your customers use, plus the visibility layer search engines and AI assistants use to cite you.',
+      'I make your booking and intake work for the agents your customers use, and I build the visibility layer search engines and AI assistants cite from.',
     images: ['/og-card.png'],
   },
 };
 
 const CHECKS = [
-  'First-screen promise-match: the page says what the searcher came for, immediately.',
-  'Answer-first copy: buyer questions answered in the first lines, not buried.',
-  'Citability is not surfacing: being quotable and being recommended are different jobs.',
-  'Crawler taxonomy: search bots, user-triggered fetch, and training bots handled separately.',
-  'Entity consistency: same name, same one-line description, sameAs links everywhere.',
-  'Raw-HTML readability: the answer ships in the page, not only after scripts run.',
-  'Agent-operability: booking, intake, and docs an agent can complete without a human rescue.',
+  'First-screen promise-match. Does the page say what the searcher came for, right away?',
+  'Answer-first copy, so buyer questions get answered in the opening lines.',
+  'Citability versus surfacing. Being quotable and being recommended turn out to be different jobs, and I check both.',
+  'Crawler taxonomy: search bots get one treatment, user-triggered fetch another, training bots a third.',
+  'Entity consistency. Same name and one-line description everywhere, with sameAs links tying it together.',
+  'Raw-HTML readability, because the answer has to ship in the page itself. If it only appears after scripts run, plenty of agents never see it.',
+  'Agent-operability: can an agent finish your booking or intake on its own, without a human rescuing it halfway?',
 ];
 
 const TIERS = [
   {
     price: 'Around $600',
     scope:
-      'One landing page, one offer, existing brand and proof. Promise-match, answer-first copy, entity and schema checks, crawler and raw-HTML checks, measurement baseline.',
+      'One landing page for one offer, using the brand and proof you already have. I check promise-match and answer-first copy, then entity, schema, crawler, and raw-HTML basics, and set a measurement baseline.',
   },
   {
     price: 'Around $900',
     scope:
-      'The above, plus positioning and message hierarchy, a buyer-query map, a proof and claims registry, and internal links to your money pages.',
+      'Everything above, and we sort out positioning before I write anything. You also get a buyer-query map, a registry of your proof and claims, and internal links pointing at the pages that make you money.',
   },
   {
     price: 'Around $1,200',
     scope:
-      'The above, plus multilingual or genuinely local setup, a drift baseline, and the first 28-day search cycle scheduled.',
+      'Everything above, plus a multilingual or properly local setup if you need one. I set a drift baseline and schedule the first 28-day search cycle before I hand it over.',
   },
 ];
 
@@ -69,11 +69,12 @@ export default function VisibilityPackagePage() {
           Anyone can AI-build a website now. Almost nobody is operable by an agent.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          Operable in an agent-mediated market: your booking, intake, and docs
-          work when a customer's agent comes to transact, not just when a human
-          clicks. Plus the visibility layer: the signals search engines and AI
-          assistants use to cite you. Good for humans, effortless for agents. $600–$1,200 depending on complexity. Message me on
-          WhatsApp for an estimate.
+          Your booking, intake, and docs should work when a customer&apos;s
+          agent comes to transact. Right now most sites only work when a human
+          clicks through them. I build the page so both can use it, and I add
+          the visibility layer search engines and AI assistants rely on when
+          they decide who to cite. $600–$1,200 depending on complexity.
+          Message me on WhatsApp for an estimate.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
           <span className="font-bold text-ink">{DIGITAL_IDENTITY_LABEL}</span> by
@@ -83,10 +84,11 @@ export default function VisibilityPackagePage() {
 
         <h2 className="font-heading text-2xl text-ink mb-4">Agents are becoming the buyer</h2>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
-          Buyers ask an assistant who to hire, and soon the assistant books, fills
-          the intake, and reads the docs itself. If your business cannot be
-          crawled, parsed, trusted, or transacted with by an agent, you are not
-          on the shelf and not in the workflow. These are the checks I run:
+          Buyers already ask an assistant who to hire. Soon that assistant
+          books the call itself and fills in your intake form while it&apos;s
+          at it. If an agent can&apos;t crawl your site or complete a
+          transaction there, you simply don&apos;t come up. Here&apos;s what I
+          check:
         </p>
         <ul className="space-y-3 mb-10">
           {CHECKS.map((check) => (
@@ -96,7 +98,7 @@ export default function VisibilityPackagePage() {
           ))}
         </ul>
 
-        <h2 className="font-heading text-2xl text-ink mb-4">Complexity, not feature theatre</h2>
+        <h2 className="font-heading text-2xl text-ink mb-4">What the price depends on</h2>
         <div className="space-y-6 mb-10">
           {TIERS.map((tier) => (
             <div key={tier.price}>
@@ -108,9 +110,10 @@ export default function VisibilityPackagePage() {
 
         <h2 className="font-heading text-2xl text-ink mb-4">Get an estimate</h2>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
-          Message me on WhatsApp with three things: what you sell, who buys it,
-          and what proof exists. No quote without proof. If the honest answer is
-          that you need the audit first, I will say so.
+          Message me on WhatsApp and tell me what you sell and who buys it.
+          Bring whatever proof you have, too. I can&apos;t quote honestly
+          without seeing it, and if you actually need the audit first,
+          I&apos;ll tell you.
         </p>
         <a
           href={ESTIMATE_HREF}
@@ -124,8 +127,8 @@ export default function VisibilityPackagePage() {
           <a href="/audit" className="text-hp-electric underline underline-offset-4">
             Take the Agent Permission Audit
           </a>
-          . Want to learn the full SEO/GEO system yourself? That training lives
-          inside 10-session-or-more packs, on your real work.
+          . Want to learn the full SEO/GEO system yourself? I teach it inside
+          10-session-or-more packs, working on your real site.
         </p>
       </div>
     </main>

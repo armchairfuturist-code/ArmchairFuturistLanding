@@ -63,38 +63,37 @@ export default function AuditPage() {
           <section className="rounded-hp-xl border border-hairline-strong p-6">
             <h2 className="font-display text-xl font-medium text-ink mb-2">Agent Permission Audit: {AUDIT_PRICE_LABEL}</h2>
             <p className="text-base text-charcoal font-sans leading-relaxed">
-              90-minute working session. Permission map first: access, revocability, logging,
-              damage points. Ranked roadmap second, written report and video walkthrough,
-              yours to keep. Three concrete actions minimum, ranked by payback.
+              90 minutes on your live workflows. You leave with a permission map (access,
+              revocability, logging, damage points), a ranked roadmap, and the report and
+              video to keep. At least three actions, ranked by payback.
             </p>
           </section>
           <section className="rounded-hp-xl border border-hairline-strong p-6">
             <h2 className="font-display text-xl font-medium text-ink mb-2">Permission Audit + First Fix: {AUDIT_FIRST_FIX_LABEL}</h2>
             <p className="text-base text-charcoal font-sans leading-relaxed">
-              Everything in the Agent Permission Audit, plus your first ranked workflow fixed live
-              with me within 14 days, and the full $999 credited toward your first month of
-              Done-With-You or an Agent Department Provisioning build if you start within 30 days.
+              The full audit, then we fix workflow #1 live within 14 days. Start Done-With-You
+              or an Agent Department Provisioning build within 30 days and the full $999
+              credits toward it.
             </p>
           </section>
         </div>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          No access needed for the audit. A first fix uses only the keys that workflow
-          needs: named, least-privilege, time-boxed, revocable by you. Temporary keys,
-          permanent ownership.
+          You give me no access for the audit. For a first fix, you hand over only that
+          workflow&apos;s keys: named, least-privilege, time-boxed, yours to revoke.
+          Temporary keys, permanent ownership.
         </p>
         <h2 className="font-display text-2xl font-medium text-ink mb-4">What happens next</h2>
         <ol className="list-decimal pl-5 text-charcoal font-sans leading-relaxed space-y-2 mb-8">
           <li>Free 15-minute fit call. One problem, honest answer on fit.</li>
-          <li>Audit session, 90 minutes, on your live workflows. No keys, no installs, no tool catalogue.</li>
+          <li>Audit session, 90 minutes, on your live workflows. No keys, no installs.</li>
           <li>Report and video walkthrough land with the ranked roadmap.</li>
           <li>First Fix tier: we fix workflow number one together, live, within 14 days.</li>
-          <li>Then you choose: run it yourselves, go monthly with an agent department, or scope a build at fixed price. The roadmap is yours either way. So is the judgment.</li>
+          <li>Then you choose: run it yourselves, go monthly, or scope a fixed-price build. The roadmap is yours either way.</li>
         </ol>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          Certainty comes from the structure, not from a guarantee I cannot honestly
-          make. I will not promise you hours back before I have seen your workflows. I
-          will promise three ranked actions or you do not pay, a fixed price before
-          anything builds, and an exit that is designed in, not negotiated later.
+          I won&apos;t promise hours back before I&apos;ve seen your workflows. Here&apos;s
+          what I will promise: three ranked actions or you do not pay, a fixed price
+          before anything builds, and an exit we agree up front.
         </p>
 
         <p className="text-sm text-charcoal font-sans mb-3">
@@ -105,20 +104,19 @@ export default function AuditPage() {
         <AuditIntakeForm />
 
         <p className="text-base text-charcoal font-sans leading-relaxed mt-10">
-          Want a virtual agent department built and supervised by exception?{' '}
+          Want one department built and run by exception each month?{' '}
           <a href="/done-with-you" className="underline">
             Done-With-You, Monthly
           </a>{' '}
-          is where audit clients land when the roadmap says start here, then here. Start
-          within 30 days and your $999 First Fix tier is credited in full toward month one.
+          is where audit clients land. Start within 30 days and your $999 credits in full
+          toward month one.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mt-4">
-          The roadmap ranks into the{' '}
-          <a href="/services#expansion-menu" className="underline">expansion menu</a>: named builds, plain ranges, fixed price after a fit call.
+          Or pick a single build from the{' '}
+          <a href="/services#expansion-menu" className="underline">expansion menu</a>: named systems, plain ranges, fixed price after a fit call.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mt-4">
-          Prefer to learn it yourselves first? Training packs are the other door, and
-          they stay exactly as they are.
+          Rather learn it yourselves? Training packs are still there, unchanged.
         </p>
 
         <p className="text-sm text-charcoal font-sans mt-10 text-center">
@@ -130,58 +128,58 @@ export default function AuditPage() {
         items={[
           {
             name: 'Should I hire an AI consultant?',
-            acceptedAnswer: { text: 'Hire one when the same work keeps eating your week and you cannot tell which tool, workflow, or order is right. Do not hire one to bless a tool you already bought. Start with a free 15-minute fit call; if it is not a fit, that call should say so.' },
+            acceptedAnswer: { text: 'Hire one when the same work eats your week and you can\'t tell which tool or workflow comes first. Don\'t hire one to bless a tool you\'ve already bought. The free 15-minute fit call tells you if I\'m the right hire. If I\'m not, I\'ll say so.' },
           },
           {
             name: 'What does it cost versus hiring AI talent?',
-            acceptedAnswer: { text: 'Here the numbers are plain: audit $497, first fix $999 credited, done-with-you from $1,000 a month, builds $1,000 to $5,000 fixed price. Compare that with a salary, management time, and a tool stack nobody owns.' },
+            acceptedAnswer: { text: 'Here: audit $497, first fix $999 credited, done-with-you from $1,000 a month, builds $1,000 to $5,000 at a fixed price. Compare a salary plus management time plus a tool stack nobody owns.' },
           },
           {
             name: 'Consultant first or internal centre of excellence?',
-            acceptedAnswer: { text: 'For most small teams, a centre of excellence is a meeting in search of a workflow. Fix one workflow, learn the mental models on real work, then decide what deserves a permanent internal owner.' },
+            acceptedAnswer: { text: 'For most small teams, that\'s a meeting looking for a workflow. Fix one workflow first. Learn the mental models on real work. Then decide if anything needs a permanent internal owner.' },
           },
           {
             name: 'How much does an AI audit cost?',
-            acceptedAnswer: { text: 'Here, $497 for the permission audit and ranked roadmap, or $999 for both plus your first workflow fixed live. Consultants charge more for less depth and call it strategy. The price is fixed before we start, the fit call is free, and if the audit does not map at least three concrete, ranked actions, you do not pay.' },
+            acceptedAnswer: { text: '$497 for the permission audit and ranked roadmap. $999 adds your first workflow fixed live. The price is fixed before we start, the fit call is free, and if I can\'t map at least three concrete, ranked actions, you do not pay.' },
           },
           {
             name: 'Why is there a $999 tier? Is the $497 audit incomplete?',
-            acceptedAnswer: { text: 'No. The $497 audit is complete: permission map, ranked roadmap, written, yours to run without me. The $999 tier exists because plans die in the gap between the call and Tuesday. It fixes workflow number one live with you, then credits the full $999 toward going monthly or a build, so acting on the roadmap never means paying twice.' },
+            acceptedAnswer: { text: 'No, the $497 audit stands on its own: permission map, ranked roadmap, written up for you to run without me. The $999 tier exists because plans stall between the call and Tuesday. We fix workflow #1 live, and the full $999 credits toward monthly or a build, so you never pay twice for acting on it.' },
           },
           {
             name: 'How does the credit work, exactly?',
-            acceptedAnswer: { text: 'Start Done-With-You Monthly or an Agent Department Provisioning build within 30 days of our review call and the full $999 comes off month one or the build deposit. One credit per business, no cash value, and it does not apply to training packs or website work. Those doors keep their own pricing because they work.' },
+            acceptedAnswer: { text: 'Start Done-With-You Monthly or an Agent Department Provisioning build within 30 days of our review call and the full $999 comes off month one or the build deposit. One credit per business, no cash value. It doesn\'t apply to training packs or website work.' },
           },
           {
             name: 'Do I have to give you the keys to my business for the audit?',
-            acceptedAnswer: { text: 'No. The audit needs no access at all: we work from your workflows, your tools list, and your answers. If the first fix or a later build needs access, it is named, least-privilege, time-boxed, and revocable by you at any moment. Never a shared password. Temporary keys, permanent ownership.' },
+            acceptedAnswer: { text: 'No. We work from your workflows, your tools list, and your answers. If a first fix or build needs access, it\'s named, least-privilege, time-boxed, and revocable by you anytime. Never a shared password. Temporary keys, permanent ownership.' },
           },
           {
             name: 'What if the audit says do not automate anything yet?',
-            acceptedAnswer: { text: 'Then that is the answer, and it just saved you a build. Process before AI means some workflows get cut or fixed by hand first. A ranked roadmap that says leave this alone, fix this process, automate that later is worth more than a tool list. You still get your three ranked actions. They just might not all be AI.' },
+            acceptedAnswer: { text: 'Then that\'s your answer, and it saves you a build. Some workflows need cutting or fixing by hand before AI touches them. You\'ll still get three ranked actions. They just might not all involve AI.' },
           },
           {
             name: 'Will you guarantee hours saved?',
-            acceptedAnswer: { text: 'No, and be careful with anyone who does before seeing your workflows. Certainty here is structural: three ranked actions or you do not pay, fixed prices before builds, exit criteria agreed up front, keys that revoke. The roadmap ranks by payback so you can judge the numbers yourself, in your business, not in a sales claim.' },
+            acceptedAnswer: { text: 'No. Be careful with anyone who does that before seeing your workflows. What you get instead: three ranked actions or you do not pay, fixed prices before builds, exit criteria up front, keys you can revoke. The roadmap ranks by payback, so you judge the numbers in your business.' },
           },
           {
             name: 'I already bought a training pack. Do I need an audit too?',
-            acceptedAnswer: { text: 'Probably not yet. Packs build judgment on your live work, and that is the right door for most owners. The audit is for when you want the whole business mapped and ranked before choosing where to spend. If a pack surfaces that question, we will say so in session. Nobody needs both doors at once.' },
+            acceptedAnswer: { text: 'Probably not yet. Packs build judgment on your live work, and that\'s the right door for most owners. Book the audit when you want the whole business mapped and ranked before you spend. If a pack surfaces that question, we\'ll say so in session.' },
           },
           {
             name: 'What happens after the audit if I do nothing?',
-            acceptedAnswer: { text: 'You keep the report, the video, and the roadmap. No retainer starts, no access was given, nothing needs revoking. If the first fix shipped, it keeps running and your team owns it. Doing nothing is a legitimate outcome. It is just rarely the one owners choose once workflow number one is live.' },
+            acceptedAnswer: { text: 'You keep the report, video, and roadmap. No retainer starts. You gave no access, so there\'s nothing to revoke. If we shipped a first fix, it keeps running and your team owns it. Doing nothing is a legitimate outcome.' },
           },
           {
             name: 'Do I have to give you the keys to my business?',
             acceptedAnswer: {
-              text: 'For a build, yes, temporarily, and only the keys the build needs. You invite a named account, never share a password, and you can revoke access at any moment without breaking the system. At handover we remove my access and rotate keys together, on a checklist you keep. The audit and mentoring need no access at all.',
+              text: 'For a build, yes, temporarily, and only what the build needs. You invite a named account, never share a password, and you can revoke access anytime without breaking the system. At handover we remove my access and rotate keys together, on a checklist you keep. The audit and mentoring need no access.',
             },
           },
           {
             name: 'How do I know costs will not spiral? Where is the exit?',
             acceptedAnswer: {
-              text: 'Scope and final price are set before any build starts, so the number you approve is the number you pay. The audit ranks actions before you commit to building any of them. Exit criteria are agreed up front: what ships, what you own, what gets revoked at handover. If it is not a fit, the free 15-minute call says so before money moves. Certainty comes from the structure, not from a guarantee I cannot honestly make.',
+              text: 'Scope and final price lock before any build starts. The number you approve is the number you pay. We agree exit criteria up front too: what ships, what you own, what gets revoked at handover. Not a fit? The free 15-minute call says so before money moves.',
             },
           },
         ]}

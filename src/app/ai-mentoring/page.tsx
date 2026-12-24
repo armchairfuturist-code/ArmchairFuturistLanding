@@ -43,13 +43,13 @@ const FAQS = [
   {
     name: 'What happens in a mentoring session?',
     acceptedAnswer: {
-      text: 'We work on the live work already on your desk, over video, for 60 minutes. We pick a bottleneck, work it together, and you leave with something running plus a session summary. The goal is judgment you keep, not a tool you rent.',
+      text: '60 minutes by video, on the live work already on your desk. We pick a bottleneck, work it together, and you leave with something running plus a session summary. You keep the judgment.',
     },
   },
   {
     name: 'Should I buy a pack or the 8-Week Build Sprint?',
     acceptedAnswer: {
-      text: 'Buy a pack to get good with AI at your pace. Choose the 8-Week Build Sprint (the AI Self-Sufficiency Program) when you want a shipped AI-powered service or brand by week eight, with a structured playbook and launch accountability. Amounts paid for packs credit toward the Program.',
+      text: 'Buy a pack to get good with AI at your own pace. Pick the 8-Week Build Sprint (the AI Self-Sufficiency Program) when you want an AI-powered service or brand shipped by week eight, with a playbook and launch accountability. Pack payments credit toward the Program.',
     },
   },
   {
@@ -105,8 +105,8 @@ export default function AiMentoringPage() {
         </p>
 
         <p className="text-charcoal font-sans leading-relaxed mb-8">
-          Coaching builds your judgment; it does not include build work. If you want a system
-          built for you, see{' '}
+          Coaching builds your judgment. It doesn&apos;t include build work. Want a system
+          built? See{' '}
           <Link href="/custom-ai-provisioning" className="underline">
             Agent Department Provisioning
           </Link>
@@ -114,7 +114,7 @@ export default function AiMentoringPage() {
           <Link href="/audit" className="underline">
             Agent Permission Audit
           </Link>{' '}
-          ranks what to automate, buy, or build first. The thinking behind the mentoring is in{' '}
+          ranks what to automate, buy, or build first. The thinking behind it:{' '}
           <Link href="/concepts/the-last-mile" className="underline">
             The Last Mile
           </Link>

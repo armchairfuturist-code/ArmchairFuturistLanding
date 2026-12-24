@@ -10,14 +10,14 @@ import { ExternalLink, ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'AI Consultant vs AI Agency: Which Should a Small Business Hire? (2026)',
   description:
-    'Quick answer: Hire an AI consultant when you need workflow clarity, team literacy, and systems you own without a retainer. Hire an AI agency when you want outsourced software engineering.',
+    'Quick answer: hire an AI consultant when your team needs to own the workflows without a retainer hanging over it. Hire an AI agency when you want outsourced software engineering.',
   alternates: {
     canonical: '/blog/ai-consultant-vs-ai-agency',
   },
   openGraph: {
     title: 'AI Consultant vs AI Agency: Which Should a Small Business Hire?',
     description:
-      'A practical 2026 comparison of cost, ownership, retainers, and outcomes for founders and small teams.',
+      'A practical 2026 comparison for founders and small teams: what each costs, who owns what, and where retainers creep in.',
     url: '/blog/ai-consultant-vs-ai-agency',
     siteName: 'The Armchair Futurist',
     images: ['/og-card.png'],
@@ -55,10 +55,11 @@ export default function AiConsultantVsAgencyPage() {
             Quick Answer
           </p>
           <p className="text-ink text-base md:text-lg leading-relaxed">
-            <strong>Hire an AI consultant</strong> if you want your team to own the workflows, cut
-            software and token waste, and build systems without an ongoing retainer.{' '}
-            <strong>Hire an AI agency</strong> if you already know the exact software spec and want
-            external engineers to build and maintain a custom product on a monthly contract.
+            <strong>Hire an AI consultant</strong> if your team should own the workflows when the
+            work is done. You&apos;ll usually cut software and token waste along the way, and
+            there&apos;s no retainer keeping the lights on.{' '}
+            <strong>Hire an AI agency</strong> if you already know the exact spec and want external
+            engineers to build a custom product and maintain it on a monthly contract.
           </p>
         </section>
 
@@ -83,7 +84,7 @@ export default function AiConsultantVsAgencyPage() {
               <tbody className="divide-y divide-border text-charcoal">
                 <tr>
                   <td className="p-3 font-medium text-ink">Ownership</td>
-                  <td className="p-3">You keep the repo, prompts, configs, and runbooks.</td>
+                  <td className="p-3">The repo and runbooks stay with you, prompts and configs included.</td>
                   <td className="p-3">Often hosted in agency infrastructure or proprietary glue.</td>
                 </tr>
                 <tr>
@@ -93,7 +94,7 @@ export default function AiConsultantVsAgencyPage() {
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Primary Focus</td>
-                  <td className="p-3">Workflow design, mental models, and model-routing ROI.</td>
+                  <td className="p-3">Workflow design and mental models, including which model should do which job.</td>
                   <td className="p-3">Custom software development and ticketed feature delivery.</td>
                 </tr>
                 <tr>
@@ -111,29 +112,31 @@ export default function AiConsultantVsAgencyPage() {
             AI consultant vs AI engineer
           </h2>
           <p>
-            An engineer builds the system you specified. A consultant helps you decide what is
-            worth building, in what order, and whether your team can run it after. If the spec is
-            clear, hire the engineer. If the workflow is still fuzzy, start with the{' '}
+            An engineer builds what you specified, and a good one builds it well. My job comes
+            earlier: deciding what&apos;s worth building at all, and whether your team can run it
+            once I&apos;m gone. Clear spec? Hire the engineer. Fuzzy workflow? Start with the{' '}
             <Link href="/audit" className="underline">roadmap</Link>.
           </p>
           <h3 className="font-heading text-xl font-medium text-ink">
             AI implementation specialist vs AI consultant
           </h3>
           <p>
-            A specialist installs a chosen tool well. A consultant questions whether that tool,
-            that workflow, and that order make sense for a small business owner who does not have
-            time to figure it out. Installation is step three, not step one. That is the split
-            between <Link href="/done-with-you" className="underline">done-with-you monthly</Link>{' '}
-            and <Link href="/custom-ai-provisioning" className="underline">custom provisioning</Link>{' '}
-            here: judgment first, then the build.
+            A specialist installs a chosen tool well. I&apos;m more likely to ask whether that
+            tool belongs in your business at all, which is a different conversation, and it has
+            to happen before anyone installs anything. That&apos;s roughly the split between{' '}
+            <Link href="/done-with-you" className="underline">done-with-you monthly</Link>, where we
+            build the judgment together, and{' '}
+            <Link href="/custom-ai-provisioning" className="underline">custom provisioning</Link>,
+            where I build it for you once the decisions are made.
           </p>
           <h3 className="font-heading text-xl font-medium text-ink">
             What about an AI marketing agency?
           </h3>
           <p>
-            An agency can run campaigns and content at volume. I simplify the system underneath:
-            the offer, the workflow, and the judgment to tell good output from plausible output.
-            Different jobs. Sometimes you need both, rarely in that order.
+            An agency can run campaigns and content at volume, and if volume is your problem,
+            hire one. I work underneath that, on the offer and the workflow, and on whether you
+            can tell good output from plausible output. Sometimes you need both of us. Rarely in
+            that order, though.
           </p>
         </section>
 
@@ -142,16 +145,18 @@ export default function AiConsultantVsAgencyPage() {
             Why Execution Is Cheap, and Premise Is Expensive
           </h2>
           <p>
-            Code and automation scripts are cheap to generate now. What stays expensive is questioning
-            the premise of a workflow before you automate it. Agencies profit from complexity and
-            ongoing maintenance hours; an independent consultant profits from making you
-            self-sufficient.
+            Generating code is cheap now. Scripts too. What hasn&apos;t gotten cheaper is
+            questioning the premise of a workflow before you automate it, because that takes a
+            human who understands your business. Agencies make money when things stay complex
+            and need maintenance. I make mine when you stop needing me, which is a healthier
+            incentive for both of us.
           </p>
           <p>
-            Across 40+ deployments, most small teams carry 30%+ wasted AI spend: paying frontier
-            model prices for simple tasks or running automations on messy folders. Fixing
-            the foundation first (planning on a strong model and routing execution to fast,
-            inexpensive models) delivers results in 4–6 weeks without a permanent vendor bill.
+            Across 40+ deployments, I keep finding the same waste. Teams pay frontier-model
+            prices for simple tasks. Automations run on messy folders nobody has cleaned up
+            since 2019. Fix the foundation first (plan on a strong model, route the execution
+            to fast, cheap ones) and you&apos;ll usually see results in 4–6 weeks, with no
+            permanent vendor bill attached.
           </p>
         </section>
 

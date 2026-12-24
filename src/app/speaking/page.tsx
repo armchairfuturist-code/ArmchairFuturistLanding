@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "AI Speaking, Roundtables & Workshops | Alex Myers",
   description:
-    "Alex Myers leads executive AI roundtables, workshops, and strategy sessions, and hosts Braga AI Builders, a monthly in-person AI meetup in Braga, Portugal.",
+    "I lead executive AI roundtables and workshops, and I host Braga AI Builders, a monthly in-person AI meetup in Braga, Portugal.",
   alternates: { canonical: "/speaking" },
   openGraph: {
     images: ['/og-card.png'],
     title: "Speaking & Community | The Armchair Futurist",
     description:
-      "Executive AI roundtables and workshops, plus Braga AI Builders, the monthly in-person AI meetup Alex hosts in Braga.",
+      "Book me for an executive AI roundtable or a hands-on workshop. I also host Braga AI Builders in Braga every month.",
     url: "/speaking",
     siteName: "The Armchair Futurist",
     type: "website",
