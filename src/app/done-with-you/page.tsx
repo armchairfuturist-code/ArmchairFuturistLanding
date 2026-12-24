@@ -94,41 +94,19 @@ export default function DoneWithYouPage() {
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
           One agent department, until the judgment is yours.
         </h1>
-        <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
-          Done-with-you department building for established, owner-led businesses and small
-          teams. Core spins up one virtual agent department: permission list, verifier,
-          supervised by exception. Plus runs two departments, or one plus the eval suite.
-          Until your team runs them without me.
+        <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
+          Core: one agent department, $1,000/month. Plus: two, or one plus evals,
+          $1,500/month. Permission list, verifier, supervised by exception. You run it
+          without me.
         </p>
-
+        <p className="mb-10">
+          <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
+            Book a free 15-minute teardown
+          </a>
+        </p>
         <p className={p}>Most AI advice dies in the gap between the call and Tuesday.</p>
-        <p className={p}>
-          Another tool list will not help. What helps is one agent department working live in your business: workers on
-          named permissions, a verifier checking output, you reading exceptions instead of
-          everything. Twice a month we sit down with your actual work, map the process, cut
-          the steps that should not exist, and harden what the department is allowed to do.
-        </p>
-        <p className={p}>
-          Between sessions you get me on WhatsApp. Every department we build goes in a log you
-          can read: what shipped, what it replaced, what to watch. That log is yours, like
-          everything else here.
-        </p>
-        <p className={p}>
-          This is where training-pack clients land when the pack ends and the work keeps
-          coming. It is also where audit clients land when the roadmap says: start here, then
-          here.
-        </p>
 
         <h2 className={h2}>Process before AI. Judgment after.</h2>
-        <p className={p}>
-          I simplify AI for small business owners who don&apos;t have time to figure it out.
-          Most of the owners I meet have already tried ChatGPT or Claude. Then they stalled.
-        </p>
-        <p className={p}>
-          Usually the tool wasn&apos;t the problem. The process was. They automated the mess
-          they already had, and all that did was make the mess faster.
-        </p>
-        <p className={p}>So we work in order:</p>
         <ol className="list-decimal pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>
             <strong>Audit.</strong> We map the manual process on your screen, together. Where
@@ -150,10 +128,6 @@ export default function DoneWithYouPage() {
         <p className={p}>
           Audit and cut are 80% of the work. Building is the 20%. You have to earn the right
           to build, and so do I.
-        </p>
-        <p className={p}>
-          That&apos;s the deployment gap, closed in the order it actually closes. Tools change
-          every month. Judgment, access, and ownership don&apos;t.
         </p>
 
         <h2 className={h2}>Who this is for</h2>
@@ -339,7 +313,7 @@ export default function DoneWithYouPage() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors"
           >
-            Book a free 15-minute call
+            Book a free 15-minute teardown
           </a>
           <Link
             href="/audit"

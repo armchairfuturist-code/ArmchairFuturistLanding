@@ -107,7 +107,6 @@ const INCLUDED = [
   'Agent installation (OpenClaw, Hermes) with a named owner for each agent',
   'Your systems, your infrastructure, no lock-in',
   'Calendar, email, and tool integrations',
-  'Open-standard stack, no lock-in; you own the infrastructure',
   'Training at handoff, plus a runbook your team keeps',
 ];
 
@@ -117,18 +116,16 @@ export default function CustomAiProvisioningPage() {
       <div className="max-w-3xl mx-auto px-4 md:px-6 py-16 md:py-24">
         <p className="font-mono text-sm text-hp-electric mb-4">Agent Department Provisioning</p>
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
-          AI agents installed, owned, and measured.
+          Get an agent department you own.
         </h1>
-        <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
-          I simplify AI for small business owners who don&rsquo;t have time to figure it out.
-          Provisioning is the done-for-you door: one agent department, built on your actual
-          work, live in 1 to 2 weeks, owned by you after. {CUSTOM_PROVISIONING_RANGE_LABEL}{' '}
-          by scope, fixed before we start.
+        <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
+          One department, live in 1 to 2 weeks. {CUSTOM_PROVISIONING_RANGE_LABEL} by
+          scope, fixed before we start. Temporary keys, permanent ownership.
         </p>
-        <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          Start with the boring leak that pays first. Enquiries answered while they are still
-          warm. The same customer questions answered from your documents. Intake sorted
-          before it eats your morning. Agent last, not first.
+        <p className="mb-10">
+          <a href={buildWhatsAppHref('Hi Alex, I want to request a build. Here is what I need it to do:')} target="_blank" rel="noopener noreferrer" className="whatsapp-button inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
+            Request a build on WhatsApp
+          </a>
         </p>
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">What is included</h2>

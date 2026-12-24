@@ -42,40 +42,20 @@ export default function AuditPage() {
           What can your agents touch?
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          I simplify AI for small business owners who don&rsquo;t have time to figure it out.
-          This audit is where that starts: what your agents can touch, what you can revoke,
-          and where a literal-minded agent does damage.
-        </p>
-        <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          Two doors, both fixed price. Roadmap {AUDIT_PRICE_LABEL}. Roadmap + First Fix{' '}
-          {AUDIT_FIRST_FIX_LABEL}, credited in full toward month one or a build started within
-          30 days. Three ranked actions or you do not pay. No access needed for the audit itself.
+          90 minutes. You get a permission map, a ranked roadmap, and a written report.{' '}
+          {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with your first workflow fixed
+          live and credited. Three ranked actions or you do not pay.
         </p>
         <blockquote className="border-l-2 border-hairline-strong pl-4 mb-6">
           <p className="text-base text-charcoal font-sans leading-relaxed">
-            Proof, Manny Toribio: Claude set up with skills connected, hundreds of companies
-            and thousands of contacts cleaned into HubSpot, outreach in his voice approved
-            from his phone. In his words, Alex teaches you to run and understand the tools
-            yourself instead of depending on him.
+            Manny approves HubSpot outreach by phone, in his voice. Hundreds of companies
+            and thousands of contacts cleaned into HubSpot.
           </p>
         </blockquote>
         <p className="mb-2">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
-            Book the free 15-minute fit call
+            Book a free 15-minute teardown
           </a>
-        </p>
-        <p className="text-sm text-charcoal font-sans mb-8">One problem, honest answer on fit, before money moves.</p>
-        <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          The audit is 90 minutes with your actual workflows, your actual tools, and every
-          permission you have handed an agent, on purpose or by accident. Then we rank
-          what to automate, what to buy, and what to build. Process before AI, judgment
-          after AI, guardrails before autonomy.
-        </p>
-        <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          Most AI consultants start with the tool. That is the mistake. Throw AI at a
-          broken process and you get a faster broken process, with a subscription
-          attached. This audit maps how the work actually moves first, then ranks the
-          fixes by payback.
         </p>
         <div className="grid md:grid-cols-2 gap-4 mb-8">
           <section className="rounded-hp-xl border border-hairline-strong p-6">
@@ -96,14 +76,9 @@ export default function AuditPage() {
           </section>
         </div>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          Either way: if the audit does not map at least three concrete, ranked actions
-          for your business, you do not pay. No payment now. The free 15-minute fit call
-          comes first, and if it is not a fit, that call says so before money moves.
-        </p>
-        <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          No access needed for the audit itself. The first fix, if we do one, needs only
-          the keys that workflow needs: named, least-privilege, time-boxed, revocable by
-          you at any time. Temporary keys, permanent ownership.
+          No access needed for the audit. A first fix uses only the keys that workflow
+          needs: named, least-privilege, time-boxed, revocable by you. Temporary keys,
+          permanent ownership.
         </p>
         <h2 className="font-display text-2xl font-medium text-ink mb-4">What happens next</h2>
         <ol className="list-decimal pl-5 text-charcoal font-sans leading-relaxed space-y-2 mb-8">

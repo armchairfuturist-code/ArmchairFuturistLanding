@@ -56,12 +56,9 @@ export default function ServicesHubPage() {
             <p className="text-xl text-lc-ink/90 font-sans leading-relaxed mb-4">
               {SERVICE_HUB_HERO.lead}
             </p>
-            <p className="text-base text-lc-ink/80 font-sans leading-relaxed mb-8">
-              {SERVICE_HUB_HERO.support}
-            </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" variant="navy">
-                <Link href="/audit">Start with the Agent Permission Audit</Link>
+                <Link href="/audit">Start with the $497 Agent Permission Audit</Link>
               </Button>
               <Button asChild variant="ghost" size="lg" className="border border-lc-stroke/40 text-lc-ink hover:border-lc-sky hover:bg-lc-slate hover:text-lc-light">
                 <Link href="/assessment">{SERVICE_HUB_HERO.assessmentCta}</Link>
@@ -112,7 +109,7 @@ export default function ServicesHubPage() {
             <Link href="/custom-ai-provisioning" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Done-For-You Builds</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{DIGITAL_IDENTITY_LABEL} landing + visibility · {CUSTOM_PROVISIONING_RANGE_LABEL} custom</p>
-              <p className="text-base text-charcoal">A landing page buyers and AI assistants can find, or a private AI command center in 1–2 weeks.</p>
+              <p className="text-base text-charcoal">A landing page buyers and AI assistants can find, or an agent department you own in 1–2 weeks.</p>
             </Link>
           </div>
           <section id="expansion-menu" className="scroll-mt-24 mb-14">

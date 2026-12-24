@@ -68,15 +68,15 @@ export default function AiMentoringPage() {
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
           How much does 1-on-1 AI mentoring cost?
         </h1>
-        <p className="text-lg text-charcoal font-sans leading-relaxed mb-8">
-          I simplify AI for small business owners who don&rsquo;t have time to figure it out. Mentoring is as low as {MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack. A single
-          60-minute session with Alex Myers is {SINGLE_SESSION_LABEL}, and packs bring the
-          per-session price down by up to 15%. Mentoring is remote and worldwide from
-          Portugal, built for founders, creators, and independents who want AI skills they own.
+        <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
+          Learn on your live work. Run it without me. As low as {MENTORING_AS_LOW_AS_LABEL}{' '}
+          a session in a 20-pack. Single 60-minute session {SINGLE_SESSION_LABEL}. Remote,
+          worldwide from Portugal.
         </p>
-        <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          Done-with-you AI consulting for owners and small teams: we work on your live
-          workflows together until the judgment is yours.
+        <p className="mb-10">
+          <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
+            Book a free 15-minute teardown
+          </a>
         </p>
 
         <div className="space-y-4 mb-10">
@@ -155,7 +155,7 @@ export default function AiMentoringPage() {
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors"
         >
-          Book a free 15-minute call
+          Book a free 15-minute teardown
         </a>
       </div>
       <ConceptFaq items={FAQS} />
