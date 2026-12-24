@@ -2,7 +2,7 @@ import type { EmailSender } from './email-sender';
 import type { LeadStore } from './lead-store';
 import { getArchetypeBySlug } from './assessment/archetypes';
 import { scoreFromAnswerIndices } from './assessment/resolve-answers';
-import { buildProspectResultEmail, buildAlexNotificationEmail, buildLeadProspectEmail, buildLeadNotificationEmail, buildContactNotificationEmail, buildContactAutoReplyEmail } from './email/templates';
+import { buildProspectResultEmail, buildAlexNotificationEmail, buildLeadProspectEmail, buildPermissionChecklistEmail, buildLeadNotificationEmail, buildContactNotificationEmail, buildContactAutoReplyEmail } from './email/templates';
 import { isValidEmail, sanitizeEmailHeaderValue } from './email-utils';
 import { ALEX_EMAIL, FROM_EMAIL } from './email/config';
 import {
@@ -281,8 +281,8 @@ async function submitLeadCapture(
     {
       from: FROM_EMAIL,
       to: input.email,
-      subject: "Your AI Quick Wins, let's get started",
-      html: buildLeadProspectEmail({ displayName: storedName }),
+      subject: safeSource === "permission-checklist" ? "Your 5-point permission checklist" : "Your AI Quick Wins, let's get started",
+      html: safeSource === "permission-checklist" ? buildPermissionChecklistEmail() : buildLeadProspectEmail({ displayName: storedName }),
     },
     'Lead capture prospect email',
   );

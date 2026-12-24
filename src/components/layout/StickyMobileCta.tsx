@@ -8,7 +8,7 @@ import { CALENDAR_URL, buildWhatsAppHref } from "@/lib/constants";
    hidden in admin, safe-area padded so it never covers the home bar. */
 export default function StickyMobileCta() {
   const pathname = usePathname();
-  if (pathname?.startsWith("/admin")) return null;
+  if (!pathname || /^(\/admin|\/assessment|\/privacy-policy|\/terms-of-service|\/blog|\/concepts|\/speaking)/.test(pathname)) return null;
   return (
     <nav
       aria-label="Quick contact"
@@ -29,7 +29,7 @@ export default function StickyMobileCta() {
         rel="noopener noreferrer"
         className="inline-flex min-h-[48px] flex-1 items-center justify-center rounded-hp-pill border border-hairline-strong px-4 py-3 text-center font-mono text-base text-ink"
       >
-        Text a question
+        Text on WhatsApp
       </a>
     </nav>
   );

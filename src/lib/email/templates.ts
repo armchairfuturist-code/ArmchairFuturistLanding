@@ -167,6 +167,23 @@ export function buildLeadProspectEmail(data: LeadProspectData): string {
   });
 }
 
+export function buildPermissionChecklistEmail(): string {
+  const items = [
+    "List every tool your agents can touch. If you cannot list it, you cannot revoke it.",
+    "Named accounts only. Never a shared password.",
+    "Read before write. Draft before send. You approve exceptions, not everything.",
+    "Least privilege, time-boxed, logged. Keys expire by default.",
+    "One kill switch you have actually tested.",
+  ];
+  const bodyHtml = `<ol style="margin:0 0 24px;padding-left:20px;font-size:16px;line-height:1.7;">${items.map((i) => `<li>${i}</li>`).join("")}</ol>
+    <p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Want me to check yours? The audit starts here: <a href="https://thearmchairfuturist.com/audit">thearmchairfuturist.com/audit</a></p>`;
+  return buildEmailWrapper({
+    headerTitle: "Your 5-point permission checklist",
+    bodyHtml,
+    footerHtml: `<p style="margin:0;font-size:11px;color:#9ca3af;">You asked for this on thearmchairfuturist.com. No newsletter, no drip. Ignore if it was not you.</p>`,
+  });
+}
+
 export function buildLeadNotificationEmail(data: LeadNotificationData): string {
   const nameHtml = escapeHtml(data.name);
   const emailHtml = escapeHtml(data.email);
