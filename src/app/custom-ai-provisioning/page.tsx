@@ -119,8 +119,9 @@ export default function CustomAiProvisioningPage() {
           Get an agent department you own.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
-          One department, live in 1 to 2 weeks. {CUSTOM_PROVISIONING_RANGE_LABEL} by
-          scope, fixed before we start. Temporary keys, permanent ownership.
+          One department, live in 1 to 2 weeks. You approve what sends.{' '}
+          {CUSTOM_PROVISIONING_RANGE_LABEL} by scope, fixed before we start. Temporary
+          keys, permanent ownership.
         </p>
         <p className="mb-10">
           <a href={buildWhatsAppHref('Hi Alex, I want to request a build. Here is what I need it to do:')} target="_blank" rel="noopener noreferrer" className="whatsapp-button inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">

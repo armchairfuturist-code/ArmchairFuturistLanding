@@ -47,9 +47,9 @@ export function OrganismHero() {
       <OrganismCanvas className="organism-canvas" />
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
-        <p className="organism-eyebrow">From LinkedIn &middot; Braga &amp; Remote</p>
+        <p className="organism-eyebrow">Braga &amp; Remote</p>
         <h1>Turn stalled AI experiments into agent workflows you own.</h1>
-        <p className="organism-deck">We audit broken ops first, cut what should not exist, and wire up the rest. Manny approves HubSpot outreach by phone; Shannon got 10 to 20 hours a week back, saved 10k</p>
+        <p className="organism-deck">We audit broken ops first, cut what should not exist, and wire up the rest. Manny approves HubSpot outreach by phone; Shannon got 10 to 20 hours a week back, saved $10,000 a year</p>
         <div className="organism-actions">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="organism-button organism-button--primary">
             Book a free 15-minute teardown

@@ -69,9 +69,9 @@ export default function AiMentoringPage() {
           How much does 1-on-1 AI mentoring cost?
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
-          Learn on your live work. Run it without me. As low as {MENTORING_AS_LOW_AS_LABEL}{' '}
-          a session in a 20-pack. Single 60-minute session {SINGLE_SESSION_LABEL}. Remote,
-          worldwide from Portugal.
+          One bottleneck per session. Leave with it running, run it without me. As low
+          as {MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack. Single session{' '}
+          {SINGLE_SESSION_LABEL}. Remote, worldwide.
         </p>
         <p className="mb-10">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">

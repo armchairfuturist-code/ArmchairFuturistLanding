@@ -39,12 +39,12 @@ export default function AuditPage() {
           Agent Permission Audit
         </p>
         <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
-          What can your agents touch?
+          Find what your agents can touch. Fix what pays first.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
-          90 minutes. You get a permission map, a ranked roadmap, and a written report.{' '}
-          {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with your first workflow fixed
-          live and credited. Three ranked actions or you do not pay.
+          90 minutes, no access needed. You get a permission map, a ranked roadmap, and
+          a written report. {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with your
+          first workflow fixed live and credited. Three ranked actions or you do not pay.
         </p>
         <blockquote className="border-l-2 border-hairline-strong pl-4 mb-6">
           <p className="text-base text-charcoal font-sans leading-relaxed">

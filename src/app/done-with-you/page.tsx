@@ -96,8 +96,7 @@ export default function DoneWithYouPage() {
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
           Core: one agent department, $1,000/month. Plus: two, or one plus evals,
-          $1,500/month. Permission list, verifier, supervised by exception. You run it
-          without me.
+          $1,500/month. Two sessions a month. You approve exceptions, not everything.
         </p>
         <p className="mb-10">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">

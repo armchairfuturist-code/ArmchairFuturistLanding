@@ -533,7 +533,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
 export const SERVICE_HUB_HERO = {
   title: "Work I build with you. Systems you own.",
   lead:
-    "Pick a door. Every build starts with the $497 audit. You keep the code, docs, and keys.",
+    "Bring one stuck workflow. Every build starts with the $497 audit. You keep the code, docs, and keys.",
   support: "",
   assessmentCta: "Take the Free Assessment",
 } as const;
