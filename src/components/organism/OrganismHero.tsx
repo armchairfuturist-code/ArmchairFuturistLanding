@@ -47,18 +47,15 @@ export function OrganismHero() {
       <OrganismCanvas className="organism-canvas" />
       <div className="organism-noise" aria-hidden="true" />
       <div className="organism-hero__copy">
-        <p className="organism-eyebrow">The Armchair Futurist, Alex Myers, Braga and remote worldwide</p>
         <h1>I simplify AI for small business owners who don&rsquo;t have time to figure it out.</h1>
-        <p className="organism-deck">Most owners tried ChatGPT or Claude and stalled. Usually the process was broken, and AI only made the mess faster. We audit first, cut what should not exist, then build what is left into an agent department you own. Temporary keys, permanent ownership.</p>
-        <p className="organism-proof">Manny approves his HubSpot outreach from his phone. Shannon reports 10 to 20 hours a week back. Named clients, full reviews below.</p>
+        <p className="organism-deck">Most owners automated a broken process and made the mess faster. We audit, cut, then build what you own.</p>
         <div className="organism-actions">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="organism-button organism-button--primary">
             Book a free 15-minute call
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
-          <a className="quick-link organism-services" href="/audit">Or start with the $497 Agent Permission Audit <ArrowDown size={16} aria-hidden="true" /></a>
+          <a className="quick-link organism-services" href="/audit">$497 audit <ArrowDown size={16} aria-hidden="true" /></a>
         </div>
-        <p className="organism-hint-copy">No pitch deck. Bring one stuck task. If it is not a fit, the call says so.</p>
       </div>
     </motion.section>
   );
