@@ -1,14 +1,23 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { CALENDAR_URL, buildWhatsAppHref } from "@/lib/constants";
 
-/* Friction rule: on a phone, the next step is always one thumb away.
+/* One decision per screen: hero owns first screen, this bar appears
+   only after scrolling past it, so booking links never stack.
    Two doors only, teardown or text a question. Hidden on desktop,
    hidden in admin, safe-area padded so it never covers the home bar. */
 export default function StickyMobileCta() {
   const pathname = usePathname();
-  if (!pathname || /^(\/admin|\/assessment|\/privacy-policy|\/terms-of-service|\/blog|\/concepts|\/speaking)/.test(pathname)) return null;
+  const [pastHero, setPastHero] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setPastHero(window.scrollY > 640);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  if (!pastHero || !pathname || /^(\/admin|\/assessment|\/privacy-policy|\/terms-of-service|\/blog|\/concepts|\/speaking)/.test(pathname)) return null;
   return (
     <nav
       aria-label="Quick contact"

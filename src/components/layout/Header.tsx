@@ -64,15 +64,6 @@ export default function Header() {
           </div>
 
           <div className="flex shrink-0 items-center gap-2 min-[1180px]:hidden">
-            <BookCallButton
-              location="header_mobile_compact"
-              size="sm"
-              variant="navy"
-              icon="none"
-              className="px-3.5 h-11 min-h-[44px]"
-            >
-              Book call
-            </BookCallButton>
             <Sheet>
               <SheetTrigger asChild>
                 <Button
