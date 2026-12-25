@@ -24,7 +24,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-lc-canvas/95 backdrop-blur-sm text-lc-ink lc-dark">
+    <header className="sticky top-0 z-50 w-full bg-lc-canvas/70 backdrop-blur-[20px] backdrop-saturate-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_8px_32px_rgba(0,0,0,0.25)] text-lc-ink lc-dark">
       <div className="border-b border-lc-stroke/20">
         <div className="container max-w-screen-2xl mx-auto px-4 h-[72px] flex items-center justify-between gap-3">
           <Link href="/" aria-label="The Armchair Futurist" className="flex min-h-[44px] min-w-[44px] items-center gap-2.5">
