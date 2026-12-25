@@ -4,8 +4,8 @@ import type { Testimonial } from "@/content/testimonials";
 /**
  * A client's face, or their initials until a portrait lands in public/.
  *
- * Decorative by design: the name always sits in the caption beside the avatar,
- * so an empty alt stops a screen reader announcing it twice.
+ * Descriptive alt for multimodal crawlers; the name also sits in the caption
+ * beside the avatar.
  *
  * Cloudflare Workers has no image optimizer (next.config.ts sets
  * `images.unoptimized`), so <Image> ships whatever file it is handed. These
@@ -34,7 +34,7 @@ export function ClientAvatar({
     return (
       <Image
         src={src}
-        alt=""
+        alt={`${client.name} portrait`}
         width={size}
         height={size}
         className={`${shape} shrink-0 rounded-full object-cover`}

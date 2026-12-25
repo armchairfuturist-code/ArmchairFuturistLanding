@@ -34,9 +34,8 @@ import { CASE_STUDIES } from "@/content/case-studies";
       )!;
       expect(figure.textContent).toContain(client.fullText || client.text);
       if (client.imageSrc) {
-        // Decorative: the name sits in the figcaption, so an empty alt keeps a
-        // screen reader from announcing it twice.
-        expect(figure.querySelector(`img[alt=""]`)).not.toBeNull();
+        // Descriptive alt for multimodal crawlers (Alex approved 2026-12-25).
+        expect(figure.querySelector(`img[alt="${client.name} portrait"]`)).not.toBeNull();
       } else {
         // No portrait yet: an initials avatar renders instead of an <img>.
         expect(figure.querySelector("img")).toBeNull();

@@ -30,7 +30,7 @@ export default function Header() {
           <Link href="/" aria-label="The Armchair Futurist" className="flex min-h-[44px] min-w-[44px] items-center gap-2.5">
             <Image
               src="/img-64.webp"
-              alt=""
+              alt="Alex Myers, The Armchair Futurist"
               width={32}
               height={32}
               className="shrink-0 rounded-full object-cover outline outline-1 -outline-offset-1 outline-lc-ink/20"
@@ -87,7 +87,7 @@ export default function Header() {
                     <div className="flex items-center gap-2.5">
                       <Image
                         src="/img-64.webp"
-                        alt=""
+                        alt="Alex Myers, The Armchair Futurist"
                         width={32}
                         height={32}
                         className="rounded-full object-cover outline outline-1 -outline-offset-1 outline-lc-ink/20"
