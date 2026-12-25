@@ -149,10 +149,10 @@ export default function AboutPage() {
                   AI Guide
                 </h1>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-6">
-                  I&apos;m Alex Myers. I teach you to build AI-powered services you own and can sell, and I set them up so you don&apos;t need me (or a retainer) to keep them running.
+                  I&apos;m Alex Myers, the kind of consultant who designs his own exit. Temporary keys while we build, permanent ownership when we finish, runbook your team can run on a Tuesday. Certifications below, they matter less than that.
                 </p>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-8">
-                  Certified Futurist &amp; AI Guide with <strong className="text-primary">6 professional certifications</strong> and clients who <strong className="text-primary">own the systems we build</strong>. Based in <strong className="text-primary">Portugal</strong>, serving clients <strong className="text-primary">worldwide</strong>.
+                  Based in <strong className="text-primary">Portugal</strong>, serving clients <strong className="text-primary">worldwide</strong> who own the systems we build.
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <BookCallButton

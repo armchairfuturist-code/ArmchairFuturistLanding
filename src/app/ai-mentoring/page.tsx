@@ -87,6 +87,12 @@ export default function AiMentoringPage() {
                 {pkg.name} · {packLabel(pkg.id)}
               </h2>
               <p className="text-charcoal font-sans leading-relaxed mb-3">{pkg.description}</p>
+              {pkg.id === 'pack-5' && (
+                <p className="text-charcoal font-sans leading-relaxed mb-3">
+                  Five sessions, five bottlenecks, one inch at a time. No curriculum to
+                  finish, live work only.
+                </p>
+              )}
               <ul className="list-disc pl-5 text-charcoal font-sans space-y-1">
                 {pkg.features.map((feature) => (
                   <li key={feature}>{feature}</li>

@@ -168,6 +168,10 @@ export default function DoneWithYouPage() {
           We start where it pays: speed to lead, answers from your own documents, intake
           triage. Agent last, not first.
         </p>
+        <p className={p}>
+          Month one ends with a department running. It also ends with you approving
+          exceptions instead of doing the work. That second part is the product.
+        </p>
 
         <h2 className={h2}>What a few sessions in can look like</h2>
         <p className={p}>
