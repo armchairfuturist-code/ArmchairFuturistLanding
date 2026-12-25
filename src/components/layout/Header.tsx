@@ -77,7 +77,7 @@ export default function Header() {
               </SheetTrigger>
               <SheetContent
                 side="right"
-                className="glass-menu w-[280px] sm:w-[320px] rounded-l-hp-xl bg-lc-canvas/35 backdrop-blur-[24px] backdrop-saturate-150 shadow-[inset_1px_0_0_rgba(255,255,255,0.12),-8px_0_32px_rgba(0,0,0,0.35)] text-lc-ink border-l border-lc-stroke/30 overflow-y-auto lc-dark"
+                className="glass-menu w-[280px] sm:w-[320px] rounded-l-hp-xl bg-lc-canvas/85 backdrop-blur-[24px] backdrop-saturate-150 [text-shadow:0_1px_10px_rgba(3,7,16,0.65)] shadow-[inset_1px_0_0_rgba(255,255,255,0.18),-12px_0_40px_rgba(0,0,0,0.45)] text-white border-l border-lc-stroke/60 overflow-y-auto lc-dark [&>button]:text-white [&>button]:opacity-100"
               >
                 <SheetHeader>
                   <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
@@ -101,7 +101,7 @@ export default function Header() {
                     <SheetClose asChild key={item.label}>
                       <Link
                         href={item.href}
-                        className="inline-flex min-h-[44px] items-center gap-2 font-mono text-base text-lc-ink hover:text-lc-sky transition-colors"
+                        className="inline-flex min-h-[44px] items-center gap-2 font-mono text-base font-semibold text-white hover:text-lc-sky transition-colors"
                       >
                         {item.label}
                       </Link>

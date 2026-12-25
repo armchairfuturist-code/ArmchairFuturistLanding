@@ -345,14 +345,25 @@ a.whatsapp-link, footer a.whatsapp-link { color: var(--lc-whatsapp); }
 /* Glass surfaces pushed to their WCAG AA transparency limits
    (worst case, blur ignored, so no-backdrop-filter browsers still pass):
    header dark 55% is the floor (white nav 4.51:1 over pure white,
-   54% fails at 4.35:1); mobile menu panel 35% over the 60% overlay
-   (ink links 7.65:1 over a white page); sticky mobile CTA light 50%
+   54% fails at 4.35:1); sticky mobile CTA light 50%
    (dark WhatsApp label 4.85:1 over pure black, floor is 48%).
+   The mobile menu is the exception: at 35% over the 60% overlay the
+   uniform-background math passed (pale ink links 7.65:1 over a white
+   page) but it read poorly in practice — busy light content blurred
+   and saturated through the panel behind thin pale mono, and the
+   Radix portal escapes the header's text-shadow. Readability wins
+   over clarity there: panel 85% dark (still glass: blur, saturate,
+   inset highlight, 15% show-through), white semibold links with
+   their own text-shadow, stronger edge border. White links are
+   18.2:1 over a white page with the overlay, 13.9:1 even if the
+   overlay never paints; sky hover is 10.1:1 with the overlay.
    Focus outlines must survive the clearer glass at both extremes:
-   white on the header (sky was 2.49:1 over white content), night on
-   the sticky bar (azure was 1.44:1 over black content). */
+   white on the header and menu (sky was 2.49:1 over white content),
+   night on the sticky bar (azure was 1.44:1 over black content). */
 header.glass-header a:focus-visible,
-header.glass-header button:focus-visible { outline-color: #ffffff; }
+header.glass-header button:focus-visible,
+.glass-menu a:focus-visible,
+.glass-menu button:focus-visible { outline-color: #ffffff; }
 .glass-sticky-cta a:focus-visible { outline-color: var(--lc-canvas); }
 
 /* Readers who ask the OS for less transparency get solid surfaces. */

@@ -46,4 +46,26 @@ describe("Header responsive layout", () => {
       within(dialog).queryByRole("link", { name: /whatsapp/i }),
     ).not.toBeInTheDocument();
   });
+
+  it("keeps the open mobile menu comfortably readable over light content", () => {
+    render(<Header />);
+    fireEvent.click(screen.getByRole("button", { name: /toggle menu/i }));
+    const dialog = screen.getByRole("dialog");
+
+    // 35% panel passed uniform-background math but read poorly over
+    // busy blurred light sections; 85% keeps the glass (blur/saturate)
+    // while white links stay >13:1 even without the overlay.
+    expect(dialog.className).toContain("bg-lc-canvas/85");
+    // Split so Tailwind's content scan does not emit the dead 35% rule.
+    expect(dialog.className).not.toContain("bg-lc-canvas/" + "35");
+    expect(dialog.className).toContain("backdrop-blur-[24px]");
+    // The portal escapes the header, so the menu carries its own shadow.
+    expect(dialog.className).toContain("[text-shadow:");
+    expect(dialog.className).toContain("border-lc-stroke/60");
+
+    const link = within(dialog).getByRole("link", { name: /concepts/i });
+    expect(link.className).toContain("text-white");
+    expect(link.className).toContain("font-semibold");
+    expect(link.className).not.toContain("text-lc-ink");
+  });
 });
