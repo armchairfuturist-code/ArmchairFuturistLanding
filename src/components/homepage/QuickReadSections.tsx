@@ -1,7 +1,7 @@
 import { ContactNoteForm } from "./ContactNoteForm";
 import { QuickDisclosure, QuickLink, QuickSection } from "./QuickReadPrimitives";
 import { OpenOnHash } from "@/components/ui/open-on-hash";
-import { ClientAvatar } from "@/components/ui/ClientAvatar";
+import { ProofArticle, RotatingProof, type ProofStory } from "./RotatingProof";
 import { BookCallButton } from "@/components/ui/BookCallButton";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { TESTIMONIALS } from "@/content/testimonials";
@@ -15,44 +15,35 @@ export const MANNY_EXCERPT = "The best part: Alex teaches you to run and underst
 export const SHANNON_EXCERPT = "He found what was blocking me, got me the technology training I was missing, and built a website that gets seen. He has saved me over $10,000 a year. I save 10 to 20 hours a week now.";
 export const BRENDA_EXCERPT = "Now I have a foundational understanding of what AI actually is and how I can use it as a tool in my daily productivity for both work and personal - even using it to do my own coding to create customized productivity skills.";
 
-const PROOF = [
-  {
-    client: MANNY,
-    headline: "Manny approves his HubSpot outreach from his phone",
-    summary: "A year of using AI hadn't turned into anything useful in the business, so we put Claude on the repetitive work and got HubSpot outreach running in his voice, with Manny approving it from his phone.",
-    excerpt: MANNY_EXCERPT,
-  },
-  {
+const MANNY_STORY: ProofStory | undefined = MANNY && {
+  client: MANNY,
+  headline: "A year of chatting with AI. Then his phone started approving outreach.",
+  summary: "Manny had used AI for a year. Nothing in the business moved. We cleaned hundreds of companies and thousands of contacts into HubSpot, put Claude on the repetitive work, and left Manny one job: approve outreach in his voice, from his phone. He runs it without me. That is the whole design.",
+  excerpt: MANNY_EXCERPT,
+};
+
+const ROTATING_STORIES: ProofStory[] = [
+  SHANNON && {
     client: SHANNON,
-    headline: "Shannon: $10,000 a year saved, 10–20 hours a week back",
+    headline: "10 to 20 hours a week back. $10,000 a year saved.",
     summary: "She was doing every job herself. I found where it jammed, filled in the training she'd missed, and built her a site that gets seen.",
     excerpt: SHANNON_EXCERPT,
   },
-  {
+  BRENDA && {
     client: BRENDA,
-    headline: "Brenda, four months later: building her own AI tools",
+    headline: "She builds her own tools now.",
     summary: "She didn't know what to ask for at the start (most people don't). Four months in, she was using AI at work and at home, and building tools of her own.",
     excerpt: BRENDA_EXCERPT,
   },
-].filter((item) => item.client !== undefined);
+].filter((story): story is ProofStory => Boolean(story));
 
 export function QuickProof() {
   return (
     <QuickSection id={SECTION_IDS.caseStudies} title="Client results" split>
       <div id="testimonials" className="quick-proof-list">
         <div id="full-testimonials">
-          {PROOF.map(({ client, headline, summary, excerpt }) => client && (
-            <article key={client.slug} className="quick-proof-item">
-              <h3>{headline}</h3>
-              <p>{summary}</p>
-              <blockquote><p>“{excerpt}”</p></blockquote>
-              <footer className="quick-proof-byline">
-                <ClientAvatar client={client} size={40} />
-                <span><strong className="quick-proof-name">{client.name}</strong>{client.title ? `, ${client.title}` : ""}</span>
-                <QuickLink href={`/testimonials#${client.slug}`}>Read the full review</QuickLink>
-              </footer>
-            </article>
-          ))}
+          {MANNY_STORY && <ProofArticle {...MANNY_STORY} />}
+          <RotatingProof stories={ROTATING_STORIES} />
         </div>
       </div>
       <QuickLink href="/testimonials">Read more client reviews</QuickLink>
@@ -102,6 +93,7 @@ export const QUICK_PROBLEMS = [
 export function QuickProblems() {
   return (
     <QuickSection id={SECTION_IDS.problemCards} title="Where does it break?" split>
+      <p>The wrong belief: a better prompt fixes a broken process. It makes the mess faster. These four breaks show up first.</p>
       <div className="quick-list">
         {QUICK_PROBLEMS.map(([label, answer]) => <QuickDisclosure key={label} label={label}><p>{answer}</p></QuickDisclosure>)}
       </div>

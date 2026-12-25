@@ -22,12 +22,14 @@ describe("Quick Read", () => {
   it("sends readers from the homepage proof to the testimonials page", () => {
     render(<QuickProof />);
     expect(screen.getByRole("link", { name: "Read more client reviews" })).toHaveAttribute("href", "/testimonials");
-    expect(screen.getByRole("heading", { name: "Shannon: $10,000 a year saved, 10–20 hours a week back" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Brenda, four months later: building her own AI tools" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "A year of chatting with AI. Then his phone started approving outreach." })).toBeInTheDocument();
+    const rotating = screen.queryByRole("heading", { name: "10 to 20 hours a week back. $10,000 a year saved." })
+      ?? screen.getByRole("heading", { name: "She builds her own tools now." });
+    expect(rotating).toBeInTheDocument();
     const reviewLinks = screen.getAllByRole("link", { name: "Read the full review" });
-    expect(reviewLinks.map((link) => link.getAttribute("href"))).toEqual([
-      "/testimonials#manny-toribio", "/testimonials#shannon-myers", "/testimonials#brenda-fonseca",
-    ]);
+    expect(reviewLinks).toHaveLength(2);
+    expect(reviewLinks[0].getAttribute("href")).toBe("/testimonials#manny-toribio");
+    expect(["/testimonials#shannon-myers", "/testimonials#brenda-fonseca"]).toContain(reviewLinks[1].getAttribute("href"));
   });
 
   it("keeps canonical prices in closed disclosures and does not conflate the two build offers", () => {
