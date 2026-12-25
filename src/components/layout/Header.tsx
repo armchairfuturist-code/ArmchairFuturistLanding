@@ -24,7 +24,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-lc-canvas/55 backdrop-blur-[24px] backdrop-saturate-150 [text-shadow:0_1px_8px_rgba(3,7,16,0.55)] shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_8px_32px_rgba(0,0,0,0.25)] text-lc-ink lc-dark">
+    <header className="glass-header sticky top-0 z-50 w-full bg-lc-canvas/55 backdrop-blur-[24px] backdrop-saturate-150 [text-shadow:0_1px_8px_rgba(3,7,16,0.55)] shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_8px_32px_rgba(0,0,0,0.25)] text-lc-ink lc-dark">
       <div className="border-b border-lc-stroke/20">
         <div className="container max-w-screen-2xl mx-auto px-4 h-[72px] flex items-center justify-between gap-3">
           <Link href="/" aria-label="The Armchair Futurist" className="flex min-h-[44px] min-w-[44px] items-center gap-2.5">
@@ -77,7 +77,7 @@ export default function Header() {
               </SheetTrigger>
               <SheetContent
                 side="right"
-                className="w-[280px] sm:w-[320px] rounded-l-hp-xl bg-lc-canvas text-lc-ink border-l border-lc-stroke/30 overflow-y-auto lc-dark"
+                className="glass-menu w-[280px] sm:w-[320px] rounded-l-hp-xl bg-lc-canvas/35 backdrop-blur-[24px] backdrop-saturate-150 shadow-[inset_1px_0_0_rgba(255,255,255,0.12),-8px_0_32px_rgba(0,0,0,0.35)] text-lc-ink border-l border-lc-stroke/30 overflow-y-auto lc-dark"
               >
                 <SheetHeader>
                   <SheetTitle className="sr-only">Mobile Menu</SheetTitle>

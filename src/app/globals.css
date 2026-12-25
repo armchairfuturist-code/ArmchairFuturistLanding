@@ -319,18 +319,54 @@ a.whatsapp-link, footer a.whatsapp-link { color: var(--lc-whatsapp); }
 }
 
 /* Atmospheric glass: hero secondary doors only. Primary stays solid
-   (spec: solid white primary, glass ghost). White-alpha over the organism. */
+   (spec: solid white primary, glass ghost). White-alpha over the organism.
+   6% white (was 10%): less fill over the dark hero is both clearer and
+   darker behind the near-white label, so contrast only improves. The
+   text-shadow guards the label where a bright particle cluster blurs
+   through the pill, widest on mobile where the doors stack full-width. */
 .organism-actions .organism-services {
   min-height: 52px; padding: 13.5px 27px; border-radius: var(--radius-pill);
-  background: rgba(255,255,255,.10);
+  background: rgba(255,255,255,.06);
   -webkit-backdrop-filter: blur(20px) saturate(150%); backdrop-filter: blur(20px) saturate(150%);
   border: 1px solid rgba(255,255,255,.20);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 8px 32px rgba(0,0,0,.18);
+  text-shadow: 0 1px 8px rgba(3,7,16,.55);
   text-decoration: none;
 }
 @media (hover:hover) and (pointer:fine) {
-  .organism-actions .organism-services:hover { background: rgba(255,255,255,.18); }
+  .organism-actions .organism-services:hover { background: rgba(255,255,255,.12); }
 }
-@supports not (backdrop-filter: blur(1px)) {
+/* Older iOS Safari ships only the -webkit- form; without it in the
+   @supports test those phones wrongly took the opaque fallback. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .organism-actions .organism-services { background: rgba(13,19,34,.88); }
+}
+
+/* Glass surfaces pushed to their WCAG AA transparency limits
+   (worst case, blur ignored, so no-backdrop-filter browsers still pass):
+   header dark 55% is the floor (white nav 4.51:1 over pure white,
+   54% fails at 4.35:1); mobile menu panel 35% over the 60% overlay
+   (ink links 7.65:1 over a white page); sticky mobile CTA light 50%
+   (dark WhatsApp label 4.85:1 over pure black, floor is 48%).
+   Focus outlines must survive the clearer glass at both extremes:
+   white on the header (sky was 2.49:1 over white content), night on
+   the sticky bar (azure was 1.44:1 over black content). */
+header.glass-header a:focus-visible,
+header.glass-header button:focus-visible { outline-color: #ffffff; }
+.glass-sticky-cta a:focus-visible { outline-color: var(--lc-canvas); }
+
+/* Readers who ask the OS for less transparency get solid surfaces. */
+@media (prefers-reduced-transparency: reduce) {
+  .glass-header, .glass-menu {
+    background-color: var(--lc-canvas);
+    -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
+  .glass-sticky-cta {
+    background-color: var(--lc-light);
+    -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
+  .organism-actions .organism-services {
+    background: rgba(13,19,34,.92);
+    -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
 }

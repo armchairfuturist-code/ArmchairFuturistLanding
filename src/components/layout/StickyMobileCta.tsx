@@ -21,7 +21,7 @@ export default function StickyMobileCta() {
   return (
     <nav
       aria-label="Quick contact"
-      className="fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-hairline-strong bg-canvas/95 px-3 pt-2 backdrop-blur-sm md:hidden"
+      className="glass-sticky-cta fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-hairline-strong bg-canvas/50 px-3 pt-2 backdrop-blur-[20px] backdrop-saturate-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_-8px_32px_rgba(3,7,16,0.18)] md:hidden"
       style={{ paddingBottom: "calc(0.5rem + env(safe-area-inset-bottom))" }}
     >
       <a
