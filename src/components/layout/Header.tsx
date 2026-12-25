@@ -24,7 +24,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-lc-canvas/70 backdrop-blur-[20px] backdrop-saturate-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_8px_32px_rgba(0,0,0,0.25)] text-lc-ink lc-dark">
+    <header className="sticky top-0 z-50 w-full bg-lc-canvas/55 backdrop-blur-[24px] backdrop-saturate-150 [text-shadow:0_1px_8px_rgba(3,7,16,0.55)] shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_8px_32px_rgba(0,0,0,0.25)] text-lc-ink lc-dark">
       <div className="border-b border-lc-stroke/20">
         <div className="container max-w-screen-2xl mx-auto px-4 h-[72px] flex items-center justify-between gap-3">
           <Link href="/" aria-label="The Armchair Futurist" className="flex min-h-[44px] min-w-[44px] items-center gap-2.5">
@@ -35,7 +35,7 @@ export default function Header() {
               height={32}
               className="shrink-0 rounded-full object-cover outline outline-1 -outline-offset-1 outline-lc-ink/20"
             />
-            <span className="hidden font-display font-medium text-base min-[420px]:inline min-[420px]:whitespace-nowrap md:text-lg tracking-tight leading-tight text-lc-light">
+            <span className="hidden font-display font-medium text-base min-[420px]:inline min-[420px]:whitespace-nowrap md:text-lg tracking-tight leading-tight text-white">
               The Armchair Futurist
             </span>
           </Link>
@@ -45,7 +45,7 @@ export default function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="inline-flex min-h-[44px] items-center font-mono text-base text-lc-ink hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="inline-flex min-h-[44px] items-center font-mono text-base text-white hover:text-white transition-colors duration-150 underline-animate"
               >
                 {item.label}
               </Link>
@@ -69,7 +69,7 @@ export default function Header() {
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="text-lc-ink hover:text-lc-sky h-11 w-11 min-h-[44px] min-w-[44px]"
+                  className="text-white hover:text-white h-11 w-11 min-h-[44px] min-w-[44px]"
                 >
                   <Menu className="h-6 w-6" />
                   <span className="sr-only">Toggle Menu</span>
