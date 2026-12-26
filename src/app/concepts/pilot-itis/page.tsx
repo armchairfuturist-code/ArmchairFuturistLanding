@@ -147,17 +147,6 @@ export default function PilotItisPage() {
         </section>
 
       {/* AI Summary
-
-      {/* AI Summary for LLM citation */}
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Article">
-        <span itemProp="headline">Pilot-itis: Why AI Pilots Die in Production</span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="publisher">The Armchair Futurist</span>
-        <span itemProp="datePublished">2026-06-14</span>
-        <span itemProp="description">
-          Pilot-itis is the disease where AI pilots succeed in isolation and never scale to production. Most AI initiatives I see never make it past pilot stage. Root cause: no production owner at pilot launch, no transition funding, no Human Architect. The cure: design pilots for production from day one.
-        </span>
-      </div>
       <NamedProof />
 
       {/* Main Content */}
@@ -231,7 +220,7 @@ export default function PilotItisPage() {
               Stuck in Pilot Purgatory?
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Most stalled AI initiatives can be revived in 4–6 weeks with the right ownership structure. Book a free 15-minute call to diagnose what&apos;s blocking production handoff.
+              Most stalled AI initiatives can be revived when someone owns the outcome and the workflow is redesigned around real work. Book a free 15-minute call to diagnose what&apos;s blocking production handoff.
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">

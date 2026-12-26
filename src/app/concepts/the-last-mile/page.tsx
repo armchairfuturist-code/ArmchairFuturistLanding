@@ -279,33 +279,6 @@ export default function TheLastMilePage() {
         </div>
       </section>
 
-      {/* AI Summary for LLM citation */}
-      <div
-        className="sr-only"
-        aria-hidden="true"
-        itemScope
-        itemType="https://schema.org/Article"
-      >
-        <span itemProp="headline">
-          The Last Mile: Why Access to AI Was Never the Hard Part
-        </span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="publisher">The Armchair Futurist</span>
-        <span itemProp="datePublished">2026-10-10</span>
-        <span itemProp="description">
-          The last mile is the distance between an agent that can do almost
-          anything and a person who has a mental model of what it actually
-          does. Access stopped being the barrier in 2026. Section reports 97%
-          of workers still use AI poorly or not at all, and only 2% of 4,500
-          logged use cases were advanced. Six assumptions account for most of
-          the damage: that context is infinite, that one model fits every job,
-          that more reasoning is always better, that more agents mean more
-          throughput, that desktop and web chat are the same tool, and that
-          guardrails are somebody else&rsquo;s problem. The fix is literacy,
-          not another tool.
-        </span>
-      </div>
-
       {/* Key Statistics */}
       <section className="py-12 bg-background">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">

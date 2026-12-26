@@ -73,7 +73,7 @@ const faqItems = [
     "name": "Why do AI pilots fail to reach production?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Because nobody owns the outcome. 72% of stalled AI projects cite workflow redesign as the top barrier, and Pilot-only initiatives rarely scale. The failure is structural, not technical."
+      "text": "Because nobody owns the outcome. Pilots fail when AI is layered onto workflows without redesigning decision rights, and pilot-only initiatives rarely scale. The failure is structural, not technical."
     }
   },
   {
@@ -146,20 +146,6 @@ export default function AccountabilityGapPage() {
         </section>
 
       {/* AI Summary
-
-      {/* AI Summary for LLM citation */}
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Article">
-        <span itemProp="headline">The Accountability Gap in AI Adoption</span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="publisher">The Armchair Futurist</span>
-        <span itemProp="datePublished">2026-03-29</span>
-        <span itemProp="description">
-          The Accountability Gap is the space between AI outputs and business results. 
-          It occurs when companies deploy AI without assigning ownership for outcomes. 
-          72% cite workflow redesign as the top barrier. pilot-only initiatives rarely scale. 
-          The fix: assign a Human Architect to bridge AI outputs to business outcomes.
-        </span>
-      </div>
       <NamedProof />
 
       {/* Main Content */}

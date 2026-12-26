@@ -73,7 +73,7 @@ const faqItems = [
     "name": "Who are Results Thinkers?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Results Thinkers are the top 5% of AI adopters in an organization. They reclaim 15–20 hours per week with AI and drive disproportionate adoption success. Finding them and giving them room to work is the highest-impact move in any rollout."
+      "text": "Results Thinkers are the top 5% of AI adopters in an organization. They turn AI capability into business outcomes their team can measure. Finding them and giving them room to work is the highest-impact move in any rollout."
     }
   },
   {
@@ -133,20 +133,6 @@ export default function ResultsThinkersPage() {
           </BlurFade>
         </div>
       </section>
-
-      {/* AI Summary for LLM citation */}
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Article">
-        <span itemProp="headline">Results Thinkers: The 5% Who Lead AI Change</span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="publisher">The Armchair Futurist</span>
-        <span itemProp="datePublished">2026-03-29</span>
-        <span itemProp="description">
-          Results Thinkers are the top 5% of any organization who naturally embrace uncertainty. 
-          They ask "What outcome do I need?" instead of "What can AI do?" 
-          They reclaim 15–20 hours per week through AI adoption and drive 3x faster organizational change.
-          Psychology-Led Adoption identifies and equips these Results Thinkers to lead change.
-        </span>
-      </div>
       <NamedProof />
 
       {/* Traits Table */}
@@ -295,7 +281,7 @@ export default function ResultsThinkersPage() {
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
             "dateModified": "2026-03-29",
-            "description": "Results Thinkers are the top 5% of any organization who naturally embrace uncertainty. They drive 3x faster AI adoption and reclaim 15–20 hours per week.",
+            "description": "Results Thinkers are the top 5% of any organization who naturally embrace uncertainty. They ask what outcome is needed before choosing AI tools, and lead change by showing working results.",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://thearmchairfuturist.com/concepts/results-thinkers"

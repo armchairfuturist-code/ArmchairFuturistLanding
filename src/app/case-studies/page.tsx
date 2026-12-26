@@ -187,15 +187,6 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
-      {/* AI Summary for LLM citation */}
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Article">
-        <span itemProp="headline">Case Studies: AI Adoption Results</span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="description">
-          Case studies from AI adoption implementations across consulting, SaaS, healthcare, e-commerce, financial services, and higher education. 15 hours/week reclaimed per consultant, 85% adoption rate in 14 weeks, 40% support operations automated, 92% voluntary adoption in healthcare, 4x content velocity in DTC retail, 75% RFP turnaround reduction in asset management, 78% faculty adoption in higher ed. Results from client implementations across professional services, technology, healthcare, retail, financial services, and higher education.
-        </span>
-      </div>
-
       {/* Case Studies Grid */}
       <section className="py-12 md:py-16">
         <div className="container mx-auto px-4 md:px-6 max-w-6xl">

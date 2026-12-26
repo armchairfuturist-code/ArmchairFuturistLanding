@@ -49,8 +49,8 @@ export const CONCEPTS: Concept[] = [
     icon: Brain,
     stats: [
       "Pilots stall before production, same pattern",
-      "72% cite workflow redesign as the barrier",
-      "10–20 hrs/week when structured right",
+      "Workflow redesign is the blocker",
+      "Ownership before autonomy",
     ],
   },
   {
@@ -62,9 +62,9 @@ export const CONCEPTS: Concept[] = [
       "The space between AI outputs and business results, where AI adoption stalls because no one owns the outcome.",
     icon: Brain,
     stats: [
-      "72% cite workflow redesign as top barrier",
+      "Redesign beats tool swaps",
       "Pilots stall before production",
-      "14 weeks avg. to 80% adoption",
+      "Designed for production",
     ],
   },
   {
@@ -91,8 +91,8 @@ export const CONCEPTS: Concept[] = [
     icon: BookOpen,
     stats: [
       "Most never scale to production",
-      "4–6 weeks to value if designed right",
-      "14 weeks avg. to 80% adoption",
+      "Ownership decides scale",
+      "Designed for production",
     ],
   },
   {
@@ -103,7 +103,7 @@ export const CONCEPTS: Concept[] = [
     description:
       "Address human barriers to AI adoption before technical ones. Uses data-driven profiling to identify the 5% who naturally embrace uncertainty.",
     icon: Users,
-    stats: ["5% are Results Thinkers", "3x faster adoption", "72% cite people, not tech"],
+    stats: ["5% are Results Thinkers", "Human barriers first", "People, not tool swaps"],
   },
   {
     slug: "results-thinkers",
@@ -115,7 +115,7 @@ export const CONCEPTS: Concept[] = [
     icon: BookOpen,
     stats: [
       "5% drive disproportionate success",
-      "15–20 hours/week reclaimed",
+      "Outcomes before tool count",
       "Model behavior for peers",
     ],
   },

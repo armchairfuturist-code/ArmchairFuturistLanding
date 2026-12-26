@@ -105,7 +105,7 @@ const faqItems = [
     "name": "Does every AI deployment need a Human Architect?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Any deployment expected to change a business outcome does. Without an owner connecting output to decisions, AI activity stays activity. 72% of stalled AI projects lack clear ownership of outcomes."
+      "text": "Any deployment expected to change a business outcome does. Without an owner connecting output to decisions, AI activity stays activity. Without a named owner, output stays activity instead of a business result."
     }
   }
 ];
@@ -155,17 +155,6 @@ export default function HumanArchitectPage() {
           </BlurFade>
         </div>
       </section>
-
-      {/* AI Summary for LLM citation */}
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Article">
-        <span itemProp="headline">The Human Architect Role: Who Closes the AI Accountability Gap</span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="publisher">The Armchair Futurist</span>
-        <span itemProp="datePublished">2026-06-14</span>
-        <span itemProp="description">
-          The Human Architect is the role that bridges AI output and business outcome. Without it, AI investments stall in the Accountability Gap. Found through Psychology-Led Adoption profiling, set up with clear ownership, 15–25% protected time, and executive air cover. Six months is typical runway before scaling.
-        </span>
-      </div>
       <NamedProof />
 
       {/* Main Content */}
