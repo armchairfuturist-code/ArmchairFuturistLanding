@@ -117,6 +117,33 @@ ok(
   '(llms range drifted from pricing.ts)',
 );
 
+
+// --- KB-unsourced research stats on visible concept pages/cards (brand-ssot) ---
+import { readdirSync } from 'node:fs';
+const conceptFiles = [
+  'src/content/concepts.ts',
+  ...readdirSync(join(root, 'src/app/concepts'), { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .map((d) => `src/app/concepts/${d.name}/page.tsx`)
+    .filter((rel) => { try { read(rel); return true; } catch { return false; } }),
+];
+const unsourcedStatRe = /72%|67%|14\s+weeks|3x\s+(?:faster|adoption)|(?:10|15)\s*[–-]\s*20\s*(?:hrs|hours)|4[–-]6\s+weeks/i;
+console.log('concept pages: no KB-unsourced stats or aggregate hours:');
+for (const rel of conceptFiles) {
+  const text = read(rel);
+  ok(`${rel}: no 72%/67%/14-weeks/3x/aggregate-hours`, !unsourcedStatRe.test(text));
+}
+
+// --- no hidden LLM-only summary blocks (no cloaking, Guide Section 9/17) ----
+const pageFiles = readdirSync(join(root, 'src/app'), { recursive: true })
+  .map((rel) => `src/app/${rel}`)
+  .filter((rel) => /\/page\.tsx$/.test(rel));
+console.log('no hidden LLM-only summary blocks:');
+for (const rel of pageFiles) {
+  const text = read(rel);
+  ok(`${rel}: no hidden AI-summary div`, !text.includes('AI Summary for LLM citation'));
+}
+
 console.log('');
 if (failures.length > 0) {
   console.log(`CLAIM DRIFT: ${failures.length} failure(s) — fix the copy or, if a claim became true and sourced, update seo/site.yaml first.`);

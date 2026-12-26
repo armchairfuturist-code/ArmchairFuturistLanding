@@ -132,17 +132,6 @@ export default function TheInstallTrapPage() {
           </BlurFade>
         </div>
       </section>
-
-      {/* AI Summary for LLM citation */}
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Article">
-        <span itemProp="headline">The Install Trap: Why Running an Agent Is Not the Win</span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="publisher">The Armchair Futurist</span>
-        <span itemProp="datePublished">2026-08-21</span>
-        <span itemProp="description">
-          The Install Trap is the belief that value arrives when an agent runs. Work-automation agents like Hermes, Grok, and OpenClaw made installation easy; value comes from deciding what the agent owns, structuring its workflow, and measuring reclaimed hours. The cure: one owned task, a defined workflow, an eight-week measurement loop.
-        </span>
-      </div>
       <NamedProof />
 
       {/* Main Content */}
@@ -172,8 +161,8 @@ export default function TheInstallTrapPage() {
               <ul className="space-y-2 text-charcoal">
                 <li>A failure of the agent: most trapped agents run exactly as installed</li>
                 <li>A prompt-engineering problem: better words cannot fix an unowned workflow</li>
-                <li>A reason to avoid agents: structured agents reclaim 10–20 hours per week</li>
-                <li>Permanent: one owned task and eight weeks of measurement breaks it</li>
+                <li>A reason to avoid agents: one well-scoped task with a named owner is where it starts</li>
+                <li>Permanent: hand one task to a named owner and measure what changes</li>
               </ul>
             </div>
           </BlurFade>

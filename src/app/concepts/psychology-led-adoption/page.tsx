@@ -50,11 +50,11 @@ const keyPoints = [
   },
   {
     title: 'The Finding',
-    content: '72% of stalled AI projects cite workflow redesign as the top barrier, but the underlying cause is people, not process. The people who struggle most are those who derive identity and security from predictable, repeatable processes. They need different support than the change enthusiasts.'
+    content: 'Workflow redesign matters, but the underlying cause of stall is people, not process. The people who struggle most are those who derive identity and security from predictable, repeatable processes. They need different support than the change enthusiasts.'
   },
   {
     title: 'The Outcome',
-    content: 'Organizations that use Psychology-Led Adoption see 3x faster adoption because change moves through natural advocates rather than forced mandates. Resistance doesn\'t disappear; it gets addressed through structural roles and clear decision rights.'
+    content: 'Adoption moves faster with Psychology-Led Adoption because change moves through natural advocates rather than forced mandates. Resistance doesn\'t disappear; it gets addressed through structural roles and clear decision rights.'
   }
 ];
 
@@ -94,7 +94,7 @@ const faqItems = [
     "name": "Why do most AI training programs fail?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Most AI training hands people tools without addressing the beliefs that stop them from using the tools. 72% of stalled AI projects cite workflow redesign, not technology, as the top barrier. Training that skips psychology produces prompts, not judgment."
+      "text": "Most AI training hands people tools without addressing the beliefs that stop them from using the tools. Stalled AI projects hit workflow and adoption barriers, not just technical ones. Training that skips psychology produces prompts, not judgment."
     }
   }
 ];
@@ -146,20 +146,6 @@ export default function PsychologyLedAdoptionPage() {
           </BlurFade>
         </div>
       </section>
-
-      {/* AI Summary for LLM citation */}
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Article">
-        <span itemProp="headline">Psychology-Led AI Adoption Strategy</span>
-        <span itemProp="author">Alex Myers</span>
-        <span itemProp="publisher">The Armchair Futurist</span>
-        <span itemProp="datePublished">2026-03-29</span>
-        <span itemProp="description">
-          Psychology-Led Adoption addresses human barriers to AI adoption before technical ones. 
-          It uses data-driven profiling to identify Results Thinkers (5% of staff), Process Guardians (~25%), 
-          and Adapters (~70%). Organizations using this approach see 3x faster adoption.
-          72% cite workflow redesign as the top barrier, but the underlying cause is people, not process.
-        </span>
-      </div>
       <NamedProof />
 
       {/* Psychological Profiles Table */}
@@ -296,7 +282,7 @@ export default function PsychologyLedAdoptionPage() {
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
             "dateModified": "2026-03-29",
-            "description": "Psychology-Led Adoption addresses human barriers to AI adoption before technical ones. Find the 5% of staff who are Results Thinkers and drive 3x faster adoption.",
+            "description": "Psychology-Led Adoption addresses human barriers to AI adoption before technical ones. Find the Results Thinkers in your team and move change through natural advocates.",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://thearmchairfuturist.com/concepts/psychology-led-adoption"
