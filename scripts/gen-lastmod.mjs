@@ -62,6 +62,8 @@ const MAP = {
   '/concepts/results-thinkers': page('concepts/results-thinkers'),
   '/concepts/human-architect': page('concepts/human-architect'),
   '/concepts/pilot-itis': page('concepts/pilot-itis'),
+  '/concepts/the-last-mile': page('concepts/the-last-mile'),
+  '/blog/ai-consultant-vs-ai-agency': page('blog/ai-consultant-vs-ai-agency'),
   '/case-studies': page('case-studies'),
   '/services': [...page('services'), 'src/content/service-catalog.ts', 'src/lib/pricing.ts'],
   // These two pages reuse homepage section components, so the component
