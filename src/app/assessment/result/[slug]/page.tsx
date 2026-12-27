@@ -49,7 +49,7 @@ function AssessmentResultContent() {
     notFound();
   }
 
-  // No FAQ structured data here: archetype.faq is never rendered visibly on
+  // No FAQ structured data here: these questions never render visibly on
   // the page (ResultPage renders no FAQ block), and schema-only FAQs violate
   // both Google policy and the repo's own no-invisible-FAQ rule.
   return <ResultPage scores={scores} archetype={archetype} />;

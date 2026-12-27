@@ -56,7 +56,7 @@ describe('assessment result noindex hygiene without title/meta change', () => {
   it('removes invisible FAQPage JSON-LD from result pages and hidden microdata from services', () => {
     const resultSrc = readFileSync('src/app/assessment/result/[slug]/page.tsx', 'utf8');
     expect(resultSrc).not.toContain('FAQPage');
-    expect(resultSrc).not.toContain('archetype.faq');
+    expect(resultSrc).not.toContain('mainEntity');
     expect(resultSrc).toContain('<ResultPage');
 
     const servicesSrc = readFileSync('src/app/services/page.tsx', 'utf8');
