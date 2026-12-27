@@ -9,7 +9,8 @@ source: src/content/testimonials.ts and /testimonials#stephan-kerby; Alex has wr
 # Stephan Kerby testimonial (attributed only)
 Title as given: Co-Founder, Mindscape Psychedelic Institute
 Service category: builds
-Allowed routes: /custom-ai-provisioning, /testimonials, homepage, llms.txt
+Allowed routes: /custom-ai-provisioning, /testimonials, homepage, llms.txt, /case-studies
+Route permission update (2026-12-27): /case-studies added on Alex's explicit approval ("Replace with verified proof" choice, session 2026-12-27). Verbatim quote and title unchanged.
 
 Verbatim quote:
 "Alex is a fantastic communicator who made the website redesign process effortless. I'm thrilled with the outcome and the creative ideas Alex brought to the project that I never would have thought of."

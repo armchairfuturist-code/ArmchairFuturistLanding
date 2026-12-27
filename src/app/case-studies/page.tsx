@@ -4,152 +4,65 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { BlurFade } from '@/components/ui/blur-fade';
 import Breadcrumbs from '@/components/ui/breadcrumbs';
-import { ArrowLeft, RefreshCw } from 'lucide-react';
-import { CALENDAR_URL } from '@/lib/constants';
+import LastUpdated from '@/components/ui/last-updated';
+import { ArrowLeft } from 'lucide-react';
+import { CALENDAR_URL, SITE_URL } from '@/lib/constants';
+import { CASE_STUDIES } from '@/content/case-studies';
+import { TESTIMONIALS } from '@/content/testimonials';
+import { pageLastModified } from '@/lib/seo-dates';
+
+const pageTitle = 'AI Case Studies & Client Work | The Armchair Futurist';
+const pageDescription =
+  'Client workflow builds and verbatim reports from named clients: response routing, booking flows, meeting pipelines, and full client testimonials.';
 
 export const metadata: Metadata = {
-  title: 'AI Case Studies: AI Adoption Results | The Armchair Futurist',
-  description: 'Real results from AI guidance and done-for-you implementations. See how Alex Myers helps individuals and teams design, launch, and sell AI services.',
+  title: pageTitle,
+  description: pageDescription,
   alternates: {
     canonical: '/case-studies',
   },
   openGraph: {
     images: ['/og-card.png'],
-    title: 'Case Studies | The Armchair Futurist',
-    description: 'Real results from AI adoption implementations. See measurable success stories from organizations that partnered with Alex Myers.',
+    title: pageTitle,
+    description: pageDescription,
     url: '/case-studies',
     siteName: 'The Armchair Futurist',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Case Studies | The Armchair Futurist',
-    description: 'Real results from AI guidance and done-for-you AI implementations.',
+    title: pageTitle,
+    description: pageDescription,
+    images: ['/og-card.png'],
   },
 };
 
-const caseStudies = [
-  {
-    slug: 'ai-adoption-consulting',
-    title: 'AI Adoption for Consulting Firm',
-    client: 'Boutique Management Consulting',
-    industry: 'Professional Services',
-    summary: 'How a 50-person consulting firm reclaimed 15 hours per week per consultant and accelerated AI adoption from 20% to 85% in 14 weeks.',
-    results: [
-      { metric: '15 hours/week', label: 'Reclaimed per consultant' },
-      { metric: '85%', label: 'AI adoption rate (from 20%)' },
-      { metric: '14 weeks', label: 'Time to full adoption' },
-      { metric: '3.2x', label: 'ROI within 6 months' },
-    ],
-    tags: ['AI Adoption', 'Workflow Automation', 'Change Management'],
-    featured: true,
-  },
-  {
-    slug: 'workflow-automation',
-    title: 'Workflow Automation for SaaS',
-    client: 'B2B SaaS Company',
-    industry: 'Technology',
-    summary: 'A Series B SaaS company automated 40% of support operations using custom GPT implementations, reducing response time by 60% while improving customer satisfaction.',
-    results: [
-      { metric: '40%', label: 'Support operations automated' },
-      { metric: '60%', label: 'Faster response time' },
-      { metric: '12%', label: 'Increase in CSAT' },
-      { metric: '$185K', label: 'Annual cost savings' },
-    ],
-    tags: ['Workflow Automation', 'Custom GPT', 'Customer Support'],
-    featured: true,
-  },
-  {
-    slug: 'organizational-transformation',
-    title: 'Organizational Transformation for Healthcare',
-    client: 'Regional Healthcare Network',
-    industry: 'Healthcare',
-    summary: 'A healthcare network with 200+ providers implemented Psychology-Led Adoption, identifying Results Thinkers and achieving 92% voluntary AI tool adoption within 90 days.',
-    results: [
-      { metric: '92%', label: 'Voluntary adoption rate' },
-      { metric: '90 days', label: 'To full deployment' },
-      { metric: '35 hours', label: 'Monthly admin time saved' },
-      { metric: '22%', label: 'Reduction in documentation errors' },
-    ],
-    tags: ['Healthcare AI', 'Change Management', 'Psychology-Led Adoption'],
-    featured: false,
-  },
-  {
-    slug: 'ecommerce-content-velocity',
-    title: 'Content Velocity for E-commerce Brand',
-    client: 'Mid-market DTC Apparel Brand',
-    industry: 'E-commerce / Retail',
-    summary: 'A 40-person DTC apparel brand with $12M annual revenue scaled content production 4x without adding headcount, using a custom AI content pipeline and a single Human Architect embedded in the marketing team.',
-    results: [
-      { metric: '4x', label: 'Increase in weekly content output' },
-      { metric: '12 wks', label: 'From pilot to full production' },
-      { metric: '38%', label: 'Reduction in cost per acquisition' },
-      { metric: '+$2.4M', label: 'Attributed incremental revenue (Y1)' },
-    ],
-    tags: ['Custom AI Pipeline', 'Marketing Operations', 'Human Architect'],
-    featured: true,
-  },
-  {
-    slug: 'financial-services-rfp-automation',
-    title: 'RFP Automation for Financial Services',
-    client: 'Mid-market Asset Management Firm',
-    industry: 'Financial Services',
-    summary: 'A 200-employee asset manager compressed RFP response time from 3 weeks to 4 days by deploying a domain-tuned AI workflow, freeing the business development team to focus on client work.',
-    results: [
-      { metric: '75%', label: 'Reduction in RFP turnaround time' },
-      { metric: '4 days', label: 'From 3 weeks (median)' },
-      { metric: '2.1x', label: 'Increase in RFPs submitted per quarter' },
-      { metric: '$420K', label: 'Annualized BD capacity gained' },
-    ],
-    tags: ['Workflow Automation', 'Custom GPT', 'Domain Fine-Tuning'],
-    featured: true,
-  },
-  {
-    slug: 'education-faculty-ai-literacy',
-    title: 'Faculty AI Literacy for Higher Education',
-    client: 'Regional University (College of Business)',
-    industry: 'Education',
-    summary: 'A 350-faculty business school rolled out Psychology-Led Adoption to integrate AI into curriculum design and student feedback, achieving voluntary adoption across departments within one semester.',
-    results: [
-      { metric: '78%', label: 'Faculty voluntary adoption in 1 semester' },
-      { metric: '16 wks', label: 'From kickoff to scale' },
-      { metric: '6 hrs/wk', label: 'Average faculty time saved' },
-      { metric: '3 depts', label: 'Expanded to after pilot success' },
-    ],
-    tags: ['Psychology-Led Adoption', 'Higher Ed', 'Faculty Enablement'],
-    featured: false,
-  },
-];
+/** Named proof used here: each has a verified:true KB card permitting /case-studies. */
+const NAMED_PROOF_SLUGS = ['manny-toribio', 'shannon-myers', 'brenda-fonseca', 'stephan-kerby'] as const;
+
+const NAMED_PROOF = NAMED_PROOF_SLUGS.map((slug) => {
+  const t = TESTIMONIALS.find((item) => item.slug === slug);
+  if (!t) throw new Error(`CaseStudiesPage: missing testimonial for slug ${slug}`);
+  return t;
+});
 
 export default function CaseStudiesPage() {
   return (
     <main id="main-content" className="min-h-[100dvh] bg-background">
-      {/* Schema for Case Studies */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "CollectionPage",
-            "name": "Case Studies | The Armchair Futurist",
-            "description": "Real results from AI adoption and workflow automation implementations.",
-            "author": { "@id": "https://thearmchairfuturist.com/#person" },
-            "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
-            "mainEntity": {
-              "@type": "ItemList",
-              "itemListElement": caseStudies.map((cs, index) => ({
-                "@type": "ListItem",
-                "position": index + 1,
-                "item": {
-                  "@type": "Article",
-                  "headline": cs.title,
-                  "image": "https://thearmchairfuturist.com/og-card.png",
-                  "description": cs.summary,
-                  "author": { "@id": "https://thearmchairfuturist.com/#person" },
-                }
-              }))
-            }
-          })
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: pageTitle,
+            description: pageDescription,
+            url: `${SITE_URL}/case-studies`,
+            author: { '@id': `${SITE_URL}/#person`, name: 'Alex Myers' },
+            publisher: { '@id': `${SITE_URL}/#organization`, name: 'The Armchair Futurist' },
+            dateModified: pageLastModified('/case-studies', '2026-12-27'),
+            about: { '@id': `${SITE_URL}/#organization` },
+          }),
         }}
       />
 
@@ -172,77 +85,92 @@ export default function CaseStudiesPage() {
             <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-6">
               Case Studies
             </h1>
-            <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
-              Results from organizations that worked with Alex Myers to close the{' '}
-              <Link href="/concepts/accountability-gap" className="text-primary font-semibold hover:underline">
-                Accountability Gap
-              </Link>{' '}
-              and put AI adoption to work.
+            <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-4">
+              Three workflow builds and what named clients report in their own words. Every quote below is published verbatim on the{' '}
+              <Link href="/testimonials" className="text-primary font-semibold hover:underline">
+                testimonials page
+              </Link>
+              .
             </p>
-            <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <RefreshCw className="w-4 h-4" />
-              <span>Last updated: June 14, 2026</span>
-            </div>
+            <p className="text-foreground/80 font-sans leading-relaxed mb-4 max-w-3xl">
+              No aggregate hour promises, no anonymous percentage lift claims. Client outcomes stay attached to the named person or the specific build they came from.
+            </p>
+            <LastUpdated date={pageLastModified('/case-studies', '2026-12-27')} />
           </BlurFade>
         </div>
       </section>
 
-      {/* Case Studies Grid */}
+      {/* Real delivery cases from src/content/case-studies.ts */}
       <section className="py-12 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-6xl">
+        <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+          <h2 className="font-heading text-3xl font-bold text-primary mb-8">
+            Workflow builds from client work
+          </h2>
           <div className="grid grid-cols-1 gap-8">
-            {caseStudies.map((cs, index) => (
-              <BlurFade inView key={cs.slug} delay={index * 0.1}>
-                <Card className={`border-border/60 hover:border-primary/30 transition-[border-color,box-shadow] ${cs.featured ? 'ring-1 ring-primary/10' : ''}`}>
-                  <CardContent className="p-6 md:p-8">
-                    <div className="flex flex-col md:flex-row gap-6">
-                      {/* Content */}
-                      <div className="flex-1">
-                        <div className="flex flex-wrap items-center gap-2 mb-3">
-                          <span className="text-xs text-muted-foreground font-mono">{cs.industry}</span>
-                          {cs.featured && (
-                            <span className="text-xs bg-primary/10 text-primary px-2 py-0.5 rounded-hp-md font-semibold">
-                              Featured
-                            </span>
-                          )}
-                        </div>
-                        <h2 className="font-heading text-2xl font-bold text-primary mb-2">
-                          {cs.title}
-                        </h2>
-                        <p className="text-sm text-muted-foreground mb-2">
-                          {cs.client}
-                        </p>
-                        <p className="text-foreground/80 leading-relaxed mb-4">
-                          {cs.summary}
-                        </p>
-                        <div className="flex flex-wrap gap-2">
-                          {cs.tags.map((tag) => (
-                            <span key={tag} className="text-xs bg-muted px-2.5 py-1 rounded-hp-md">
-                              {tag}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-
-                      {/* Results */}
-                      <div className="md:w-64 shrink-0">
-                        <div className="grid grid-cols-2 gap-3">
-                          {cs.results.map((result) => (
-                            <div key={result.label} className="text-center p-3 rounded-hp-xl bg-muted/50">
-                              <p className="text-xl md:text-2xl font-black text-primary">{result.metric}</p>
-                              <p className="text-xs text-muted-foreground">{result.label}</p>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
+            {CASE_STUDIES.map((cs, index) => (
+              <BlurFade inView key={cs.title} delay={index * 0.08}>
+                <Card className="border-border/60">
+                  <CardContent className="p-6 md:p-8 space-y-4">
+                    <div className="flex flex-wrap items-center justify-between gap-3">
+                      <span className="text-xs text-muted-foreground font-mono uppercase tracking-wider">{cs.client}</span>
+                      <span className="text-xs bg-muted text-foreground px-3 py-1 rounded-hp-md font-medium">{cs.timeline}</span>
                     </div>
+                    <h3 className="font-heading text-2xl font-bold text-primary">{cs.title}</h3>
+                    <p className="text-foreground/80 leading-relaxed">
+                      <strong className="text-foreground font-semibold">The bottleneck: </strong>
+                      {cs.problem}
+                    </p>
+                    <p className="text-foreground/80 leading-relaxed">
+                      <strong className="text-foreground font-semibold">What we shipped: </strong>
+                      {cs.solution}
+                    </p>
+                    <ul className="list-disc pl-5 space-y-1.5 text-sm text-foreground/85">
+                      {cs.patterns.map((pattern) => (
+                        <li key={pattern}>{pattern}</li>
+                      ))}
+                    </ul>
+                  </CardContent>
+                </Card>
+              </BlurFade>
+            ))}
+          </div>
+        </div>
+      </section>
 
-                    {/* Methodology note */}
-                    <div className="mt-6 pt-6 border-t border-border/60">
-                      <p className="text-sm text-muted-foreground mb-3">
-                        Metrics reflect representative results from client implementations. Contact for detailed case study methodology and reference clients.
+      {/* Named verbatim client reports from TESTIMONIALS / verified KB cards */}
+      <section className="py-12 md:py-16 bg-secondary" aria-labelledby="named-proof-heading">
+        <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+          <h2 id="named-proof-heading" className="font-heading text-3xl font-bold text-primary mb-4">
+            Named client reports, in their own words
+          </h2>
+          <p className="text-foreground/80 leading-relaxed mb-8 max-w-3xl">
+            Individual client experiences, not guaranteed or typical results. Full text and source context live on each client&apos;s review anchor.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {NAMED_PROOF.map((t, index) => (
+              <BlurFade inView key={t.slug} delay={index * 0.08}>
+                <Card id={t.slug} className="border-border/60 h-full">
+                  <CardContent className="p-6 md:p-8 flex flex-col h-full space-y-4">
+                    <div>
+                      <h3 className="font-heading text-xl font-bold text-primary">{t.name}</h3>
+                      {t.title ? <p className="text-sm text-muted-foreground mt-1">{t.title}</p> : null}
+                    </div>
+                    <blockquote className="text-foreground/90 leading-relaxed border-l-4 border-primary/30 pl-4">
+                      <p>{t.text}</p>
+                    </blockquote>
+                    {t.slug === 'shannon-myers' ? (
+                      <p className="text-xs text-muted-foreground font-medium">
+                        Her reported result, not a typical or guaranteed outcome.
                       </p>
-                    </div>
+                    ) : null}
+                    <p className="mt-auto pt-2">
+                      <Link
+                        href={`/testimonials#${t.slug}`}
+                        className="text-sm text-primary font-semibold underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
+                      >
+                        Full review on testimonials page
+                      </Link>
+                    </p>
                   </CardContent>
                 </Card>
               </BlurFade>
@@ -259,7 +187,7 @@ export default function CaseStudiesPage() {
               Your Case Study Starts With a Call
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Book a free 15-minute strategy call. Alex will look at where your AI work 
+              Book a free 15-minute strategy call. Alex will look at where your AI work
               loses value and what results are possible.
             </p>
             <Button asChild size="lg" className="font-bold">
