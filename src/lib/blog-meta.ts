@@ -50,7 +50,7 @@ const BOILERPLATE_RE = /^(Daily #AI Digest|#Signal to keep you ahead|See #Substa
 export function buildBlogDescription(html: string, maxLen = 158): string {
   const rawParagraphs = [...String(html || '').matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => stripTags(m[1])).filter(Boolean);
   const substantive = rawParagraphs.filter(
-    (t) => !BOILERPLATE_RE.test(t) && !(t.includes('thearmchairfuturist.com') && t.length < 70 && /digest/i.test(t)),
+    (t) => !BOILERPLATE_RE.test(t) && !(t.length < 70 && /digest/i.test(t)),
   );
   const pool = substantive.length ? substantive : rawParagraphs;
   let text = '';
