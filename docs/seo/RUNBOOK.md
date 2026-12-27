@@ -101,9 +101,14 @@ no messages or posts. A missing feed is `unavailable` or `no_rows`, not zero.
 `public/llms.txt`, the generated llms source, schema, FAQ, service catalog,
 and pricing descriptions against them; it runs inside `npm run geo:check`,
 so CI and the deploy workflow both gate on it. `public/llms.txt` is the
-concise map; `/llms-full.txt` is generated from it plus the full FAQ
-(`scripts/gen-llms-source.mjs` at prebuild) — there is no second hand-kept
-copy to drift.
+concise map; `scripts/gen-llms-source.mjs` (at prebuild) writes
+`src/content/llms-source.generated.ts` from it, and `/llms-full.txt`
+(`src/app/llms-full.txt/route.ts`) renders that text plus the homepage FAQs
+that are actually visible on `/` (`HOME_QUICK_FAQ` in `src/content/home-faqs.ts`).
+Service and concept FAQs are rendered on their own HTML pages and are not
+dumped into `llms-full.txt` or generic `.md` copies (`site.yaml` rule: markdown
+and llms.txt must match visible HTML). `check-claims.mjs` also blocks `sr-only`
+`itemScope` microdata wrappers and stale `brand-ssot.md` price ranges.
 
 ## Data sources
 
