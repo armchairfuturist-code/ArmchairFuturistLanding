@@ -9,7 +9,8 @@ source: src/content/testimonials.ts and /testimonials#shannon-myers; Alex has wr
 # Shannon Myers testimonial (attributed only)
 Title as given: Founder of The Integrative Practitioner
 Service category: builds
-Allowed routes: /testimonials, homepage, llms.txt
+Allowed routes: /testimonials, homepage, llms.txt, /case-studies
+Route permission update (2026-12-27): /case-studies added on Alex's explicit approval ("Replace with verified proof" choice, session 2026-12-27). Verbatim quote and title unchanged.
 
 Verbatim quote:
 "I'm a solo small business owner. I do it all, and I love what I do - but there are pieces of running a small business that I don't like doing. Alex is multi-talented. A patient consultant who understands workflows, efficiency, and how to keep things human-centric. He found what was blocking me, got me the technology training I was missing, and built a website that gets seen. He has saved me over $10,000 a year. I save 10 to 20 hours a week now. The technology was the bridge to getting unstuck and more aligned in my life and work. Now I do more of the work I love."

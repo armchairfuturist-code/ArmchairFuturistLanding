@@ -35,7 +35,7 @@ export const CONCEPTS: Concept[] = [
     icon: Brain,
     stats: [
       "Access is solved. Judgment is not",
-      "77% agent task success in 2026, up from 20%",
+      "40% use AI, 5% fluent (Google/Ipsos)",
       "The dropout point most people never name",
     ],
   },
@@ -77,8 +77,8 @@ export const CONCEPTS: Concept[] = [
     icon: Brain,
     stats: [
       "1 role per AI investment",
-      "15–25% of operator time",
-      "6 months typical runway",
+      "15–25% protected time",
+      "First 6 months of role",
     ],
   },
   {
