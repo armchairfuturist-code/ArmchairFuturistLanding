@@ -15,7 +15,7 @@ describe('sitemap and lastmod coverage', () => {
 
   it('contains no personalized /assessment/result URLs and every entry has lastModified', () => {
     expect(entries.some((e) => e.url.includes('/assessment/result/'))).toBe(false);
-    expect(entries.length).toBe(200);
+    expect(entries.length).toBe(202);
     for (const e of entries) expect(e.lastModified).toBeDefined();
   });
 
