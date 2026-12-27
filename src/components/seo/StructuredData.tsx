@@ -103,13 +103,14 @@ export default function StructuredData() {
               itemListElement: [
                 ...serviceOfferItems.map((offer) => ({
                   "@type": "Offer",
+                  url: offer.url,
                   itemOffered: {
                     "@type": "Service",
                     name: offer.name,
                     description: offer.description,
                     provider: { "@id": personId },
                   },
-                  price: offer.price,
+                  ...(offer.price !== undefined ? { price: offer.price } : {}),
                   priceCurrency: offer.priceCurrency,
                   ...(offer.priceSpecification
                     ? {
@@ -122,6 +123,7 @@ export default function StructuredData() {
                 })),
                 {
                   "@type": "Offer",
+                  url: `${siteUrl}/ai-mentoring`,
                   itemOffered: {
                     "@type": "Service",
                     name: COACHING_PACKAGES_BY_ID['single'].name,
@@ -133,6 +135,7 @@ export default function StructuredData() {
                 },
                 {
                   "@type": "Offer",
+                  url: `${siteUrl}/ai-mentoring`,
                   itemOffered: {
                     "@type": "Service",
                     name: COACHING_PACKAGES_BY_ID['pack-5'].name,
@@ -144,6 +147,7 @@ export default function StructuredData() {
                 },
                 {
                   "@type": "Offer",
+                  url: `${siteUrl}/ai-mentoring`,
                   itemOffered: {
                     "@type": "Service",
                     name: COACHING_PACKAGES_BY_ID['pack-10'].name,
@@ -155,6 +159,7 @@ export default function StructuredData() {
                 },
                 {
                   "@type": "Offer",
+                  url: `${siteUrl}/ai-mentoring`,
                   itemOffered: {
                     "@type": "Service",
                     name: COACHING_PACKAGES_BY_ID['pack-20'].name,
@@ -167,6 +172,7 @@ export default function StructuredData() {
 
                 {
                   "@type": "Offer",
+                  url: `${siteUrl}/speaking`,
                   itemOffered: {
                     "@type": "Service",
                     name: SERVICES_PRICING.speakingFacilitation.name,

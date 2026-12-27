@@ -31,6 +31,32 @@ describe('StructuredData entity graph', () => {
     expect(org.sameAs).toContain('https://armchairfuturist.substack.com/');
   });
 
+  it('emits truthful OfferCatalog prices: 8-Week Program and DWY Plus included, range offers carry no scalar price', () => {
+    const org = roots.find((n) => n['@id'] === ORG_ID);
+    const offers = org.hasOfferCatalog.itemListElement;
+    const byName = (name: string) => offers.filter((o: { itemOffered?: { name?: string } }) => o.itemOffered?.name === name);
+    expect(byName('AI Self-Sufficiency Program')).toHaveLength(1);
+    expect(byName('AI Self-Sufficiency Program')[0].price).toBe('2497');
+    expect(byName('AI Self-Sufficiency Program')[0].priceCurrency).toBe('USD');
+    expect(byName('Done-With-You AI Implementation, Monthly (Core)')).toHaveLength(1);
+    expect(byName('Done-With-You AI Implementation, Monthly (Plus)')).toHaveLength(1);
+    for (const offer of offers) {
+      if (offer.itemOffered?.name === 'Executive Roundtables & Workshops') {
+        // Unpriced in pricing.ts (quote via fit call): no invented price in schema.
+        expect(offer.price).toBeUndefined();
+        expect(offer.priceSpecification).toBeUndefined();
+      } else {
+        expect(offer.priceCurrency).toBe('USD');
+        if (offer.priceSpecification) {
+          expect(offer.price).toBeUndefined();
+        } else {
+          expect(typeof offer.price).toBe('string');
+        }
+      }
+      expect(typeof offer.url).toBe('string');
+    }
+  });
+
   it('links Person, Organization and WebSite by matching @id references with no SI_SECRET artifacts', () => {
     const person = roots.find((n) => n['@id'] === PERSON_ID);
     const website = roots.find((n) => n['@type'] === 'WebSite');
