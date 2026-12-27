@@ -39,6 +39,16 @@ const ASSET_RE = /\.(png|jpe?g|webp|svg|gif|ico|css|js|mjs|json|xml|txt|md|pdf|z
  * preview/staging baseUrl. Rewrite onto `base` by pathname so preview audits
  * never accidentally fetch production HTML.
  */
+/**
+ * Cloudflare injects `x-robots-tag: noindex` on every `*.workers.dev` preview
+ * response by platform design. Ignore that header on workers.dev bases (meta
+ * robots noindex is STILL checked on every host) so preview audits measure real
+ * page SEO state instead of reporting platform header noise on all URLs.
+ */
+export function isWorkersPreviewBase(base) {
+  try { return new URL(base).hostname.endsWith('.workers.dev'); } catch { return false; }
+}
+
 export function sitemapEntryFetchUrl(base, locOrPath) {
   const cleanBase = base.replace(/\/+$/, '');
   const u = new URL(locOrPath, cleanBase);
@@ -93,7 +103,8 @@ export function rankedActions(snap) {
 /**
  * Fetch following up to maxHops redirects manually (recording every hop), with
  * connection: close (avoids stale keep-alive socket resets against Workers)
- * and bounded retries on transport/timeout or 429/502/503/504.
+ * and bounded retries on transport/timeout or 429/500/502/503/504 (HTTP 500
+ * covers transient Workers CPU/D1 'Internal Server Error' bursts under crawl).
  * On transport failure returns `{ status: null, transportError }` — NEVER a
  * fake HTTP status 0 that could be misread as a site response.
  */
@@ -117,7 +128,7 @@ export async function fetchWithManualChain(url, { timeoutMs = 15000, maxHops = 3
           cur = next;
           continue;
         }
-        if ((res.status === 429 || res.status === 502 || res.status === 503 || res.status === 504) && attempt < retries) {
+        if ((res.status === 429 || res.status === 500 || res.status === 502 || res.status === 503 || res.status === 504) && attempt < retries) {
           // Transient origin/edge overload: retry rather than flagging on one burst.
           await res.arrayBuffer().catch(() => {});
           lastTransportError = `HTTP ${res.status}`;
@@ -180,8 +191,9 @@ export async function runWeekly({ baseUrl = process.argv[2] || 'https://thearmch
   snapshot.sitemapCount = sitemapEntries.length;
   const lastmodByPath = new Map(sitemapEntries.map((e) => [e.path, e.lastmod]));
 
-  // Full rendered crawl of every sitemap URL (concurrency 8).
-  const crawled = await mapPool(sitemapEntries, 5, async (entry) => {
+  // Full rendered crawl of every sitemap URL (concurrency 3 — gentle on Free-plan
+  // Workers 10ms CPU budget so bursts do not trigger transient 500s).
+  const crawled = await mapPool(sitemapEntries, 3, async (entry) => {
     const r = await fetchWithManualChain(sitemapEntryFetchUrl(BASE, entry.loc), { timeoutMs: 15000, maxHops: 3, retries: 2 });
     if (r.status !== 200) {
       return { entry, info: { path: entry.path, status: r.status, h1InMain: 0, titleLen: 0, descLen: 0, mainWords: 0, ldTypes: [], ldParseErrors: 0, faqSchemas: [], articles: [] }, links: [], chain: r.chain, xRobots: r.xRobots, htmlFetched: false, transportError: r.transportError };
@@ -212,7 +224,7 @@ export async function runWeekly({ baseUrl = process.argv[2] || 'https://thearmch
           if (cp !== p) pageFlags.push(`${p} canonical points to ${cp}`);
         } catch { pageFlags.push(`${p} invalid canonical URL`); }
       }
-      const xNoindex = /noindex/i.test(c.xRobots || '');
+      const xNoindex = !isWorkersPreviewBase(BASE) && /noindex/i.test(c.xRobots || '');
       if (info.noindex || xNoindex) pageFlags.push(`${p} is noindex (${xNoindex ? 'x-robots-tag' : 'meta robots'}) — sitemap should list indexable URLs only`);
       if (info.nosnippet || /nosnippet|max-snippet\s*:\s*0\b/i.test(c.xRobots || '')) pageFlags.push(`${p} blocks snippets (nosnippet / max-snippet:0) — not AI snippet eligible`);
       if (info.h1InMain !== 1) pageFlags.push(`${p} has ${info.h1InMain} H1 in main`);
