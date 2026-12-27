@@ -8,7 +8,6 @@ import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LA
 import { SITE_URL } from "@/lib/constants";
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import {
-  SERVICE_HUB_COLLECTION_DESCRIPTION,
   SERVICE_HUB_CTA,
   SERVICE_HUB_DESCRIPTION,
   SERVICE_HUB_FAQS,
@@ -67,11 +66,6 @@ export default function ServicesHubPage() {
           </BlurFade>
         </div>
       </section>
-
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/CollectionPage">
-        <span itemProp="name">AI Systems That Pay Off</span>
-        <span itemProp="description">{SERVICE_HUB_COLLECTION_DESCRIPTION}</span>
-      </div>
 
       <section className="py-10 border-y border-border/60 bg-card">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-8">

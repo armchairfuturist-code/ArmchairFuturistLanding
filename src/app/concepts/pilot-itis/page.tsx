@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/ui/breadcrumbs';
 import LastUpdated from '@/components/ui/last-updated';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
+import { pageLastModified } from '@/lib/seo-dates';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
 import NamedProof from '@/components/concepts/NamedProof';
@@ -243,7 +244,7 @@ export default function PilotItisPage() {
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-06-14",
-            "dateModified": "2026-06-14",
+            "dateModified": pageLastModified('/concepts/pilot-itis', '2026-06-14'),
             "description": "Pilot-itis is the disease where AI pilots succeed in isolation and never scale. Most AI initiatives I see never make it past pilot stage. The cure: design pilots for production from day one and name the Human Architect before launch.",
             "mainEntityOfPage": {
               "@type": "WebPage",

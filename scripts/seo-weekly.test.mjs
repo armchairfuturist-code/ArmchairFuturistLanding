@@ -101,3 +101,12 @@ describe('fetchWithManualChain transport resilience', () => {
     expect(rRedir.chain[0].status).toBe(308);
   });
 });
+
+describe('sitemapEntryFetchUrl preview base rewriting', () => {
+  test('rewrites absolute production <loc> onto audited preview base by pathname', async () => {
+    const { sitemapEntryFetchUrl } = await import('./seo-weekly.mjs');
+    expect(sitemapEntryFetchUrl('https://preview.workers.dev', 'https://thearmchairfuturist.com/audit')).toBe('https://preview.workers.dev/audit');
+    expect(sitemapEntryFetchUrl('https://preview.workers.dev', 'https://thearmchairfuturist.com/')).toBe('https://preview.workers.dev/');
+    expect(sitemapEntryFetchUrl('https://thearmchairfuturist.com/', '/done-with-you')).toBe('https://thearmchairfuturist.com/done-with-you');
+  });
+});

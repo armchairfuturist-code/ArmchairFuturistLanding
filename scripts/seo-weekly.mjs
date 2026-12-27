@@ -34,6 +34,18 @@ const pctLabel = (v) => (v === null || v === undefined ? 'n/a' : `${v >= 0 ? '+'
 const fmtInt = (n) => (typeof n === 'number' ? Math.round(n).toLocaleString('en-US') : 'n/a');
 const ASSET_RE = /\.(png|jpe?g|webp|svg|gif|ico|css|js|mjs|json|xml|txt|md|pdf|zip|woff2?|mp4|webm|csv|webmanifest)$/i;
 
+/**
+ * Sitemap <loc> values are absolute production URLs even when auditing a
+ * preview/staging baseUrl. Rewrite onto `base` by pathname so preview audits
+ * never accidentally fetch production HTML.
+ */
+export function sitemapEntryFetchUrl(base, locOrPath) {
+  const cleanBase = base.replace(/\/+$/, '');
+  const u = new URL(locOrPath, cleanBase);
+  const p = normPathname(u.pathname) || '/';
+  return p === '/' ? `${cleanBase}/` : `${cleanBase}${p}`;
+}
+
 export function gscMetricLines(t) {
   if (!t) return ['- GSC: unavailable — no result', '- Totals are never written as 0 when the read fails.'];
   if (!t.configured) return [`- GSC: unavailable — ${t.reason}`, '- Totals are never written as 0 when the read fails.'];
@@ -170,7 +182,7 @@ export async function runWeekly({ baseUrl = process.argv[2] || 'https://thearmch
 
   // Full rendered crawl of every sitemap URL (concurrency 8).
   const crawled = await mapPool(sitemapEntries, 5, async (entry) => {
-    const r = await fetchWithManualChain(entry.loc, { timeoutMs: 15000, maxHops: 3, retries: 2 });
+    const r = await fetchWithManualChain(sitemapEntryFetchUrl(BASE, entry.loc), { timeoutMs: 15000, maxHops: 3, retries: 2 });
     if (r.status !== 200) {
       return { entry, info: { path: entry.path, status: r.status, h1InMain: 0, titleLen: 0, descLen: 0, mainWords: 0, ldTypes: [], ldParseErrors: 0, faqSchemas: [], articles: [] }, links: [], chain: r.chain, xRobots: r.xRobots, htmlFetched: false, transportError: r.transportError };
     }

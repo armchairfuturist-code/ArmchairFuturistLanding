@@ -49,28 +49,10 @@ function AssessmentResultContent() {
     notFound();
   }
 
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: archetype.faq.map((item) => ({
-              "@type": "Question",
-              name: item.question,
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: item.answer,
-              },
-            })),
-          }),
-        }}
-      />
-      <ResultPage scores={scores} archetype={archetype} />
-    </>
-  );
+  // No FAQ structured data here: these questions never render visibly on
+  // the page (ResultPage renders no FAQ block), and schema-only FAQs violate
+  // both Google policy and the repo's own no-invisible-FAQ rule.
+  return <ResultPage scores={scores} archetype={archetype} />;
 }
 
 export default function AssessmentResultPage() {

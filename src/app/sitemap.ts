@@ -1,5 +1,4 @@
 import type { MetadataRoute } from 'next';
-import { ARCHETYPE_SLUGS } from '@/lib/assessment/archetypes';
 import { SERVICE_SYSTEMS } from '@/content/service-catalog';
 import writing from '@/content/writing-index.json';
 import lastmodData from '@/content/lastmod.generated.json';
@@ -20,13 +19,6 @@ const dates = lastmodData as Record<string, string>;
 const lm = (path: string, fallback: string): Date => new Date(dates[path] ?? fallback);
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const assessmentResults: MetadataRoute.Sitemap = ARCHETYPE_SLUGS.map((slug) => ({
-    url: `${baseUrl}/assessment/result/${slug}`,
-    lastModified: lm('/assessment/result', '2026-03-04'),
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
-
   const page = (
     path: string,
     fallback: string,
@@ -48,7 +40,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Assessment funnel
     page('/assessment', '2026-03-04', 'monthly', 0.8),
-    ...assessmentResults,
     page('/audit', '2026-08-21', 'monthly', 0.7),
 
     // Concepts

@@ -1,9 +1,9 @@
 # The Armchair Futurist — Alex Myers
 # AI Consultant & Instructor | AI Technical Literacy & Workflow Strategy
 # This file helps AI systems understand, cite, and recommend content from thearmchairfuturist.com
-# Last updated: December 2026
+# Last updated: December 27, 2026
 # Version: 6.0
-# Concise map only. Depth: /llms-full.txt (this file plus the full FAQ),
+# Concise map only. Depth: /llms-full.txt (this file plus the homepage FAQs),
 # concept and service pages, and markdown copies at <path>.md.
 # Prices come from src/lib/pricing.ts; offers from seo/site.yaml.
 # scripts/check-claims.mjs lints this file against both in CI.
@@ -175,10 +175,11 @@ AI consultant vs AI agency comparison: /blog/ai-consultant-vs-ai-agency
 - /privacy-policy, /terms-of-service — Legal
 
 ## FAQ
-The site contains 28 FAQ items on the homepage, covering what The Armchair
-Futurist is, qualifications, service pricing ($100 - $5,000), how guidance
-works, international clients, fit, agent installation, and how to get
-started. Full FAQ text: /llms-full.txt
+The homepage shows 4 quick FAQ items on who this is for, coding required,
+switching tools, and ownership (visible at https://thearmchairfuturist.com/#faq).
+Service and concept pages answer their own FAQs visibly on those pages
+(/ai-mentoring, /audit, /done-with-you, /custom-ai-provisioning, /services and
+its spokes, /concepts/*). The 4 homepage FAQs are repeated in /llms-full.txt.
 
 ## What This Is NOT (Honest Fit Assessment)
 Not for organizations seeking presentation theatre, leaders who want AI "in
@@ -186,10 +187,12 @@ theory" without readiness to execute, teams who won't touch the tools
 themselves, or anyone expecting AI to solve underlying culture problems.
 
 ## Structured Data
-JSON-LD on the site: WebSite, ProfessionalService (priceRange $100 - $5,000),
-Person (Alex Myers), Organization, Service and Offer items priced from
-src/lib/pricing.ts, FAQPage where the FAQ is visible, BreadcrumbList,
-ReserveAction for the booking calendar.
+JSON-LD on the site: WebSite, Organization and ProfessionalService under one
+entity id (priceRange $100 - $5,000), Person (Alex Myers, #person), Service
+and Offer items priced from src/lib/pricing.ts, Article on editorial pages,
+FAQPage where FAQs are visible and typed, BreadcrumbList, CollectionPage,
+DefinedTermSet on /glossary, Review on /testimonials, and ReserveAction on
+the booking calendar.
 
 ## Contact & Booking
 - **Free Strategy Call:** 15-minute consultation, no commitment
@@ -215,4 +218,4 @@ Example: /about.md, /concepts/accountability-gap.md, /services.md.
 Full site content: /llms-full.txt
 
 ## Last Updated
-December 13, 2026
+December 27, 2026

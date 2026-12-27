@@ -1,8 +1,8 @@
 import { CONCEPTS } from '@/content/concepts';
 import { CONCEPT_DEPTH } from '@/content/concept-depth';
-import { FAQ_ITEMS } from '@/content/faqs';
+import { HOME_QUICK_FAQ } from '@/content/home-faqs';
 import { LLMS_TXT_SOURCE } from '@/content/llms-source.generated';
-import { SERVICE_SYSTEMS, SERVICE_PATHS, SERVICE_HUB_FAQS, SERVICE_HUB_DESCRIPTION } from '@/content/service-catalog';
+import { SERVICE_SYSTEMS, SERVICE_HUB_FAQS, SERVICE_HUB_HERO, SERVICE_HUB_TRAINING } from '@/content/service-catalog';
 import {
   AUDIT_PRICE_LABEL,
   PROGRAM_PRICE_LABEL,
@@ -51,9 +51,24 @@ function header(page: Omit<MarkdownPage, 'body'>): string {
   ].join('\n');
 }
 
-function faqBlock(items: readonly { question: string; answer: string }[] = FAQ_ITEMS): string {
+function faqBlock(items: readonly { question: string; answer: string }[]): string {
   return ['', '## FAQ', '', ...items.flatMap((f) => [`### ${f.question}`, '', f.answer, ''])].join('\n');
 }
+
+/** Homepage FAQ block: the 4 items visibly rendered by QuickFaq on /. */
+function homeFaqBlock(): string {
+  return ['', '## FAQ', '', ...HOME_QUICK_FAQ.flatMap(([question, answer]) => [`### ${question}`, '', answer, ''])].join('\n');
+}
+
+/** Certification names rendered on /about (Professional Certifications section). */
+export const ABOUT_CERTIFICATIONS = [
+  'Certified Futurist & Long-Term Analyst',
+  'Certified Change Management Professional',
+  'GenAI Academy Expert',
+  'Certified Enterprise Blockchain Professional',
+  'Professional Scrum Master',
+  'Professional Agile Leadership',
+] as const;
 
 function pricingBlock(): string {
   return [
@@ -96,27 +111,27 @@ function homeBody(): string {
     systems,
     '',
     pricingBlock(),
-    faqBlock(),
+    homeFaqBlock(),
   ].join('\n');
 }
 
 function aboutBody(): string {
-  const qual = FAQ_ITEMS.find((f) => f.question.includes('qualifications'));
+  // Only content visible on /about: certification names from its Professional
+  // Certifications section plus overview/prices. Never the unrendered faqs.ts Q&A.
   return [
     llmsExcerpt(),
     '',
-    '## Qualifications',
+    '## Certifications',
     '',
-    qual ? qual.answer : 'Six professional certifications. See /about for the full list.',
+    ...ABOUT_CERTIFICATIONS.map((name) => `- ${name}`),
     '',
     pricingBlock(),
-    faqBlock(FAQ_ITEMS.filter((f) => ['What is the Armchair Futurist?', 'How does AI guidance work?', 'Can you work with organizations outside the US?'].includes(f.question))),
   ].join('\n');
 }
 
 function conceptsHubBody(): string {
-  const list = CONCEPTS.map((c) => `### [${c.title}](${SITE}${c.href})\n\n${c.description}\n\n${c.stats.map((s) => `- ${s}`).join('\n')}`).join('\n\n');
-  return [list, '', faqBlock()].join('\n');
+  // /concepts renders the concept hub cards and no FAQ block; do not append one.
+  return CONCEPTS.map((c) => `### [${c.title}](${SITE}${c.href})\n\n${c.description}\n\n${c.stats.map((s) => `- ${s}`).join('\n')}`).join('\n\n');
 }
 
 function conceptBody(slug: string): string {
@@ -145,11 +160,24 @@ function conceptBody(slug: string): string {
 }
 
 function servicesHubBody(): string {
-  const paths = SERVICE_PATHS.map((p) => {
-    const tiers = p.tiers.map((t) => `### ${t.name}\n\n${t.description}\n\n${t.features.map((f) => `- ${f}`).join('\n')}`).join('\n\n');
-    return `## ${p.title}\n\n${p.description}\n\n${tiers}`;
-  }).join('\n\n');
-  return [SERVICE_HUB_DESCRIPTION, '', paths, '', pricingBlock(), faqBlock(SERVICE_HUB_FAQS)].join('\n');
+  // /services renders hero lead, offer pricing, expansion menu, build groups
+  // (SERVICE_SYSTEMS), team training and SERVICE_HUB_FAQS — not SERVICE_PATHS
+  // (SERVICE_PATHS only feeds the retired/unused ServicesSection component).
+  const systems = SERVICE_SYSTEMS.map((s) => `### ${s.label}\n\n${s.hubDescription}\n\n${s.covers}`).join('\n\n');
+  return [
+    SERVICE_HUB_HERO.lead,
+    '',
+    '## Build groups',
+    '',
+    systems,
+    '',
+    `## ${SERVICE_HUB_TRAINING.title}`,
+    '',
+    SERVICE_HUB_TRAINING.description,
+    '',
+    pricingBlock(),
+    faqBlock(SERVICE_HUB_FAQS),
+  ].join('\n');
 }
 
 function serviceBody(slug: string): string {
@@ -179,15 +207,12 @@ function serviceBody(slug: string): string {
 }
 
 function genericBody(slug: string): string {
-  // For pages without a dedicated structured source, the markdown copy is
-  // the llms.txt overview plus the site FAQ. It never invents page copy.
-  // The HTML page remains the full text.
+  // llms.txt overview plus the canonical HTML link. FAQs stay on their HTML
+  // pages so markdown never publishes Q&A that is not rendered on that page.
   return [
     llmsExcerpt(),
     '',
-    `Full text: ${canonicalFor(slug)}`,
-    '',
-    faqBlock(),
+    `Full text (including any FAQs on this page): ${canonicalFor(slug)}`,
   ].join('\n');
 }
 
@@ -200,7 +225,7 @@ interface Curated {
 const CURATED: Curated[] = [
   { slug: '', title: 'The Armchair Futurist: Alex Myers', description: 'Your Last AI Consultant. AI Technical Literacy & Workflow Strategy for founders, creators and small teams, worldwide from Portugal.' },
   { slug: 'about', title: 'About Alex Myers', description: 'Alex Myers, AI Consultant & Instructor. Six certifications, clients own the systems we build, based in Portugal, serving worldwide.' },
-  { slug: 'assessment', title: 'AI Readiness Assessment', description: 'Free 9-question AI readiness assessment. See where you stand before you buy tools or hire help.' },
+  { slug: 'assessment', title: 'AI Readiness Assessment', description: 'Free 10-question AI readiness assessment. See where you stand before you buy tools or hire help.' },
   { slug: 'audit', title: 'Agent Permission Audit', description: 'A 90-minute working session that maps what to automate, buy or build, ranked by payback.' },
   { slug: 'concepts', title: 'Core Concepts', description: 'The Accountability Gap, Psychology-Led Adoption, Results Thinkers and related concepts for AI adoption.' },
   ...CONCEPTS.map((c) => ({
@@ -208,7 +233,7 @@ const CURATED: Curated[] = [
     title: c.title,
     description: c.description,
   })),
-  { slug: 'case-studies', title: 'Case Studies', description: 'Client transformation stories with quantified results from AI workflow work.' },
+  { slug: 'case-studies', title: 'Case Studies', description: 'Case studies and client workflow implementations.' },
   { slug: 'testimonials', title: 'Testimonials', description: 'What clients say about 1-on-1 AI mentoring and build work.' },
   { slug: 'services', title: 'Services', description: 'Work built with you and systems you own. Guidance, build sprints, and done-for-you implementation.' },
   ...SERVICE_SYSTEMS.map((s) => ({
@@ -221,7 +246,7 @@ const CURATED: Curated[] = [
   { slug: 'speaking', title: 'Speaking, Roundtables and Workshops', description: 'Facilitated AI strategy sessions for leadership teams. Move from AI discussion to AI decisions.' },
   { slug: 'how-i-work', title: 'How I Work', description: 'The method: psychology-led adoption, human-first execution, and ownership of outcomes.' },
   { slug: 'glossary', title: 'Glossary', description: 'Plain-English definitions of AI adoption terms used on this site.' },
-  { slug: 'research', title: 'Research and Benchmarks', description: 'Original data from AI deployments, 2022-2026.' },
+  { slug: 'research', title: 'Research and Benchmarks', description: 'Field notes on why AI pilots stall, what owners actually need, and named client outcomes.' },
   { slug: 'blog', title: 'Writing Archive', description: 'Articles and digests by Alex Myers, with attributed original sources.' },
   { slug: 'blog/ai-consultant-vs-ai-agency', title: 'AI Consultant vs AI Agency', description: 'How an AI consultant differs from an AI agency, and how to choose.' },
   { slug: 'intake/digital-identity', title: 'Landing Page + Visibility Package', description: 'Anyone can AI-build a website now. Almost nobody gets found. Landing page and visibility layer together, estimate via WhatsApp.' },

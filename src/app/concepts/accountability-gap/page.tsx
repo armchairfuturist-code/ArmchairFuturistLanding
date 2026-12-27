@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/ui/breadcrumbs';
 import LastUpdated from '@/components/ui/last-updated';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
+import { pageLastModified } from '@/lib/seo-dates';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
 import NamedProof from '@/components/concepts/NamedProof';
@@ -243,7 +244,7 @@ export default function AccountabilityGapPage() {
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
-            "dateModified": "2026-03-29",
+            "dateModified": pageLastModified('/concepts/accountability-gap', '2026-03-29'),
             "description": "The Accountability Gap is the space between AI outputs and business results. Learn how to bridge it with proper ownership and Human Architects.",
             "mainEntityOfPage": {
               "@type": "WebPage",

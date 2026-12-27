@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/ui/breadcrumbs';
 import LastUpdated from '@/components/ui/last-updated';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
+import { pageLastModified } from '@/lib/seo-dates';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
 import NamedProof from '@/components/concepts/NamedProof';
@@ -230,7 +231,7 @@ export default function TheInstallTrapPage() {
             author: { '@id': 'https://thearmchairfuturist.com/#person' },
             publisher: { '@id': 'https://thearmchairfuturist.com/#organization' },
             datePublished: '2026-08-21',
-            dateModified: '2026-08-21',
+            dateModified: pageLastModified('/concepts/the-install-trap', '2026-08-21'),
             description:
               'The Install Trap is the belief that value arrives when an agent runs. Work-automation agents like Hermes, Grok, and OpenClaw made installation easy; value comes from deciding what the agent owns, structuring its workflow, and measuring reclaimed hours.',
             mainEntityOfPage: {

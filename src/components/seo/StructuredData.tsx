@@ -29,23 +29,44 @@ export default function StructuredData() {
         }}
       />
 
-      {/* ProfessionalService Schema */}
+      {/* Canonical business entity: Organization + ProfessionalService share one @id.
+    Prevents a duplicate nameless-id ProfessionalService node competing with
+    Organization, and keeps worksFor/provider/#organization references resolving. */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "ProfessionalService",
-            name: "The Armchair Futurist - Alex Myers",
+            "@type": ["Organization", "ProfessionalService"],
+            "@id": orgId,
+            name: "The Armchair Futurist",
+            alternateName: ["Alex Myers Consulting", "The Armchair Futurist - Alex Myers"],
             description: "Alex Myers is an AI Technical Literacy & Workflow Strategy Consultant and founder of The Armchair Futurist. He builds AI systems clients own and teaches professionals to build AI skills they own instead of rent.",
             url: siteUrl,
             image: `${siteUrl}/og-card.png`,
-            logo: `${siteUrl}/img.jpg`,
+            logo: {
+              "@type": "ImageObject",
+              url: `${siteUrl}/img.jpg`,
+              width: 800,
+              height: 800,
+            },
             founder: { "@id": personId },
             address: {
               "@type": "PostalAddress",
               addressCountry: "PT",
+              addressLocality: "Braga",
             },
+            contactPoint: {
+              "@type": "ContactPoint",
+              contactType: "customer service",
+              email: "armchairfuturist@gmail.com",
+              availableLanguage: "English",
+            },
+            sameAs: [
+              "https://www.linkedin.com/in/alex-myers-34572a10/",
+              "https://armchairfuturist.substack.com/",
+              "https://github.com/armchairfuturist-code",
+            ],
             priceRange: formatSchemaPriceRange(),
             areaServed: "Worldwide",
             knowsAbout: [
@@ -156,38 +177,6 @@ export default function StructuredData() {
 
               ],
             },
-          }),
-        }}
-      />
-
-      {/* Organization Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "@id": orgId,
-            name: "The Armchair Futurist",
-            alternateName: "Alex Myers Consulting",
-            url: siteUrl,
-            logo: {
-              "@type": "ImageObject",
-              url: `${siteUrl}/img.jpg`,
-              width: 32,
-              height: 32,
-            },
-            founder: { "@id": personId },
-            contactPoint: {
-              "@type": "ContactPoint",
-              contactType: "customer service",
-              email: "armchairfuturist@gmail.com",
-              availableLanguage: "English",
-            },
-            sameAs: [
-              "https://www.linkedin.com/in/alex-myers-34572a10/",
-              "https://armchairfuturist.substack.com/",
-            ],
           }),
         }}
       />

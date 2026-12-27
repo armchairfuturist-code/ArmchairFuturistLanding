@@ -6,6 +6,7 @@ import { BlurFade } from '@/components/ui/blur-fade';
 import Breadcrumbs from '@/components/ui/breadcrumbs';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
+import { pageLastModified } from '@/lib/seo-dates';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
 import NamedProof from '@/components/concepts/NamedProof';
@@ -281,7 +282,7 @@ export default function PsychologyLedAdoptionPage() {
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
-            "dateModified": "2026-03-29",
+            "dateModified": pageLastModified('/concepts/psychology-led-adoption', '2026-03-29'),
             "description": "Psychology-Led Adoption addresses human barriers to AI adoption before technical ones. Find the Results Thinkers in your team and move change through natural advocates.",
             "mainEntityOfPage": {
               "@type": "WebPage",

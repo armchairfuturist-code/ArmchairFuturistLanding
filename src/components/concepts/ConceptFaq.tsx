@@ -40,7 +40,11 @@ export default function ConceptFaq({ items, heading = "Frequently asked question
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: items,
+            mainEntity: items.map((item) => ({
+              "@type": "Question",
+              name: item.name,
+              acceptedAnswer: { "@type": "Answer", text: item.acceptedAnswer.text },
+            })),
           }),
         }}
       />

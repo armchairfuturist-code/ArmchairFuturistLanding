@@ -33,8 +33,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: archetype.metaTitle,
       description: archetype.metaDescription,
     },
+    // Personalized quiz outcomes: keep URLs working and links followed, but
+    // out of the search index (thin results earn 1 combined impression in 28d;
+    // 2 of 4 sit in Discovered - currently not indexed).
     robots: {
-      index: true,
+      index: false,
       follow: true,
     },
   };
