@@ -13,8 +13,7 @@ import { COACHING_PACKAGES, MENTORING_AS_LOW_AS_LABEL, packLabel, SINGLE_SESSION
 export const metadata: Metadata = {
   title: '1-on-1 AI Mentoring Cost | The Armchair Futurist',
   description:
-    `1-on-1 AI mentoring with Alex Myers is as low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack; a single 60-minute session is ${SINGLE_SESSION_LABEL}, ` +
-    'with 5, 10, and 20-session packs at up to 15% off. Remote, worldwide from Portugal.',
+    `1-on-1 AI mentoring with Alex Myers: ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack, or ${SINGLE_SESSION_LABEL} single. Up to 15% off packs. Remote worldwide.`,
   alternates: { canonical: '/ai-mentoring' },
   openGraph: {
     title: '1-on-1 AI Mentoring Cost | The Armchair Futurist',

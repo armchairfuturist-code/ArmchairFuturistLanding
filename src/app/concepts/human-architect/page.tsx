@@ -114,7 +114,7 @@ const faqItems = [
 export default function HumanArchitectPage() {
   return (
     <main id="main-content" className="min-h-[100dvh] bg-background">
-      <LastUpdated date="2026-06-14" />
+      <LastUpdated date={pageLastModified('/concepts/human-architect', '2026-06-14')} />
       <AuthorByline published="2026-06-14" />
 
       {/* Navigation */}

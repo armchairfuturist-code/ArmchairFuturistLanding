@@ -2,19 +2,19 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import { CALENDAR_URL, buildWhatsAppHref } from '@/lib/constants';
-import { DONE_WITH_YOU_CORE_LABEL, DONE_WITH_YOU_PLUS_LABEL } from '@/lib/pricing';
+import { DONE_WITH_YOU_CORE_LABEL, DONE_WITH_YOU_PLUS_LABEL, AUDIT_FIRST_FIX_LABEL } from '@/lib/pricing';
 
 /**
  * Monthly done-with-you offer (chunk 2, 2026-12-15). Prices render from
  * src/lib/pricing.ts; FAQ feeds FAQPage schema via ConceptFaq.
  */
 export const metadata: Metadata = {
-  title: 'Done-With-You AI Implementation, Monthly | The Armchair Futurist',
+  title: 'Done-With-You AI Implementation | The Armchair Futurist',
   description:
-    'Monthly done-with-you AI consulting for established, owner-led businesses. Two working sessions, async support, one agent department, supervised by exception. Temporary keys, permanent ownership. From $1,000/month.',
+    `Done-with-you AI implementation: two working sessions, async support and one agent department each month. ${DONE_WITH_YOU_CORE_LABEL}/mo, cancel anytime.`,
   alternates: { canonical: '/done-with-you' },
   openGraph: {
-    title: 'Done-With-You AI Implementation, Monthly | The Armchair Futurist',
+    title: 'Done-With-You AI Implementation | The Armchair Futurist',
     description: 'Monthly done-with-you AI consulting for established, owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
     url: '/done-with-you',
     siteName: 'The Armchair Futurist',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Done-With-You AI Implementation, Monthly | The Armchair Futurist',
+    title: 'Done-With-You AI Implementation | The Armchair Futurist',
     description: 'Monthly done-with-you AI consulting for established, owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
     images: ['/og-card.png'],
   },
@@ -95,8 +95,8 @@ export default function DoneWithYouPage() {
           One agent department, until the judgment is yours.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
-          Core: one agent department, $1,000/month. Plus: two, or one plus evals,
-          $1,500/month. Two sessions a month. You approve exceptions, not everything.
+          Core: one agent department, {DONE_WITH_YOU_CORE_LABEL}/month. Plus: two, or one plus evals,
+          {DONE_WITH_YOU_PLUS_LABEL}/month. Two sessions a month. You approve exceptions, not everything.
         </p>
         <p className="mb-10">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
@@ -280,7 +280,7 @@ export default function DoneWithYouPage() {
             Agent Permission Audit
           </Link>{' '}
           if you want the ranked plan first. Did Permission Audit + First Fix in the last
-          30 days? Your $999 credits toward month one.
+          30 days? Your {AUDIT_FIRST_FIX_LABEL} credits toward month one.
         </p>
 
         <h2 className={h2}>A retainer designed to end</h2>

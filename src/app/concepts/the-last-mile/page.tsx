@@ -15,7 +15,7 @@ import Sources from '@/components/concepts/Sources';
 export const metadata: Metadata = {
   title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
   description:
-    'Personal AI agents are available to everyone now. What people are missing is a mental model of the tool: its memory, its price tag, and what it should be allowed to touch.',
+    'Personal AI agents are available to everyone. What people lack is a mental model of the tool: its memory, its price tag, and what it should touch.',
   alternates: {
     canonical: '/concepts/the-last-mile',
   },
@@ -221,7 +221,7 @@ const faqItems = [
 export default function TheLastMilePage() {
   return (
     <main id="main-content" className="min-h-[100dvh] bg-background">
-      <LastUpdated date="2026-12-16" />
+      <LastUpdated date={pageLastModified('/concepts/the-last-mile', '2026-12-16')} />
 
       {/* Navigation */}
       <div className="container mx-auto px-4 md:px-6 py-6">

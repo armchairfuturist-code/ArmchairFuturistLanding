@@ -2,21 +2,16 @@ import type { Metadata } from 'next';
 import AuditIntakeForm from '@/components/audit/AuditIntakeForm';
 import PermissionChecklist from '@/components/audit/PermissionChecklist';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
-import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL } from '@/lib/pricing';
+import { AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL, DONE_WITH_YOU_CORE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL } from '@/lib/pricing';
 import { CALENDAR_URL, buildWhatsAppHref } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
-  description:
-    'An agent permission audit for established, owner-led businesses. 90 minutes: what your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Ranked roadmap second. Written report and video. ' +
-      AUDIT_PRICE_LABEL +
-      ', or ' +
-      AUDIT_FIRST_FIX_LABEL +
-      ' with your first workflow fixed live and credited toward monthly done-with-you or a build. No access needed.',
+  title: 'Agent Permission Audit for Owners | The Armchair Futurist',
+  description: `Agent Permission Audit for owner-led businesses: 90 minutes, permission map and ranked roadmap. ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix.`,
   alternates: { canonical: '/audit' },
   openGraph: {
-    title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
-    description: 'An agent permission audit for established, owner-led businesses. 90 minutes: what your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Ranked roadmap second. Written report and video. No access needed.',
+    title: 'Agent Permission Audit for Owners | The Armchair Futurist',
+    description: `Agent Permission Audit for owner-led businesses: 90 minutes, permission map and ranked roadmap. ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix.`,
     url: '/audit',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -25,8 +20,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Agent Permission Audit for Established Businesses | The Armchair Futurist',
-    description: 'An agent permission audit for established, owner-led businesses. 90 minutes: what your agents can touch, what is revocable and logged, and where a literal-minded agent does damage. Ranked roadmap second. Written report and video. No access needed.',
+    title: 'Agent Permission Audit for Owners | The Armchair Futurist',
+    description: `Agent Permission Audit for owner-led businesses: 90 minutes, permission map and ranked roadmap. ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix.`,
     images: ['/og-card.png'],
   },
 };
@@ -136,7 +131,7 @@ export default function AuditPage() {
           },
           {
             name: 'What does it cost versus hiring AI talent?',
-            acceptedAnswer: { text: 'Here: audit $497, first fix $999 credited, done-with-you from $1,000 a month, builds $1,000 to $5,000 at a fixed price. Compare a salary plus management time plus a tool stack nobody owns.' },
+            acceptedAnswer: { text: `Here: audit ${AUDIT_PRICE_LABEL}, first fix ${AUDIT_FIRST_FIX_LABEL} credited, done-with-you from ${DONE_WITH_YOU_CORE_LABEL} a month, builds ${CUSTOM_PROVISIONING_RANGE_LABEL} at a fixed price. Compare a salary plus management time plus a tool stack nobody owns.` },
           },
           {
             name: 'Consultant first or internal centre of excellence?',
@@ -144,15 +139,15 @@ export default function AuditPage() {
           },
           {
             name: 'How much does an AI audit cost?',
-            acceptedAnswer: { text: '$497 for the permission audit and ranked roadmap. $999 adds your first workflow fixed live. The price is fixed before we start, the fit call is free, and if I can\'t map at least three concrete, ranked actions, you do not pay.' },
+            acceptedAnswer: { text: `${AUDIT_PRICE_LABEL} for the permission audit and ranked roadmap. ${AUDIT_FIRST_FIX_LABEL} adds your first workflow fixed live. The price is fixed before we start, the fit call is free, and if I can't map at least three concrete, ranked actions, you do not pay.` },
           },
           {
             name: 'Why is there a $999 tier? Is the $497 audit incomplete?',
-            acceptedAnswer: { text: 'No, the $497 audit stands on its own: permission map, ranked roadmap, written up for you to run without me. The $999 tier exists because plans stall between the call and Tuesday. We fix workflow #1 live, and the full $999 credits toward monthly or a build, so you never pay twice for acting on it.' },
+            acceptedAnswer: { text: `No, the ${AUDIT_PRICE_LABEL} audit stands on its own: permission map, ranked roadmap, written up for you to run without me. The ${AUDIT_FIRST_FIX_LABEL} tier exists because plans stall between the call and Tuesday. We fix workflow #1 live, and the full ${AUDIT_FIRST_FIX_LABEL} credits toward monthly or a build, so you never pay twice for acting on it.` },
           },
           {
             name: 'How does the credit work, exactly?',
-            acceptedAnswer: { text: 'Start Done-With-You Monthly or an Agent Department Provisioning build within 30 days of our review call and the full $999 comes off month one or the build deposit. One credit per business, no cash value. It doesn\'t apply to training packs or website work.' },
+            acceptedAnswer: { text: `Start Done-With-You Monthly or an Agent Department Provisioning build within 30 days of our review call and the full ${AUDIT_FIRST_FIX_LABEL} comes off month one or the build deposit. One credit per business, no cash value. It doesn't apply to training packs or website work.` },
           },
           {
             name: 'Do I have to give you the keys to my business for the audit?',

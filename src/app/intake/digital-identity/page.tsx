@@ -9,7 +9,7 @@ const ESTIMATE_HREF = buildWhatsAppHref(
 export const metadata: Metadata = {
   title: 'Landing Page + Visibility Package | The Armchair Futurist',
   description:
-    `Anyone can AI-build a website now. Almost nobody's site works when a customer's agent shows up to book or buy. I fix that, plus the visibility layer. ${DIGITAL_IDENTITY_LABEL} by complexity, estimate via WhatsApp.`,
+    `A landing page and visibility layer built so buyers and AI assistants find and cite you. ${DIGITAL_IDENTITY_LABEL} by complexity. Estimate via WhatsApp.`,
   alternates: { canonical: '/intake/digital-identity' },
   openGraph: {
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
@@ -42,17 +42,17 @@ const CHECKS = [
 
 const TIERS = [
   {
-    price: 'Around $600',
+    label: 'Scope 1 · Core page',
     scope:
       'One landing page for one offer, using the brand and proof you already have. I check promise-match and answer-first copy, then entity, schema, crawler, and raw-HTML basics, and set a measurement baseline.',
   },
   {
-    price: 'Around $900',
+    label: 'Scope 2 · Positioning + queries',
     scope:
       'Everything above, and we sort out positioning before I write anything. You also get a buyer-query map, a registry of your proof and claims, and internal links pointing at the pages that make you money.',
   },
   {
-    price: 'Around $1,200',
+    label: 'Scope 3 · Multilingual + cycle',
     scope:
       'Everything above, plus a multilingual or properly local setup if you need one. I set a drift baseline and schedule the first 28-day search cycle before I hand it over.',
   },
@@ -73,7 +73,7 @@ export default function VisibilityPackagePage() {
           agent comes to transact. Right now most sites only work when a human
           clicks through them. I build the page so both can use it, and I add
           the visibility layer search engines and AI assistants rely on when
-          they decide who to cite. $600–$1,200 depending on complexity.
+          they decide who to cite.
           Message me on WhatsApp for an estimate.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
@@ -101,8 +101,8 @@ export default function VisibilityPackagePage() {
         <h2 className="font-heading text-2xl text-ink mb-4">What the price depends on</h2>
         <div className="space-y-6 mb-10">
           {TIERS.map((tier) => (
-            <div key={tier.price}>
-              <p className="font-mono text-base text-hp-electric mb-1">{tier.price}</p>
+            <div key={tier.label}>
+              <p className="font-mono text-base text-hp-electric mb-1">{tier.label}</p>
               <p className="text-base text-charcoal font-sans leading-relaxed">{tier.scope}</p>
             </div>
           ))}

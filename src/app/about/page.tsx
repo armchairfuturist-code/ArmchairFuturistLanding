@@ -13,7 +13,7 @@ const siteUrl = 'https://thearmchairfuturist.com';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'About Alex Myers | AI Consultant & Instructor',
-  description: 'Alex Myers is an AI consultant in Portugal who teaches small business owners to build AI services they can run themselves. 6 certifications. Clients leave owning systems they run themselves.',
+  description: 'Alex Myers is an AI consultant in Portugal who teaches small business owners to run AI systems themselves. 6 certifications. Remote worldwide.',
   alternates: {
     canonical: '/about',
   },
@@ -355,7 +355,9 @@ export default function AboutPage() {
                 Or read first: <a href="/speaking" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">how I run executive roundtables</a>.
                 There&apos;s a <a href="/glossary" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">glossary</a> if
                 the terms get in the way, and <a href="/case-studies" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">what the work shipped</a> if
-                you&apos;d rather see outcomes.
+                you&apos;d rather see outcomes, or weigh{' '}
+                <a href="/blog/ai-consultant-vs-ai-agency" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">AI consultant vs AI agency</a>{' '}
+                scope and prices.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <BookCallButton
