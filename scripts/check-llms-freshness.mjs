@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * GEO freshness check — fails when public/llms.txt drifts from source of truth.
- * Sources: src/lib/pricing.ts, src/lib/homepage-sections.tsx, src/content/faqs.ts
+ * Sources: src/lib/pricing.ts, src/lib/homepage-sections.tsx, src/content/home-faqs.ts
  * Run: npm run geo:check   (cron-friendly: exit 0 fresh, exit 1 drift)
  */
 import { readFileSync } from 'node:fs';
@@ -13,7 +13,7 @@ const read = (p) => readFileSync(join(root, p), 'utf8');
 
 const pricing = read('src/lib/pricing.ts');
 const registry = read('src/lib/homepage-sections.tsx');
-const faqs = read('src/content/faqs.ts');
+const homeFaqs = read('src/content/home-faqs.ts');
 const llms = read('public/llms.txt');
 
 const failures = [];
@@ -73,26 +73,35 @@ for (const [key, name] of expectedNames) {
 }
 
 console.log('faq:');
-// Count real items only. `/question:/g` also matched the `question: string;`
-// field in the FaqItem interface, so the check was happy with a number one
-// higher than the site actually renders.
-const faqCount = (faqs.match(/^\s+question:\s*["'`]/gm) || []).length;
-const fm = llms.match(/contains (\d+) FAQ items/);
+// Homepage QuickFaq renders HOME_QUICK_FAQ (tuples `["question", "answer"]`),
+// not the 28 items in faqs.ts which the homepage never mounts. llms.txt must
+// state that real rendered count and QuickReadSections must consume it.
+const homeFaqCount = (homeFaqs.match(/^\s*\["/gm) || []).length;
+const fm = llms.match(/shows (\d+) quick FAQ items/);
 ok(
-  'FAQ count matches',
-  Boolean(fm) && Number(fm[1]) === faqCount,
-  `(llms says ${fm ? fm[1] : '?'}, source has ${faqCount})`,
+  'FAQ count matches rendered homepage quick FAQs',
+  homeFaqCount > 0 && Boolean(fm) && Number(fm[1]) === homeFaqCount,
+  `(llms says ${fm ? fm[1] : '?'}, home-faqs.ts has ${homeFaqCount})`,
+);
+ok(
+  'homepage QuickFaq renders HOME_QUICK_FAQ',
+  read('src/components/homepage/QuickReadSections.tsx').includes('QUICK_FAQ = HOME_QUICK_FAQ'),
+);
+ok(
+  'llms.txt does not claim unrendered 28 homepage FAQs',
+  !llms.includes('28 FAQ items on the homepage'),
 );
 
 console.log('freshness:');
 const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-const dm = llms.match(/Last updated:\s*(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})/);
+const dm = llms.match(/Last updated:\s*(January|February|March|April|May|June|July|August|September|October|November|December)\s+(?:(\d{1,2}),\s*)?(\d{4})/);
 if (!dm) {
   failures.push('header date');
   console.log('  FAIL header date missing');
 } else {
-  const ageDays = Math.floor((Date.now() - new Date(Number(dm[2]), months.indexOf(dm[1]), 1)) / 86400000);
-  ok('updated within 60 days', ageDays <= 60, `(header says ${dm[1]} ${dm[2]}, ~${Math.round(ageDays)}d old)`);
+  const day = dm[2] ? Number(dm[2]) : 1;
+  const ageDays = Math.floor((Date.now() - new Date(Number(dm[3]), months.indexOf(dm[1]), day)) / 86400000);
+  ok('updated within 60 days', ageDays >= -1 && ageDays <= 60, `(header says ${dm[1]} ${day}, ${dm[3]}, ~${Math.round(ageDays)}d old)`);
 }
 
 console.log('');

@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/ui/breadcrumbs';
 import LastUpdated from '@/components/ui/last-updated';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
+import { pageLastModified } from '@/lib/seo-dates';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import AuthorByline from '@/components/concepts/AuthorByline';
 import NamedProof from '@/components/concepts/NamedProof';
@@ -251,7 +252,7 @@ export default function HumanArchitectPage() {
             "author": { "@id": "https://thearmchairfuturist.com/#person" },
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-06-14",
-            "dateModified": "2026-06-14",
+            "dateModified": pageLastModified('/concepts/human-architect', '2026-06-14'),
             "description": "The Human Architect is the role that bridges AI output and business outcome. Without it, AI investments stall in the Accountability Gap. Found through Psychology-Led Adoption profiling, set up with clear ownership, 15–25% protected time, and executive air cover.",
             "mainEntityOfPage": {
               "@type": "WebPage",

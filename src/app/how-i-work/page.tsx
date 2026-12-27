@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { pageLastModified } from '@/lib/seo-dates';
 
 export const metadata: Metadata = {
   title: 'How I Work: The Infrastructure Behind This Site',
@@ -35,11 +36,13 @@ export default function HowIWorkPage() {
               'The agent infrastructure behind The Armchair Futurist: Hermes v0.19, DeepSeek V4 Pro/Flash, cron automation, plain-text memory, and guardrails that keep autonomous work honest.',
             author: {
               '@type': 'Person',
+              '@id': 'https://thearmchairfuturist.com/#person',
               name: 'Alex Myers',
               url: 'https://thearmchairfuturist.com/about',
             },
             publisher: {
               '@type': 'Organization',
+              '@id': 'https://thearmchairfuturist.com/#organization',
               name: 'The Armchair Futurist',
               url: 'https://thearmchairfuturist.com',
             },
@@ -52,7 +55,7 @@ export default function HowIWorkPage() {
               'AI consulting methodology',
             ],
             datePublished: '2026-03-04',
-            dateModified: '2026-06-19',
+            dateModified: pageLastModified('/how-i-work', '2026-06-19'),
           }),
         }}
       />

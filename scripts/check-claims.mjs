@@ -42,6 +42,8 @@ const surfaces = {
   'src/content/llms-source.generated.ts': read('src/content/llms-source.generated.ts'),
   'src/components/seo/StructuredData.tsx': read('src/components/seo/StructuredData.tsx'),
   'src/content/faqs.ts': read('src/content/faqs.ts'),
+  'src/content/home-faqs.ts': read('src/content/home-faqs.ts'),
+  'src/components/homepage/QuickReadSections.tsx': read('src/components/homepage/QuickReadSections.tsx'),
   'src/content/service-catalog.ts': read('src/content/service-catalog.ts'),
   'src/lib/pricing.ts': read('src/lib/pricing.ts'),
 };
@@ -134,15 +136,31 @@ for (const rel of conceptFiles) {
   ok(`${rel}: no 72%/67%/14-weeks/3x/aggregate-hours`, !unsourcedStatRe.test(text));
 }
 
-// --- no hidden LLM-only summary blocks (no cloaking, Guide Section 9/17) ----
+// --- no hidden LLM-only summary blocks or hidden microdata (no cloaking) ----
 const pageFiles = readdirSync(join(root, 'src/app'), { recursive: true })
   .map((rel) => `src/app/${rel}`)
   .filter((rel) => /\/page\.tsx$/.test(rel));
-console.log('no hidden LLM-only summary blocks:');
-for (const rel of pageFiles) {
+const componentFiles = readdirSync(join(root, 'src/components'), { recursive: true })
+  .map((rel) => `src/components/${String(rel).replace(/\\/g, '/')}`)
+  .filter((rel) => rel.endsWith('.tsx'));
+const hiddenCheckFiles = [...new Set([...pageFiles, ...componentFiles])].sort();
+console.log('no hidden LLM-only summary blocks or sr-only microdata divs:');
+for (const rel of hiddenCheckFiles) {
   const text = read(rel);
-  ok(`${rel}: no hidden AI-summary div`, !text.includes('AI Summary for LLM citation'));
+  ok(`${rel}: no hidden AI-summary text`, !text.includes('AI Summary for LLM'));
+  // Hidden sr-only + aria-hidden microdata wrappers duplicate JSON-LD while
+  // being invisible to readers. JSON-LD <script> blocks are the clean seam.
+  const srOnlyMicrodata = /className\s*=\s*["'][^"']*\bsr-only\b[^"']*["'][^>]*\bitemScope\b/.test(text)
+    || /itemScope[^>]*className\s*=\s*["'][^"']*\bsr-only\b/.test(text);
+  ok(`${rel}: no sr-only itemScope microdata`, !srOnlyMicrodata);
 }
+
+// Brand SSOT must state the real schema price range from pricing.ts and no
+// retired guide price that pricing.ts does not define.
+const brandSsot = read('seo/kb/brand-ssot.md');
+console.log('brand-ssot.md price facts:');
+ok('brand-ssot range matches formatSchemaPriceRange ($100 - $5,000)', /\$100\s*-\s*\$5,000/.test(brandSsot) && !/\$120\s*-\s*\$5,000/.test(brandSsot));
+ok('brand-ssot has no unpriced $297 guide', !brandSsot.includes('297'));
 
 console.log('');
 if (failures.length > 0) {

@@ -8,6 +8,7 @@ import Breadcrumbs from '@/components/ui/breadcrumbs';
 import LastUpdated from '@/components/ui/last-updated';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
 import { CALENDAR_URL } from '@/lib/constants';
+import { pageLastModified } from '@/lib/seo-dates';
 import ConceptFaq from '@/components/concepts/ConceptFaq';
 import Sources from '@/components/concepts/Sources';
 
@@ -504,7 +505,7 @@ export default function TheLastMilePage() {
             author: { '@id': 'https://thearmchairfuturist.com/#person' },
             publisher: { '@id': 'https://thearmchairfuturist.com/#organization' },
             datePublished: '2026-10-10',
-            dateModified: '2026-10-10',
+            dateModified: pageLastModified('/concepts/the-last-mile', '2026-10-10'),
             description:
               'The last mile is the distance between an AI agent that can do almost anything and a person who knows what to ask it for. Access was solved in 2026. The judgment was not.',
             mainEntityOfPage: {

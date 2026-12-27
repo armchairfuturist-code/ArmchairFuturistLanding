@@ -7,6 +7,7 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { TESTIMONIALS } from "@/content/testimonials";
 import { AUDIT_PRICE_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL, DIGITAL_IDENTITY_LABEL, DONE_WITH_YOU_CORE_LABEL, MENTORING_AS_LOW_AS_LABEL } from "@/lib/pricing";
 import { SECTION_IDS } from "@/lib/homepage-sections";
+import { HOME_QUICK_FAQ } from "@/content/home-faqs";
 
 export const MANNY = TESTIMONIALS.find(({ slug }) => slug === "manny-toribio");
 export const SHANNON = TESTIMONIALS.find(({ slug }) => slug === "shannon-myers");
@@ -117,12 +118,7 @@ export function QuickMethod() {
   );
 }
 
-export const QUICK_FAQ = [
-  ["Who is this for?", "Small business owners, mostly, plus executives and entrepreneurs who'll actually touch the tools themselves. If what you want is a slide deck, I'm not your consultant."],
-  ["Do I need to know how to code?", "No code required. Bring a task you already do every week, we'll get AI doing it with checks you can see, and you'll be able to repeat it without me."],
-  ["Do I need to switch tools?", "Keep what you use for now. If switching would help, I'll say why, what it costs, and what you'd lose in the move."],
-  ["Who owns what we build?", "You do: the data, the setup, the accounts. I work inside yours and leave instructions written for whoever has to run it on a Tuesday, not for me."],
-] as const;
+export const QUICK_FAQ = HOME_QUICK_FAQ;
 
 export function QuickFaq() {
   return (

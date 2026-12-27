@@ -103,12 +103,6 @@ export default function ServiceSystemPage({ system }: { system: ServiceSystem })
         </div>
       </section>
 
-      <div className="sr-only" aria-hidden="true" itemScope itemType="https://schema.org/Service">
-        <span itemProp="name">{system.schemaName}</span>
-        <span itemProp="provider">Alex Myers, The Armchair Futurist</span>
-        <span itemProp="description">{system.schemaDescription}</span>
-      </div>
-
       <section className="py-12 md:py-16">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="grid max-w-xl grid-cols-1 gap-6">

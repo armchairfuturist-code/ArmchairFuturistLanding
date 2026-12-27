@@ -5,7 +5,8 @@ import { Button } from '@/components/ui/button';
 import Breadcrumbs from '@/components/ui/breadcrumbs';
 import LastUpdated from '@/components/ui/last-updated';
 import { SERVICES_PRICING } from '@/lib/pricing';
-import { CALENDAR_URL } from '@/lib/constants';
+import { CALENDAR_URL, SITE_URL } from '@/lib/constants';
+import { pageLastModified } from '@/lib/seo-dates';
 import { ExternalLink, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -83,6 +84,23 @@ const FAQ_ITEMS = [
 export default function AiConsultantVsAgencyPage() {
   return (
     <main id="main-content" className="min-h-screen bg-canvas pt-20 pb-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: 'AI Consultant vs AI Agency: Which Should a Small Business Hire?',
+            description: String(metadata.description),
+            image: `${SITE_URL}/og-card.png`,
+            author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: 'Alex Myers', url: `${SITE_URL}/about` },
+            publisher: { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'The Armchair Futurist', url: SITE_URL },
+            mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/blog/ai-consultant-vs-ai-agency` },
+            datePublished: '2026-11-18',
+            dateModified: pageLastModified('/blog/ai-consultant-vs-ai-agency', '2026-12-26'),
+          }),
+        }}
+      />
       <article className="max-w-2xl mx-auto px-4 md:px-6">
         <Breadcrumbs
           items={[
