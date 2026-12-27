@@ -244,7 +244,7 @@ const CURATED: Curated[] = [
   { slug: 'ai-mentoring', title: '1-on-1 AI Mentoring Cost', description: 'What 1-on-1 AI mentoring costs: single session and 5, 10, and 20-session packs, remote worldwide from Portugal.' },
   { slug: 'custom-ai-provisioning', title: 'Agent Department Provisioning', description: 'Done-for-you AI agent installation and private command center builds, priced by scope, owned by the client.' },
   { slug: 'speaking', title: 'Speaking, Roundtables and Workshops', description: 'Facilitated AI strategy sessions for leadership teams. Move from AI discussion to AI decisions.' },
-  { slug: 'how-i-work', title: 'How I Work', description: 'The method: psychology-led adoption, human-first execution, and ownership of outcomes.' },
+  { slug: 'how-i-work', title: 'How I Work', description: 'The agent stack behind thearmchairfuturist.com: OpenBot agents, pi and Freehand harnesses, Surplus-routed models, plain-text memory, and CI-gated delivery.' },
   { slug: 'glossary', title: 'Glossary', description: 'Plain-English definitions of AI adoption terms used on this site.' },
   { slug: 'research', title: 'Research and Benchmarks', description: 'Field notes on why AI pilots stall, what owners actually need, and named client outcomes.' },
   { slug: 'blog', title: 'Writing Archive', description: 'Articles and digests by Alex Myers, with attributed original sources.' },
