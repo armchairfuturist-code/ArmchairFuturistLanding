@@ -6,69 +6,85 @@ Prices: `src/lib/pricing.ts` only. Stats: `seo/site.yaml` proof stats only.
 
 ## What runs
 
-- Weekly: `node scripts/seo-weekly.mjs` — crawl, `npm run geo:check` (llms freshness AND geo maps, run as two checks and named in the report), NUL-byte scan of the live `/llms.txt` and `/llms-full.txt`, GSC totals and trend plus query mining, one-page report in `seo/reports/YYYY-MM-DD.md`.
+- Weekly: `node scripts/seo-weekly.mjs` — crawls EVERY URL in `sitemap.xml` (status, redirect chain, canonical, `noindex`/`nosnippet`, H1 in `<main>`, JSON-LD parse, FAQPage `@type` and visible-question checks, `Article.dateModified` vs sitemap `<lastmod>`), rendered-HTML contextual link graph with money-page `<3` flags, `npm run geo:check` components plus `npm run seo:check`, NUL-byte scan, GSC overall and `generativeAi` totals/trend plus final-window query mining, GA4 Data API sessions/key events/AI channel via OAuth when reachable, and Bing state. Report in `seo/reports/YYYY-MM-DD.md`, snapshot in `seo/snapshots/YYYY-MM-DD.json` (both gitignored).
+  - Hard technical flags go in `snapshot.flags`; title 30–60 / description 80–165 length observations go in `snapshot.snippetFlags` (informational, so copy bounds never mask crawl/index/schema failures).
   - The diff baseline is the newest snapshot with the same base URL and an earlier date, so a second run on one day never diffs against itself and a preview run never diffs against production.
   - `SEO_SNAP_DIR` and `SEO_REPORT_DIR` move the outputs, which the tests use.
+- Link graph only: `node scripts/internal-link-graph.mjs` prints rendered-HTML JSON to stdout. It writes a file only with `--out <path>` (never dirties the worktree).
 - Biweekly: `node scripts/seo-biweekly.mjs` — ranked briefs in `seo/reports/YYYY-MM-DD-drafts.md`. Review briefs separately before opening a PR.
-- Always: `node scripts/check-seo-sources.mjs` and `npm run geo:check` before any PR.
+- Always: `npm run seo:check` (`scripts/check-seo-sources.mjs`) and `npm run geo:check` before any PR. Both run in `ci.yml` and `deploy-cloudflare.yml`.
 
 ## One-time grants (Alex does these)
 
 ### Google Search Console (read-only)
 
-The weekly run needs no person online. It tries these in order and uses the
-first that answers (see `scripts/lib/gsc.mjs`):
+The weekly run needs no person online. It collects all available credentials
+and tries them in order, falling back on HTTP 401/403 from GSC (see `scripts/lib/gsc.mjs`):
 
 1. `GSC_ACCESS_TOKEN` in the environment.
-2. A service-account key file at `~/.config/seo-geo/gsc-service-account.json` —
-   the same file the rooted-leader-site repo uses. The script signs a JWT with
-   the key (RFC 7523, `webmasters.readonly`) and gets a token. This is the
-   unattended path: the key does not expire, so cron needs no refresh.
-3. A hand-stored token at `~/.config/seo-geo/gsc-token.json` —
-   `{"access_token": "...", "expires_at": "..."}`. This is the old fallback; it
-   expires, so use it only for a one-off run.
+2. OAuth desktop refresh grant at `~/.config/seo-geo/google-oauth.json`
+   (`{client_id, client_secret, refresh_token}`). This is the working grant on
+   the bot host (scopes include `webmasters.readonly` and `analytics.readonly`);
+   exchanged silently for an access token and cached in memory.
+3. A service-account key file at `~/.config/seo-geo/gsc-service-account.json` —
+   only works if that service account's `client_email` has been added as a user
+   on this Search Console property (verified 2026-12-27: the shared
+   `gsc-weekly-reader` service account has zero GSC property grants and returns
+   403; the script now falls through to OAuth instead of failing with 403).
+4. A hand-stored token at `~/.config/seo-geo/gsc-token.json` —
+   `{"access_token": "...", "expires_at": "..."}`; expires, one-off use only.
 
-Setup for the service account, once:
+To grant the service account (optional fallback, not currently required when OAuth is present):
 
 ```bash
 mkdir -p ~/.config/seo-geo && chmod 700 ~/.config/seo-geo
-# place the approved service-account key here, never in either repo:
 chmod 600 ~/.config/seo-geo/gsc-service-account.json
 # In Search Console > Settings > Users and permissions, add the service
-# account's client_email as a Full or Restricted user (read is enough).
-node scripts/gsc-query.mjs   # prints configured:true when the grant works
+# account's client_email as a Restricted user (read is enough).
+node scripts/gsc-query.mjs   # prints configured:true and source when a grant works
 ```
 
-No credential, or an API error, reports `unavailable` with the reason. It never
-reports 0: a zero click count means zero clicks, not a broken read.
+No credential, or an API error after all candidates fail, reports `unavailable`
+with the reason. It never reports 0: a zero click count means zero clicks, not a
+broken read.
 
-The weekly report carries totals and trend from one aggregate request: the
-`byProperty` property total, no dimensions, `dataState: final`, over the last
-complete 28-day window (it ends 3 days back, because Search Console finalises
-late) against the 28 days before it. Clicks, impressions, CTR and average
-position each show the prior value and the change.
+Both overall and `generativeAi` (AI Overviews + AI Mode) totals use `byProperty`,
+no dimensions, `dataState: final`, over the last complete 28-day window (ends
+3 days back) against the prior 28 days. `generativeAi` has no average position
+or query dimension in the API (`position` is reported `not reported`, never
+`0.0`; query miner never sends `scope: generativeAi`). Never sum AI scope with
+overall. Query rows omit anonymised queries: query-row sums are not property totals.
 
 Bulk export also works: Search Console > Performance > Export > Queries CSV. Drop it in `seo/inbox/` and ask the bot to parse it. The API path is preferred for weekly runs.
 
 ### Bing Webmaster
 
-1. Add the site in Bing Webmaster Tools and verify ownership.
-2. Create an API access key and store it as `BING_WEBMASTER_KEY` in the cron environment only. Never commit it.
+Status (verified 2026-12-27): `thearmchairfuturist.com` is already verified as
+an administrator in Bing Webmaster Tools via **Imported from GSC**, and
+`https://thearmchairfuturist.com/sitemap.xml` is submitted in Bing and GSC.
+IndexNow runs post-deploy in CI. Never re-do verification.
+
+Only the API read-back of Bing click/impression totals needs an optional API
+key: save it to `~/.config/seo-geo/bing-api-key` (mode 600) or set
+`BING_WEBMASTER_KEY` in the job environment. Until then Bing API totals are
+`unavailable` (never 0); Bing AI Performance citations are read in the UI.
 
 ### AI visibility
 
 The weekly job reports crawl and GEO readiness, not citations in AI answers.
-It does not call a paid AI API. Treat any separate citation sampling as a
-manual task that needs approval for spend and a tested measurement method.
+It never calls a paid AI API. `scripts/ai-visibility.mjs` exits with
+`status: "not_run"` and makes zero network calls unless passed `--confirm-paid`
+and `PERPLEXITY_API_KEY` (the only implemented provider); API errors record
+`status: "unavailable"` with `median: null`, never a visibility score of 0.
+The default method is the monthly manual check in free ChatGPT, Perplexity,
+Claude and Gemini interfaces (GUIDE §20).
 
-## Cron jobs (nodecode)
+## Scheduled runs
 
-- `seo-geo-weekly`: Monday 02:00 local. Run `/usr/sbin/node scripts/seo-weekly.mjs` once.
-- `seo-geo-biweekly`: Monday 03:00 local in even ISO weeks. Run `/usr/sbin/node scripts/seo-biweekly.mjs` once. Use `case $(date +%V) in *[02468]) exit 0 ;; *[13579]) exit 1 ;; *) exit 2 ;; esac` as the check. This does not parse zero-padded weeks as octal.
-
-Both runs are report-only: no branches, PRs, pushes, deploys or messages.
-Keep the reports and snapshots on the cron host. A missing feed is unavailable,
-not zero. Technical findings and drafts still require separate review.
+OpenBot agent **SEO/GEO Bot** runs routine `seo-geo-aeo-weekly` every Monday at
+08:00 Europe/Lisbon. `nodecode` was removed on 2026-12-27 — do not re-create
+nodecode cron jobs. Runs are report-first: PRs only, no direct pushes to main,
+no messages or posts. A missing feed is `unavailable` or `no_rows`, not zero.
 
 ## Guardrails
 
@@ -93,43 +109,40 @@ copy to drift.
 
 ### GA4
 
-`NEXT_PUBLIC_GA_MEASUREMENT_ID` is a public measurement ID (it ships in page
-source), so it is a repo variable, not a secret. Without it GA4 never loads.
-One-time wiring still needed in `.github/workflows/deploy-cloudflare.yml`
-(the GitHub App used for the 2026-12-13 audit fixes lacks `workflows`
-permission, so this could not be pushed automatically): add to the top-level
-`env:` block, next to `CLOUDFLARE_ACCOUNT_ID`:
+Wiring is already done (verified 2026-12-27) — never ask Alex to set or redeploy
+`NEXT_PUBLIC_GA_MEASUREMENT_ID`:
 
-```yaml
-  NEXT_PUBLIC_GA_MEASUREMENT_ID: ${{ vars.NEXT_PUBLIC_GA_MEASUREMENT_ID }}
-```
-
-1. In GA4, copy the Measurement ID (`G-...`) for thearmchairfuturist.com.
-2. GitHub repo > Settings > Secrets and variables > Actions > Variables >
-   New repository variable: name `NEXT_PUBLIC_GA_MEASUREMENT_ID`, value the
-   `G-...` ID.
-3. Redeploy (merge to main or run the Deploy workflow manually).
-4. Verify: view page source on the homepage and confirm `gtag/js?id=G-...`
-   is present, then check GA4 Realtime.
+- GitHub repo variable `NEXT_PUBLIC_GA_MEASUREMENT_ID = G-18FCVPH408` is set and
+  present in top-level `env:` of both `.github/workflows/ci.yml` and
+  `.github/workflows/deploy-cloudflare.yml`.
+- Tag loads only after a visitor clicks `Accept analytics` in the consent
+  banner (`src/components/analytics/ConsentBanner.tsx` + `TrackingPixels.tsx`),
+  so bots and decliners are never counted.
+- Key events `audit_intake_submit`, `assessment_complete`, `purchase` exist.
+  Custom channel group `Default channel group with AI` (`16635102950`) is
+  primary, with `AI` session source regex above `Referral`.
+- `seo-weekly.mjs` reads GA4 Data API (`properties/493047985`) via the OAuth
+  refresh grant (`analytics.readonly` scope). A working API with zero finalized
+  rows reports `status: "no_rows"` (tag activated 2026-12-26 evening; standard
+  reports lag 24–48h), never `0 traffic`. Google AI Overviews / AI Mode clicks
+  stay inside Google Organic Search in GA4 — measure them with GSC `generativeAi`
+  scope, never add them together.
 
 ### Bing Webmaster
 
-1. Add thearmchairfuturist.com in Bing Webmaster Tools and verify ownership
-   (import from Search Console is the fast path).
-2. Submit `https://thearmchairfuturist.com/sitemap.xml`.
-3. Create an API access key and store it as `BING_WEBMASTER_KEY` in the cron
-   environment only. Never commit it.
-4. The weekly report shows `bing: key_present` once set. IndexNow already
-   pings Bing on every deploy; the key is for reading query data back.
+Already verified via GSC import and sitemaps submitted (verified 2026-12-27) —
+do not re-add the site. Optional API read-back: store a Bing Webmaster API key
+in `~/.config/seo-geo/bing-api-key` (or `BING_WEBMASTER_KEY` in env). Without
+it the weekly report shows `ui_only_metrics_unavailable` (not 0) and keeps
+`verified: true`. IndexNow already pings Bing on every deploy.
 
 ### AI visibility (monthly, manual)
 
-Weekly runs never call a paid AI API. Once a month, with Alex approval for
-spend, sample the `seo/queries.yaml` buyer questions in ChatGPT, Perplexity,
-Claude, and Gemini (keys, if used, live in the cron environment only:
-`PERPLEXITY_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`,
-`OPENAI_API_KEY`; `node scripts/ai-visibility.mjs` reports
-`configured: false` and exits 0 when none are set).
+Weekly runs never call a paid AI API. Once a month, sample the
+`seo/queries.yaml` buyer questions manually in the free ChatGPT, Perplexity,
+Claude, and Gemini interfaces and score 0–3 by hand. `scripts/ai-visibility.mjs`
+never runs without explicit `--confirm-paid` and `PERPLEXITY_API_KEY` (spend
+requires Alex approval), and never records an API failure as a 0 score.
 
 Monthly ai-search + competitive-intel checklist:
 

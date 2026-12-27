@@ -33,17 +33,44 @@ export function priorWindow(win) {
   return { startDate: isoDay(start), endDate: isoDay(end), days: win.days };
 }
 
-/** Totals from a byProperty aggregate response (one row, no dimensions). */
+/**
+ * Request body for a Search Analytics query+page miner over the SAME final
+ * rolling window as totalsAndTrend (ends `lagDays` back, inclusive `days`
+ * count, dataState final). Never `now - days` to today (29 days incl. unfinalised).
+ */
+export function queryMinerBody({ now = new Date(), days = WINDOW_DAYS, dimensions = ['query', 'page'], rowLimit = 25000 } = {}) {
+  const win = finalWindow(now, { days });
+  return {
+    body: {
+      startDate: win.startDate,
+      endDate: win.endDate,
+      dimensions,
+      type: 'web',
+      aggregationType: dimensions.includes('page') ? 'byPage' : 'auto',
+      dataState: 'final',
+      rowLimit,
+    },
+    period: win,
+  };
+}
+
+/**
+ * Totals from a byProperty aggregate response (one row, no dimensions).
+ * `position` is null when GSC returns rows without a position field (for
+ * example the generativeAi scope), never a fake 0 position.
+ */
 export function totalsOf(data) {
   const rows = data?.rows || [];
   const clicks = rows.reduce((s, r) => s + (r.clicks || 0), 0);
   const impressions = rows.reduce((s, r) => s + (r.impressions || 0), 0);
-  const weight = rows.reduce((s, r) => s + (r.position || 0) * (r.impressions || 0), 0);
+  const posRows = rows.filter((r) => typeof r.position === 'number');
+  const weight = posRows.reduce((s, r) => s + r.position * (r.impressions || 0), 0);
+  const posImp = posRows.reduce((s, r) => s + (r.impressions || 0), 0);
   return {
     clicks,
     impressions,
     ctr: impressions ? clicks / impressions : 0,
-    position: impressions ? weight / impressions : 0,
+    position: rows.length === 0 ? 0 : (posImp ? weight / posImp : null),
     rows: rows.length,
   };
 }
@@ -52,11 +79,14 @@ export function totalsOf(data) {
 export function trend(current, prior) {
   const delta = (key) => current[key] - prior[key];
   const pct = (key) => (prior[key] ? (current[key] - prior[key]) / prior[key] : null);
+  const hasPos = typeof current.position === 'number' && typeof prior.position === 'number';
   return {
     clicks: { delta: delta('clicks'), pct: pct('clicks') },
     impressions: { delta: delta('impressions'), pct: pct('impressions') },
     ctr: { delta: current.ctr - prior.ctr, pct: null },
-    position: { delta: current.position - prior.position, pct: pct('position') },
+    position: hasPos
+      ? { delta: current.position - prior.position, pct: pct('position') }
+      : { delta: null, pct: null },
   };
 }
 
@@ -70,7 +100,9 @@ export function formatTrend(current, prior) {
     `clicks ${num(current.clicks)} (${sign(t.clicks.delta)}, ${pctOf(t.clicks.pct)})`,
     `impressions ${num(current.impressions)} (${sign(t.impressions.delta)}, ${pctOf(t.impressions.pct)})`,
     `ctr ${(current.ctr * 100).toFixed(2)}% (${(t.ctr.delta * 100).toFixed(2)} pts)`,
-    `position ${current.position.toFixed(1)} (${t.position.delta >= 0 ? '+' : ''}${t.position.delta.toFixed(1)})`,
+    current.position != null && t.position.delta != null
+      ? `position ${current.position.toFixed(1)} (${t.position.delta >= 0 ? '+' : ''}${t.position.delta.toFixed(1)})`
+      : 'position n/a (not reported by this scope)',
   ];
 }
 

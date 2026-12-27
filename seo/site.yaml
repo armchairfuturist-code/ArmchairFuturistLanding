@@ -23,6 +23,7 @@ pricing_source:
   file: "src/lib/pricing.ts"
   keys:
     roadmap_audit: "SERVICES_PRICING.roadmapAudit"
+    roadmap_first_fix: "SERVICES_PRICING.roadmapFirstFix"
     self_sufficiency_program: "SERVICES_PRICING.selfSufficiency"
     digital_identity: "SERVICES_PRICING.digitalIdentity"
     custom_ai_provisioning: "SERVICES_PRICING.customAiProvisioning"

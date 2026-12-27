@@ -1,36 +1,81 @@
 #!/usr/bin/env node
-// Internal link graph (adapted from illyism/seo-skills internal-linking, MIT).
-// Usage: SITE=https://thearmchairfuturist.com node scripts/internal-link-graph.mjs > seo/internal-link-graph.json
-// Reports contextual inbound links per route and flags money pages with <3 contextual inbound links (orphan risk).
-import { readFileSync, readdirSync, statSync } from 'node:fs'
-import { join, sep } from 'node:path'
-const ROOTS = ['src', 'app', 'pages', 'content', 'components', 'data', 'public']
-const EXT = /\.(mdx?|[jt]sx?|astro|html)$/
-const CHROME = /(layout\.[jt]sx?$|(nav|header|footer|sidebar)[^/]*\.[jt]sx?$)/i
-const MONEY = new RegExp(process.env.MONEY_PAGES || '^/(ai-mentoring|custom-ai-provisioning|services|assessment|pricing)(/|$)')
-const SITE = (process.env.SITE || '').replace(/\/+$/, '')
-const walk = (dir, out = []) => { let names; try { names = readdirSync(dir) } catch { return out }
-  for (const n of names) { if (n === 'node_modules' || n.startsWith('.')) continue
-    const p = join(dir, n); if (statSync(p).isDirectory()) walk(p, out); else if (EXT.test(n)) out.push(p) } return out }
-const norm = p => (p.length > 1 ? p.replace(/\/+$/, '') : p)
-function routeOf(file) { const f = file.split(sep).join('/'); let m
-  if ((m = f.match(/^(?:src\/)?app\/(?:(.*)\/)?page\.[jt]sx?$/))) { const r = (m[1] || '').replace(/\([^)]*\)\/?/g, ''); return r.includes('[') ? null : norm('/' + r) }
-  if ((m = f.match(/^public\/(.+)\.html$/))) return norm('/' + m[1].replace(/(^|\/)index$/, '')) + (m[1].endsWith('index') ? '' : '.html')
-  if ((m = f.match(/^(?:src\/)?content\/(.+)\.mdx?$/))) return norm('/' + m[1].replace(/(^|\/)index$/, ''))
-  return null }
-const pages = new Map(), inbound = new Map(), sitewide = new Set()
-for (const file of [...new Set(ROOTS.flatMap(r => walk(r)))]) {
-  let text = readFileSync(file, 'utf8'); if (SITE) text = text.split(SITE).join('')
-  const links = new Set()
-  for (const re of [/\]\((\/[^)\s"'#?]*)/g, /href=\{?\s*["'`](\/[^"'`#?\s]*)/g])
-    for (const m of text.matchAll(re)) if (!m[1].includes('${')) links.add(norm(m[1]))
-  if (CHROME.test(file)) { links.forEach(l => sitewide.add(l)); continue }
-  const route = routeOf(file); if (!route) continue
-  pages.set(route, file)
-  for (const l of links) if (l !== route) (inbound.get(l) ?? inbound.set(l, new Set()).get(l)).add(route) }
-const rows = [...pages].map(([route, file]) => ({ route, file, contextualInbound: inbound.get(route)?.size || 0,
-  from: [...(inbound.get(route) || [])], sitewide: sitewide.has(route), money: MONEY.test(route) }))
-  .sort((a, b) => a.contextualInbound - b.contextualInbound)
-const flags = rows.filter(r => r.money && r.contextualInbound < 3)
-console.log(JSON.stringify({ generatedAt: new Date().toISOString(), pages: rows.length, moneyPageFlags: flags, rows }, null, 2))
-if (flags.length) console.error(`FLAG: ${flags.length} money page(s) with <3 contextual inbound links: ${flags.map(f => f.route).join(', ')}`)
+/**
+ * Rendered-HTML internal link graph.
+ *
+ * Crawls sitemap.xml (or --base URL) and counts contextual body inbound links
+ * from <main> (plus React streamed Suspense segments), excluding <nav>,
+ * <footer> and sr-only blocks. Money/offer pages come from seo/site.yaml
+ * `target_page` entries unless MONEY_PAGES regex overrides them.
+ *
+ * Writes JSON to stdout. Writes a file ONLY when --out <path> is given (never
+ * dirties the working tree by default). Exits 1 on flags ONLY with --strict.
+ *
+ * Usage:
+ *   node scripts/internal-link-graph.mjs
+ *   node scripts/internal-link-graph.mjs --base https://example.com --out /tmp/ilg.json
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { join, dirname, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { mapPool } from './lib/map-pool.mjs';
+import { extractContextualLinks, moneyPathsFromSiteYaml, buildLinkGraph, normPathname } from './lib/link-graph.mjs';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+export async function crawlLinkGraph({ base = 'https://thearmchairfuturist.com', moneyRegex = null, fetchImpl = fetch, concurrency = 8 } = {}) {
+  const cleanBase = base.replace(/\/+$/, '');
+  const smRes = await fetchImpl(`${cleanBase}/sitemap.xml`, { signal: AbortSignal.timeout(20000) });
+  if (!smRes.ok) throw new Error(`sitemap.xml HTTP ${smRes.status}`);
+  const smXml = await smRes.text();
+  const locs = [...smXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const paths = locs.map((u) => normPathname(new URL(u).pathname));
+
+  const siteYaml = readFileSync(join(root, 'seo/site.yaml'), 'utf8');
+  const moneyPaths = moneyRegex
+    ? paths.filter((p) => moneyRegex.test(p))
+    : moneyPathsFromSiteYaml(siteYaml);
+
+  const pages = await mapPool(paths, concurrency, async (path) => {
+    const url = path === '/' ? `${cleanBase}/` : `${cleanBase}${path}`;
+    try {
+      const res = await fetchImpl(url, { headers: { 'user-agent': 'af-internal-link-graph/2.0' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      const html = res.ok ? await res.text() : '';
+      return { path, status: res.status, finalPath: normPathname(new URL(res.url || url).pathname), links: extractContextualLinks(html, { siteOrigin: cleanBase }) };
+    } catch (e) {
+      return { path, status: 0, error: String(e.message).slice(0, 120), links: [] };
+    }
+  });
+
+  const graph = buildLinkGraph(pages.map((p) => ({ path: p.path, links: p.links })), { moneyPaths, siteOrigin: cleanBase });
+  return {
+    generatedAt: new Date().toISOString(),
+    base: cleanBase,
+    sitemapCount: paths.length,
+    crawledCount: pages.filter((p) => p.status === 200).length,
+    non200Pages: pages.filter((p) => p.status !== 200).map((p) => ({ path: p.path, status: p.status })),
+    ...graph,
+  };
+}
+
+export async function main(argv = process.argv.slice(2)) {
+  const argVal = (flag, envName) => {
+    const i = argv.indexOf(flag);
+    if (i >= 0) return argv[i + 1];
+    return envName ? process.env[envName] : undefined;
+  };
+  const base = argVal('--base', 'SITE') || 'https://thearmchairfuturist.com';
+  const mRegex = process.env.MONEY_PAGES ? new RegExp(process.env.MONEY_PAGES) : null;
+  const result = await crawlLinkGraph({ base, moneyRegex: mRegex });
+  const json = JSON.stringify(result, null, 2);
+  console.log(json);
+  const outIdx = argv.indexOf('--out');
+  if (outIdx >= 0) writeFileSync(argv[outIdx + 1], json + '\n');
+  if (argv.includes('--strict') && result.moneyPageFlags.length) process.exitCode = 1;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  main().catch((e) => {
+    console.error(`internal-link-graph failed: ${String(e.message).slice(0, 200)}`);
+    process.exit(1);
+  });
+}

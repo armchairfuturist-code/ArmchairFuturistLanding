@@ -2,8 +2,8 @@ import { describe, expect, test, vi, afterEach } from 'vitest';
 import { readFileSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { nulCount, finalWindow, priorWindow, totalsOf, trend, formatTrend, pickPriorSnapshot } from './seo-metrics.mjs';
-import { resolveToken, aggregate, totalsAndTrend } from './gsc.mjs';
+import { nulCount, finalWindow, priorWindow, totalsOf, trend, formatTrend, pickPriorSnapshot, queryMinerBody } from './seo-metrics.mjs';
+import { resolveToken, aggregate, totalsAndTrend, withCredentialFallback } from './gsc.mjs';
 
 describe('nulCount', () => {
   test('counts NUL bytes in a buffer', () => {
@@ -67,25 +67,27 @@ describe('credentials', () => {
   const dir = mkdtempSync(join(tmpdir(), 'gsc-'));
   const missing = join(dir, 'absent.json');
 
+  const hermetic = { oauthFile: missing, serviceAccountFile: missing };
+
   test('no credential answers configured:false with the one next step', async () => {
-    const r = await resolveToken({ env: {}, serviceAccountFile: missing, tokenFile: missing });
+    const r = await resolveToken({ env: {}, ...hermetic, tokenFile: missing });
     expect(r.token).toBeNull();
     expect(r.reason).toContain('service account');
   });
   test('GSC_ACCESS_TOKEN wins', async () => {
-    const r = await resolveToken({ env: { GSC_ACCESS_TOKEN: 'env-token' }, serviceAccountFile: missing, tokenFile: missing });
+    const r = await resolveToken({ env: { GSC_ACCESS_TOKEN: 'env-token' }, ...hermetic, tokenFile: missing });
     expect(r).toEqual({ token: 'env-token', source: 'GSC_ACCESS_TOKEN' });
   });
   test('an expired token file reads as absent', async () => {
     const f = join(dir, 'expired.json');
     writeFileSync(f, JSON.stringify({ access_token: 'stale', expires_at: '2020-01-01T00:00:00Z' }));
-    const r = await resolveToken({ env: {}, serviceAccountFile: missing, tokenFile: f });
+    const r = await resolveToken({ env: {}, ...hermetic, tokenFile: f });
     expect(r.token).toBeNull();
   });
   test('a live token file still works as fallback', async () => {
     const f = join(dir, 'live.json');
     writeFileSync(f, JSON.stringify({ access_token: 'file-token', expires_at: '2099-01-01T00:00:00Z' }));
-    const r = await resolveToken({ env: {}, serviceAccountFile: missing, tokenFile: f });
+    const r = await resolveToken({ env: {}, ...hermetic, tokenFile: f });
     expect(r).toEqual({ token: 'file-token', source: 'token-file' });
   });
 });
@@ -116,7 +118,7 @@ describe('API behaviour with a stubbed fetch', () => {
 
   test('an API error is unavailable, not zero', async () => {
     vi.stubGlobal('fetch', fakeFetch(() => ({ ok: false, status: 403, text: async () => 'forbidden' })));
-    const r = await totalsAndTrend({ now: new Date('2026-12-13T00:00:00Z'), env: { GSC_ACCESS_TOKEN: 'tok' } });
+    const r = await totalsAndTrend({ now: new Date('2026-12-13T00:00:00Z'), env: { GSC_ACCESS_TOKEN: 'tok' }, oauthFile: missing, serviceAccountFile: missing, tokenFile: missing });
     expect(r.configured).toBe(true);
     expect(r.unavailable).toBe(true);
     expect(r.error).toContain('unavailable');
@@ -130,7 +132,7 @@ describe('API behaviour with a stubbed fetch', () => {
       const rows = n === 1 ? [{ clicks: 12, impressions: 120, ctr: 0.1, position: 6 }] : [{ clicks: 10, impressions: 100, ctr: 0.1, position: 8 }];
       return { ok: true, text: async () => JSON.stringify({ rows }) };
     }));
-    const r = await totalsAndTrend({ now: new Date('2026-12-13T00:00:00Z'), env: { GSC_ACCESS_TOKEN: 'tok' } });
+    const r = await totalsAndTrend({ now: new Date('2026-12-13T00:00:00Z'), env: { GSC_ACCESS_TOKEN: 'tok' }, oauthFile: missing, serviceAccountFile: missing, tokenFile: missing });
     expect(r.configured).toBe(true);
     expect(r.period).toMatchObject({ startDate: '2026-11-13', endDate: '2026-12-10' });
     expect(r.totals.clicks).toBe(12);
@@ -163,5 +165,56 @@ describe('pickPriorSnapshot', () => {
     const noisy = [...files, 'notes.md', '2026-12-11.json'];
     const loader = (date) => (date === '2026-12-11' ? null : load(date));
     expect(pickPriorSnapshot(noisy, base, '2026-12-13', loader).date).toBe('2026-12-12');
+  });
+});
+
+describe('final-window miner body and position-less AI scope', () => {
+  test('queryMinerBody returns 28 inclusive final days ending 3 days back, not 29 days to today', () => {
+    const { body, period } = queryMinerBody({ now: new Date('2026-12-27T17:00:00Z'), days: 28 });
+    expect(period).toEqual({ startDate: '2026-11-27', endDate: '2026-12-24', days: 28 });
+    expect(body.dataState).toBe('final');
+    expect(body.startDate).toBe('2026-11-27');
+    expect(body.endDate).toBe('2026-12-24');
+    const inclusiveDays = (Date.parse(body.endDate) - Date.parse(body.startDate)) / 86400000 + 1;
+    expect(inclusiveDays).toBe(28);
+  });
+
+  test('totalsOf never invents a 0 position when rows have no position field', () => {
+    const t = totalsOf({ rows: [{ clicks: 1, impressions: 232, ctr: 0.0043 }] });
+    expect(t.position).toBeNull();
+    expect(t.clicks).toBe(1);
+    expect(t.impressions).toBe(232);
+    const tr = trend(t, { clicks: 0, impressions: 39, ctr: 0, position: null });
+    expect(tr.position.delta).toBeNull();
+    expect(formatTrend(t, { clicks: 0, impressions: 39, ctr: 0, position: null }).at(-1)).toContain('not reported');
+  });
+});
+
+describe('withCredentialFallback', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  test('falls back from a service-account HTTP 403 to a working token candidate', async () => {
+    const res = await withCredentialFallback(
+      async (token) => {
+        if (token === 'sa-token') { const e = new Error('HTTP 403'); e.status = 403; throw e; }
+        return { via: token };
+      },
+      { env: { GSC_ACCESS_TOKEN: 'sa-token' }, oauthFile: join(tmpdir(), 'no-oauth-here.json'), serviceAccountFile: join(tmpdir(), 'no-sa.json'), tokenFile: (() => { const f = join(tmpdir(), `tok-${Date.now()}.json`); writeFileSync(f, JSON.stringify({ access_token: 'file-tok', expires_at: '2099-01-01T00:00:00Z' })); return f; })() },
+    );
+    expect(res.ok).toBe(true);
+    expect(res.value.via).toBe('file-tok');
+    expect(res.attemptedSources).toEqual(['GSC_ACCESS_TOKEN', 'token-file']);
+  });
+
+  test('does not retry non-auth HTTP 400 errors and never returns zero data', async () => {
+    let calls = 0;
+    const res = await withCredentialFallback(
+      async () => { calls += 1; const e = new Error('HTTP 400'); e.status = 400; throw e; },
+      { env: { GSC_ACCESS_TOKEN: 'tok-a' }, oauthFile: join(tmpdir(), 'none1.json'), serviceAccountFile: join(tmpdir(), 'none2.json'), tokenFile: join(tmpdir(), 'none3.json') },
+    );
+    expect(calls).toBe(1);
+    expect(res.ok).toBe(false);
+    expect(res.configured).toBe(true);
+    expect(res.error).toContain('400');
   });
 });
