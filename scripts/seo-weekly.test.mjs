@@ -110,3 +110,29 @@ describe('sitemapEntryFetchUrl preview base rewriting', () => {
     expect(sitemapEntryFetchUrl('https://thearmchairfuturist.com/', '/done-with-you')).toBe('https://thearmchairfuturist.com/done-with-you');
   });
 });
+
+describe('fetchWithManualChain transient HTTP 500 retry and workers.dev header handling', () => {
+  test('retries HTTP 500 and succeeds when origin recovers', async () => {
+    const { fetchWithManualChain } = await import('./seo-weekly.mjs');
+    let n = 0;
+    const r = await fetchWithManualChain('https://example.test/page', {
+      retries: 2,
+      fetchImpl: async () => {
+        n += 1;
+        return n < 3
+          ? new Response('Internal Server Error', { status: 500, headers: { 'content-type': 'text/plain' } })
+          : new Response('<html>ok</html>', { status: 200, headers: { 'content-type': 'text/html' } });
+      },
+    });
+    expect(n).toBe(3);
+    expect(r.status).toBe(200);
+    expect(r.attempts).toBe(3);
+  });
+
+  test('isWorkersPreviewBase detects workers.dev preview hosts only', async () => {
+    const { isWorkersPreviewBase } = await import('./seo-weekly.mjs');
+    expect(isWorkersPreviewBase('https://abc123-armchair-futurist-preview.armchairfuturist.workers.dev')).toBe(true);
+    expect(isWorkersPreviewBase('https://thearmchairfuturist.com')).toBe(false);
+    expect(isWorkersPreviewBase('https://www.thearmchairfuturist.com')).toBe(false);
+  });
+});
