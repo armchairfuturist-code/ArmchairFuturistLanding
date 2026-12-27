@@ -27,24 +27,41 @@ describe("Service Path catalog", () => {
     expect(() => getServiceSystem("missing")).toThrow("Unknown Service System");
   });
 
-  it("projects paid offers from Service Path records and pricing", () => {
+  it("projects paid offers from Service Path records and pricing with range-only priceSpecification and no dual price", () => {
     const offers = getServiceOfferSchemaItems();
     expect(offers.map((offer) => offer.name)).toEqual([
       "Agent Permission Audit",
       "Done-With-You AI Implementation, Monthly (Core)",
+      "Done-With-You AI Implementation, Monthly (Plus)",
       "Landing Page + Visibility Package",
       "Agent Department Provisioning",
       "Agent Permission Audit + First Fix",
+      "AI Self-Sufficiency Program",
       "Speed-to-Lead Reply System",
       "Intake Triage",
       "Knowledge System From Your Documents",
       "Full Agent Department Provisioning",
     ]);
-    expect(offers[3].priceSpecification).toEqual({
+    const provisioning = offers.find((offer) => offer.name === "Agent Department Provisioning");
+    expect(provisioning?.price).toBeUndefined();
+    expect(provisioning?.priceSpecification).toEqual({
       minPrice: "1000",
       maxPrice: "5000",
       priceCurrency: "USD",
     });
+    const program = offers.find((offer) => offer.name === "AI Self-Sufficiency Program");
+    expect(program?.price).toBe("2497");
+    expect(program?.priceSpecification).toBeUndefined();
+    expect(program?.url).toBe("https://thearmchairfuturist.com/services");
+    for (const offer of offers) {
+      expect(offer.priceCurrency).toBe("USD");
+      expect(offer.url.startsWith("https://thearmchairfuturist.com/")).toBe(true);
+      if (offer.priceSpecification) {
+        expect(offer.price).toBeUndefined();
+      } else {
+        expect(typeof offer.price).toBe("string");
+      }
+    }
   });
 
   it("keeps the hub FAQ facts in the catalog", () => {

@@ -1,4 +1,4 @@
-import { buildWhatsAppHref } from "@/lib/constants";
+import { buildWhatsAppHref, SITE_URL } from "@/lib/constants";
 import { AUDIT_FIRST_FIX_LABEL, SERVICES_PRICING } from "@/lib/pricing";
 
 /** Service path content and the icon-key seam consumed by the homepage adapter. */
@@ -594,59 +594,75 @@ export const SERVICE_CATALOG = {
 export interface ServiceOfferProjection {
   name: string;
   description: string;
-  price: string;
+  /** Present only for fixed-price offers; range offers use priceSpecification alone. */
+  price?: string;
   priceCurrency: string;
   priceSpecification?: {
     minPrice: string;
     maxPrice: string;
     priceCurrency: string;
   };
+  url: string;
 }
 
-const PRICE_BY_KEY: Partial<Record<ServicePriceKey, {
+interface PricedOfferSource {
   name: string;
   description: string;
   priceUSD: number;
   currency: string;
   minPriceUSD?: number;
   maxPriceUSD?: number;
-}>> = {
-  roadmapAudit: SERVICES_PRICING.roadmapAudit,
-  selfSufficiency: SERVICES_PRICING.selfSufficiency,
-  digitalIdentity: SERVICES_PRICING.digitalIdentity,
-  customAiProvisioning: SERVICES_PRICING.customAiProvisioning,
-  doneWithYou: SERVICES_PRICING.doneWithYouCore,
-};
+}
+
+function toOfferProjection(source: PricedOfferSource, pagePath: string, descriptionOverride?: string): ServiceOfferProjection {
+  const url = `${SITE_URL}${pagePath}`;
+  const base = {
+    name: source.name,
+    description: descriptionOverride ?? source.description,
+    priceCurrency: source.currency,
+    url,
+  };
+  if (typeof source.minPriceUSD === 'number' && typeof source.maxPriceUSD === 'number') {
+    // Range offers emit only PriceSpecification — a scalar price alongside a range
+    // states the range floor as a fixed price and contradicts visible price labels.
+    return {
+      ...base,
+      priceSpecification: {
+        minPrice: String(source.minPriceUSD),
+        maxPrice: String(source.maxPriceUSD),
+        priceCurrency: source.currency,
+      },
+    };
+  }
+  return { ...base, price: String(source.priceUSD) };
+}
 
 /** Canonical paid-offer projection shared by the UI catalog and JSON-LD. */
 export function getServiceOfferSchemaItems(): ServiceOfferProjection[] {
-  return SERVICE_PATHS.flatMap((path) =>
-    path.tiers.flatMap((tier) => {
-      const pricing = PRICE_BY_KEY[tier.priceKey];
-      if (!pricing) return [];
-      const item: ServiceOfferProjection = {
-        name: pricing.name,
-        description: pricing.description,
-        price: String(pricing.priceUSD),
-        priceCurrency: pricing.currency,
-      };
-      if (pricing.minPriceUSD && pricing.maxPriceUSD) {
-        item.priceSpecification = {
-          minPrice: String(pricing.minPriceUSD),
-          maxPrice: String(pricing.maxPriceUSD),
-          priceCurrency: pricing.currency,
-        };
-      }
-      return [item];
-    }),
-  ).concat([
-    {
-      name: SERVICES_PRICING.roadmapFirstFix.name,
-      description: SERVICES_PRICING.roadmapFirstFix.description,
-      price: String(SERVICES_PRICING.roadmapFirstFix.priceUSD),
-      priceCurrency: SERVICES_PRICING.roadmapFirstFix.currency,
-    },
-    ...[SERVICES_PRICING.speedToLead, SERVICES_PRICING.intakeTriage, SERVICES_PRICING.knowledgeSystem, SERVICES_PRICING.fullProvisioning].map((p) => { const offer: ServiceOfferProjection = { name: p.name, description: p.description, price: String(p.priceUSD), priceCurrency: p.currency }; if ("minPriceUSD" in p && "maxPriceUSD" in p) offer.priceSpecification = { minPrice: String(p.minPriceUSD), maxPrice: String(p.maxPriceUSD), priceCurrency: p.currency }; return offer; }),
-  ]);
+  const expansionByKey = new Map<string, ExpansionMenuItem>(
+    EXPANSION_MENU.map((item) => [item.pricingKey, item]),
+  );
+  const expansionOffer = (key: keyof typeof SERVICES_PRICING & string): ServiceOfferProjection => {
+    const entry = expansionByKey.get(key);
+    const source = SERVICES_PRICING[key] as PricedOfferSource;
+    if (!entry) throw new Error(`Missing EXPANSION_MENU item for ${key}`);
+    return toOfferProjection(source, "/services", entry.description);
+  };
+
+  return [
+    toOfferProjection(SERVICES_PRICING.roadmapAudit, "/audit"),
+    toOfferProjection(SERVICES_PRICING.doneWithYouCore, "/done-with-you"),
+    toOfferProjection(SERVICES_PRICING.doneWithYouPlus, "/done-with-you"),
+    toOfferProjection(SERVICES_PRICING.digitalIdentity, "/intake/digital-identity"),
+    toOfferProjection(SERVICES_PRICING.customAiProvisioning, "/custom-ai-provisioning"),
+    toOfferProjection(SERVICES_PRICING.roadmapFirstFix, "/audit"),
+    // 8-Week Build Sprint (AI Self-Sufficiency Program): visibly priced on /services
+    // and /ai-mentoring; previously missing from OfferCatalog.
+    toOfferProjection(SERVICES_PRICING.selfSufficiency, "/services"),
+    expansionOffer("speedToLead"),
+    expansionOffer("intakeTriage"),
+    expansionOffer("knowledgeSystem"),
+    expansionOffer("fullProvisioning"),
+  ];
 }
 
