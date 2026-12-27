@@ -8,7 +8,11 @@ import { SITE_URL } from '@/lib/constants';
 test('every local entry has safe portable text, provenance and a sitemap URL', () => {
   const directory = 'src/content/writing-bodies';
   const files = new Set(readdirSync(directory));
-  const urls = new Set(sitemap().map(entry => entry.url));
+  const entries = sitemap();
+  for (const smEntry of entries) {
+    expect(smEntry.lastModified, `lastModified for ${smEntry.url}`).toBeDefined();
+  }
+  const urls = new Set(entries.map(entry => entry.url));
   const sources = new Set<string>();
   const allowed = new Set('p h2 h3 h4 h5 h6 ul ol li blockquote pre code em strong b i a hr br figcaption sub sup'.split(' '));
   let previous = Infinity;

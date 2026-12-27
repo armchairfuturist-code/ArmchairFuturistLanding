@@ -89,6 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     ...writing.filter(entry => entry.kind === 'article').map(entry => ({
       url: `${baseUrl}${entry.href}`,
+      lastModified: lm(entry.href, entry.date),
     })),
 
     // Intake (linked from service catalog and assessment archetypes)
