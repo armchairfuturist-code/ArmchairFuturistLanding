@@ -16,7 +16,7 @@ export const FEATURED_EXAMPLES = [
     client: byName("Brenda Fonseca"),
     path: "Build with me",
     title: "From unsure where to start to building her own AI tools",
-    description: "Brenda came to the sessions unsure what training to ask for. Four months in, she was using AI for work and personal tasks, and building her own productivity tools.",
+    description: "Brenda came to the sessions unsure what training to ask for. Now she uses AI for work and personal tasks and builds her own productivity tools.",
     excerpt: "Now I have a foundational understanding of what AI actually is and how I can use it as a tool in my daily productivity for both work and personal - even using it to do my own coding to create customized productivity skills.",
   },
   {

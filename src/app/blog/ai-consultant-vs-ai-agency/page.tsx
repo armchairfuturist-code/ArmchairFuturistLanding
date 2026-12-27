@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import Breadcrumbs from '@/components/ui/breadcrumbs';
 import LastUpdated from '@/components/ui/last-updated';
-import { SERVICES_PRICING } from '@/lib/pricing';
+import { SERVICES_PRICING, AUDIT_PRICE_LABEL, AUDIT_FIRST_FIX_LABEL, PROGRAM_PRICE_LABEL, DONE_WITH_YOU_CORE_LABEL, DONE_WITH_YOU_PLUS_LABEL, CUSTOM_PROVISIONING_RANGE_LABEL } from '@/lib/pricing';
 import { CALENDAR_URL, SITE_URL } from '@/lib/constants';
 import { pageLastModified } from '@/lib/seo-dates';
 import { ExternalLink, ArrowRight } from 'lucide-react';
@@ -12,7 +12,7 @@ import { ExternalLink, ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'AI Consultant vs AI Agency: Which to Hire in 2026',
   description:
-    'Hire an AI consultant when your team should own the workflows, or an agency for outsourced engineering. Compare prices from $497, timelines and fit.',
+    `Hire an AI consultant when your team should own the workflows, or an agency for outsourced engineering. Compare prices from ${AUDIT_PRICE_LABEL}, timelines and fit.`,
   alternates: {
     canonical: '/blog/ai-consultant-vs-ai-agency',
   },
@@ -27,36 +27,34 @@ export const metadata: Metadata = {
   },
 };
 
-const usd = (n: number) => `$${n.toLocaleString('en-US')}`;
-
 const PRICE_ROWS = [
   {
     offer: SERVICES_PRICING.roadmapAudit.name,
-    price: usd(SERVICES_PRICING.roadmapAudit.priceUSD),
+    price: AUDIT_PRICE_LABEL,
     detail: '90-minute working session, written report and video walkthrough, yours to keep.',
     href: '/audit',
   },
   {
     offer: SERVICES_PRICING.roadmapFirstFix.name,
-    price: usd(SERVICES_PRICING.roadmapFirstFix.priceUSD),
+    price: AUDIT_FIRST_FIX_LABEL,
     detail: 'The audit plus your first ranked workflow fixed live within 14 days.',
     href: '/audit',
   },
   {
     offer: SERVICES_PRICING.selfSufficiency.name,
-    price: usd(SERVICES_PRICING.selfSufficiency.priceUSD),
+    price: PROGRAM_PRICE_LABEL,
     detail: '8-week build sprint with 10–15 coaching sessions and async support.',
     href: '/services',
   },
   {
     offer: SERVICES_PRICING.doneWithYouCore.name,
-    price: `${usd(SERVICES_PRICING.doneWithYouCore.priceUSD)}/mo`,
-    detail: `Month to month, cancel anytime. Plus tier with a build block: ${usd(SERVICES_PRICING.doneWithYouPlus.priceUSD)}/mo.`,
+    price: `${DONE_WITH_YOU_CORE_LABEL}/mo`,
+    detail: `Month to month, cancel anytime. Plus tier with a build block: ${DONE_WITH_YOU_PLUS_LABEL}/mo.`,
     href: '/done-with-you',
   },
   {
     offer: SERVICES_PRICING.customAiProvisioning.name,
-    price: `${usd(SERVICES_PRICING.customAiProvisioning.minPriceUSD)}–${usd(SERVICES_PRICING.customAiProvisioning.maxPriceUSD)}`,
+    price: CUSTOM_PROVISIONING_RANGE_LABEL,
     detail: 'Done-for-you private AI command center, owned by you with full handover.',
     href: '/custom-ai-provisioning',
   },
@@ -117,7 +115,7 @@ export default function AiConsultantVsAgencyPage() {
           <h1 className="font-heading text-display font-medium text-ink mb-4">
             AI Consultant vs AI Agency: Which Should a Small Business Hire?
           </h1>
-          <LastUpdated date="2026-12-26" />
+          <LastUpdated date={pageLastModified('/blog/ai-consultant-vs-ai-agency', '2026-12-26')} />
           <p className="mt-3 text-sm text-charcoal">
             By{' '}
             <Link href="/about" className="underline">
@@ -169,7 +167,7 @@ export default function AiConsultantVsAgencyPage() {
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Price from</td>
-                  <td className="p-3">{usd(SERVICES_PRICING.roadmapAudit.priceUSD)} fixed-scope audit; builds quoted fixed.</td>
+                  <td className="p-3">{AUDIT_PRICE_LABEL} fixed-scope audit; builds quoted fixed.</td>
                   <td className="p-3">Custom project quote plus monthly retainer.</td>
                 </tr>
                 <tr>
@@ -208,15 +206,14 @@ export default function AiConsultantVsAgencyPage() {
           </h2>
           <p>
             With The Armchair Futurist, the {SERVICES_PRICING.roadmapAudit.name} costs{' '}
-            {usd(SERVICES_PRICING.roadmapAudit.priceUSD)} and{' '}
+            {AUDIT_PRICE_LABEL} and{' '}
             {SERVICES_PRICING.roadmapFirstFix.name} costs{' '}
-            {usd(SERVICES_PRICING.roadmapFirstFix.priceUSD)}. The{' '}
+            {AUDIT_FIRST_FIX_LABEL}. The{' '}
             {SERVICES_PRICING.selfSufficiency.name} is{' '}
-            {usd(SERVICES_PRICING.selfSufficiency.priceUSD)}, Done-With-You Monthly Core is{' '}
-            {usd(SERVICES_PRICING.doneWithYouCore.priceUSD)}/mo, and{' '}
+            {PROGRAM_PRICE_LABEL}, Done-With-You Monthly Core is{' '}
+            {DONE_WITH_YOU_CORE_LABEL}/mo, and{' '}
             {SERVICES_PRICING.customAiProvisioning.name} runs{' '}
-            {usd(SERVICES_PRICING.customAiProvisioning.minPriceUSD)} to{' '}
-            {usd(SERVICES_PRICING.customAiProvisioning.maxPriceUSD)}.
+            {CUSTOM_PROVISIONING_RANGE_LABEL}.
           </p>
           <div
             role="region"
@@ -228,7 +225,7 @@ export default function AiConsultantVsAgencyPage() {
               <thead className="bg-surface text-ink">
                 <tr>
                   <th className="p-3 font-medium">Offer</th>
-                  <th className="p-3 font-medium">Price (USD)</th>
+                  <th className="p-3 font-medium">Price (USD and EUR)</th>
                   <th className="p-3 font-medium">What you get</th>
                 </tr>
               </thead>

@@ -90,7 +90,7 @@ const faqItems = [
 export default function ResultsThinkersPage() {
   return (
     <main id="main-content" className="min-h-[100dvh] bg-background">
-      <LastUpdated date="2026-03-29" />
+      <LastUpdated date={pageLastModified('/concepts/results-thinkers', '2026-03-29')} />
       <AuthorByline published="2026-03-29" />
       {/* Navigation */}
       <div className="container mx-auto px-4 md:px-6 py-6">

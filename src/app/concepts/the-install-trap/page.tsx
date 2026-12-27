@@ -90,7 +90,7 @@ const faqItems = [
 export default function TheInstallTrapPage() {
   return (
     <main id="main-content" className="min-h-[100dvh] bg-canvas">
-      <LastUpdated date="2026-08-21" />
+      <LastUpdated date={pageLastModified('/concepts/the-install-trap', '2026-08-21')} />
       <AuthorByline published="2026-10-10" />
 
       {/* Navigation */}

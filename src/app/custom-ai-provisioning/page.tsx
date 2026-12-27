@@ -11,14 +11,12 @@ import { CUSTOM_PROVISIONING_RANGE_LABEL } from '@/lib/pricing';
  * scope copy matches the service catalog tier on the homepage.
  */
 export const metadata: Metadata = {
-  title: 'Agent Department Provisioning & Agent Installation | The Armchair Futurist',
-  description:
-    `Done-for-you agent department: named permissions, a verifier, custom workflows, and integrations you own. ` +
-    `${CUSTOM_PROVISIONING_RANGE_LABEL} by scope, delivered in 1–2 weeks. Remote, worldwide from Portugal.`,
+  title: 'Agent Department Provisioning | The Armchair Futurist',
+  description: `Done-for-you agent department: named permissions, a verifier, and integrations you own. ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Remote, worldwide.`,
   alternates: { canonical: '/custom-ai-provisioning' },
   openGraph: {
-    title: 'Agent Department Provisioning & Agent Installation | The Armchair Futurist',
-    description: 'Done-for-you AI implementation, built done-with-you. Speed-to-lead, knowledge systems, intake triage. You own everything after.',
+    title: 'Agent Department Provisioning | The Armchair Futurist',
+    description: `Done-for-you agent department: named permissions, a verifier, and integrations you own. ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Remote, worldwide.`,
     url: '/custom-ai-provisioning',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -27,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Agent Department Provisioning & Agent Installation | The Armchair Futurist',
-    description: 'Done-for-you AI implementation, built done-with-you. Speed-to-lead, knowledge systems, intake triage. You own everything after.',
+    title: 'Agent Department Provisioning | The Armchair Futurist',
+    description: `Done-for-you agent department: named permissions, a verifier, and integrations you own. ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Remote, worldwide.`,
     images: ['/og-card.png'],
   },
 };
@@ -182,6 +180,8 @@ export default function CustomAiProvisioningPage() {
           <Link href="/ai-mentoring" className="underline">
             1-on-1 AI mentoring
           </Link>{' '}
+          . Need a page buyers and AI assistants can find? See the{' '}
+          <Link href="/intake/digital-identity" className="underline">Landing Page + Visibility Package</Link>
           . Want one named system? See the{' '}
           <Link href="/services#expansion-menu" className="underline">expansion menu</Link>. Smaller step, one department monthly?{' '}
           <Link href="/done-with-you" className="underline">
@@ -190,6 +190,10 @@ export default function CustomAiProvisioningPage() {
           . And here&apos;s why installation alone isn&apos;t the work:{' '}
           <Link href="/concepts/the-install-trap" className="underline">
             The Install Trap
+          </Link>
+          . For the guardrails behind it, see{' '}
+          <Link href="/how-i-work" className="underline">
+            how I work
           </Link>
           .
         </p>

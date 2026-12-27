@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '@/components/ui/breadcrumbs';
 import index from '@/content/writing-index.json';
+import { buildBlogDescription } from '@/lib/blog-meta';
 
 const articles = index.filter(entry => entry.kind === 'article');
 export const dynamicParams = false;
@@ -21,11 +22,18 @@ function article(slug: string) {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { date, href } = article((await params).slug);
-  const title = plainTitle(article((await params).slug).title);
+  const slug = (await params).slug;
+  const { date, href } = article(slug);
+  const title = plainTitle(article(slug).title);
+  const body: { html: string } = (await import(`@/content/writing-bodies/${slug}.json`)).default;
+  const description = buildBlogDescription(body.html);
   return {
-    title, alternates: { canonical: href }, authors: [{ name: 'Alex Myers', url: '/about' }],
-    openGraph: { type: 'article', title, url: href, publishedTime: date, images: ['/og-card.png'] },
+    title,
+    description,
+    alternates: { canonical: href },
+    authors: [{ name: 'Alex Myers', url: '/about' }],
+    openGraph: { type: 'article', title, description, url: href, publishedTime: date, images: ['/og-card.png'] },
+    twitter: { card: 'summary_large_image', title, description },
   };
 }
 

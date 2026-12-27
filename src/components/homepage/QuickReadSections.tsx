@@ -23,7 +23,7 @@ const MANNY_STORY: ProofStory | undefined = MANNY && {
   excerpt: MANNY_EXCERPT,
 };
 
-const ROTATING_STORIES: ProofStory[] = [
+export const ROTATING_STORIES: ProofStory[] = [
   SHANNON && {
     client: SHANNON,
     headline: "10 to 20 hours a week back. $10,000 a year saved.",
@@ -33,7 +33,7 @@ const ROTATING_STORIES: ProofStory[] = [
   BRENDA && {
     client: BRENDA,
     headline: "She builds her own tools now.",
-    summary: "She didn't know what to ask for at the start (most people don't). Four months in, she was using AI at work and at home, and building tools of her own.",
+    summary: "She didn't know what training to ask for at the start. Now she uses AI for work and personal tasks, and builds her own tools.",
     excerpt: BRENDA_EXCERPT,
   },
 ].filter((story): story is ProofStory => Boolean(story));
@@ -106,7 +106,7 @@ export function QuickMethod() {
   return (
     <QuickSection id={SECTION_IDS.lastMile} title="Starting is boring, on purpose" split>
       <div className="quick-steps">
-        <p id="stats">The systems still running are the ones clients own. have a clear job and a human who knows when to step in. The rest were demos.</p>
+        <p id="stats">The systems still running are the ones clients own: a clear job and a human who knows when to step in. The rest were demos.</p>
         <ol>
           <li><strong>Send one task.</strong> WhatsApp is fine, a call works too, and either way tell me what you tried before it broke.</li>
           <li><strong>We pick the smallest fix worth doing</strong> and agree how you'll know it worked, before anyone writes a six-month roadmap.</li>
