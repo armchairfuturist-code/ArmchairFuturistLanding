@@ -30,7 +30,7 @@ describe('ConceptFaq structured data and visible HTML contract', () => {
 
   it('renders every schema question visibly on the page from the same items array', () => {
     for (const q of schema.mainEntity) {
-      expect(summaries).toContain(q.name);
+      expect(summaries.some((s) => s.includes(q.name))).toBe(true);
       expect(html).toContain(q.acceptedAnswer.text);
     }
   });

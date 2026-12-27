@@ -49,9 +49,9 @@ function AssessmentResultContent() {
     notFound();
   }
 
-  // No FAQPage JSON-LD here: archetype.faq is never rendered visibly on the
-  // page (ResultPage renders no FAQ block), and schema-only FAQs violate both
-  // Google policy and the repo's own no-invisible-FAQ rule.
+  // No FAQ structured data here: archetype.faq is never rendered visibly on
+  // the page (ResultPage renders no FAQ block), and schema-only FAQs violate
+  // both Google policy and the repo's own no-invisible-FAQ rule.
   return <ResultPage scores={scores} archetype={archetype} />;
 }
 
