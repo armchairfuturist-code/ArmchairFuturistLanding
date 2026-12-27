@@ -78,35 +78,59 @@ export function rankedActions(snap) {
   return actions.map((action, i) => `${i + 1}. ${action}`);
 }
 
-async function fetchWithManualChain(url, timeoutMs = 15000, maxHops = 3) {
-  const chain = [];
-  let cur = url;
-  for (let i = 0; i <= maxHops; i++) {
-    const res = await fetch(cur, {
-      redirect: 'manual',
-      headers: { 'user-agent': 'af-seo-weekly/2.0' },
-      signal: AbortSignal.timeout(timeoutMs),
-    });
-    const loc = res.headers.get('location');
-    if (res.status >= 300 && res.status < 400 && loc && i < maxHops) {
-      const next = new URL(loc, cur).href;
-      chain.push({ status: res.status, from: cur, to: next });
-      cur = next;
-      continue;
+/**
+ * Fetch following up to maxHops redirects manually (recording every hop), with
+ * connection: close (avoids stale keep-alive socket resets against Workers)
+ * and bounded retries on transport/timeout or 429/502/503/504.
+ * On transport failure returns `{ status: null, transportError }` — NEVER a
+ * fake HTTP status 0 that could be misread as a site response.
+ */
+export async function fetchWithManualChain(url, { timeoutMs = 15000, maxHops = 3, retries = 2, fetchImpl = fetch } = {}) {
+  let lastTransportError = null;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    if (attempt > 0) await new Promise((r) => setTimeout(r, 150 * 2 ** (attempt - 1)));
+    try {
+      const chain = [];
+      let cur = url;
+      for (let i = 0; i <= maxHops; i++) {
+        const res = await fetchImpl(cur, {
+          redirect: 'manual',
+          headers: { 'user-agent': 'af-seo-weekly/2.0', connection: 'close' },
+          signal: AbortSignal.timeout(timeoutMs),
+        });
+        const loc = res.headers.get('location');
+        if (res.status >= 300 && res.status < 400 && loc && i < maxHops) {
+          const next = new URL(loc, cur).href;
+          chain.push({ status: res.status, from: cur, to: next });
+          cur = next;
+          continue;
+        }
+        if ((res.status === 429 || res.status === 502 || res.status === 503 || res.status === 504) && attempt < retries) {
+          // Transient origin/edge overload: retry rather than flagging on one burst.
+          await res.arrayBuffer().catch(() => {});
+          lastTransportError = `HTTP ${res.status}`;
+          throw Object.assign(new Error(`transient HTTP ${res.status}`), { transientHttp: true });
+        }
+        const bytes = Buffer.from(await res.arrayBuffer());
+        return {
+          status: res.status,
+          ct: res.headers.get('content-type') || '',
+          xRobots: res.headers.get('x-robots-tag') || '',
+          bytes: bytes.length,
+          nul: nulCount(bytes),
+          text: bytes.toString('utf8'),
+          chain,
+          finalUrl: cur,
+          attempts: attempt + 1,
+          transportError: null,
+        };
+      }
+      return { status: 0, ct: '', xRobots: '', bytes: 0, nul: 0, text: '', chain, finalUrl: cur, attempts: attempt + 1, transportError: 'redirect loop or excessive hops' };
+    } catch (e) {
+      lastTransportError = e && e.transientHttp ? String(e.message) : `${e.name === 'TimeoutError' ? 'timeout' : String(e.message || 'network error').slice(0, 80)}${e.cause?.code ? ` (${e.cause.code})` : ''}`;
     }
-    const bytes = Buffer.from(await res.arrayBuffer());
-    return {
-      status: res.status,
-      ct: res.headers.get('content-type') || '',
-      xRobots: res.headers.get('x-robots-tag') || '',
-      bytes: bytes.length,
-      nul: nulCount(bytes),
-      text: bytes.toString('utf8'),
-      chain,
-      finalUrl: cur,
-    };
   }
-  return { status: 0, ct: '', xRobots: '', bytes: 0, nul: 0, text: '', chain, finalUrl: cur };
+  return { status: null, ct: '', xRobots: '', bytes: 0, nul: 0, text: '', chain: [], finalUrl: url, attempts: retries + 1, transportError: lastTransportError || 'network error' };
 }
 
 export async function runWeekly({ baseUrl = process.argv[2] || 'https://thearmchairfuturist.com', now = new Date(), rootDir = root } = {}) {
@@ -145,19 +169,15 @@ export async function runWeekly({ baseUrl = process.argv[2] || 'https://thearmch
   const lastmodByPath = new Map(sitemapEntries.map((e) => [e.path, e.lastmod]));
 
   // Full rendered crawl of every sitemap URL (concurrency 8).
-  const crawled = await mapPool(sitemapEntries, 8, async (entry) => {
-    try {
-      const r = await fetchWithManualChain(entry.loc, 15000, 3);
-      if (r.status !== 200) {
-        return { entry, info: { path: entry.path, status: r.status, h1InMain: 0, titleLen: 0, descLen: 0, mainWords: 0, ldTypes: [], ldParseErrors: 0, faqSchemas: [], articles: [] }, links: [], chain: r.chain, xRobots: r.xRobots, htmlFetched: false };
-      }
-      const info = inspectPageHtml(r.text, entry.path);
-      info.status = r.status;
-      info.xRobots = r.xRobots;
-      return { entry, info, links: extractContextualLinks(r.text, { siteOrigin: BASE }), chain: r.chain, xRobots: r.xRobots, htmlFetched: true };
-    } catch (e) {
-      return { entry, info: { path: entry.path, status: 0, h1InMain: 0, titleLen: 0, descLen: 0, mainWords: 0, ldTypes: [], ldParseErrors: 0, faqSchemas: [], articles: [] }, links: [], chain: [], xRobots: '', error: String(e.message).slice(0, 120), htmlFetched: false };
+  const crawled = await mapPool(sitemapEntries, 5, async (entry) => {
+    const r = await fetchWithManualChain(entry.loc, { timeoutMs: 15000, maxHops: 3, retries: 2 });
+    if (r.status !== 200) {
+      return { entry, info: { path: entry.path, status: r.status, h1InMain: 0, titleLen: 0, descLen: 0, mainWords: 0, ldTypes: [], ldParseErrors: 0, faqSchemas: [], articles: [] }, links: [], chain: r.chain, xRobots: r.xRobots, htmlFetched: false, transportError: r.transportError };
     }
+    const info = inspectPageHtml(r.text, entry.path);
+    info.status = r.status;
+    info.xRobots = r.xRobots;
+    return { entry, info, links: extractContextualLinks(r.text, { siteOrigin: BASE }), chain: r.chain, xRobots: r.xRobots, htmlFetched: true, transportError: null };
   });
 
   for (const c of crawled) {
@@ -165,7 +185,9 @@ export async function runWeekly({ baseUrl = process.argv[2] || 'https://thearmch
     const info = c.info;
     const pageFlags = [];
     if (info.status !== 200) {
-      pageFlags.push(`${p} returns ${info.status}${c.error ? ` (${c.error})` : ''}`);
+      pageFlags.push(info.status === null
+        ? `${p} fetch failed after retries (${c.transportError || 'transport error'}) — transport failure, not an HTTP response`
+        : `${p} returns ${info.status}`);
     }
     if (c.chain.length > 0) {
       pageFlags.push(`${p} redirects inside sitemap (${c.chain.map((s) => s.status).join('->')} to ${c.entry.loc && c.chain.at(-1)?.to})`);
@@ -232,15 +254,13 @@ export async function runWeekly({ baseUrl = process.argv[2] || 'https://thearmch
   );
   const candidateBrokenTargets = snapshot.linkGraph.internalTargetsNotInSitemap.filter((p) => !ASSET_RE.test(p)).slice(0, 80);
   if (candidateBrokenTargets.length) {
-    const checked = await mapPool(candidateBrokenTargets, 8, async (p) => {
-      try {
-        const r = await fetchWithManualChain(`${BASE}${p}`, 10000, 3);
-        return { path: p, status: r.status };
-      } catch { return { path: p, status: 0 }; }
+    const checked = await mapPool(candidateBrokenTargets, 4, async (p) => {
+      const r = await fetchWithManualChain(`${BASE}${p}`, { timeoutMs: 10000, maxHops: 3, retries: 1 });
+      return { path: p, status: r.status, transportError: r.transportError };
     });
     snapshot.linkGraph.nonSitemapTargetStatuses = checked;
     for (const t of checked) {
-      if (t.status === 404 || t.status === 410 || t.status === 0) snapshot.flags.push(`internal links point to ${t.path} which returned HTTP ${t.status}`);
+      if (t.status === 404 || t.status === 410) snapshot.flags.push(`internal links point to ${t.path} which returned HTTP ${t.status}`);
     }
   }
   snapshot.lowInboundNonMoney = snapshot.linkGraph.rows.filter(

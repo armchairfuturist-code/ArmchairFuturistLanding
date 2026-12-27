@@ -10,14 +10,14 @@
  *   3 = domain URL present in the first 2 sentences (top-of-answer citation)
  */
 export function scoreAnswer(text, domain = 'thearmchairfuturist.com') {
-  const answer = String(text || '');
-  const domainEsc = domain.replace(/\./g, '\\.');
-  const hasDomain = new RegExp(domainEsc, 'i').test(answer);
-  const mentioned = hasDomain || new RegExp(`armchair futurist|alex myers`, 'i').test(answer);
+  const lower = String(text || '').toLowerCase();
+  const host = String(domain || '').toLowerCase();
+  const hasDomain = Boolean(host) && lower.includes(host);
+  const mentioned = hasDomain || lower.includes('armchair futurist') || lower.includes('alex myers');
   if (!mentioned) return 0;
   if (!hasDomain) return 1;
-  const sentences = answer.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ');
-  return new RegExp(domainEsc, 'i').test(sentences) ? 3 : 2;
+  const sentences = lower.split(/(?<=[.!?])\s+/).slice(0, 2).join(' ');
+  return sentences.includes(host) ? 3 : 2;
 }
 
 export function medianOf(scores) {

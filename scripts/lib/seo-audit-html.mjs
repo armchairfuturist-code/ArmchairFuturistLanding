@@ -1,60 +1,47 @@
 /**
  * Pure HTML inspection helpers for the weekly SEO/GEO crawl.
- * No network, no regex-only approximations for JSON-LD (JSON.parse + walk),
- * so tests can pin every flag on fixture HTML strings.
+ * Uses the html-scan tokenizer (not tag-stripping regexes) and JSON.parse +
+ * node walk for JSON-LD, so tests can pin every flag on fixture strings.
  */
+import { allOpenTags, getAttr, innerOfFirstTag, rawElementsByAttr, removeElements, stripAllTags } from './html-scan.mjs';
 
+const NAMED_ENTITIES = {
+  nbsp: ' ', amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', mdash: '—', ndash: '–',
+};
+
+/** Single-pass entity decode: output of a replacement is never re-scanned. */
 export function decodeEntities(s) {
-  return String(s || '')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#x27;|&#39;|&apos;/gi, "'")
-    .replace(/&mdash;/g, '—')
-    .replace(/&ndash;/g, '–')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>');
+  return String(s || '').replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (match, ent) => {
+    const key = ent.toLowerCase();
+    if (key.startsWith('#')) {
+      const n = key[1] === 'x' ? parseInt(key.slice(2), 16) : Number(key.slice(1));
+      if (!Number.isInteger(n) || n < 0 || n > 0x10ffff || (n >= 0xd800 && n <= 0xdfff)) return match;
+      return String.fromCodePoint(n);
+    }
+    return Object.prototype.hasOwnProperty.call(NAMED_ENTITIES, key) ? NAMED_ENTITIES[key] : match;
+  });
 }
 
 export function stripTags(html) {
-  return decodeEntities(String(html || '').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
-}
-
-function withoutScriptsAndStyles(html) {
-  return String(html || '').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
-}
-
-export function extractTagAttr(html, tagName, attrName) {
-  const tags = html.match(new RegExp(`<${tagName}\\b[^>]*>`, 'gi')) || [];
-  for (const tag of tags) {
-    const m = tag.match(new RegExp(`\\b${attrName}\\s*=\\s*("([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i'));
-    if (m) return decodeEntities(m[2] ?? m[3] ?? m[4] ?? '').trim();
-  }
-  return '';
+  const noRaw = removeElements(html, (n) => n === 'script' || n === 'style');
+  return decodeEntities(stripAllTags(noRaw)).replace(/\s+/g, ' ').trim();
 }
 
 function extractMetaContentByKey(html, key, attrKey = 'name') {
-  const tags = html.match(/<meta\b[^>]*>/gi) || [];
-  for (const tag of tags) {
-    const k = tag.match(new RegExp(`\\b${attrKey}\\s*=\\s*("([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i'));
-    const kv = k ? (k[2] ?? k[3] ?? k[4] ?? '') : '';
-    if (kv.toLowerCase() !== key.toLowerCase()) continue;
-    const c = tag.match(/\bcontent\s*=\s*("([^"]*)"|'([^']*)'|([^\s>]+))/i);
-    if (c) return decodeEntities(c[2] ?? c[3] ?? c[4] ?? '').trim();
+  for (const tag of allOpenTags(html, 'meta')) {
+    const k = getAttr(tag, attrKey);
+    if (k && k.toLowerCase() === key.toLowerCase()) return decodeEntities(getAttr(tag, 'content') || '').trim();
   }
   return '';
 }
 
 export function extractCanonical(html) {
-  const tags = html.match(/<link\b[^>]*>/gi) || [];
-  for (const tag of tags) {
-    const rel = tag.match(/\brel\s*=\s*("([^"]*)"|'([^']*)'|([^\s>]+))/i);
-    const rv = rel ? (rel[2] ?? rel[3] ?? rel[4] ?? '') : '';
-    if (!rv.toLowerCase().split(/\s+/).includes('canonical')) continue;
-    const h = tag.match(/\bhref\s*=\s*("([^"]*)"|'([^']*)'|([^\s>]+))/i);
-    if (h) return decodeEntities(h[2] ?? h[3] ?? h[4] ?? '').trim();
+  for (const tag of allOpenTags(html, 'link')) {
+    const rel = getAttr(tag, 'rel');
+    if (!rel) continue;
+    if (rel.toLowerCase().split(/\s+/).includes('canonical')) {
+      return decodeEntities(getAttr(tag, 'href') || '').trim();
+    }
   }
   return '';
 }
@@ -74,7 +61,7 @@ export function walkJsonLd(value, visit) {
 }
 
 export function extractJsonLd(html) {
-  const raws = [...String(html || '').matchAll(/<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].map((m) => m[1]);
+  const raws = rawElementsByAttr(html, 'script', 'type', 'application/ld+json');
   const nodes = [];
   let parseErrors = 0;
   for (const raw of raws) {
@@ -89,7 +76,6 @@ export function extractJsonLd(html) {
   return { rawCount: raws.length, parseErrors, nodes, types };
 }
 
-/** Words in main, stripped of scripts/styles/tags, lowercase for FAQ visibility. */
 export function normalizeWords(text) {
   return String(text || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
@@ -101,8 +87,8 @@ export function isQuestionVisible(mainText, question) {
 }
 
 export function inspectPageHtml(html, path) {
-  const clean = withoutScriptsAndStyles(html);
-  const title = decodeEntities((html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i) || [, ''])[1]).replace(/\s+/g, ' ').trim();
+  const clean = removeElements(html, (n) => n === 'script' || n === 'style');
+  const title = decodeEntities(innerOfFirstTag(html, 'title') || '').replace(/\s+/g, ' ').trim();
   const description = extractMetaContentByKey(html, 'description', 'name');
   const robotsMeta = [
     extractMetaContentByKey(html, 'robots', 'name'),
@@ -110,11 +96,10 @@ export function inspectPageHtml(html, path) {
   ].filter(Boolean).join(', ');
   const canonical = extractCanonical(html);
 
-  const mainMatch = clean.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
-  const mainHtml = mainMatch ? mainMatch[1] : clean;
-  const h1InMain = (mainHtml.match(/<h1[\s>]/gi) || []).length;
-  const h1Total = (clean.match(/<h1[\s>]/gi) || []).length;
-  const h2InMain = (mainHtml.match(/<h2[\s>]/gi) || []).length;
+  const mainHtml = innerOfFirstTag(clean, 'main') ?? clean;
+  const h1InMain = allOpenTags(mainHtml, 'h1').length;
+  const h1Total = allOpenTags(clean, 'h1').length;
+  const h2InMain = allOpenTags(mainHtml, 'h2').length;
   const mainText = stripTags(mainHtml);
   const mainWords = mainText ? mainText.split(/\s+/).filter(Boolean).length : 0;
 

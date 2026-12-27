@@ -14,7 +14,10 @@ export function validateSources({ site, queries, pagesCsv, sitemapTs, pricing })
   const results = [];
   const ok = (name, cond, detail = '') => results.push({ name, pass: Boolean(cond), detail });
 
-  ok('domain is thearmchairfuturist.com', site.includes('thearmchairfuturist.com'));
+  const domainRaw = (site.match(/domain:\s*"([^"]+)"/) || [])[1] || '';
+  let domainHost = '';
+  try { domainHost = domainRaw ? new URL(domainRaw).hostname : ''; } catch { domainHost = ''; }
+  ok('domain is thearmchairfuturist.com', domainHost === 'thearmchairfuturist.com', `(host: ${domainHost})`);
   ok('pricing source is pricing.ts', site.includes('src/lib/pricing.ts'));
   ok('banned claims present', site.includes('banned_claims'));
 

@@ -13,6 +13,8 @@
  * included once because React mounts it into <main> on hydration.
  */
 
+import { allOpenTags, getAttr, innerOfFirstTag, innerOfElements, removeElements } from './html-scan.mjs';
+
 export function normPathname(p) {
   if (!p) return null;
   if (p.length > 1) return p.replace(/\/+$/, '') || '/';
@@ -37,38 +39,31 @@ export function internalHrefToPath(href, siteOrigin = 'https://thearmchairfuturi
   return p;
 }
 
-function extractHrefs(fragment) {
-  const out = [];
-  for (const m of fragment.matchAll(/<a\b[^>]*>/gi)) {
-    const h = m[0].match(/\bhref\s*=\s*("([^"]*)"|'([^']*)'|([^\s>]+))/i);
-    if (h) out.push(h[2] ?? h[3] ?? h[4] ?? '');
-  }
-  return out;
-}
 
 export function contextualScopeHtml(html) {
-  const mainMatch = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
-  const mainInner = mainMatch ? mainMatch[1] : html;
+  const mainInner = innerOfFirstTag(html, 'main') ?? html;
   // React 19 / Next.js Suspense streams resolved children at end of body inside
-  // <div hidden id="S:...">...</div><script>...</script>. Include them so SSR
-  // links inside client suspense boundaries count once.
-  const streamed = [...html.matchAll(/<div hidden id="S:[^"]*"[^>]*>([\s\S]*?)<\/div>\s*<script>/gi)]
-    .map((m) => m[1])
-    .join(' ');
+  // <div hidden id="S:..."> blocks. Include them so SSR links inside client
+  // suspense boundaries count once (deduplicated per page by Set).
+  const streamed = innerOfElements(html, (name, open) => {
+    if (name !== 'div') return false;
+    const id = getAttr(open, 'id') || '';
+    return id.startsWith('S:') && getAttr(open, 'hidden') !== null;
+  }).map((x) => x.inner).join(' ');
   const combined = `${mainInner}\n${streamed}`;
-  return combined
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/gi, ' ')
-    .replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi, ' ')
-    .replace(/<([a-z0-9]+)\b[^>]*class\s*=\s*"[^"]*\bsr-only\b[^"]*"[^>]*>[\s\S]*?<\/\1>/gi, ' ')
-    .replace(/<([a-z0-9]+)\b[^>]*class\s*=\s*'[^']*\bsr-only\b[^']*'[^>]*>[\s\S]*?<\/\1>/gi, ' ');
+  return removeElements(combined, (name, open) => {
+    if (name === 'script' || name === 'style' || name === 'nav' || name === 'footer') return true;
+    const cls = getAttr(open, 'class') || '';
+    return cls.split(/\s+/).includes('sr-only');
+  });
 }
 
 export function extractContextualLinks(html, { siteOrigin = 'https://thearmchairfuturist.com' } = {}) {
   const scope = contextualScopeHtml(html);
   const set = new Set();
-  for (const href of extractHrefs(scope)) {
+  for (const tag of allOpenTags(scope, 'a')) {
+    const href = getAttr(tag, 'href');
+    if (!href) continue;
     const p = internalHrefToPath(href, siteOrigin);
     if (p) set.add(p);
   }

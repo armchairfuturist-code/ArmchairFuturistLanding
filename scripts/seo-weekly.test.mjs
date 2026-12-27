@@ -57,3 +57,47 @@ describe('mapPool', () => {
     expect(maxActive).toBeLessThanOrEqual(2);
   });
 });
+
+describe('fetchWithManualChain transport resilience', () => {
+  test('retries transient socket resets and never reports status 0 for network failures', async () => {
+    const { fetchWithManualChain } = await import('./seo-weekly.mjs');
+    let calls = 0;
+    const okRes = () => new Response('<html>ok</html>', { status: 200, headers: { 'content-type': 'text/html' } });
+    const r = await fetchWithManualChain('https://thearmchairfuturist.com/glossary', {
+      retries: 2,
+      fetchImpl: async () => {
+        calls += 1;
+        if (calls < 3) throw new TypeError('fetch failed', { cause: { code: 'UND_ERR_SOCKET' } });
+        return okRes();
+      },
+    });
+    expect(calls).toBe(3);
+    expect(r.status).toBe(200);
+    expect(r.attempts).toBe(3);
+
+    const bad = await fetchWithManualChain('https://thearmchairfuturist.com/down', {
+      retries: 1,
+      fetchImpl: async () => { throw new TypeError('fetch failed', { cause: { code: 'ECONNRESET' } }); },
+    });
+    expect(bad.status).toBeNull();
+    expect(bad.transportError).toContain('ECONNRESET');
+  });
+
+  test('records redirect chain hops and does not retry plain 404', async () => {
+    const { fetchWithManualChain } = await import('./seo-weekly.mjs');
+    let calls = 0;
+    const r404 = await fetchWithManualChain('https://thearmchairfuturist.com/nope', {
+      fetchImpl: async () => { calls += 1; return new Response('nf', { status: 404 }); },
+    });
+    expect(r404.status).toBe(404);
+    expect(calls).toBe(1);
+
+    const rRedir = await fetchWithManualChain('https://www.thearmchairfuturist.com/audit', {
+      maxHops: 3,
+      fetchImpl: async (url) => String(url).includes('www.') ? new Response('', { status: 308, headers: { location: 'https://thearmchairfuturist.com/audit' } }) : new Response('ok', { status: 200 }),
+    });
+    expect(rRedir.status).toBe(200);
+    expect(rRedir.chain.length).toBe(1);
+    expect(rRedir.chain[0].status).toBe(308);
+  });
+});
