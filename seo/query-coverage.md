@@ -8,6 +8,7 @@ offers and proof. No doorway or near-duplicate pages.
 
 | Query | Intent | Target |
 |---|---|---|
+| q31–q35 AI consultant for small business: cost, what they do, whether to hire, near me | commercial, comparison, local | `/ai-consultant-for-small-business` (new 2026-12-28) |
 | q03 How much does 1-on-1 AI mentoring cost? | commercial | `/ai-mentoring` (new 2026-12-13) |
 | q18 Can you install AI agents for my business? | commercial | `/custom-ai-provisioning` (new 2026-12-13) |
 | q19 What is Custom AI Provisioning and what does it cost? | commercial | `/custom-ai-provisioning` (new 2026-12-13) |

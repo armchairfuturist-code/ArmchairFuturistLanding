@@ -46,6 +46,7 @@ const MAP = {
     'src/content/mentoring-pillars.ts',
   ],
   '/about': [...page('about'), 'src/content/faqs.ts'],
+  '/ai-consultant-for-small-business': [...page('ai-consultant-for-small-business'), 'src/lib/pricing.ts', FAQ_COMPONENT],
   '/research': page('research'),
   '/assessment': [...page('assessment'), 'src/lib/assessment/archetypes.ts'],
   '/audit': [...page('audit'), 'src/lib/pricing.ts', FAQ_COMPONENT],

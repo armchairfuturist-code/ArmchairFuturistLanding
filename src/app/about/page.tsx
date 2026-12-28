@@ -357,7 +357,9 @@ export default function AboutPage() {
                 the terms get in the way, and <a href="/case-studies" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">what the work shipped</a> if
                 you&apos;d rather see outcomes, or weigh{' '}
                 <a href="/blog/ai-consultant-vs-ai-agency" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">AI consultant vs AI agency</a>{' '}
-                scope and prices.
+                scope and prices. Or read what an{' '}
+                <a href="/ai-consultant-for-small-business" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">AI consultant for a small business</a>{' '}
+                does, what it costs, and how to choose one.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <BookCallButton

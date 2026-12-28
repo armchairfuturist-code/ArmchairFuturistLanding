@@ -43,11 +43,11 @@ export function validateSources({ site, queries, pagesCsv, sitemapTs, pricing })
   const missingKeys = [...new Set(usedKeys.filter((k) => !declaredKeys.has(k)))];
   ok('all offer pricing_keys exist in pricing_source.keys', declaredKeys.size > 0 && missingKeys.length === 0, missingKeys.length ? `(missing: ${missingKeys.join(', ')})` : `(checked ${usedKeys.length})`);
 
-  ok('queries.yaml: exactly 30 queries', (queries.match(/-\s+id:\s+q\d+/g) || []).length === 30);
+  ok('queries.yaml: at least 30 queries', (queries.match(/-\s+id:\s+q\d+/g) || []).length >= 30);
   const qids = [...queries.matchAll(/-\s+id:\s+(q\d+)/g)].map((m) => m[1]);
   ok('queries.yaml: unique ids', new Set(qids).size === qids.length);
   const targetPages = [...queries.matchAll(/target_page:\s+"([^"]+)"/g)].map((m) => m[1]);
-  ok('queries.yaml: every query has a target page', targetPages.length === 30);
+  ok('queries.yaml: every query has a target page', targetPages.length === (queries.match(/-\s+id:\s+q\d+/g) || []).length);
   for (const intent of ['commercial', 'comparison', 'concept', 'local']) {
     ok(`queries.yaml: intent ${intent} used`, queries.includes(`intent: ${intent}`));
   }
