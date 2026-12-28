@@ -35,9 +35,9 @@ describe('snippet bounds (title 30–60, description 80–165) on touched pages'
   for (const [path, m] of METAS) {
     it(`${path} title and description are within repo bounds`, () => {
       // Homepage inherits <title> from src/app/layout.tsx (`title` const there).
-      const effectiveTitle = (m.title as string | undefined) ?? (path === '/' ? 'The Armchair Futurist | AI literacy & implementation' : undefined);
+      const effectiveTitle = (m.title as string | undefined) ?? (path === '/' ? 'AI Consultant for Small Business | The Armchair Futurist' : undefined);
       if (path === '/') {
-        expect(readFileSync('src/app/layout.tsx', 'utf8')).toContain('const title = "The Armchair Futurist | AI literacy & implementation"');
+        expect(readFileSync('src/app/layout.tsx', 'utf8')).toContain('const title = "AI Consultant for Small Business | The Armchair Futurist"');
       }
       expect(typeof effectiveTitle).toBe('string');
       expect((effectiveTitle as string).length).toBeGreaterThanOrEqual(30);
