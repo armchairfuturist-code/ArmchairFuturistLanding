@@ -224,6 +224,7 @@ interface Curated {
 
 const CURATED: Curated[] = [
   { slug: '', title: 'The Armchair Futurist: Alex Myers', description: 'Your Last AI Consultant. AI Technical Literacy & Workflow Strategy for founders, creators and small teams, worldwide from Portugal.' },
+  { slug: 'ai-consultant-for-small-business', title: 'AI Consultant for Small Business', description: 'AI consultant for small business owners: prices, how to hire, how I work, and who this is not for.' },
   { slug: 'about', title: 'About Alex Myers', description: 'Alex Myers, AI Consultant & Instructor. Six certifications, clients own the systems we build, based in Portugal, serving worldwide.' },
   { slug: 'assessment', title: 'AI Readiness Assessment', description: 'Free 10-question AI readiness assessment. See where you stand before you buy tools or hire help.' },
   { slug: 'audit', title: 'Agent Permission Audit', description: 'A 90-minute working session that maps what to automate, buy or build, ranked by payback.' },

@@ -156,3 +156,28 @@ queries:
     intent: local
     target_page: "/about"
     competitors_expected: ["Portugal consultants"]
+  - id: q31
+    query: "How much does an AI consultant cost for a small business?"
+    intent: commercial
+    target_page: "/ai-consultant-for-small-business"
+    competitors_expected: ["AI agencies", "fractional AI consultants", "big consultancies"]
+  - id: q32
+    query: "What does an AI consultant for small business actually do?"
+    intent: commercial
+    target_page: "/ai-consultant-for-small-business"
+    competitors_expected: ["AI agencies", "course platforms"]
+  - id: q33
+    query: "Should I hire an AI consultant for my small business?"
+    intent: comparison
+    target_page: "/ai-consultant-for-small-business"
+    competitors_expected: ["AI agencies", "courses"]
+  - id: q34
+    query: "Do I need an AI consultant, or can I use AI myself?"
+    intent: comparison
+    target_page: "/ai-consultant-for-small-business"
+    competitors_expected: ["course platforms", "AI tools"]
+  - id: q35
+    query: "AI consultant for small business near me, United States or Portugal?"
+    intent: local
+    target_page: "/ai-consultant-for-small-business"
+    competitors_expected: ["local AI consultants", "AI agencies"]

@@ -131,6 +131,7 @@ export default function ServicesHubPage() {
               <Link href="/audit" className="text-primary hover:underline">Start with the audit</Link>
               <Link href="/done-with-you" className="text-primary hover:underline">Done-With-You Monthly</Link>
               <Link href="/blog/ai-consultant-vs-ai-agency" className="text-primary hover:underline">AI consultant vs AI agency</Link>
+              <Link href="/ai-consultant-for-small-business" className="text-primary hover:underline">AI consultant for small business</Link>
             </p>
           </section>
           <h2 className="font-heading text-3xl font-light text-ink mb-6">Build groups</h2>

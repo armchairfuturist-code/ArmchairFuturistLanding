@@ -120,7 +120,9 @@ export default function AuditPage() {
 
         <p className="text-sm text-charcoal font-sans mt-10 text-center">
           Not sure the audit is the right fit? The 15-minute call is free
-          either way.
+          either way. If you are still comparing options, read what an{' '}
+          <a href="/ai-consultant-for-small-business" className="underline">AI consultant for a small business</a>{' '}
+          does and what it costs.
         </p>
       </div>
       <ConceptFaq
