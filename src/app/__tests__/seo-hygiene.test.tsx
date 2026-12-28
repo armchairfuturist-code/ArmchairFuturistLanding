@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { renderToStaticMarkup } from 'react-dom/server';
 import sitemap from '@/app/sitemap';
 import lastmodData from '@/content/lastmod.generated.json';
+import writing from '@/content/writing-index.json';
 import { pageLastModified } from '@/lib/seo-dates';
 import LastUpdated from '@/components/ui/last-updated';
 import { generateMetadata as resultMetadata } from '@/app/assessment/result/[slug]/layout';
@@ -15,7 +16,8 @@ describe('sitemap and lastmod coverage', () => {
 
   it('contains no personalized /assessment/result URLs and every entry has lastModified', () => {
     expect(entries.some((e) => e.url.includes('/assessment/result/'))).toBe(false);
-    expect(entries.length).toBe(202);
+    const archiveEntries = writing.filter((entry) => entry.kind === 'article').length;
+    expect(entries.length).toBe(archiveEntries + 31); // 31 static routes; archive rows come from the index.
     for (const e of entries) expect(e.lastModified).toBeDefined();
   });
 

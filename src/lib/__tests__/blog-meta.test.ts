@@ -6,20 +6,20 @@ import index from '@/content/writing-index.json';
 
 const articles = index.filter((e) => e.kind === 'article');
 
-describe('archived blog meta descriptions (all 171 posts)', () => {
+describe('archived blog meta descriptions', () => {
   const computed = articles.map((entry) => {
     const slug = entry.href.slice('/blog/'.length);
     const body = JSON.parse(readFileSync(`src/content/writing-bodies/${slug}.json`, 'utf8')) as { html: string };
     return { slug, desc: buildBlogDescription(body.html) };
   });
 
-  it('gives every one of the 171 archived posts a unique 80–165 char description', () => {
-    expect(computed).toHaveLength(171);
+  it('gives every archived post a unique 80–165 char description', () => {
+    expect(computed).toHaveLength(articles.length);
     for (const { slug, desc } of computed) {
       expect(desc.length, `${slug} length=${desc.length}`).toBeGreaterThanOrEqual(80);
       expect(desc.length, `${slug} length=${desc.length}`).toBeLessThanOrEqual(165);
     }
-    expect(new Set(computed.map((c) => c.desc)).size).toBe(171);
+    expect(new Set(computed.map((c) => c.desc)).size).toBe(articles.length);
   });
 
   it('never leaks the generic 8–10 weeks fallback blurb into post descriptions', () => {
