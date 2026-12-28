@@ -18,7 +18,7 @@ import "./globals.css";
 
 const siteUrl = "https://thearmchairfuturist.com";
 
-const title = "The Armchair Futurist | AI literacy & implementation";
+const title = "AI Consultant for Small Business | The Armchair Futurist";
 const description =
   "AI coaching and implementation for small business owners and teams: agent workflows you own, with control of your accounts and data.";
 

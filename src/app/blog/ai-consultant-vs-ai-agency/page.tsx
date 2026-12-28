@@ -99,6 +99,20 @@ export default function AiConsultantVsAgencyPage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              '@type': 'Question',
+              name: item.name,
+              acceptedAnswer: { '@type': 'Answer', text: item.text },
+            })),
+          }),
+        }}
+      />
       <article className="max-w-2xl mx-auto px-4 md:px-6">
         <Breadcrumbs
           items={[
