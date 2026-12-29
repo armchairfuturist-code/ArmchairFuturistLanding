@@ -21,13 +21,13 @@ import {
 
 export const metadata: Metadata = {
   title: "AI Systems That Pay Off | The Armchair Futurist",
-  description: `Work I build with you, systems you own. Agent Permission Audit, data groundwork, revenue ops, reporting, and front-line agents. Starts with a ${AUDIT_PRICE_LABEL} audit.`,
+  description: `Work I build with you, systems you own. Agent Permission Audit, data groundwork, revenue ops, reporting, and front-line agents. Audit ${AUDIT_PRICE_LABEL} if you don't know which leak pays first.`,
   alternates: { canonical: "/services" },
   openGraph: {
     images: ['/og-card.png'],
     title: "AI Systems That Pay Off | The Armchair Futurist",
     description:
-      "Work I build with you, systems you own. Four build groups, one starting audit, full ownership on handoff.",
+      "Work I build with you, systems you own. Four build groups, full ownership on handoff.",
     url: "/services",
     siteName: "The Armchair Futurist",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Systems That Pay Off | The Armchair Futurist",
-    description: "Work I build with you, systems you own. Starts with the Agent Permission Audit.",
+    description: "Work I build with you, systems you own.",
   },
 };
 
@@ -57,7 +57,7 @@ export default function ServicesHubPage() {
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" variant="navy">
-                <Link href="/audit">Start with the $497 Agent Permission Audit</Link>
+                <Link href="/audit">See the $497 Agent Permission Audit</Link>
               </Button>
               <Button asChild variant="ghost" size="lg" className="border border-lc-stroke/40 text-lc-ink hover:border-lc-sky hover:bg-lc-slate hover:text-lc-light">
                 <Link href="/assessment">{SERVICE_HUB_HERO.assessmentCta}</Link>
@@ -95,11 +95,11 @@ export default function ServicesHubPage() {
               <p className="font-mono text-base text-hp-electric mb-2">{AUDIT_PRICE_LABEL}</p>
               <p className="text-base text-charcoal">90 minutes. Permission map, ranked roadmap, written report. Three ranked actions or you do not pay.</p>
             </Link>
-            <Link href="/#services" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
+            <a href="https://wa.me/15157706902?text=Hi%20Alex%2C%20ask%20me%20about%20the%208-Week%20Build%20Sprint%3A" target="_blank" rel="noopener noreferrer" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">8-Week Build Sprint</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{PROGRAM_PRICE_LABEL}</p>
-              <p className="text-base text-charcoal">Ship an AI-powered service or brand in eight weeks, with async support.</p>
-            </Link>
+              <p className="text-base text-charcoal">Ship an AI-powered service or brand in eight weeks, with async support. Ask me about it on WhatsApp.</p>
+            </a>
             <Link href="/custom-ai-provisioning" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Department Provisioning</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{CUSTOM_PROVISIONING_RANGE_LABEL}</p>
@@ -128,7 +128,7 @@ export default function ServicesHubPage() {
             </div>
             <p className="text-base text-charcoal leading-relaxed mt-8 mb-4">Not sure which leak pays first? The Agent Permission Audit ranks them: {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with the first fix live and credited toward a build or monthly. Want the menu worked one item at a time? Done-With-You Monthly, month to month, cancel anytime. Want the judgment first? Training packs. Every route ends in the same place: systems you own.</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
-              <Link href="/audit" className="text-primary hover:underline">Start with the audit</Link>
+              <Link href="/audit" className="text-primary hover:underline">See the $497 Agent Permission Audit</Link>
               <Link href="/done-with-you" className="text-primary hover:underline">Done-With-You Monthly</Link>
               <Link href="/blog/ai-consultant-vs-ai-agency" className="text-primary hover:underline">AI consultant vs AI agency</Link>
               <Link href="/ai-consultant-for-small-business" className="text-primary hover:underline">AI consultant for small business</Link>
@@ -201,7 +201,7 @@ export default function ServicesHubPage() {
               {SERVICE_HUB_CTA.description.replace("{price}", AUDIT_PRICE_LABEL)}
             </p>
             <Button asChild size="lg" className="font-bold">
-              <Link href="/audit">Start with the Agent Permission Audit</Link>
+              <Link href="/audit">See the $497 Agent Permission Audit</Link>
             </Button>
           </div>
         </div>

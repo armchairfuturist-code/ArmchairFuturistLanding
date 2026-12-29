@@ -221,11 +221,11 @@ export default function PilotItisPage() {
               Stuck in Pilot Purgatory?
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Most stalled AI initiatives can be revived when someone owns the outcome and the workflow is redesigned around real work. Book a free 15-minute call to diagnose what&apos;s blocking production handoff.
+              Most stalled AI initiatives can be revived when someone owns the outcome and the workflow is redesigned around real work. Book 15min fit call to diagnose what&apos;s blocking production handoff.
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
-                Book Free Strategy Call
+                Book 15min fit call
               </a>
             </Button>
           </BlurFade>

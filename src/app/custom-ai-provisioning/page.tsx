@@ -41,7 +41,7 @@ const FAQS = [
   {
     name: 'What does Agent Department Provisioning cost?',
     acceptedAnswer: {
-      text: `Agent Department Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope. Scope and final price are set in a 30-minute fit call before any build starts, so the number you approve is the number you pay. Audit First Fix credit applies to build deposits within 30 days.`,
+      text: `Agent Department Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope. Scope and final price are set in a 15min fit call before any build starts, so the number you approve is the number you pay. Audit First Fix credit applies to build deposits within 30 days.`,
     },
   },
   {
@@ -123,9 +123,10 @@ export default function CustomAiProvisioningPage() {
         </p>
         <p className="mb-10">
           <a href={buildWhatsAppHref('Hi Alex, I want to request a build. Here is what I need it to do:')} target="_blank" rel="noopener noreferrer" className="whatsapp-button inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
-            Request a build on WhatsApp
+            Text Alex on WhatsApp about a build
           </a>
         </p>
+        <p className="text-sm text-charcoal font-sans -mt-6 mb-10">No build is booked from WhatsApp. Scope and price lock on a 15min fit call first.</p>
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">What is included</h2>
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-8">
@@ -159,7 +160,7 @@ export default function CustomAiProvisioningPage() {
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">How it runs</h2>
         <p className="text-charcoal font-sans leading-relaxed mb-8">
-          30-minute fit call. We set scope and price, then build in 1–2 weeks. Most builds
+          15min fit call. We set scope and price, then build in 1–2 weeks. Most builds
           start on the{' '}
           <Link href="/services/data-foundation" className="underline">
             data foundation
@@ -251,7 +252,7 @@ export default function CustomAiProvisioningPage() {
           rel="noopener noreferrer"
           className="whatsapp-button inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors"
         >
-          Request a build
+          Text Alex on WhatsApp about a build
         </a>
       </div>
       <ConceptFaq items={FAQS} />

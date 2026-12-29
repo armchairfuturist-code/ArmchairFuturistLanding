@@ -76,7 +76,7 @@ export function buildProspectResultEmail(data: AssessmentResultData): string {
       <tr>
         <td style="padding:8px 0 0;text-align:center;">
           <p style="margin:0 0 16px;font-size:15px;color:${EMAIL_BRAND.mutedColor};">Based on your results, here is what I would recommend:</p>
-          <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book a Free Strategy Call</a>
+          <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book 15min fit call</a>
           <p style="margin:16px 0 0;font-size:13px;color:${EMAIL_BRAND.mutedColor};">30 minutes. No pitch. We talk through your specific situation based on what your answers told me.</p>
         </td>
       </tr>`;
@@ -149,7 +149,7 @@ export function buildLeadProspectEmail(data: LeadProspectData): string {
     <table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="margin:24px 0;">
       <tr>
         <td style="padding:16px;background:#f0f7ff;border-radius:8px;">
-          <p style="margin:0;font-weight:700;font-size:16px;">Step 2: Book a Free Strategy Call</p>
+          <p style="margin:0;font-weight:700;font-size:16px;">Step 2: Book 15min fit call</p>
           <p style="margin:8px 0 0;font-size:14px;color:${EMAIL_BRAND.mutedColor};line-height:1.5;">15 minutes. We'll look at your specific situation and find the change worth making first. No pitch, no pressure.</p>
         </td>
       </tr>
@@ -247,7 +247,7 @@ export function buildContactAutoReplyEmail(data: ContactAutoReplyData): string {
     <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
       In the meantime, feel free to book a free strategy call if you'd like to speed things up:
     </p>
-    <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book a Free Strategy Call</a>`;
+    <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book 15min fit call</a>`;
 
   return buildEmailWrapper({
     headerTitle: 'Thanks for reaching out',
@@ -343,7 +343,7 @@ export function buildAuditConfirmationEmail(data: AuditConfirmationEmailData): s
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
       Next step: book the 15-minute fit call. Alex answers your question, checks the audit is the right move, and if it is, you get the payment link there. The 15 minutes are free either way.
     </p>
-    <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book the 15-minute fit call</a>
+    <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book 15min fit call</a>
     <p style="margin:24px 0 8px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
       The audit: 90 minutes on your actual workflows, a scored roadmap ranked by time saved and revenue impact, written report plus video walkthrough. ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix credited.
     </p>
@@ -455,7 +455,7 @@ export function buildNudgeEmail(data: { name: string; archetypeName: string }): 
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
       No pressure either way. If the timing changed, no action needed, this is the only reminder you'll get. If you're still in, grab a slot that works:
     </p>
-    <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book the 15-minute fit call</a>
+    <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book 15min fit call</a>
     <p style="margin:16px 0 0;font-size:14px;color:${EMAIL_BRAND.mutedColor};">
       Your briefing and answers are saved, nothing to redo. (${escapeHtml(data.archetypeName)} profile)
     </p>`;

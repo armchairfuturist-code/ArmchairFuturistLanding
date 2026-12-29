@@ -141,11 +141,10 @@ export default function AuditIntakeForm() {
             <CheckCircle2 className="w-6 h-6 text-hp-electric" />
           </div>
           <h2 className="font-heading text-2xl md:text-3xl font-medium text-ink mb-3">
-            You&apos;re in the queue.
+            Request sent. Book your fit call next.
           </h2>
           <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
-            Your briefing is on its way to your inbox. Book the 15-minute fit
-            call now while the calendar is open:
+            Book your fit call now while the calendar is open:
           </p>
           <a
             href={AUDIT_BOOKING_URL}
@@ -154,7 +153,7 @@ export default function AuditIntakeForm() {
             onClick={() => trackConversion("audit_booking_click")}
           >
             <Button size="lg" className="font-bold bg-sky-action text-ink hover:bg-sky-hover h-12 px-6">
-              Book the fit call
+              Book 15min fit call
               <CalendarDays className="ml-2 h-5 w-5" aria-hidden="true" />
             </Button>
           </a>
@@ -438,8 +437,8 @@ export default function AuditIntakeForm() {
       </Field>
 
       <Field
-        label="When can you do a 15-minute fit call?"
-        helper="Timezone plus rough windows. Mornings, afternoons, whatever's true."
+        label="Anything I should know before the fit call?"
+        helper="Optional. You pick the time on the next screen."
         htmlFor="audit-availability"
         error={errors.availability}
       >
@@ -472,7 +471,7 @@ export default function AuditIntakeForm() {
           <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
         ) : (
           <>
-            Send. Book my teardown next
+            Send my audit request
             <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
           </>
         )}

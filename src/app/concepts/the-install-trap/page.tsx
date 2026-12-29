@@ -207,12 +207,12 @@ export default function TheInstallTrapPage() {
             </h2>
             <p className="text-lg text-charcoal mb-8">
               One session maps what your agent should own, how it is structured,
-              and how you will measure it. Book a free 15-minute call to diagnose
+              and how you will measure it. Book 15min fit call to diagnose
               which side of the trap you are on.
             </p>
             <Button asChild size="lg" className="font-semibold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
-                Book Free Strategy Call
+                Book 15min fit call
               </a>
             </Button>
           </BlurFade>

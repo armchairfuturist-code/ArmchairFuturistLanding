@@ -450,13 +450,13 @@ export default function AiConsultantForSmallBusinessPage() {
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
           <h2 className="font-heading text-2xl font-medium text-ink">Where should I start?</h2>
           <p>
-            Book a free 15-minute call. I look at where AI fits in your work and say plainly if I
+            Book 15min fit call. I look at where AI fits in your work and say plainly if I
             am not the right help.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button asChild>
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
-                Book a free 15-minute call <ExternalLink className="ml-2 h-4 w-4" aria-hidden="true" />
+                Book 15min fit call <ExternalLink className="ml-2 h-4 w-4" aria-hidden="true" />
               </a>
             </Button>
             <Button variant="outline" asChild>

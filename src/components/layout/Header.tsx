@@ -58,9 +58,7 @@ export default function Header() {
               size="default"
               variant="navy"
               className="px-4 xl:px-5"
-            >
-              Book a call
-            </BookCallButton>
+            >Book 15min fit call</BookCallButton>
           </div>
 
           <div className="flex shrink-0 items-center gap-2 min-[1180px]:hidden">
@@ -112,9 +110,7 @@ export default function Header() {
                     size="default"
                     variant="navy"
                     className="w-full mt-2"
-                  >
-                    Book a call
-                  </BookCallButton>
+                  >Book 15min fit call</BookCallButton>
                 </div>
               </SheetContent>
             </Sheet>

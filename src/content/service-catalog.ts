@@ -533,7 +533,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
 export const SERVICE_HUB_HERO = {
   title: "Work I build with you. Systems you own.",
   lead:
-    "Bring one stuck workflow. Every build starts with the $497 audit. You keep the code, docs, and keys.",
+    "Bring one stuck workflow. Know which leak it is? We scope it on a fit call. Don't? The $497 audit ranks them first. You keep the code, docs, and keys.",
   support: "",
   assessmentCta: "Take the Free Assessment",
 } as const;
@@ -575,7 +575,7 @@ export const SERVICE_HUB_DESCRIPTION =
   "Work built with you, systems you own. Four build groups plus Agent Permission Audit and adoption training.";
 
 export const SERVICE_HUB_COLLECTION_DESCRIPTION =
-  "AI systems built with clients who keep full ownership: data groundwork, revenue operations, visibility, front-line help. Every build starts with the Agent Permission Audit, and training closes each handoff.";
+  "AI systems built with clients who keep full ownership: data groundwork, revenue operations, visibility, front-line help. Know the leak? We scope it on a fit call. Don't? The Agent Permission Audit ranks them first. Training closes each handoff.";
 
 /** Compact discovery projection for crawler-facing files and tests. */
 export function getServiceSystemDiscoveryLines(): string[] {

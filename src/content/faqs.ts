@@ -87,7 +87,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How do I get started?",
     answer:
-      `Depends where you are. Want a landing page plus visibility layer (${DIGITAL_IDENTITY_LABEL} by complexity)? Message me on WhatsApp with what you sell, who buys it, and whatever proof exists, and I'll estimate it. For guidance, session packs run as low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack, or you can apply for the AI Self-Sufficiency Program. Done-for-you builds start with a 30-minute fit call where I scope the work.`,
+      `Depends where you are. Want a landing page plus visibility layer (${DIGITAL_IDENTITY_LABEL} by complexity)? Message me on WhatsApp with what you sell, who buys it, and whatever proof exists, and I'll estimate it. For guidance, session packs run as low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack, or you can apply for the AI Self-Sufficiency Program. Done-for-you builds start with a 15min fit call where I scope the work.`,
   },
   /* Novice questions. Researched from what first-time AI users actually ask
      (plans/research/novice-faq-candidates.json), not invented: each one is a

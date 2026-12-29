@@ -110,9 +110,7 @@ export default function Footer() {
               icon="calendar"
               iconClassName="h-4 w-4"
               className="inline-flex items-center gap-2 min-h-[44px] px-2 font-mono text-base text-lc-sky hover:text-lc-light transition-colors duration-150"
-            >
-              Book a call
-            </BookCallButton>
+            >Book 15min fit call</BookCallButton>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <a
                 href="mailto:armchairfuturist@gmail.com"

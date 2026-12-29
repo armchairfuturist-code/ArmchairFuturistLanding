@@ -162,7 +162,7 @@ export default function AboutPage() {
                     iconClassName="mr-2 h-4 w-4"
                     className="h-12 px-6"
                   >
-                    Book Free Strategy Call
+                    Book 15min fit call
                   </BookCallButton>
                   <Button asChild size="lg" variant="outline" className="h-12 px-6">
                     <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
@@ -369,7 +369,7 @@ export default function AboutPage() {
                   iconClassName="mr-2 h-4 w-4"
                   className="h-12 px-8"
                 >
-                  Book Free Strategy Call
+                  Book 15min fit call
                 </BookCallButton>
                 <Button asChild size="lg" variant="outline" className="h-12 px-8">
                   <a href="/assessment">

@@ -161,7 +161,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                   className="font-bold text-white underline underline-offset-4 hover:text-white/80"
                   iconClassName="mr-1.5 h-3.5 w-3.5"
                 >
-                  Prefer to talk it through? Book a free 15-minute call
+                  Prefer to talk it through? Book 15min fit call
                 </BookCallButton>
               </p>
             )}

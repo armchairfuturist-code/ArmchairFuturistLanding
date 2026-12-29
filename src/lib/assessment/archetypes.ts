@@ -35,7 +35,7 @@ export const archetypes: Archetype[] = [
       'You need someone who speaks both languages, organizational design and AI logic, and a working session that ends with decisions rather than another strategy deck.',
     ],
     primaryCta: {
-      label: 'Book Free Strategy Call',
+      label: 'Book 15min fit call',
       href: CALENDAR_URL,
       external: true,
     },
@@ -140,7 +140,7 @@ export const archetypes: Archetype[] = [
       'This is transformation work, not tool selection. It requires someone who understands group dynamics, organizational inertia, and how to create the conditions where committed action becomes possible.',
     ],
     primaryCta: {
-      label: 'Book Free Strategy Call',
+      label: 'Book 15min fit call',
       href: CALENDAR_URL,
       external: true,
     },

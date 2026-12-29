@@ -150,7 +150,7 @@ export function QuickContact() {
       <div className="quick-actions">
         <WhatsAppButton bare location="connect_whatsapp" className="organism-button organism-button--primary quick-contact-button">Message me on WhatsApp</WhatsAppButton>
         <QuickLink href="mailto:armchairfuturist@gmail.com">Email me</QuickLink>
-        <BookCallButton bare icon="none" location="connect_book_call" className="quick-link">Book a call</BookCallButton>
+        <BookCallButton bare icon="none" location="connect_book_call" className="quick-link">Book 15min fit call</BookCallButton>
       </div>
       <QuickDisclosure label="Send me a note">
         <ContactNoteForm />

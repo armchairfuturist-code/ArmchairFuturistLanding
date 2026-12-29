@@ -54,7 +54,7 @@ export default function AuditPage() {
         </p>
         <p className="mb-2">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center min-h-[48px] bg-lc-canvas text-lc-ink font-mono text-base px-7 py-3 rounded-hp-pill hover:bg-lc-navy transition-colors">
-            Book a free 15-minute teardown
+            Book 15min fit call
           </a>
           <a href={buildWhatsAppHref('Hi Alex, question about the $497 Agent Permission Audit:')} target="_blank" rel="noopener noreferrer" className="ml-4 inline-flex min-h-[48px] items-center font-mono text-base underline underline-offset-4">Text a question instead</a>
         </p>
@@ -96,7 +96,7 @@ export default function AuditPage() {
         </p>
 
         <p className="text-sm text-charcoal font-sans mb-3">
-          3 questions, about 1 minute. Rest optional.
+          Request the audit — 3 questions, about 1 minute. No payment now. Send this, then book the free 15-minute fit call.
         </p>
 
         <PermissionChecklist />
