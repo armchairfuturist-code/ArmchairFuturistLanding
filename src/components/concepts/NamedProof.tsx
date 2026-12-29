@@ -44,7 +44,7 @@ export default function NamedProof() {
           ))}
         </div>
         <p className="mt-6 text-foreground/80">
-          Stuck on where AI fits in your business? Start with the{' '}
+          Stuck on where AI fits? Start with the{' '}
           <Link href="/audit" className="text-primary underline underline-offset-4">
             $497 Agent Permission Audit
           </Link>
