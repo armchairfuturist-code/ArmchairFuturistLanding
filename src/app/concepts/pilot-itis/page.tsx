@@ -16,14 +16,14 @@ import { CONCEPT_DEPTH } from '@/content/concept-depth';
 
 export const metadata: Metadata = {
   title: 'Pilot-itis: Why AI Pilots Die in Production',
-  description: 'Pilot-itis is the organizational pattern where AI pilots show value in isolation and never scale. Most AI initiatives I see never make it past pilot stage.',
+  description: 'Pilot-itis is the organizational pattern where AI pilots show value in isolation and never scale. Most never make it past pilot stage.',
   alternates: {
     canonical: '/concepts/pilot-itis',
   },
   openGraph: {
     images: ['/og-card.png'],
     title: 'Pilot-itis: Why AI Pilots Die in Production',
-    description: 'The disease where AI pilots launch, demonstrate value, and never scale. Most AI initiatives I see never make it past pilot stage.',
+    description: 'The disease where AI pilots launch, demonstrate value, and never scale. Most never make it past pilot stage.',
     url: '/concepts/pilot-itis',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -48,15 +48,15 @@ const keyPoints = [
   },
   {
     title: 'The Symptoms',
-    content: 'You have multiple concurrent AI pilots. Each one had a successful proof-of-concept. None have a production owner. Executive reviews show green lights at pilot completion and red lights at scale. Teams that built the pilots have moved on to the next shiny thing. The original problem the pilot was meant to solve is still unsolved.'
+    content: 'Multiple concurrent pilots. Each proof-of-concept succeeded. None has a production owner. Executive reviews show green lights at pilot completion and red lights at scale. Pilot teams moved on to the next shiny thing. The original problem is still unsolved.'
   },
   {
     title: 'The Root Cause',
-    content: 'Pilots are designed to minimize risk. Production is designed to maximize reliability. These are different engineering problems. Pilots have a champion, a budget, and a deadline. Production has an owner, an integration plan, and a change-management process. The handoff between pilot and production is where most AI initiatives die: no one is accountable for the transition.'
+    content: 'Pilots minimize risk. Production maximizes reliability. These are different engineering problems. Pilots have a champion, a budget, and a deadline. Production has an owner, an integration plan, and a change-management process. The handoff between pilot and production is where most AI initiatives die: no one is accountable for the transition.'
   },
   {
     title: 'The Cure',
-    content: 'Three things break the pilot-only pattern: name the production owner before the pilot launches, design the pilot around production constraints (existing tools, real data, real workflows, real users), and fund the transition as its own workstream with its own timeline. Pilots that ship to production have a Human Architect and protected transition runway.'
+    content: 'Three things break the pilot-only pattern: name the production owner before the pilot launches, design around production constraints (existing tools, real data, workflows, users), fund the transition as its own workstream. Pilots that ship to production have a Human Architect and protected transition runway.'
   }
 ];
 
@@ -67,7 +67,7 @@ const faqItems = [
     "name": "Why do AI pilots fail in production?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "AI pilots fail in production because they launch with volunteers, loose success metrics, and no owner for the outcome. When the pilot ends, the energy ends. Scaling requires the same ownership and workflow redesign a production system demands."
+      "text": "Pilots fail in production: volunteers, loose metrics, no owner. Pilot ends, energy ends. Scaling needs the ownership and workflow redesign production demands."
     }
   },
   {
@@ -75,7 +75,7 @@ const faqItems = [
     "name": "What is Pilot-itis?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Pilot-itis is the organizational pattern where AI initiatives stay permanently in pilot mode. Pilot-only initiatives rarely scale. The disease is structural: no decision rights, no workflow change, no one accountable for the result."
+      "text": "Pilot-itis: AI initiatives stuck in pilot mode. Pilot-only initiatives rarely scale. The disease is structural: no decision rights, no workflow change, no one accountable for the result."
     }
   },
   {
@@ -83,7 +83,7 @@ const faqItems = [
     "name": "How do you scale an AI pilot into production?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Assign an owner before the pilot starts, redesign the workflow the AI touches, and define success as a business metric rather than a usage metric. Pilots that skip these three steps die at the pilot stage."
+      "text": "Assign an owner before the pilot starts, redesign the workflow the AI touches, and define success as a business metric, not usage. Pilots that skip these three steps die at the pilot stage."
     }
   }
 ];
@@ -120,7 +120,7 @@ export default function PilotItisPage() {
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
               The disease where AI pilots launch, prove value in isolation,
-              and never scale. most AI initiatives I see never make it past the pilot stage.
+              and never scale. Most never make it past pilot stage.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg">
@@ -139,7 +139,7 @@ export default function PilotItisPage() {
             <div className="rounded-hp-xl border-2 border-hp-electric bg-surface p-5">
               <span className="font-mono text-sm  text-hp-electric mb-2 block">Quick Answer</span>
               <p className="text-ink text-base md:text-lg leading-relaxed">
-                Most AI pilots never reach production because they are designed to minimize risk while
+                Most pilots never reach production: designed to minimize risk, while
                 production is designed to maximize reliability. The cure: name the production owner before
                 launch, design the pilot with real constraints, and fund the transition separately.
               </p>
@@ -221,7 +221,7 @@ export default function PilotItisPage() {
               Stuck in Pilot Purgatory?
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Most stalled AI initiatives can be revived when someone owns the outcome and the workflow is redesigned around real work. Book a free 15-minute call to diagnose what&apos;s blocking production handoff.
+              Stalled initiatives revive when someone owns the outcome and the workflow is redesigned around real work. Book a free 15-minute call to diagnose the blocked handoff.
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
@@ -245,7 +245,7 @@ export default function PilotItisPage() {
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-06-14",
             "dateModified": pageLastModified('/concepts/pilot-itis', '2026-06-14'),
-            "description": "Pilot-itis is the disease where AI pilots succeed in isolation and never scale. Most AI initiatives I see never make it past pilot stage. The cure: design pilots for production from day one and name the Human Architect before launch.",
+            "description": "Pilot-itis is the disease where AI pilots succeed in isolation and never scale. Most never make it past pilot stage. The cure: design pilots for production from day one and name the Human Architect before launch.",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://thearmchairfuturist.com/concepts/pilot-itis"
