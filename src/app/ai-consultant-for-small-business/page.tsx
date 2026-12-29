@@ -47,13 +47,13 @@ const PRICE_ROWS = [
   {
     offer: 'Agent Permission Audit',
     price: AUDIT_PRICE_LABEL,
-    what: '90 minutes on your live workflows, no access needed. Written report, video walkthrough and three ranked actions. Fewer than three worth doing? You do not pay.',
+    what: '90 minutes, live workflows, no access needed. Report, video, three ranked actions. Fewer than three worth doing? You do not pay.',
     href: '/audit',
   },
   {
     offer: 'Audit + First Fix',
     price: AUDIT_FIRST_FIX_LABEL,
-    what: 'The full audit, then workflow #1 fixed live within 14 days. The full amount credits toward Done-With-You or a build started within 30 days.',
+    what: 'Full audit, then workflow #1 fixed live within 14 days. Full amount credits toward Done-With-You or a build started within 30 days.',
     href: '/audit',
   },
   {
@@ -71,92 +71,92 @@ const PRICE_ROWS = [
   {
     offer: 'Agent Department Provisioning',
     price: CUSTOM_PROVISIONING_RANGE_LABEL,
-    what: 'A fixed-price build in your accounts, usually live in one to two weeks. Named permissions, a verifier, evals, and full handover.',
+    what: 'Fixed-price build in your accounts, live in one to two weeks. Named permissions, verifier, evals, handover.',
     href: '/custom-ai-provisioning',
   },
   {
     offer: 'AI Self-Sufficiency Program',
     price: PROGRAM_PRICE_LABEL,
-    what: 'An 8-week build sprint to ship an AI-powered service or brand, with 10 to 15 coaching sessions and async support.',
+    what: '8-week sprint: ship an AI-powered service or brand. 10 to 15 coaching sessions, async support.',
     href: '/services',
   },
   {
     offer: '1-on-1 AI mentoring',
     price: `from ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack; ${SINGLE_SESSION_LABEL} single`,
-    what: 'Coaching on your live work. Buy a pack to build the judgment yourself; there is no build work included.',
+    what: 'Coaching on live work. Packs build judgment; no build work included.',
     href: '/ai-mentoring',
   },
   {
     offer: 'Landing Page + Visibility Package',
     price: DIGITAL_IDENTITY_LABEL,
-    what: 'A landing page buyers and AI assistants can find, built together with the visibility layer. Estimate by complexity.',
+    what: 'Landing page buyers and AI assistants find, plus visibility layer. Estimate by complexity.',
     href: '/intake/digital-identity',
   },
 ];
 
 const FIT_YES = [
-  'The same work comes back every week, and only one person knows how to do it.',
+  'Work comes back every week, and only one person knows it.',
   'You already pay for AI tools and the work has not moved.',
-  'A pilot or demo impressed everyone, then quietly stopped.',
-  'You will touch the tools yourself, and you want to stop needing outside help.',
+  'A pilot or demo impressed everyone, then stopped.',
+  'You\'ll touch the tools yourself and want to stop needing help.',
 ];
 
 const FIT_NO = [
-  'You have a written software spec and want an external team to build and maintain a product. Hire an engineer or an agency.',
-  'Your only problem is content and ad volume. That is a marketing agency job.',
-  'Nobody on your team will run the system once it is live.',
+  'Written software spec, external team to build and maintain it? Hire an engineer or agency.',
+  'Only problem: content and ad volume. Marketing agency job.',
+  'Nobody will run the system once live.',
 ];
 
 const VETTING = [
   'What is the price, in writing, before anything starts?',
   'What do I own at the end: accounts, code, prompts, configs, runbook?',
-  'What access do you need, and can I revoke it at any moment?',
+  'What access do you need, and can I revoke it anytime?',
   'What does done look like, and what happens if it is not done?',
   'Who does the work: you, or someone I will never meet?',
-  'Which named clients can you show me, and what did they say?',
+  'Which named clients, and what did they say?',
 ];
 
 const FAQS = [
   {
     name: 'How much does an AI consultant cost for a small business?',
     acceptedAnswer: {
-      text: `My Agent Permission Audit is ${AUDIT_PRICE_LABEL} and takes 90 minutes. Audit + First Fix is ${AUDIT_FIRST_FIX_LABEL}. Done-With-You Monthly is ${DONE_WITH_YOU_CORE_LABEL} a month for Core, or ${DONE_WITH_YOU_PLUS_LABEL} for Plus. A fixed-price Agent Department Provisioning build runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Every price is set in writing before any work starts.`,
+      text: `Agent Permission Audit: ${AUDIT_PRICE_LABEL}, 90 minutes. Audit + First Fix: ${AUDIT_FIRST_FIX_LABEL}. Done-With-You Monthly: Core ${DONE_WITH_YOU_CORE_LABEL} a month, Plus ${DONE_WITH_YOU_PLUS_LABEL}. Fixed-price Provisioning build: ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Every price in writing before work starts.`,
     },
   },
   {
     name: 'Do you work with small businesses outside Portugal?',
     acceptedAnswer: {
-      text: 'Yes. I am based in Braga, Portugal and work remotely with owners across the United States, Portugal and elsewhere. Calls are in English.',
+      text: 'Yes. Braga, Portugal; remote with owners in the United States, Portugal and elsewhere. Calls in English.',
     },
   },
   {
     name: 'Do I need to know anything about AI already?',
     acceptedAnswer: {
-      text: 'No. Most owners I work with are new to AI and know their business well. That is the right starting point. We build on live work in plain language, and nobody gets a login and a shrug.',
+      text: 'No. Most owners here are new to AI, know their business. Right starting point. Live work, plain language, nobody gets a login and a shrug.',
     },
   },
   {
     name: 'Do you need access to my accounts?',
     acceptedAnswer: {
-      text: 'The Agent Permission Audit needs no access at all. For a build, only what that build needs: a named account, never a shared password, timed, least-privilege, and revocable by you at any moment. At handover we remove my access and rotate keys together.',
+      text: 'The audit needs no access. For a build, only what it needs: named account, never a shared password, timed, least-privilege, revocable anytime. At handover we remove my access and rotate keys.',
     },
   },
   {
     name: 'How long does a first fix or build take?',
     acceptedAnswer: {
-      text: 'On Audit + First Fix, the top-ranked workflow goes live within 14 days. A fixed-price Agent Department Provisioning build usually ships in one to two weeks once scope is agreed.',
+      text: 'First Fix: top-ranked workflow live within 14 days. Provisioning build: one to two weeks after scope, fixed price.',
     },
   },
   {
     name: 'What if it does not work?',
     acceptedAnswer: {
-      text: 'On the Agent Permission Audit, fewer than three actions worth doing and you do not pay. Every build starts with a fixed scope, a fixed price and exit criteria agreed in writing before money moves.',
+      text: 'Audit: fewer than three actions worth doing, you do not pay. Builds start with fixed scope, fixed price, exit criteria in writing, before money moves.',
     },
   },
   {
     name: 'Do you guarantee results?',
     acceptedAnswer: {
-      text: 'No. Anyone who guarantees rankings, revenue or hours saved is selling certainty they do not own. What I promise is a fixed scope, a fixed price, and named client results reported honestly, including the note that one client result is not a guarantee for yours.',
+      text: 'No. Guaranteed rankings, revenue or hours saved is certainty nobody owns. I promise fixed scope, fixed price, named results reported honestly. One client\'s result guarantees nothing for yours.',
     },
   },
 ];
@@ -210,33 +210,29 @@ export default function AiConsultantForSmallBusinessPage() {
           <p className="font-mono text-xs text-hp-electric mb-2">Quick answer</p>
           <p className="text-ink text-base md:text-lg leading-relaxed">
             I&apos;m Alex Myers, an AI consultant in Braga, Portugal, working remotely with small
-            business owners in the United States, Portugal and worldwide. The Agent Permission
-            Audit costs {AUDIT_PRICE_LABEL}. Builds run {CUSTOM_PROVISIONING_RANGE_LABEL}, fixed
-            before we start. You keep the accounts, the code and the keys.
+            business owners in the United States, Portugal and worldwide. Agent Permission
+            Audit: {AUDIT_PRICE_LABEL}. Builds run {CUSTOM_PROVISIONING_RANGE_LABEL}, fixed
+            before we start. You keep accounts, code, keys.
           </p>
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
           <h2 className="font-heading text-2xl font-medium text-ink">
-            What does an AI consultant for a small business actually do?
+            What does an AI consultant for a small business do?
           </h2>
           <p>
-            An AI consultant for a small business finds the work that costs you time or money every
-            week, decides which of it AI should do, builds the first fix that works, and hands it
-            to your team. The job is judgment and handover, not a tool list.
+            An AI consultant for a small business finds work costing time or money weekly, decides what AI should do, builds the first fix, hands it to your team. The job is judgment and handover, not a tool list.
           </p>
-          <p>For your business, that means five things:</p>
+          <p>Five things:</p>
           <ul className="list-disc pl-5 space-y-2">
-            <li>Map how work actually moves, and where it waits, gets copied or lives in one person&apos;s head.</li>
-            <li>Rank each fix by payback, so the boring leak that pays first gets built first.</li>
+            <li>Map how work moves: where it waits, gets copied, lives in one person&apos;s head.</li>
+            <li>Rank fixes by payback. Boring leak first.</li>
             <li>Cut the steps that should not exist before anything is automated.</li>
-            <li>Build one working system in your accounts, with named permissions and a human checkpoint where a person decides.</li>
+            <li>Build one system in your accounts: named permissions, human checkpoint.</li>
             <li>Train whoever runs it and hand over the code, configs, keys and runbook. Then leave.</li>
           </ul>
           <p>
-            If you already know the exact spec and want external engineers to build a custom
-            product, you want an AI agency or a developer, not me. I wrote the honest comparison,
-            including prices: <Link href="/blog/ai-consultant-vs-ai-agency" className="underline">AI consultant vs AI agency</Link>.
+            Exact spec, external engineers, custom product? You want an AI agency or developer, not me. Honest comparison, prices included: <Link href="/blog/ai-consultant-vs-ai-agency" className="underline">AI consultant vs AI agency</Link>.
           </p>
         </section>
 
@@ -245,8 +241,7 @@ export default function AiConsultantForSmallBusinessPage() {
             How much does an AI consultant for small business cost?
           </h2>
           <p className="text-charcoal leading-relaxed">
-            Published prices, not a number that appears after a sales call. Every figure below is
-            what I charge, in US dollars and euros.
+            Published prices, not a post-sales-call number. US dollars and euros.
           </p>
           <div
             role="region"
@@ -278,14 +273,10 @@ export default function AiConsultantForSmallBusinessPage() {
             </table>
           </div>
           <p className="text-charcoal leading-relaxed">
-            Agencies typically charge {`$3,000–$15,000+`} a month on a retainer, and large
-            consultancies quote for enterprise budgets. Those are market bands, not a quote from
-            any named firm.
+            Agencies charge {`$3,000–$15,000+`} a month; large consultancies quote for enterprise budgets. Market bands, not a quote from a named firm.
           </p>
           <p className="text-charcoal leading-relaxed">
-            Most owners start with the Agent Permission Audit. It costs {AUDIT_PRICE_LABEL}, takes
-            90 minutes, needs no access to your accounts, and ends with three ranked actions or you
-            do not pay.
+            Most start with the audit: {AUDIT_PRICE_LABEL}, 90 minutes, no account access, three ranked actions or you do not pay.
           </p>
         </section>
 
@@ -293,7 +284,7 @@ export default function AiConsultantForSmallBusinessPage() {
           <h2 className="font-heading text-2xl font-medium text-ink">
             Should you hire an AI consultant for your small business?
           </h2>
-          <p>No one needs a consultant to use AI. You need one when the same bottleneck keeps surviving every tool you try.</p>
+          <p>No one needs a consultant to use AI. You need one when a bottleneck survives every tool you try.</p>
           <p className="font-medium text-ink">Hire one if:</p>
           <ul className="list-disc pl-5 space-y-2">
             {FIT_YES.map((item) => <li key={item}>{item}</li>)}
@@ -303,9 +294,8 @@ export default function AiConsultantForSmallBusinessPage() {
             {FIT_NO.map((item) => <li key={item}>{item}</li>)}
           </ul>
           <p>
-            If you only want to get good at AI yourself, buy{' '}
-            <Link href="/ai-mentoring" className="underline">1-on-1 mentoring</Link> instead. It
-            costs less, and it is honest about what it is: coaching, with no build work included.
+            Only want to get good at AI yourself? Buy{' '}
+            <Link href="/ai-mentoring" className="underline">1-on-1 mentoring</Link> . Cheaper, honest: coaching, no build work.
           </p>
         </section>
 
@@ -331,39 +321,39 @@ export default function AiConsultantForSmallBusinessPage() {
               <tbody className="divide-y divide-border text-charcoal">
                 <tr>
                   <td className="p-3 font-medium text-ink">AI consultant (me)</td>
-                  <td className="p-3">Owner-led teams that want one workflow built and the judgment to run it.</td>
-                  <td className="p-3">You handle the small part that needs a person. You own everything afterwards.</td>
+                  <td className="p-3">Owner-led teams: one workflow built, judgment to run it.</td>
+                  <td className="p-3">You handle the part needing a person. You own all of it after.</td>
                   <td className="p-3">From {AUDIT_PRICE_LABEL}</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">AI agency</td>
-                  <td className="p-3">A fixed software spec and an external engineering team.</td>
-                  <td className="p-3">Monthly retainer. The system often lives in their accounts.</td>
+                  <td className="p-3">Fixed software spec, external engineering team.</td>
+                  <td className="p-3">Monthly retainer. System lives in their accounts.</td>
                   <td className="p-3">Typically $3,000–$15,000+ a month</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Large consultancy</td>
-                  <td className="p-3">Enterprise programmes with an IT department behind them.</td>
-                  <td className="p-3">Priced for enterprise budgets. Junior staff often do the work.</td>
+                  <td className="p-3">Enterprise programmes, IT department behind them.</td>
+                  <td className="p-3">Priced for enterprise budgets. Junior staff do the work.</td>
                   <td className="p-3">Enterprise budgets</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Course or prompt pack</td>
-                  <td className="p-3">Learning at your own pace with nobody in your corner.</td>
+                  <td className="p-3">Learning at your pace, nobody in your corner.</td>
                   <td className="p-3">Cheapest. Most people stall without a deadline or a second pair of eyes.</td>
                   <td className="p-3">Course prices vary</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Doing it yourself</td>
                   <td className="p-3">Simple, one-off tasks.</td>
-                  <td className="p-3">Free tools are fine until the job must run the same way every week.</td>
+                  <td className="p-3">Free tools are fine until the job must run weekly, same way.</td>
                   <td className="p-3">Free to start</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-charcoal leading-relaxed">
-            The fuller comparison is here:{' '}
+            Full comparison:{' '}
             <Link href="/blog/ai-consultant-vs-ai-agency" className="underline">AI consultant vs AI agency</Link>.
           </p>
         </section>
@@ -378,11 +368,11 @@ export default function AiConsultantForSmallBusinessPage() {
           </ol>
           <p className="font-medium text-ink">Red flags:</p>
           <ul className="list-disc pl-5 space-y-2">
-            <li>No price until after a discovery call, or a retainer before any diagnosis.</li>
+            <li>No price until after a discovery call, or a retainer before diagnosis.</li>
             <li>A shared login instead of a named account.</li>
             <li>&ldquo;AI transformation&rdquo; decks with no first workflow named.</li>
             <li>Guarantees on rankings, revenue or hours saved.</li>
-            <li>Nobody named as the person who will actually do the work.</li>
+            <li>Nobody named as the person who will do the work.</li>
           </ul>
           <p>
             I answer all six on <Link href="/how-i-work" className="underline">how I work</Link> and
@@ -393,15 +383,12 @@ export default function AiConsultantForSmallBusinessPage() {
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
           <h2 className="font-heading text-2xl font-medium text-ink">What do you build first?</h2>
           <p>
-            Usually one of four things: reply to enquiries while they are still warm, sort intake
-            and inbox before it eats the morning, answer questions from your own documents with
-            the source shown, or clean the data those three depend on.
+            One of four: reply to enquiries while warm, sort intake and inbox before it eats the morning, answer from your documents with source shown, or clean the data those three depend on.
           </p>
           <p>
-            The fixed-price menu with plain ranges is on{' '}
+            Fixed-price menu, plain ranges:{' '}
             <Link href="/services#expansion-menu" className="underline">the expansion menu</Link>.
-            If the honest answer is that AI should not touch a workflow yet, that goes in the
-            report too.
+            If AI shouldn&apos;t touch a workflow yet, the report says so.
           </p>
         </section>
 
@@ -409,8 +396,7 @@ export default function AiConsultantForSmallBusinessPage() {
           <h2 className="font-heading text-2xl font-medium text-ink">Can you train my team instead?</h2>
           <p>
             Yes. 1-on-1 mentoring is {MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack, or{' '}
-            {SINGLE_SESSION_LABEL} for a single session, on the live work already on your desk.
-            For leadership teams, I run executive roundtables and hands-on workshops.
+            {SINGLE_SESSION_LABEL} single, on live work. Leadership teams: executive roundtables, hands-on workshops.
           </p>
           <p>
             Read <Link href="/speaking" className="underline">speaking and workshops</Link> or{' '}
@@ -450,8 +436,7 @@ export default function AiConsultantForSmallBusinessPage() {
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
           <h2 className="font-heading text-2xl font-medium text-ink">Where should I start?</h2>
           <p>
-            Book a free 15-minute call. I look at where AI fits in your work and say plainly if I
-            am not the right help.
+            Book a free 15-minute call. I&apos;ll say plainly if I&apos;m not the right help.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button asChild>
