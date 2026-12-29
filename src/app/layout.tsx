@@ -20,14 +20,14 @@ const siteUrl = "https://thearmchairfuturist.com";
 
 const title = "AI Consultant for Small Business | The Armchair Futurist";
 const description =
-  "AI coaching and implementation for small business owners and teams: agent workflows you own, with control of your accounts and data.";
+  "AI coaching and implementation for small business owners and teams: agent workflows you own. Your accounts, your data.";
 
 // The link preview leads with the hero, not the SEO title: a card that repeats
 // the H1 reads as one idea, where a tagline under a different headline reads as
 // two. The document title stays keyword-led for search.
 const ogTitle = "Your Last AI Consultant.";
 const ogDescription =
-  "One-to-one AI coaching on your real work. You leave running systems you built yourself.";
+  "One-to-one AI coaching on live work. Leave running systems you built.";
 const ogImage = {
   url: "/og-card.png",
   width: 1200,
