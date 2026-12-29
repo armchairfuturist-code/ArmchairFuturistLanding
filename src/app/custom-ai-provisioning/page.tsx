@@ -35,49 +35,49 @@ const FAQS = [
   {
     name: 'Can you install AI agents for my business?',
     acceptedAnswer: {
-      text: 'Yes. Installing is easy. Deciding what the agent owns, where humans checkpoint it, and whether it returns time worth having is the work. Agent Department Provisioning covers that: named permissions, a verifier, and evals that prove it works. Custom skills and process redesign go in where they earn their place.',
+      text: 'Yes. Installing is easy. Deciding what it owns, where humans checkpoint it, and whether it returns time is the work. Provisioning covers that: named permissions, verifier, evals. Custom skills and process redesign where they earn their place.',
     },
   },
   {
     name: 'What does Agent Department Provisioning cost?',
     acceptedAnswer: {
-      text: `Agent Department Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} depending on scope. Scope and final price are set in a 30-minute fit call before any build starts, so the number you approve is the number you pay. Audit First Fix credit applies to build deposits within 30 days.`,
+      text: `Provisioning runs ${CUSTOM_PROVISIONING_RANGE_LABEL} by scope. Scope and price set in a 30-minute fit call, before building: the number you approve is the number you pay. First Fix credit applies to deposits within 30 days.`,
     },
   },
   {
     name: 'What do I own afterwards?',
     acceptedAnswer: {
-      text: 'Everything. Code, data, configs, infrastructure, on an open-standard stack with no lock-in. Handoff includes training, so your team runs and changes it without me.',
+      text: 'Everything. Code, data, configs, infrastructure. Open-standard stack, no lock-in. Training at handoff: your team runs and changes it without me.',
     },
   },
   {
     name: 'How long does a build take?',
     acceptedAnswer: {
-      text: 'Most builds ship in 1–2 weeks once scope is agreed. Larger systems split into the build groups on the services hub: data foundation, revenue operations, visibility, and frontline help.',
+      text: 'Most builds ship in 1–2 weeks after scope. Larger systems split by build group: data foundation, revenue operations, visibility, and frontline help.',
     },
   },
   {
     name: 'Do I have to give you the keys to my business?',
     acceptedAnswer: {
-      text: 'For a build, yes, temporarily, and only what the build needs. You invite a named account, never share a password, and you can revoke access anytime without breaking the system. At handover we remove my access and rotate keys together, on a checklist you keep. The audit and mentoring need no access.',
+      text: 'For a build, yes: temporary, only what the build needs. Named account, never a shared password, revocable anytime without breaking the system. At handover we remove my access and rotate keys, on a checklist you keep. Audit and mentoring need no access.',
     },
   },
   {
     name: 'Will I be locked in, or dependent on you afterwards?',
     acceptedAnswer: {
-      text: 'No. That\'s the failure mode this practice is built against. Open-standard stack, your repo, your configs, your keys, a runbook your team keeps, training at handoff. Maria, a client in Braga, put it plainly: "taught us to run the tools ourselves. He is helping us not to depend on him in the future." Need me monthly after that? You renew by choice.',
+      text: 'No. That failure mode is what this practice prevents. Open-standard stack, your repo, configs, keys, runbook, training at handoff. Maria, a client in Braga, put it plainly: "taught us to run the tools ourselves. He is helping us not to depend on him in the future." Need me monthly after? Renew by choice.',
     },
   },
   {
     name: 'Where does my business data go when AI touches it?',
     acceptedAnswer: {
-      text: 'Only where you approve, tool by tool, before anything connects. The runbook names each system, what data it sees, and why. I retain none of it after handover, and nothing connects to a model or service you haven\'t agreed to. If a tool can\'t explain where your data goes, it doesn\'t go in.',
+      text: 'Only where you approve, tool by tool, before anything connects. The runbook names each system, what data it sees, why. I retain none after handover. Nothing connects to a model or service you haven\'t approved. If a tool can\'t explain where your data goes, it doesn\'t go in.',
     },
   },
   {
     name: 'What if this breaks a process that currently works?',
     acceptedAnswer: {
-      text: 'Then we don\'t start there. We map how the work actually moves, cut steps that shouldn\'t exist, and automate only what survives, alongside the old way until the new way proves itself live. AI on a broken process just gives you a faster broken process, with a subscription attached. We fix the workflow first, or leave it alone and say why.',
+      text: 'Then we don\'t start there. We map how work moves, cut steps that shouldn\'t exist, automate only what survives, alongside the old way until the new way proves itself live. AI on a broken process gives a faster broken process, subscription attached. Fix the workflow first, or leave it and say why.',
     },
   },
   {
@@ -89,23 +89,23 @@ const FAQS = [
   {
     name: 'Freelancer or agency for a bespoke agent, which is safer?',
     acceptedAnswer: {
-      text: 'Check the handover, not the label. Named least-privilege access, revocable keys, your repo, your configs, a runbook your team can follow. If they can\'t explain handover, they\'re selling dependency.',
+      text: 'Check the handover, not the label. Named least-privilege access, revocable keys, your repo, your configs, a runbook your team keeps. If they can\'t explain handover, they\'re selling dependency.',
     },
   },
   {
     name: 'How do I know costs will not spiral? Where is the exit?',
     acceptedAnswer: {
-      text: 'Scope and final price lock before any build starts. The number you approve is the number you pay. We agree exit criteria up front too: what ships, what you own, what gets revoked at handover. Not a fit? The free 15-minute call says so before money moves.',
+      text: 'Scope and price lock before building. The number you approve is the number you pay. Exit criteria up front: what ships, what you own, what gets revoked at handover. Not a fit? The free 15-minute call says so before money moves.',
     },
   },
 ] as const;
 
 const INCLUDED = [
-  'Custom workflows built around your actual work',
-  'Agent installation (OpenClaw, Hermes), each agent with a named owner',
+  'Custom workflows built around your work',
+  'Agent installation (OpenClaw, Hermes), each with a named owner',
   'Your systems and infrastructure. No lock-in',
   'Calendar, email, and tool integrations',
-  'Handoff training, plus a runbook your team keeps',
+  'Handoff training and runbook',
 ];
 
 export default function CustomAiProvisioningPage() {
@@ -144,7 +144,7 @@ export default function CustomAiProvisioningPage() {
             approves before anything sends.
           </li>
           <li>
-            Knowledge system: repeat customer questions answered from your own documents,
+            Knowledge system: repeat customer questions answered from your documents,
             source shown.
           </li>
           <li>
@@ -159,7 +159,7 @@ export default function CustomAiProvisioningPage() {
 
         <h2 className="font-display text-2xl font-medium text-ink mb-4">How it runs</h2>
         <p className="text-charcoal font-sans leading-relaxed mb-8">
-          30-minute fit call. We set scope and price, then build in 1–2 weeks. Most builds
+          30-minute fit call. Scope and price set, then build in 1–2 weeks. Most builds
           start on the{' '}
           <Link href="/services/data-foundation" className="underline">
             data foundation
@@ -176,7 +176,7 @@ export default function CustomAiProvisioningPage() {
           <Link href="/services" className="underline">
             services hub
           </Link>
-          . Rather build the skill yourself? Start with{' '}
+          . Build the skill yourself? Start with{' '}
           <Link href="/ai-mentoring" className="underline">
             1-on-1 AI mentoring
           </Link>{' '}
@@ -187,11 +187,11 @@ export default function CustomAiProvisioningPage() {
           <Link href="/done-with-you" className="underline">
             Done-With-You, Monthly
           </Link>
-          . And here&apos;s why installation alone isn&apos;t the work:{' '}
+          . Why installation alone isn&apos;t the work:{' '}
           <Link href="/concepts/the-install-trap" className="underline">
             The Install Trap
           </Link>
-          . For the guardrails behind it, see{' '}
+          . Guardrails:{' '}
           <Link href="/how-i-work" className="underline">
             how I work
           </Link>
@@ -203,16 +203,13 @@ export default function CustomAiProvisioningPage() {
           Temporary keys, permanent ownership
         </h2>
         <p className="text-charcoal font-sans leading-relaxed mb-4">
-          You lend me keys for the build. Only the systems it touches, through a named
-          account, never a shared password.
+          You lend keys for the build: only systems it touches, named account, never a shared password.
         </p>
         <p className="text-charcoal font-sans leading-relaxed mb-4">
-          Access starts with the build and ends at handover. You can revoke it anytime,
-          without asking me and without breaking anything I built.
+          Access starts with the build, ends at handover. Revoke anytime, without asking, without breaking anything.
         </p>
         <p className="text-charcoal font-sans leading-relaxed mb-4">
-          At handover we remove my access, rotate keys, and transfer accounts together. I
-          keep no copy of your data. You keep the repo, configs, keys, runbook, and a team
+          At handover we remove my access, rotate keys, transfer accounts. I keep none of your data. You keep the repo, configs, keys, runbook, and a team
           trained to run it.
         </p>
 
