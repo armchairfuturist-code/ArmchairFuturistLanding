@@ -9,12 +9,12 @@ const ESTIMATE_HREF = buildWhatsAppHref(
 export const metadata: Metadata = {
   title: 'Landing Page + Visibility Package | The Armchair Futurist',
   description:
-    `A landing page and visibility layer built so buyers and AI assistants find and cite you. ${DIGITAL_IDENTITY_LABEL} by complexity. Estimate via WhatsApp.`,
+    `Landing page and visibility layer so buyers and AI assistants find and cite you. ${DIGITAL_IDENTITY_LABEL} by complexity. Estimate via WhatsApp.`,
   alternates: { canonical: '/intake/digital-identity' },
   openGraph: {
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I make your booking and intake work for the agents your customers use, and I build the visibility layer search engines and AI assistants cite from.',
+      'Booking and intake that work for your customers' agents, plus the visibility layer search engines and AI assistants cite.',
     url: '/intake/digital-identity',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -25,36 +25,36 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Landing Page + Visibility Package | The Armchair Futurist',
     description:
-      'I make your booking and intake work for the agents your customers use, and I build the visibility layer search engines and AI assistants cite from.',
+      'Booking and intake that work for your customers' agents, plus the visibility layer search engines and AI assistants cite.',
     images: ['/og-card.png'],
   },
 };
 
 const CHECKS = [
-  'First-screen promise-match. Does the page say what the searcher came for, right away?',
+  'First-screen promise-match. Does the page say what the searcher came for?',
   'Answer-first copy, so buyer questions get answered in the opening lines.',
-  'Citability versus surfacing. Being quotable and being recommended turn out to be different jobs, and I check both.',
+  'Citability versus surfacing. Quotable and recommended are different jobs. I check both.',
   'Crawler taxonomy: search bots get one treatment, user-triggered fetch another, training bots a third.',
-  'Entity consistency. Same name and one-line description everywhere, with sameAs links tying it together.',
-  'Raw-HTML readability, because the answer has to ship in the page itself. If it only appears after scripts run, plenty of agents never see it.',
-  'Agent-operability: can an agent finish your booking or intake on its own, without a human rescuing it halfway?',
+  'Entity consistency. Same name, one-line description everywhere, sameAs links.',
+  'Raw-HTML readability: the answer ships in the page. Script-only answers, plenty of agents never see.',
+  'Agent-operability: can an agent finish your booking or intake without a human rescuing it halfway?',
 ];
 
 const TIERS = [
   {
     label: 'Scope 1 · Core page',
     scope:
-      'One landing page for one offer, using the brand and proof you already have. I check promise-match and answer-first copy, then entity, schema, crawler, and raw-HTML basics, and set a measurement baseline.',
+      'One landing page, one offer, brand and proof you have. Checks: promise-match, answer-first copy, entity, schema, crawler, raw-HTML basics. Measurement baseline set.',
   },
   {
     label: 'Scope 2 · Positioning + queries',
     scope:
-      'Everything above, and we sort out positioning before I write anything. You also get a buyer-query map, a registry of your proof and claims, and internal links pointing at the pages that make you money.',
+      'All above, plus positioning sorted before writing. Buyer-query map, proof-and-claims registry, internal links to the pages that make money.',
   },
   {
     label: 'Scope 3 · Multilingual + cycle',
     scope:
-      'Everything above, plus a multilingual or properly local setup if you need one. I set a drift baseline and schedule the first 28-day search cycle before I hand it over.',
+      'All above, plus multilingual or local setup if needed. Drift baseline and first 28-day search cycle scheduled before handover.',
   },
 ];
 
@@ -70,11 +70,7 @@ export default function VisibilityPackagePage() {
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
           Your booking, intake, and docs should work when a customer&apos;s
-          agent comes to transact. Right now most sites only work when a human
-          clicks through them. I build the page so both can use it, and I add
-          the visibility layer search engines and AI assistants rely on when
-          they decide who to cite.
-          Message me on WhatsApp for an estimate.
+          agent comes to transact. Most sites work only when a human clicks through. I build the page so both can use it, plus the visibility layer search engines and AI assistants use to decide citations.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
           <span className="font-bold text-ink">{DIGITAL_IDENTITY_LABEL}</span> by
@@ -84,11 +80,7 @@ export default function VisibilityPackagePage() {
 
         <h2 className="font-heading text-2xl text-ink mb-4">Agents are becoming the buyer</h2>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
-          Buyers already ask an assistant who to hire. Soon that assistant
-          books the call itself and fills in your intake form while it&apos;s
-          at it. If an agent can&apos;t crawl your site or complete a
-          transaction there, you simply don&apos;t come up. Here&apos;s what I
-          check:
+          Buyers ask an assistant who to hire. Soon it books the call and fills in your intake form. If an agent can&apos;t crawl your site or transact there, you don&apos;t come up. What I check:
         </p>
         <ul className="space-y-3 mb-10">
           {CHECKS.map((check) => (
@@ -111,8 +103,7 @@ export default function VisibilityPackagePage() {
         <h2 className="font-heading text-2xl text-ink mb-4">Get an estimate</h2>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
           Message me on WhatsApp and tell me what you sell and who buys it.
-          Bring whatever proof you have, too. I can&apos;t quote honestly
-          without seeing it, and if you actually need the audit first,
+          Bring whatever proof you have. I can&apos;t quote honestly without seeing it, and if you need the audit first,
           I&apos;ll tell you.
         </p>
         <a
@@ -123,12 +114,11 @@ export default function VisibilityPackagePage() {
         </a>
 
         <p className="text-sm text-charcoal font-sans mt-10">
-          Want the whole business ranked first?{' '}
+          Want the business ranked first?{' '}
           <a href="/audit" className="text-hp-electric underline underline-offset-4">
             Take the Agent Permission Audit
           </a>
-          . Want to learn the full SEO/GEO system yourself? I teach it inside
-          10-session-or-more packs, working on your real site.
+          . Want the SEO/GEO system yourself? I teach it inside 10-session-or-more packs, on your site.
         </p>
       </div>
     </main>
