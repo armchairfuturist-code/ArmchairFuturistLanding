@@ -32,7 +32,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
       <BlurFade inView delay={0.1}>
         <div className="text-center mb-8">
           <span className="inline-flex items-center px-3 py-1 rounded-hp-lg bg-hp-electric/10 border border-hp-electric/20 text-hp-electric text-xs font-mono mb-4">
-            Your AI Readiness Profile
+            AI Readiness Profile
           </span>
           <h1
             /* Reached by a client-side route change from the email gate, so
@@ -81,8 +81,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           {/* text-lc-ink/90, not /80: at 80% white on HP electric the copy
               measures 4.37:1, just under the 4.5:1 floor for body text. */}
           <p className="text-sm md:text-base text-lc-ink/90 font-sans leading-relaxed mb-6 max-w-xl">
-            Based on your profile, here is what I recommend. Most clients book a
-            15-minute call to turn this diagnosis into a concrete next move.
+            Most clients book a 15-minute call to turn this into a next move.
           </p>
 
           <div className="flex flex-col xl:flex-row gap-3">
@@ -167,7 +166,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
             )}
 
           <p className="mt-4 text-sm text-lc-ink/90 font-sans">
-            15 minutes. No pitch. Just clarity on your next step.
+            15 minutes. No pitch. Clarity on your next step.
           </p>
         </div>
       </BlurFade>
@@ -190,10 +189,9 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                 The AI Roadmap Audit
               </h2>
               <p className="text-base text-charcoal font-sans leading-relaxed mb-4">
-                This profile tells you where you stand. The Audit maps what to
-                do about it: a 90-minute deep-dive on your actual workflows,
-                scored against current-generation agents and tooling, ranked by
-                time saved and revenue impact. Written report and video
+                This profile shows where you stand. The Audit maps what to do:
+                90 minutes on your workflows, scored against current agents
+                and tools, ranked by time saved and revenue. Report and video
                 walkthrough, yours to keep. Implement it yourself, or with me.
               </p>
               <p className="text-sm text-charcoal font-sans mb-6">
@@ -249,7 +247,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           className="inline-flex items-center gap-2 text-sm text-charcoal hover:text-ink transition-colors"
         >
           <RotateCcw className="h-3 w-3" />
-          Retake the assessment
+          Retake
         </Link>
       </motion.div>
     </div>
