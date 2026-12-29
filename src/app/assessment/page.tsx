@@ -37,16 +37,13 @@ export default function AssessmentPage() {
 
           <BlurFade inView delay={0.3}>
             <p className="text-lg text-foreground/70 font-sans leading-relaxed mb-4 max-w-xl mx-auto">
-              Ten questions, about 3 minutes. You&apos;ll get a diagnosis of
-              where you stand, plus what I&apos;d do next if I were you.
+              Ten questions, about 3 minutes. Diagnosis of where you stand, plus what I&apos;d do next.
             </p>
           </BlurFade>
 
           <BlurFade inView delay={0.35}>
             <p className="text-base text-charcoal font-sans mb-8 max-w-lg mx-auto">
-              There are no trick questions, and the scoring isn&apos;t rigged to
-              sell you something. It reads your clarity and readiness, weighs
-              what waiting is costing you, and recommends a next step that fits.
+              No trick questions. Scoring isn&apos;t rigged to sell you something. It reads clarity and readiness, weighs the cost of waiting, recommends a next step.
             </p>
           </BlurFade>
 
@@ -70,23 +67,14 @@ export default function AssessmentPage() {
           <BlurFade inView delay={0.65}>
             <div className="mt-12 max-w-xl mx-auto text-left text-sm text-charcoal leading-relaxed space-y-3">
               <p>
-                It scores clarity first: can you say, in plain words, what AI
-                should change in your work? Then readiness, which is about the
-                people and data around you and whether they can carry that
-                change. Urgency comes last, and it&apos;s simply what another
-                month of delay costs.
+                Clarity first: can you say, plainly, what AI should change in your work? Then readiness: can the people and data around you carry it? Urgency last: what another month of delay costs.
               </p>
               <p>
                 Most people are overconfident on one of those and blind on
-                another. That mismatch is usually why a tool purchase stalls six
-                weeks after the invoice arrives. So the questions keep the axes
-                separate instead of blending them into one flattering number.
+                another. That mismatch is why tool purchases stall six weeks after the invoice. Questions keep axes separate, not one flattering number.
               </p>
               <p>
-                At the end you get one of four profiles. It names your weak
-                axis in plain words and sizes the next step to it. You can read
-                all four profiles before you start, if you&apos;d rather know
-                where you might land.
+                You end with one of four profiles: weak axis named plainly, next step sized to it.
               </p>
             </div>
           </BlurFade>
