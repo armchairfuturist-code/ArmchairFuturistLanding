@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'AI Readiness Assessment | The Armchair Futurist',
   description:
-    'Take the free 10-question AI readiness assessment. Get a personalized diagnosis of your clarity, readiness, and urgency, plus a matching next step.',
+    'Free 10-question AI readiness assessment: clarity, readiness, urgency, and a next step.',
   alternates: {
     canonical: '/assessment',
   },
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     images: ['/og-card.png'],
     title: 'AI Readiness Assessment',
     description:
-      'How ready are you for AI? 10 honest questions. 3 minutes. A personalized diagnosis and action plan from Alex Myers.',
+      'How ready are you for AI? 10 honest questions. 3 minutes. Diagnosis and next step from Alex Myers.',
     url: '/assessment',
     siteName: 'The Armchair Futurist',
   },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AI Readiness Assessment',
     description:
-      'How ready are you for AI? 10 honest questions. 3 minutes. A personalized diagnosis and action plan from Alex Myers.',
+      'How ready are you for AI? 10 honest questions. 3 minutes. Diagnosis and next step from Alex Myers.',
   },
 };
 
