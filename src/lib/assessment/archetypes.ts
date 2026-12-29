@@ -30,9 +30,9 @@ export const archetypes: Archetype[] = [
     name: 'The Stalled Executive',
     headline: 'You know AI matters. Your organization doesn\'t move.',
     diagnosis: [
-      'You see the wave coming. You\'ve probably been talking about it for a year or more. But every time you push for action, the same thing happens: committees form, pilots launch, reports get written, and nothing changes. The organization treats AI adoption like a risk to manage instead of a direction to commit to.',
-      'The obstacle is organizational inertia disguised as due diligence. The pilots do not fail because the tools are wrong. They fail because nobody has the authority or the framework to say "this is how we work now" and follow through.',
-      'You need someone who speaks both languages, organizational design and AI logic, and a working session that ends with decisions rather than another strategy deck.',
+      'You see the wave. You have talked about it for a year. Push for action and committees form, pilots launch, reports get written. Nothing changes. Your organization treats AI as a risk to manage, not a direction to commit to.',
+      'The obstacle is inertia dressed as due diligence. Pilots fail not on tools but on authority: nobody can say "this is how we work now" and make it stick.',
+      'You need both languages, organizational design and AI logic, and a session that ends in decisions, not another deck.',
     ],
     primaryCta: {
       label: 'Book Free Strategy Call',
@@ -46,29 +46,29 @@ export const archetypes: Archetype[] = [
     faq: [
       {
         question: 'What does it mean if my AI readiness score shows "Stalled Executive"?',
-        answer: 'It means you have high urgency and awareness about AI but your organization lacks the clarity and readiness to execute. The bottleneck is organizational, not technical. You understand the stakes but can\'t get your teams to move past pilot programs and committee meetings.',
+        answer: 'High urgency, low organizational readiness. The bottleneck is organizational, not technical. You see the stakes. Your teams stall at pilots and committees.',
       },
       {
         question: 'How can a stalled executive improve their AI strategy?',
-        answer: 'Focus on organizational design before tool selection. The problem is usually authority gaps, unclear ownership, and pilot fatigue. A strategy call with Alex Myers can identify the specific blockers in your org and create a framework for committed action rather than perpetual exploration.',
+        answer: 'Organizational design before tools. The usual problems: authority gaps, unclear ownership, pilot fatigue. A strategy call with Alex Myers names your blockers and frames committed action over endless exploration.',
       },
       {
         question: 'What services help executives whose AI initiatives keep stalling?',
-        answer: 'The AI Self-Sufficiency Program is an 8-week build sprint designed for exactly this situation, you ship a launched AI-powered service or brand by week 8. For a faster start, a strategy call can diagnose the specific blockers and create an action plan in a single session.',
+        answer: 'The AI Self-Sufficiency Program: an 8-week build sprint. Ship a launched AI service or brand by week 8. Faster start: a strategy call diagnoses blockers and sets an action plan in one session.',
       },
 
     ],
     metaTitle: 'AI Readiness: The Stalled Executive',
-    metaDescription: 'High urgency, low organizational readiness. Alex Myers helps executives break through AI adoption paralysis with a human-first strategy.',
+    metaDescription: 'High urgency, low readiness. Alex Myers helps executives break AI adoption paralysis, human-first.',
   },
   {
     slug: 'curious-professional',
     name: 'The Curious Professional',
-    headline: 'You\'re interested but you haven\'t committed to a direction yet.',
+    headline: 'Interested. Not yet committed.',
     diagnosis: [
-      'You\'re reading the newsletters, watching the demos, maybe trying a tool here and there. You know AI is important but you haven\'t found a framework that connects the dots between "interesting technology" and "what I actually do with my career."',
-      'The overwhelm you feel comes from consuming without a filter. Every week there\'s a new model, a new app, a new prediction about which jobs disappear next. Without a mental model for sorting signal from noise, all of it feels equally urgent and equally confusing.',
-      'You don\'t need more information. You need a thinking partner who can help you build your own filter, so you stop reacting to the news cycle and start making deliberate choices about where AI fits in your work.',
+      'Newsletters, demos, a tool here and there. AI matters, but nothing connects "interesting technology" to your actual work.',
+      'Overwhelm is consumption without a filter. New model, new app, new job-loss prediction, weekly. Without a mental model for signal vs noise, all of it feels urgent. All of it confuses.',
+      'You need no more information. You need a filter of your own: stop reacting to the news cycle, start choosing where AI fits.',
     ],
     primaryCta: {
       label: 'Start with AI Guidance',
@@ -82,11 +82,11 @@ export const archetypes: Archetype[] = [
     faq: [
       {
         question: 'What does it mean if my AI readiness score shows "Curious Professional"?',
-        answer: 'It means you\'re actively interested in AI but haven\'t committed to a specific direction. You\'re consuming information without a framework for filtering it. This is the most common profile and the easiest to address with the right guidance.',
+        answer: 'Interested, uncommitted, consuming without a filter. The most common profile. The easiest to fix with guidance.',
       },
       {
         question: 'How can a curious professional build AI readiness?',
-        answer: 'Stop trying to track every tool and start building a mental model for judging which ones matter to your work. AI Guidance with Alex Myers gives you a structured way to move from overwhelmed consumer to someone who can decide.',
+        answer: 'Stop tracking every tool. Build a mental model for which ones matter. AI Guidance with Alex Myers moves you from overwhelmed consumer to decider.',
       },
       {
         question: 'What services help professionals who feel overwhelmed by AI?',
@@ -94,16 +94,16 @@ export const archetypes: Archetype[] = [
       },
     ],
     metaTitle: 'AI Readiness: The Curious Professional',
-    metaDescription: 'Curiosity without direction. Alex Myers helps professionals build a personal framework for making sense of AI, with clarity and confidence.',
+    metaDescription: 'Curiosity without direction. Alex Myers helps professionals build a framework for AI.',
   },
   {
     slug: 'ready-builder',
     name: 'The Ready Builder',
     headline: 'You know what you need. You need someone to build it.',
     diagnosis: [
-      'You\'ve done the thinking. You have a vision for how AI fits into your work or your business. What\'s missing is execution capacity: someone who can take your vision and turn it into a specific, working deliverable.',
-      'Maybe it\'s a professional identity that matches where you\'re headed. Maybe it\'s a custom AI workflow that automates the parts of your job that don\'t need you. Either way, you\'re past the exploration phase. You know what you want; you need the right partner to build it.',
-      'The good news: you\'re the easiest person to help, because you\'ve already done the hard part. You\'ve made the decision. Now it\'s about execution.',
+      'You have done the thinking. You know where AI fits. What is missing is execution: vision into a working deliverable.',
+      'A professional identity that matches your direction. A workflow that automates what does not need you. Either way, exploration is over. You know what you want. You need a builder.',
+      'You are the easiest to help. The hard part, the decision, is done. Now execution.',
     ],
     primaryCta: {
       label: `Landing Page + Visibility (${DIGITAL_IDENTITY_LABEL})`,
@@ -116,7 +116,7 @@ export const archetypes: Archetype[] = [
     faq: [
       {
         question: 'What does it mean if my AI readiness score shows "Ready Builder"?',
-        answer: 'It means you have high clarity and readiness. You understand what you need and you\'re prepared to invest in getting it built. You don\'t need more strategy; you need execution.',
+        answer: 'High clarity, high readiness. You know what you need and will invest to build it. Not more strategy. Execution.',
       },
       {
         question: 'How can a ready builder take the next step with AI?',
@@ -128,16 +128,16 @@ export const archetypes: Archetype[] = [
       },
     ],
     metaTitle: 'AI Readiness: The Ready Builder',
-    metaDescription: 'Your AI readiness assessment shows high clarity and readiness. Alex Myers helps builders execute with landing pages that get found and custom AI solutions.',
+    metaDescription: 'High clarity, high readiness. Alex Myers helps builders ship: landing pages that get found, custom AI builds.',
   },
   {
     slug: 'overwhelmed-leader',
     name: 'The Overwhelmed Leader',
     headline: 'You see it clearly. Your organization is frozen.',
     diagnosis: [
-      'This is the hardest place to be. You\'re not confused about AI; you understand what needs to happen. But your organization cannot absorb the change. Every initiative gets watered down by consensus. Every timeline gets stretched by "stakeholder alignment." The gap between your clarity and your organization\'s readiness is exhausting.',
-      'The bottleneck isn\'t technical and it isn\'t strategic. It\'s cultural. The organization is optimized for stability, and AI adoption requires instability. You can\'t solve this with a better tool selection process or a more compelling business case. You need to change how the organization relates to change itself.',
-      'This is transformation work, not tool selection. It requires someone who understands group dynamics, organizational inertia, and how to create the conditions where committed action becomes possible.',
+      'The hardest place. You understand AI and what must happen. Your organization cannot absorb it. Consensus waters down every initiative. "Stakeholder alignment" stretches every timeline. The gap exhausts.',
+      'Not technical. Not strategic. Cultural. The organization is built for stability; AI adoption needs instability. Better tools and better business cases will not fix it. Change how the organization meets change.',
+      'Transformation work, not tool selection. Group dynamics, inertia, and the conditions where committed action happens.',
     ],
     primaryCta: {
       label: 'Book Free Strategy Call',
@@ -154,20 +154,20 @@ export const archetypes: Archetype[] = [
 
       {
         question: 'What does it mean if my AI readiness score shows "Overwhelmed Leader"?',
-        answer: 'It means you have high clarity and urgency but low organizational readiness. You understand AI\'s importance and you see what needs to happen, but your organization resists change. The problem is cultural, not technical.',
+        answer: 'High clarity and urgency, low organizational readiness. You see what must happen; the organization resists. Cultural, not technical.',
       },
       {
         question: 'How can an overwhelmed leader unfreeze their organization for AI?',
-        answer: 'Stop trying to convince and start creating conditions for change. The Psychology-Led Adoption Strategy profiles your organization, identifies the cultural and structural barriers, and surfaces the Results Thinkers who can pull peers into action.',
+        answer: 'Stop convincing. Create conditions. Psychology-Led Adoption profiles the organization, names cultural and structural barriers, and surfaces Results Thinkers who pull peers along.',
       },
 
       {
         question: 'What services help leaders dealing with organizational AI resistance?',
-        answer: 'A strategy call is the fastest way to diagnose your specific situation. For sustained transformation, the AI Self-Sufficiency Program is an 8-week build sprint for organizations stuck between AI awareness and AI action. You finish with a launched AI-powered offering, not just notes from sessions.',
+        answer: 'A strategy call diagnoses fastest. For sustained change, the AI Self-Sufficiency Program: 8-week build sprint, awareness to action. You finish with a launched AI offering, not session notes.',
       },
     ],
     metaTitle: 'AI Readiness: The Overwhelmed Leader',
-    metaDescription: 'Your AI readiness assessment shows high clarity but frozen organizational readiness. Alex Myers helps leaders break through cultural resistance to AI adoption.',
+    metaDescription: 'High clarity, frozen organization. Alex Myers helps leaders break cultural resistance to AI.',
   },
 ];
 
