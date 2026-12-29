@@ -3,7 +3,7 @@ import Link from 'next/link';
 import writing from '@/content/writing-index.json';
 
 const title = 'Writing by Alex Myers | The Armchair Futurist';
-const description = 'Essays, AI digests, and field notes by Alex Myers. Browse by publication date, read archived copies, or follow a link to the original.';
+const description = 'Essays, AI digests, field notes by Alex Myers. Archived copies and originals, by date.';
 
 export const metadata: Metadata = {
   title,
@@ -33,24 +33,24 @@ export default function BlogPage() {
             Essays, dispatches, and notes on what changes when people put technology to work.
           </p>
           <p className="text-charcoal leading-relaxed">
-            For a practical guide, start with <Link className={linkClass} href="/blog/ai-consultant-vs-ai-agency">AI Consultant vs AI Agency</Link>.
-            {' '}Explore the <Link className={linkClass} href="/research">research</Link>,
-            {' '}<Link className={linkClass} href="/concepts">concepts</Link>, and <Link className={linkClass} href="/case-studies">case studies</Link> behind the writing.
+            Practical guide first: <Link className={linkClass} href="/blog/ai-consultant-vs-ai-agency">AI Consultant vs AI Agency</Link>.
+            {' '}Behind the writing: the <Link className={linkClass} href="/research">research</Link>,
+            {' '}<Link className={linkClass} href="/concepts">concepts</Link>, and <Link className={linkClass} href="/case-studies">case studies</Link>.
           </p>
         </header>
         <section className="mt-10" aria-labelledby="projects-heading">
           <h2 id="projects-heading" className="font-heading text-2xl font-medium">Selected public projects</h2>
           <ul className="mt-3 space-y-2 text-charcoal">
-            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/novel-writer-harness">StoryForge</a>: a novel-writing system that starts with a single premise.</li>
+            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/novel-writer-harness">StoryForge</a>: a novel-writing system that starts with one premise.</li>
             <li><a className={linkClass} href="https://github.com/armchairfuturist-code/github-fingerprint">GitHub Fingerprint</a>: a skill profile built from public contributions.</li>
-            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/Investment-Research-System">Atlas</a>: investment research that compares competing views of a market.</li>
+            <li><a className={linkClass} href="https://github.com/armchairfuturist-code/Investment-Research-System">Atlas</a>: investment research comparing competing market views.</li>
             <li><a className={linkClass} href="https://github.com/armchairfuturist-code/Market-Immune-System">Market Immune System</a>: a dashboard for signals of financial stress.</li>
           </ul>
         </section>
         <section className="mt-12" aria-labelledby="archive-heading">
           <h2 id="archive-heading" className="font-heading text-3xl font-medium">Browse the archive</h2>
           <p className="mt-3 max-w-xl text-charcoal leading-relaxed">
-            Open a month to see its entries. “Read here” opens a local copy. “Original only” opens the publisher’s page and may require a subscription.
+            Open a month. “Read here”: local copy. “Original only”: publisher’s page, may need a subscription.
           </p>
           {earliest && (
             <p className="mt-3 text-charcoal">Earliest listed: <a className={linkClass} href={earliest.href}>{earliest.title}</a> ({earliest.date.slice(0, 4)}).</p>
