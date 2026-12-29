@@ -39,8 +39,7 @@ export default function AuditPage() {
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
           90 minutes, no access needed. You get a permission map, a ranked roadmap, and
-          a written report. {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with your
-          first workflow fixed live and credited. Three ranked actions or you do not pay.
+          a written report. {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with first workflow fixed live, credited. Three ranked actions or you do not pay.
         </p>
         <blockquote className="border-l-2 border-hairline-strong pl-4 mb-6">
           <p className="text-base text-charcoal font-sans leading-relaxed">
@@ -62,9 +61,8 @@ export default function AuditPage() {
           <section className="rounded-hp-xl border border-hairline-strong p-6">
             <h2 className="font-display text-xl font-medium text-ink mb-2">Agent Permission Audit: {AUDIT_PRICE_LABEL}</h2>
             <p className="text-base text-charcoal font-sans leading-relaxed">
-              90 minutes on your live workflows. You leave with a permission map (access,
-              revocability, logging, damage points), a ranked roadmap, and the report and
-              video to keep. At least three actions, ranked by payback.
+              90 minutes on live workflows. You leave with a permission map (access,
+              revocability, logging, damage points), ranked roadmap, report, and video. At least three actions, ranked by payback.
             </p>
           </section>
           <section className="rounded-hp-xl border border-hairline-strong p-6">
@@ -77,21 +75,19 @@ export default function AuditPage() {
           </section>
         </div>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          You give me no access for the audit. For a first fix, you hand over only that
-          workflow&apos;s keys: named, least-privilege, time-boxed, yours to revoke.
+          No access for the audit. For a first fix, only that workflow&apos;s keys: named, least-privilege, time-boxed, yours to revoke.
           Temporary keys, permanent ownership.
         </p>
         <h2 className="font-display text-2xl font-medium text-ink mb-4">What happens next</h2>
         <ol className="list-decimal pl-5 text-charcoal font-sans leading-relaxed space-y-2 mb-8">
           <li>Free 15-minute fit call. One problem, honest answer on fit.</li>
           <li>Audit session, 90 minutes, on your live workflows. No keys, no installs.</li>
-          <li>Report and video walkthrough land with the ranked roadmap.</li>
-          <li>First Fix tier: we fix workflow number one together, live, within 14 days.</li>
-          <li>Then you choose: run it yourselves, go monthly, or scope a fixed-price build. The roadmap is yours either way.</li>
+          <li>Report, video walkthrough, ranked roadmap.</li>
+          <li>First Fix: we fix workflow #1 live within 14 days.</li>
+          <li>Choose: run it yourselves, go monthly, or scope a fixed-price build. The roadmap is yours either way.</li>
         </ol>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          I won&apos;t promise hours back before I&apos;ve seen your workflows. Here&apos;s
-          what I will promise: three ranked actions or you do not pay, a fixed price
+          No promised hours before I see your workflows. What I promise: three ranked actions or you do not pay, a fixed price
           before anything builds, and an exit we agree up front.
         </p>
 
@@ -111,25 +107,24 @@ export default function AuditPage() {
           toward month one.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mt-4">
-          Or pick a single build from the{' '}
+          Pick a build from the{' '}
           <a href="/services#expansion-menu" className="underline">expansion menu</a>: named systems, plain ranges, fixed price after a fit call.
         </p>
         <p className="text-base text-charcoal font-sans leading-relaxed mt-4">
-          Rather learn it yourselves? Training packs are still there, unchanged.
+          Rather learn it yourselves? Training packs remain.
         </p>
 
         <p className="text-sm text-charcoal font-sans mt-10 text-center">
-          Not sure the audit is the right fit? The 15-minute call is free
-          either way. If you are still comparing options, read what an{' '}
+          Not sure? The 15-minute call is free. Still comparing? Read what an{' '}
           <a href="/ai-consultant-for-small-business" className="underline">AI consultant for a small business</a>{' '}
-          does and what it costs.
+          does and costs.
         </p>
       </div>
       <ConceptFaq
         items={[
           {
             name: 'Should I hire an AI consultant?',
-            acceptedAnswer: { text: 'Hire one when the same work eats your week and you can\'t tell which tool or workflow comes first. Don\'t hire one to bless a tool you\'ve already bought. The free 15-minute fit call tells you if I\'m the right hire. If I\'m not, I\'ll say so.' },
+            acceptedAnswer: { text: 'Hire one when work eats your week and you can\'t tell which tool or workflow comes first. Don\'t hire one to bless a tool you\'ve already bought. The free 15-minute fit call tells you if I\'m right. If not, I\'ll say so.' },
           },
           {
             name: 'What does it cost versus hiring AI talent?',
@@ -137,15 +132,15 @@ export default function AuditPage() {
           },
           {
             name: 'Consultant first or internal centre of excellence?',
-            acceptedAnswer: { text: 'For most small teams, that\'s a meeting looking for a workflow. Fix one workflow first. Learn the mental models on real work. Then decide if anything needs a permanent internal owner.' },
+            acceptedAnswer: { text: 'For most small teams, that\'s a meeting looking for a workflow. Fix one workflow first. Learn the mental models on real work. Then decide if anything needs an internal owner.' },
           },
           {
             name: 'How much does an AI audit cost?',
-            acceptedAnswer: { text: `${AUDIT_PRICE_LABEL} for the permission audit and ranked roadmap. ${AUDIT_FIRST_FIX_LABEL} adds your first workflow fixed live. The price is fixed before we start, the fit call is free, and if I can't map at least three concrete, ranked actions, you do not pay.` },
+            acceptedAnswer: { text: `${AUDIT_PRICE_LABEL} for the permission audit and ranked roadmap. ${AUDIT_FIRST_FIX_LABEL} adds your first workflow fixed live. Fixed price before we start. Fit call free. If I can't map three ranked actions, you do not pay.` },
           },
           {
             name: 'Why is there a $999 tier? Is the $497 audit incomplete?',
-            acceptedAnswer: { text: `No, the ${AUDIT_PRICE_LABEL} audit stands on its own: permission map, ranked roadmap, written up for you to run without me. The ${AUDIT_FIRST_FIX_LABEL} tier exists because plans stall between the call and Tuesday. We fix workflow #1 live, and the full ${AUDIT_FIRST_FIX_LABEL} credits toward monthly or a build, so you never pay twice for acting on it.` },
+            acceptedAnswer: { text: `No. The ${AUDIT_PRICE_LABEL} audit stands alone: permission map and ranked roadmap you can run without me. The ${AUDIT_FIRST_FIX_LABEL} tier exists because plans stall between call and Tuesday. We fix workflow #1 live; the full ${AUDIT_FIRST_FIX_LABEL} credits toward monthly or a build. You never pay twice.` },
           },
           {
             name: 'How does the credit work, exactly?',
@@ -153,34 +148,34 @@ export default function AuditPage() {
           },
           {
             name: 'Do I have to give you the keys to my business for the audit?',
-            acceptedAnswer: { text: 'No. We work from your workflows, your tools list, and your answers. If a first fix or build needs access, it\'s named, least-privilege, time-boxed, and revocable by you anytime. Never a shared password. Temporary keys, permanent ownership.' },
+            acceptedAnswer: { text: 'No. We work from your workflows, your tools list, and your answers. If a first fix or build needs access, it\'s named, least-privilege, time-boxed, and revocable anytime. Never a shared password. Temporary keys, permanent ownership.' },
           },
           {
             name: 'What if the audit says do not automate anything yet?',
-            acceptedAnswer: { text: 'Then that\'s your answer, and it saves you a build. Some workflows need cutting or fixing by hand before AI touches them. You\'ll still get three ranked actions. They just might not all involve AI.' },
+            acceptedAnswer: { text: 'Then that\'s your answer, and it saves you a build. Some workflows need cutting or fixing by hand before AI touches them. You\'ll still get three ranked actions. They might not all involve AI.' },
           },
           {
             name: 'Will you guarantee hours saved?',
-            acceptedAnswer: { text: 'No. Be careful with anyone who does that before seeing your workflows. What you get instead: three ranked actions or you do not pay, fixed prices before builds, exit criteria up front, keys you can revoke. The roadmap ranks by payback, so you judge the numbers in your business.' },
+            acceptedAnswer: { text: 'No. Distrust anyone who does, sight unseen. Instead: three ranked actions or you do not pay, fixed prices before builds, exit criteria up front, keys you can revoke. Roadmap ranks by payback; judge the numbers yourself.' },
           },
           {
             name: 'I already bought a training pack. Do I need an audit too?',
-            acceptedAnswer: { text: 'Probably not yet. Packs build judgment on your live work, and that\'s the right door for most owners. Book the audit when you want the whole business mapped and ranked before you spend. If a pack surfaces that question, we\'ll say so in session.' },
+            acceptedAnswer: { text: 'Probably not yet. Packs build judgment on live work; right door for most owners. Book the audit to map and rank the business before you spend. If a pack surfaces that question, we\'ll say so in session.' },
           },
           {
             name: 'What happens after the audit if I do nothing?',
-            acceptedAnswer: { text: 'You keep the report, video, and roadmap. No retainer starts. You gave no access, so there\'s nothing to revoke. If we shipped a first fix, it keeps running and your team owns it. Doing nothing is a legitimate outcome.' },
+            acceptedAnswer: { text: 'You keep the report, video, and roadmap. No retainer starts. No access given, nothing to revoke. If we shipped a first fix, it keeps running and your team owns it. Doing nothing is a legitimate outcome.' },
           },
           {
             name: 'Do I have to give you the keys to my business?',
             acceptedAnswer: {
-              text: 'For a build, yes, temporarily, and only what the build needs. You invite a named account, never share a password, and you can revoke access anytime without breaking the system. At handover we remove my access and rotate keys together, on a checklist you keep. The audit and mentoring need no access.',
+              text: 'For a build, yes: temporary, only what the build needs. Named account, never a shared password, revocable anytime without breaking the system. At handover we remove my access and rotate keys, on a checklist you keep. Audit and mentoring need no access.',
             },
           },
           {
             name: 'How do I know costs will not spiral? Where is the exit?',
             acceptedAnswer: {
-              text: 'Scope and final price lock before any build starts. The number you approve is the number you pay. We agree exit criteria up front too: what ships, what you own, what gets revoked at handover. Not a fit? The free 15-minute call says so before money moves.',
+              text: 'Scope and price lock before building. The number you approve is the number you pay. Exit criteria up front: what ships, what you own, what gets revoked at handover. Not a fit? The free 15-minute call says so before money moves.',
             },
           },
         ]}
