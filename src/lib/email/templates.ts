@@ -169,11 +169,11 @@ export function buildLeadProspectEmail(data: LeadProspectData): string {
 
 export function buildPermissionChecklistEmail(): string {
   const items = [
-    "List every tool your agents can touch. If you cannot list it, you cannot revoke it.",
+    "List every tool agents can touch. Unlisted means unrevocable.",
     "Named accounts only. Never a shared password.",
-    "Read before write. Draft before send. You approve exceptions, not everything.",
+    "Read before write. Draft before send. Approve exceptions, not everything.",
     "Least privilege, time-boxed, logged. Keys expire by default.",
-    "One kill switch you have actually tested.",
+    "One kill switch. Tested.",
   ];
   const bodyHtml = `<ol style="margin:0 0 24px;padding-left:20px;font-size:16px;line-height:1.7;">${items.map((i) => `<li>${i}</li>`).join("")}</ol>
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Want me to check yours? The audit starts here: <a href="https://thearmchairfuturist.com/audit">thearmchairfuturist.com/audit</a></p>`;
@@ -242,10 +242,10 @@ export function buildContactAutoReplyEmail(data: ContactAutoReplyData): string {
 
   const bodyHtml = `
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      Thanks for reaching out, ${nameHtml}! I've received your message and will get back to you as soon as possible, usually within 24 hours.
+      Thanks, ${nameHtml}. Message received. Reply within 24 hours, usually sooner.
     </p>
     <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      In the meantime, feel free to book a free strategy call if you'd like to speed things up:
+      Want it faster? Book a free strategy call:
     </p>
     <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book a Free Strategy Call</a>`;
 
@@ -264,15 +264,15 @@ export function buildAuditOfferEmail(data: { archetypeName: string }): string {
   const archetypeHtml = escapeHtml(data.archetypeName);
   const bodyHtml = `
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      Your assessment put you in "${archetypeHtml}". The profile is the map. Here is the route.
+      Your assessment: "${archetypeHtml}". The profile is the map. Here is the route.
     </p>
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      The AI Roadmap Audit is a 90-minute working session on your actual workflows: what to automate,
-      what to buy, what to build, in what order, scored against current-generation agents and tooling.
-      You leave with a written report and a video walkthrough, ranked by time saved and revenue impact.
+      The AI Roadmap Audit: 90 minutes on your workflows. What to automate,
+      what to buy, what to build, in what order, scored against current agents and tooling.
+      You leave with a written report and video walkthrough, ranked by time saved and revenue impact.
     </p>
     <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      The blueprint is yours to keep. Implement it yourself, hand it to anyone you trust, or do it with me.
+      The blueprint is yours. Implement it, hand it to someone you trust, or build with me.
     </p>
     <a href="${SITE_URL}/audit" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Start the Roadmap Audit, ${AUDIT_PRICE_LABEL}</a>
     <p style="margin:16px 0 0;font-size:13px;color:${EMAIL_BRAND.mutedColor};">
@@ -289,15 +289,15 @@ export function buildProgramInvitationEmail(data: { archetypeName: string }): st
   const archetypeHtml = escapeHtml(data.archetypeName);
   const bodyHtml = `
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      Two emails ago you took the assessment. One email ago I offered the Roadmap Audit.
+      Assessment two emails ago. Roadmap Audit one email ago.
     </p>
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      If the audit showed you a blueprint worth executing, the AI Self-Sufficiency Program is where it
-      gets built. Eight weeks. You ship a launched AI-powered service or brand, with 10–15 coaching
-      sessions and async support the whole way. Most clients are self-sufficient by week 8, by the time we're done, my job no longer exists.
+      If the blueprint is worth executing, the AI Self-Sufficiency Program builds it.
+      Eight weeks. Ship a launched AI service or brand, with 10–15 coaching
+      sessions and async support throughout. By week 8 most clients are self-sufficient. My job no longer exists.
     </p>
     <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      If you'd rather talk it through first, book a 15-minute call. No pitch. Just clarity.
+      Talk first? Book 15 minutes. No pitch. Clarity.
     </p>
     <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book a Free 15-Minute Call</a>
     <p style="margin:16px 0 0;font-size:13px;color:${EMAIL_BRAND.mutedColor};">
@@ -337,21 +337,21 @@ export function buildAuditConfirmationEmail(data: AuditConfirmationEmailData): s
     </p>
     ${archetypeLine}
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      You asked: "${questionHtml}". Alex will come to the call with a current read on it, specifics, not a generic answer.
+      You asked: "${questionHtml}". Alex comes with a current read: specifics, not a generic answer.
     </p>
     ${screener}
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      Next step: book the 15-minute fit call. Alex answers your question, checks the audit is the right move, and if it is, you get the payment link there. The 15 minutes are free either way.
+      Next: book the 15-minute fit call. Alex answers your question and checks the audit fits. If it does, payment link there. Free either way.
     </p>
     <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book the 15-minute fit call</a>
     <p style="margin:24px 0 8px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      The audit: 90 minutes on your actual workflows, a scored roadmap ranked by time saved and revenue impact, written report plus video walkthrough. ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix credited.
+      The audit: 90 minutes on your workflows, scored roadmap ranked by time saved and revenue impact, written report, video walkthrough. ${AUDIT_PRICE_LABEL}, or ${AUDIT_FIRST_FIX_LABEL} with first fix credited.
     </p>
     <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      The guarantee: if the audit doesn't map at least three concrete, ranked actions for your business, you don't pay.
+      Guarantee: fewer than three concrete, ranked actions mapped, you don't pay.
     </p>
     <p style="margin:0;font-size:14px;color:${EMAIL_BRAND.mutedColor};">
-      Your availability: ${escapeHtml(data.availability)}. If none of the calendar times work, reply to this email with two windows that do.
+      Your availability: ${escapeHtml(data.availability)}. No calendar time works? Reply with two windows.
     </p>`;
 
   return buildEmailWrapper({
@@ -414,7 +414,7 @@ export function buildIdentityConfirmationEmail(data: IdentityConfirmationEmailDa
       ${scopeLine}
     </p>
     <p style="margin:0;font-size:14px;color:${EMAIL_BRAND.mutedColor};">
-      Questions in the meantime? Reply to this email, it goes straight to Alex.
+      Questions? Reply here. It goes straight to Alex.
     </p>`;
 
   return buildEmailWrapper({
@@ -453,11 +453,11 @@ export function buildNudgeEmail(data: { name: string; archetypeName: string }): 
       ${nameHtml}, you submitted your AI Roadmap Audit briefing a few days ago and the calendar is still open.
     </p>
     <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${EMAIL_BRAND.textColor};">
-      No pressure either way. If the timing changed, no action needed, this is the only reminder you'll get. If you're still in, grab a slot that works:
+      No pressure. Timing changed? Do nothing; this is the only reminder. Still in? Grab a slot:
     </p>
     <a href="${EMAIL_BRAND.calendarUrl}" style="display:inline-block;padding:14px 32px;background:${EMAIL_BRAND.brandColor};color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;border-radius:6px;">Book the 15-minute fit call</a>
     <p style="margin:16px 0 0;font-size:14px;color:${EMAIL_BRAND.mutedColor};">
-      Your briefing and answers are saved, nothing to redo. (${escapeHtml(data.archetypeName)} profile)
+      Briefing and answers saved. Nothing to redo. (${escapeHtml(data.archetypeName)} profile)
     </p>`;
 
   return buildEmailWrapper({
