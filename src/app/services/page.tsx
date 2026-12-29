@@ -21,13 +21,13 @@ import {
 
 export const metadata: Metadata = {
   title: "AI Systems That Pay Off | The Armchair Futurist",
-  description: `Work I build with you, systems you own. Agent Permission Audit, data groundwork, revenue ops, reporting, and front-line agents. Starts with a ${AUDIT_PRICE_LABEL} audit.`,
+  description: `Systems you own: Agent Permission Audit, data groundwork, revenue ops, reporting, front-line agents. Starts with a ${AUDIT_PRICE_LABEL} audit.`,
   alternates: { canonical: "/services" },
   openGraph: {
     images: ['/og-card.png'],
     title: "AI Systems That Pay Off | The Armchair Futurist",
     description:
-      "Work I build with you, systems you own. Four build groups, one starting audit, full ownership on handoff.",
+      "Systems you own. Four build groups, one audit to start, full ownership at handoff.",
     url: "/services",
     siteName: "The Armchair Futurist",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Systems That Pay Off | The Armchair Futurist",
-    description: "Work I build with you, systems you own. Starts with the Agent Permission Audit.",
+    description: "Systems you own. Starts with the Agent Permission Audit.",
   },
 };
 
@@ -88,7 +88,7 @@ export default function ServicesHubPage() {
             <Link href="/ai-mentoring" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">1-on-1 AI Mentoring</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{SINGLE_SESSION_LABEL} single · {GUIDANCE_RANGE_LABEL} packs</p>
-              <p className="text-base text-charcoal">60 minutes on your live work. You leave with judgment you keep.</p>
+              <p className="text-base text-charcoal">60 minutes on live work. Leave with judgment you keep.</p>
             </Link>
             <Link href="/audit" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Permission Audit</h3>
@@ -98,23 +98,23 @@ export default function ServicesHubPage() {
             <Link href="/#services" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">8-Week Build Sprint</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{PROGRAM_PRICE_LABEL}</p>
-              <p className="text-base text-charcoal">Ship an AI-powered service or brand in eight weeks, with async support.</p>
+              <p className="text-base text-charcoal">Ship an AI-powered service or brand in eight weeks. Async support.</p>
             </Link>
             <Link href="/custom-ai-provisioning" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Department Provisioning</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{CUSTOM_PROVISIONING_RANGE_LABEL}</p>
-              <p className="text-base text-charcoal">A private agent department you own in 1–2 weeks, with named permissions and a verifier.</p>
+              <p className="text-base text-charcoal">Private agent department, yours in 1–2 weeks. Named permissions, verifier.</p>
             </Link>
             <Link href="/intake/digital-identity" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Landing Page + Visibility Package</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{DIGITAL_IDENTITY_LABEL}</p>
-              <p className="text-base text-charcoal">A landing page buyers and AI assistants find, plus the visibility layer so they cite you.</p>
+              <p className="text-base text-charcoal">Landing page buyers and AI assistants find, plus visibility so they cite you.</p>
             </Link>
           </div>
           <section id="expansion-menu" className="scroll-mt-24 mb-14">
             <h2 className="font-heading text-3xl font-light text-ink mb-2">The expansion menu</h2>
             <p className="text-base text-charcoal mb-4">Plain names, plain ranges. Pick the leak.</p>
-            <p className="text-base text-charcoal leading-relaxed mb-4">Most established businesses don&apos;t need an AI transformation. They need one leak fixed live, then the next. That&apos;s this menu, in the order owners usually buy. Fixed price after a fit call, built done-with-you, handed over with repo, configs, keys, and a runbook your team keeps.</p>
+            <p className="text-base text-charcoal leading-relaxed mb-4">Most businesses don&apos;t need an AI transformation. They need one leak fixed live, then the next. That&apos;s this menu, in buying order. Fixed price after a fit call, built done-with-you, handed over with repo, configs, keys, and runbook.</p>
             <div className="grid gap-6 md:grid-cols-2">
               {EXPANSION_MENU.map((item) => (
                 <article key={item.name} className="lc-card-frame p-6">
@@ -126,7 +126,7 @@ export default function ServicesHubPage() {
                 </article>
               ))}
             </div>
-            <p className="text-base text-charcoal leading-relaxed mt-8 mb-4">Not sure which leak pays first? The Agent Permission Audit ranks them: {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with the first fix live and credited toward a build or monthly. Want the menu worked one item at a time? Done-With-You Monthly, month to month, cancel anytime. Want the judgment first? Training packs. Every route ends in the same place: systems you own.</p>
+            <p className="text-base text-charcoal leading-relaxed mt-8 mb-4">Not sure what pays first? The Agent Permission Audit ranks them: {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with the first fix live and credited toward a build or monthly. Want it one item at a time? Done-With-You Monthly, month to month, cancel anytime. Want the judgment first? Training packs. Every route ends the same: systems you own.</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
               <Link href="/audit" className="text-primary hover:underline">Start with the audit</Link>
               <Link href="/done-with-you" className="text-primary hover:underline">Done-With-You Monthly</Link>
