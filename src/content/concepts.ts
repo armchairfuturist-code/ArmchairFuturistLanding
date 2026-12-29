@@ -31,7 +31,7 @@ export const CONCEPTS: Concept[] = [
     title: "The Last Mile",
     summary: "Access to AI stopped being the hard part. Directing it well did not.",
     description:
-      "The distance between an agent that can do almost anything and a person who knows what to ask it for. Capable agents reached everyone in 2026, which made the remaining difficulty easy to miss.",
+      "The distance between an agent that can do almost anything and a person who knows what to ask. Capable agents reached everyone in 2026. The remaining difficulty is easy to miss.",
     icon: Brain,
     stats: [
       "Access is solved. Judgment is not",
@@ -45,7 +45,7 @@ export const CONCEPTS: Concept[] = [
     title: "The Install Trap",
     summary: "Why running an agent is not the same as getting a return from one.",
     description:
-      "The belief that value arrives when an agent runs. Work-automation agents made installation a weekend task; deciding what they own and whether they pay off is still the work.",
+      "The belief that value arrives when an agent runs. Installation is now a weekend task. Deciding what agents own, and whether they pay off, is still the work.",
     icon: Brain,
     stats: [
       "Pilots stall before production, same pattern",
@@ -59,7 +59,7 @@ export const CONCEPTS: Concept[] = [
     title: "The Accountability Gap",
     summary: "The space between what AI produces and what the business needed.",
     description:
-      "The space between AI outputs and business results, where AI adoption stalls because no one owns the outcome.",
+      "The space between AI output and business results. Adoption stalls there because no one owns the outcome.",
     icon: Brain,
     stats: [
       "Redesign beats tool swaps",
@@ -73,7 +73,7 @@ export const CONCEPTS: Concept[] = [
     title: "The Human Architect",
     summary: "The role that closes the gap, and how to find who fills it.",
     description:
-      "The role that closes the Accountability Gap by turning AI output into business results. Found through Psychology-Led Adoption profiling, not job title.",
+      "The role that closes the Accountability Gap: turns AI output into results. Found by Psychology-Led Adoption profiling, not job title.",
     icon: Brain,
     stats: [
       "1 role per AI investment",
@@ -87,7 +87,7 @@ export const CONCEPTS: Concept[] = [
     title: "Pilot-itis",
     summary: "Why AI pilots succeed in isolation and die before production.",
     description:
-      "The disease where AI pilots succeed in isolation and never scale to production. Most AI initiatives I see never make it past pilot stage.",
+      "AI pilots succeed in isolation and never reach production. Most initiatives I see die at pilot stage.",
     icon: BookOpen,
     stats: [
       "Most never scale to production",
@@ -101,7 +101,7 @@ export const CONCEPTS: Concept[] = [
     title: "Psychology-Led Adoption",
     summary: "Fix the human barriers before the technical ones.",
     description:
-      "Address human barriers to AI adoption before technical ones. Uses data-driven profiling to identify the 5% who naturally embrace uncertainty.",
+      "Fix human barriers before technical ones. Profiling finds the 5% who embrace uncertainty.",
     icon: Users,
     stats: ["5% are Results Thinkers", "Human barriers first", "People, not tool swaps"],
   },
@@ -111,7 +111,7 @@ export const CONCEPTS: Concept[] = [
     title: "Results Thinkers",
     summary: "The 5% who ask what outcome is needed, not what AI can do.",
     description:
-      'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Your highest-impact asset for driving organizational change.',
+      'The 5% who ask "What outcome do I need?" not "What can AI do?" Your best asset for change.',
     icon: BookOpen,
     stats: [
       "5% drive disproportionate success",
