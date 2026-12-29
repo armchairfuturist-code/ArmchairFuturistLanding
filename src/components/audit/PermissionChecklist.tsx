@@ -7,7 +7,7 @@ const ITEMS = [
   "Named accounts only. Never a shared password.",
   "Read before write. Draft before send. You approve exceptions, not everything.",
   "Least privilege, time-boxed, logged. Keys expire by default.",
-  "One kill switch you have actually tested.",
+  "One kill switch you have tested.",
 ];
 
 export default function PermissionChecklist() {
@@ -33,7 +33,7 @@ export default function PermissionChecklist() {
         Not ready? Take the 5-point permission checklist.
       </h2>
       <p className="text-base text-charcoal font-sans leading-relaxed mb-4">
-        The same five checks the audit starts with. Email for follow-up, checklist on screen now. No guide, no drip campaign.
+        The five checks the audit starts with. Email for follow-up; checklist on screen. No guide, no drip campaign.
       </p>
       {state === "done" ? (
         <ol className="list-decimal pl-5 space-y-2 text-base text-charcoal font-sans leading-relaxed">
@@ -65,7 +65,7 @@ export default function PermissionChecklist() {
       )}
       {state === "error" && (
         <p role="alert" className="mt-3 text-base text-charcoal font-sans">
-          That did not go through. Text me on WhatsApp instead, same checklist.
+          That failed. Text me on WhatsApp for the same checklist.
         </p>
       )}
     </section>
