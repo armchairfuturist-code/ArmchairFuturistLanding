@@ -43,11 +43,11 @@ const relatedConcepts = [
 const keyPoints = [
   {
     title: 'The Definition',
-    content: 'The Accountability Gap is the space between what an AI system produces and what a business actually needs. AI outputs (reports, predictions, recommendations) fail to become business results because no one is responsible for turning output into a result.'
+    content: 'The Accountability Gap is the space between what an AI system produces and what a business needs. AI outputs (reports, predictions, recommendations) fail to become business results because nobody turns output into a result.'
   },
   {
     title: 'The Pattern',
-    content: 'Most companies layer AI onto existing processes without rethinking workflows, incentives, or decision rights. The AI produces output. Someone reviews it. No one owns what happens next, so the output sits in a dashboard or inbox until someone notices.'
+    content: 'Most companies layer AI onto existing processes, workflows, incentives and decision rights untouched. Output arrives. Someone reviews it. Nobody owns what happens next, so it sits in a dashboard or inbox.'
   },
   {
     title: 'The Symptom',
@@ -55,7 +55,7 @@ const keyPoints = [
   },
   {
     title: 'The Fix',
-    content: 'Assign a Human Architect, someone who bridges AI outputs to business outcomes. Their job isn\'t to use AI; it\'s to make sure AI output connects to decisions, actions, and measurable results. This is the highest-impact intervention in AI adoption.'
+    content: 'Assign a Human Architect to bridge AI outputs to business outcomes. Their job isn\'t to use AI; it\'s to make sure AI output connects to decisions, actions, and measurable results. Highest-impact intervention in AI adoption.'
   }
 ];
 
@@ -66,7 +66,7 @@ const faqItems = [
     "name": "What is the Accountability Gap in AI adoption?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The Accountability Gap is the space between what an AI system produces and what a business actually needs. AI outputs exist, but no one owns turning them into business results, so adoption stalls."
+      "text": "The Accountability Gap is the space between what an AI system produces and what a business needs. AI outputs exist, but no one owns turning them into business results, so adoption stalls."
     }
   },
   {
@@ -120,7 +120,7 @@ export default function AccountabilityGapPage() {
               The Accountability Gap
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
-              The space between what an AI system produces and what a business actually needs,
+              The space between what an AI system produces and what a business needs,
               where AI adoption stalls because no one owns the outcome.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -245,7 +245,7 @@ export default function AccountabilityGapPage() {
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
             "dateModified": pageLastModified('/concepts/accountability-gap', '2026-03-29'),
-            "description": "The Accountability Gap is the space between AI outputs and business results. Learn how to bridge it with proper ownership and Human Architects.",
+            "description": "The Accountability Gap is the space between AI outputs and business results. Bridge it with ownership and Human Architects.",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://thearmchairfuturist.com/concepts/accountability-gap"
