@@ -212,7 +212,7 @@ export default function TheInstallTrapPage() {
             </p>
             <Button asChild size="lg" className="font-semibold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
-                Book Free Strategy Call
+                Book 15min fit call
               </a>
             </Button>
           </BlurFade>

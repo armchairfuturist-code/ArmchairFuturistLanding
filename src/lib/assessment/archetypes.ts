@@ -35,7 +35,7 @@ export const archetypes: Archetype[] = [
       'You need both languages, organizational design and AI logic, and a session that ends in decisions, not another deck.',
     ],
     primaryCta: {
-      label: 'Book Free Strategy Call',
+      label: 'Book 15min fit call',
       href: CALENDAR_URL,
       external: true,
     },
@@ -140,7 +140,7 @@ export const archetypes: Archetype[] = [
       'Transformation work, not tool selection. Group dynamics, inertia, and the conditions where committed action happens.',
     ],
     primaryCta: {
-      label: 'Book Free Strategy Call',
+      label: 'Book 15min fit call',
       href: CALENDAR_URL,
       external: true,
     },

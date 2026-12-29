@@ -57,7 +57,7 @@ export default function ServicesHubPage() {
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" variant="navy">
-                <Link href="/audit">Start with the $497 Agent Permission Audit</Link>
+                <Link href="/audit">Start the $497 audit</Link>
               </Button>
               <Button asChild variant="ghost" size="lg" className="border border-lc-stroke/40 text-lc-ink hover:border-lc-sky hover:bg-lc-slate hover:text-lc-light">
                 <Link href="/assessment">{SERVICE_HUB_HERO.assessmentCta}</Link>
