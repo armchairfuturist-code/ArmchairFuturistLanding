@@ -30,8 +30,8 @@ export default function CommunityAnchor() {
           I host Braga AI Builders
         </h2>
         <p className="text-lc-ink/90 text-base md:text-lg leading-relaxed max-w-2xl mb-8 font-sans">
-          It&apos;s an AI community in Braga, Portugal. Every month I co-host
-          TechLands there with{" "}
+          An AI community in Braga, Portugal. Monthly, I co-host
+          TechLands with{" "}
           <a
             href="https://subvisual.com/"
             target="_blank"
@@ -40,8 +40,8 @@ export default function CommunityAnchor() {
           >
             Subvisual
           </a>
-          : locals using AI on real problems and helping each other out.
-          Nobody needs to arrive advanced, only curious.
+          : locals on real problems, helping each other.
+          Come curious, not advanced.
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
           <Button asChild variant="navy">
@@ -51,7 +51,7 @@ export default function CommunityAnchor() {
               rel="noopener noreferrer"
               onClick={() => trackEvent("braga_ai_builders_events_click", { location: "homepage_community" })}
             >
-              Upcoming TechLands meetups
+              TechLands meetups
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </Button>
