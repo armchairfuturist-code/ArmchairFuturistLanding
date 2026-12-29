@@ -68,15 +68,15 @@ export default function EmailCapture({
 
       <BlurFade inView delay={0.3}>
         <p className="text-charcoal text-sm md:text-base mb-8 leading-relaxed">
-          Your profile is ready below. Add your email and we&apos;ll also send
-          it to you, with a concrete first step.
+          Your profile is below. Add your email and we&apos;ll send it with a
+          first step.
         </p>
       </BlurFade>
 
       {isSuccess ? (
         <BlurFade inView>
           <div className="p-4 rounded-hp-lg bg-hp-electric/10 border border-hp-electric/20 text-hp-electric text-sm font-medium">
-            Check your inbox. Results are on the way.
+            Check your inbox.
           </div>
         </BlurFade>
       ) : (
@@ -141,7 +141,7 @@ export default function EmailCapture({
             onClick={onSkip}
             className="mt-4 inline-flex items-center min-h-11 text-xs text-charcoal hover:text-ink transition-[color,transform] duration-150 active:scale-[0.97] underline-offset-2 hover:underline"
           >
-            Skip and show results without email
+            Show results without email
           </button>
         </BlurFade>
       )}
