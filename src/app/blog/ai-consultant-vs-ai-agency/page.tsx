@@ -31,13 +31,13 @@ const PRICE_ROWS = [
   {
     offer: SERVICES_PRICING.roadmapAudit.name,
     price: AUDIT_PRICE_LABEL,
-    detail: '90-minute working session, written report and video walkthrough, yours to keep.',
+    detail: '90-minute session, report and video walkthrough, yours to keep.',
     href: '/audit',
   },
   {
     offer: SERVICES_PRICING.roadmapFirstFix.name,
     price: AUDIT_FIRST_FIX_LABEL,
-    detail: 'The audit plus your first ranked workflow fixed live within 14 days.',
+    detail: 'Audit plus first ranked workflow fixed live within 14 days.',
     href: '/audit',
   },
   {
@@ -55,7 +55,7 @@ const PRICE_ROWS = [
   {
     offer: SERVICES_PRICING.customAiProvisioning.name,
     price: CUSTOM_PROVISIONING_RANGE_LABEL,
-    detail: 'Done-for-you private AI command center, owned by you with full handover.',
+    detail: 'Done-for-you private AI command center, yours, full handover.',
     href: '/custom-ai-provisioning',
   },
 ];
@@ -63,19 +63,19 @@ const PRICE_ROWS = [
 const FAQ_ITEMS = [
   {
     name: 'How soon do I see a result?',
-    text: `The ${SERVICES_PRICING.roadmapAudit.name} gives you a written report and video walkthrough from one 90-minute session. On ${SERVICES_PRICING.roadmapFirstFix.name}, the first ranked workflow is fixed live within 14 days. The ${SERVICES_PRICING.selfSufficiency.name} runs as an 8-week build sprint.`,
+    text: `The ${SERVICES_PRICING.roadmapAudit.name} gives you report and video walkthrough from one 90-minute session. On ${SERVICES_PRICING.roadmapFirstFix.name}, the first ranked workflow is fixed live within 14 days. The ${SERVICES_PRICING.selfSufficiency.name} runs as an 8-week build sprint.`,
   },
   {
     name: 'What happens in the first two weeks?',
-    text: `First you book a free 15-minute call. Then we run the 90-minute audit session to score automate, buy or build on your workflows. You keep the report and walkthrough. On ${SERVICES_PRICING.roadmapFirstFix.name}, we fix the top-ranked workflow within 14 days.`,
+    text: `Book a free 15-minute call. Then the 90-minute audit scores automate, buy or build on your workflows. Report and walkthrough are yours. On ${SERVICES_PRICING.roadmapFirstFix.name}, we fix the top-ranked workflow within 14 days.`,
   },
   {
     name: 'Who owns the code, prompts and access at the end?',
-    text: 'You do. The repo, configs, prompts and runbooks stay in your accounts. I work on temporary keys and revoke or hand them back at handover, with training so your team can run the workflow without me.',
+    text: 'You do. Repo, configs, prompts, runbooks stay in your accounts. Temporary keys, revoked or handed back at handover, training so your team runs it without me.',
   },
   {
     name: 'Am I locked into a contract?',
-    text: 'No for monthly work. Done-With-You Monthly is month to month and you can cancel anytime. Audits, First Fix and build sprints are fixed-scope offers, not open-ended retainers.',
+    text: 'No. Done-With-You Monthly is month to month, cancel anytime. Audits, First Fix, build sprints: fixed scope, not open-ended retainers.',
   },
 ];
 
@@ -147,11 +147,8 @@ export default function AiConsultantVsAgencyPage() {
             Quick Answer
           </p>
           <p className="text-ink text-base md:text-lg leading-relaxed">
-            <strong>Hire an AI consultant</strong> if your team should own the workflows when the
-            work is done. You&apos;ll usually cut software and token waste along the way, and
-            there&apos;s no retainer keeping the lights on.{' '}
-            <strong>Hire an AI agency</strong> if you already know the exact spec and want external
-            engineers to build a custom product and maintain it on a monthly contract.
+            <strong>Hire an AI consultant</strong> if your team should own the workflows after. Software and token waste usually falls too. No retainer keeping the lights on.{' '}
+            <strong>Hire an AI agency</strong> if you know the exact spec and want external engineers to build and maintain a custom product, monthly.
           </p>
         </section>
 
@@ -176,8 +173,8 @@ export default function AiConsultantVsAgencyPage() {
               <tbody className="divide-y divide-border text-charcoal">
                 <tr>
                   <td className="p-3 font-medium text-ink">Ownership</td>
-                  <td className="p-3">The repo and runbooks stay with you, prompts and configs included.</td>
-                  <td className="p-3">Often hosted in agency infrastructure or proprietary glue.</td>
+                  <td className="p-3">Repo and runbooks stay with you, prompts and configs included.</td>
+                  <td className="p-3">Hosted in agency infrastructure or proprietary glue.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Price from</td>
@@ -186,13 +183,13 @@ export default function AiConsultantVsAgencyPage() {
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Retainer</td>
-                  <td className="p-3">No retainer required. Fixed-scope sprints or coaching.</td>
-                  <td className="p-3">Monthly retainers ($3,000–$15,000+/mo) are standard.</td>
+                  <td className="p-3">No retainer. Fixed-scope sprints or coaching.</td>
+                  <td className="p-3">Monthly retainers ($3,000–$15,000+/mo), standard.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Time to first result</td>
                   <td className="p-3">First ranked workflow fixed live within 14 days on Audit + First Fix.</td>
-                  <td className="p-3">Set by statement of work and the agency&apos;s build queue.</td>
+                  <td className="p-3">Statement of work, agency build queue.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Handover</td>
@@ -201,12 +198,12 @@ export default function AiConsultantVsAgencyPage() {
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Primary Focus</td>
-                  <td className="p-3">Workflow design and mental models, including which model should do which job.</td>
+                  <td className="p-3">Workflow design, mental models, which model does which job.</td>
                   <td className="p-3">Custom software development and ticketed feature delivery.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-medium text-ink">Best For</td>
-                  <td className="p-3">Owner-led small teams (2–20) and founders who will run the tools themselves.</td>
+                  <td className="p-3">Owner-led small teams (2–20), founders who run the tools themselves.</td>
                   <td className="p-3">Funded companies outsourcing a dedicated engineering pod.</td>
                 </tr>
               </tbody>
@@ -259,8 +256,7 @@ export default function AiConsultantVsAgencyPage() {
             </table>
           </div>
           <p className="text-sm">
-            Prices are from the live pricing table, not a rate card I negotiate per call. Agency
-            ranges above are typical market bands, not a quote from any named firm.
+            Prices from the live pricing table, not a per-call rate card. Agency ranges: market bands, not a quote from a named firm.
           </p>
         </section>
 
@@ -269,19 +265,14 @@ export default function AiConsultantVsAgencyPage() {
             What&apos;s the difference between AI consulting and AI implementation?
           </h2>
           <p>
-            AI consulting decides which workflows are worth changing, in what order, and who owns
-            them. AI implementation builds and installs the chosen workflows and tools. An AI
-            consultant works on the decision and the handover together, so the build matches the
-            business you actually run.
+            AI consulting decides which workflows are worth changing, in what order, who owns them. Implementation builds and installs them. A consultant works decision and handover together, so the build matches the business you run.
           </p>
           <p>
-            An implementation specialist installs a chosen tool well. My job starts one step
-            earlier: whether that tool belongs in your business at all, and what it needs to own
-            when I leave. That is roughly the split between{' '}
+            An implementation specialist installs a chosen tool well. My job starts earlier: whether the tool belongs in your business, what it must own when I leave. Roughly the split between{' '}
             <Link href="/done-with-you" className="underline">done-with-you monthly</Link>, where we
             build the judgment together, and{' '}
             <Link href="/custom-ai-provisioning" className="underline">custom provisioning</Link>,
-            where I build it for you once the decisions are made.
+            where I build it once decisions are made.
           </p>
         </section>
 
@@ -290,19 +281,14 @@ export default function AiConsultantVsAgencyPage() {
             AI consultant vs AI engineer
           </h2>
           <p>
-            An engineer builds what you specified, and a good one builds it well. My job comes
-            earlier: deciding what&apos;s worth building at all, and whether your team can run it
-            once I&apos;m gone. Clear spec? Hire the engineer. Fuzzy workflow? Start with the{' '}
+            An engineer builds what you specified, well. My job comes earlier: what&apos;s worth building, whether your team can run it once I&apos;m gone. Clear spec? Hire the engineer. Fuzzy workflow? Start with the{' '}
             <Link href="/audit" className="underline">roadmap</Link>.
           </p>
           <h3 className="font-heading text-xl font-medium text-ink">
             What about an AI marketing agency?
           </h3>
           <p>
-            An agency can run campaigns and content at volume, and if volume is your problem,
-            hire one. I work underneath that, on the offer and the workflow, and on whether you
-            can tell good output from plausible output. Sometimes you need both of us. Rarely in
-            that order, though.
+            An agency runs campaigns and content at volume. Volume problem? Hire one. I work underneath: offer, workflow, telling good output from plausible. Sometimes you need both. Rarely in that order.
           </p>
         </section>
 
@@ -311,15 +297,10 @@ export default function AiConsultantVsAgencyPage() {
             Who is this for, and who is it not for?
           </h2>
           <p>
-            A consultant fits owner-led businesses and small teams (2–20 people) with stalled AI
-            experiments or messy handoffs. You need a named owner for AI outcomes on your side, and
-            people willing to touch the tools themselves.
+            A consultant fits owner-led businesses and small teams (2–20) with stalled AI experiments or messy handoffs. You need a named owner for AI outcomes, people willing to touch the tools.
           </p>
           <p>
-            A consultant is the wrong buy if you already have a fixed spec and want an external
-            engineering pod to build and maintain a custom product. It is also the wrong buy if your
-            only problem is campaign volume, or if nobody on your team will touch the tools after I
-            leave.
+            Wrong buy: fixed spec, external engineering pod, custom product to maintain. Also wrong if your only problem is campaign volume, or nobody will touch the tools after I leave.
           </p>
         </section>
 
@@ -328,18 +309,12 @@ export default function AiConsultantVsAgencyPage() {
             Why Execution Is Cheap, and Premise Is Expensive
           </h2>
           <p>
-            Generating code is cheap now. Scripts too. What hasn&apos;t gotten cheaper is
-            questioning the premise of a workflow before you automate it, because that takes a
-            human who understands your business. Agencies make money when things stay complex
-            and need maintenance. I make mine when you stop needing me, which is a healthier
-            incentive for both of us.
+            Code is cheap now. Scripts too. Questioning a workflow&apos;s premise before automating it is not: that takes a human who understands your business. Agencies make money when things stay complex. I make mine when you stop needing me. Healthier incentive, both ways.
           </p>
           <p>
-            Across client deployments, I keep finding the same waste. Teams pay frontier-model
-            prices for simple tasks. Automations run on messy folders nobody has cleaned up
-            since 2019. Fix the foundation first (plan on a strong model, route the execution
+            Across deployments, same waste: frontier-model prices for simple tasks, automations on folders nobody cleaned since 2019. Fix the foundation first (plan on a strong model, route the execution
             to fast, cheap ones). On {SERVICES_PRICING.roadmapFirstFix.name}, the first ranked
-            workflow is fixed live within 14 days, with no permanent vendor bill attached.
+            workflow is fixed live within 14 days. No permanent vendor bill.
           </p>
         </section>
 
