@@ -36,25 +36,25 @@ const FAQS = [
   {
     name: 'How much does 1-on-1 AI mentoring cost?',
     acceptedAnswer: {
-      text: `As low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack. A single 60-minute session is ${SINGLE_SESSION_LABEL}. Packs cost less per session: the 5-session pack is ${packLabel('pack-5')}, the 10-session pack is ${packLabel('pack-10')}, and the 20-session pack is ${packLabel('pack-20')}. Prices show USD and EUR; you pay in the currency that suits you.`,
+      text: `As low as ${MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack. A single 60-minute session is ${SINGLE_SESSION_LABEL}. Packs cost less per session: 5-pack ${packLabel('pack-5')}, 10-pack ${packLabel('pack-10')}, 20-pack ${packLabel('pack-20')}. USD and EUR shown; pay in either.`,
     },
   },
   {
     name: 'What happens in a mentoring session?',
     acceptedAnswer: {
-      text: '60 minutes by video, on the live work already on your desk. We pick a bottleneck, work it together, and you leave with something running plus a session summary. You keep the judgment.',
+      text: '60 minutes by video, on live work. Pick a bottleneck, work it, leave with it running and a summary. You keep the judgment.',
     },
   },
   {
     name: 'Should I buy a pack or the 8-Week Build Sprint?',
     acceptedAnswer: {
-      text: 'Buy a pack to get good with AI at your own pace. Pick the 8-Week Build Sprint (the AI Self-Sufficiency Program) when you want an AI-powered service or brand shipped by week eight, with a playbook and launch accountability. Pack payments credit toward the Program.',
+      text: 'Buy a pack to get good with AI at your pace. Pick the 8-Week Build Sprint (the AI Self-Sufficiency Program) when you want an AI-powered service or brand shipped by week eight, plus playbook and launch accountability. Pack payments credit toward the Program.',
     },
   },
   {
     name: 'Where does mentoring happen?',
     acceptedAnswer: {
-      text: 'Remotely, by video call. Alex Myers is based in Braga, Portugal and works with founders, creators, and independents worldwide.',
+      text: 'By video. Alex Myers is in Braga, Portugal, working with founders, creators, and independents worldwide.',
     },
   },
 ] as const;
@@ -110,16 +110,15 @@ export default function AiMentoringPage() {
         </p>
 
         <p className="text-charcoal font-sans leading-relaxed mb-8">
-          Coaching builds your judgment. It doesn&apos;t include build work. Want a system
-          built? See{' '}
+          Coaching builds judgment, not systems. Want one built? See{' '}
           <Link href="/custom-ai-provisioning" className="underline">
             Agent Department Provisioning
           </Link>
-          . If you are not sure where to start, the{' '}
+          . Not sure where to start? The{' '}
           <Link href="/audit" className="underline">
             Agent Permission Audit
           </Link>{' '}
-          ranks what to automate, buy, or build first. The thinking behind it:{' '}
+          ranks what to automate, buy, or build first. Behind it:{' '}
           <Link href="/concepts/the-last-mile" className="underline">
             The Last Mile
           </Link>
