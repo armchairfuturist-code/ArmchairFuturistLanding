@@ -16,17 +16,17 @@ describe("Quick Read", () => {
   });
 
   it("names all three audiences in the fit filter", () => {
-    expect(QUICK_FAQ[0][1]).toContain("Small business owners, mostly, plus executives and entrepreneurs");
+    expect(QUICK_FAQ[0][1]).toContain("Small business owners, mostly. Executives and entrepreneurs");
   });
 
   it("sends readers from the homepage proof to the testimonials page", () => {
     render(<QuickProof />);
-    expect(screen.getByRole("link", { name: "Read more client reviews" })).toHaveAttribute("href", "/testimonials");
-    expect(screen.getByRole("heading", { name: "A year of chatting with AI. Then his phone started approving outreach." })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "More client reviews" })).toHaveAttribute("href", "/testimonials");
+    expect(screen.getByRole("heading", { name: "A year chatting with AI. Then outreach approvals hit his phone." })).toBeInTheDocument();
     const rotating = screen.queryByRole("heading", { name: "10 to 20 hours a week back. $10,000 a year saved." })
       ?? screen.getByRole("heading", { name: "She builds her own tools now." });
     expect(rotating).toBeInTheDocument();
-    const reviewLinks = screen.getAllByRole("link", { name: "Read the full review" });
+    const reviewLinks = screen.getAllByRole("link", { name: "Full review" });
     expect(reviewLinks).toHaveLength(2);
     expect(reviewLinks[0].getAttribute("href")).toBe("/testimonials#manny-toribio");
     expect(["/testimonials#shannon-myers", "/testimonials#brenda-fonseca"]).toContain(reviewLinks[1].getAttribute("href"));
@@ -50,11 +50,11 @@ describe("Quick Read", () => {
     const disclosure = container.querySelector("details")!;
     disclosure.open = true;
     expect(fetchMock).not.toHaveBeenCalled();
-    const refresh = screen.getByRole("button", { name: "Refresh recent issues" });
-    expect(screen.getByRole("link", { name: "Browse the writing archive" })).toHaveAttribute("href", "/blog");
+    const refresh = screen.getByRole("button", { name: "Refresh" });
+    expect(screen.getByRole("link", { name: "Writing archive" })).toHaveAttribute("href", "/blog");
     expect(screen.getByRole("link", { name: "Subscribe on Substack" })).toBeInTheDocument();
     fireEvent.click(refresh);
-    await waitFor(() => expect(screen.getByRole("status")).toHaveTextContent("The feed didn’t load"));
+    await waitFor(() => expect(screen.getByRole("status")).toHaveTextContent("Feed didn’t load"));
     fireEvent.click(refresh);
     await waitFor(() => expect(screen.getByRole("link", { name: latest.title })).toHaveAttribute("href", latest.link));
     expect(fetchMock).toHaveBeenCalledTimes(2);

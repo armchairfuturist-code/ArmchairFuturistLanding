@@ -75,7 +75,7 @@ describe('homepage micro-fixes (grammar break and unsourced duration)', () => {
   it('QuickMethod renders clean sentence with no "own. have" break', () => {
     const { container } = render(<QuickMethod />);
     const text = container.textContent || '';
-    expect(text).toContain('The systems still running are the ones clients own: a clear job and a human who knows when to step in.');
+    expect(text).toContain('Systems still running are client-owned: clear job, human who knows when to step in.');
     expect(text).not.toContain('own. have');
   });
 
@@ -84,6 +84,6 @@ describe('homepage micro-fixes (grammar break and unsourced duration)', () => {
     expect(brenda).toBeDefined();
     expect(brenda.summary).not.toContain('Four months');
     expect(brenda.summary).not.toMatch(/\b\d+\s+(?:months?|weeks?|years?)\b/i);
-    expect(brenda.summary).toContain('uses AI for work and personal tasks');
+    expect(brenda.summary).toContain('uses AI at work and home');
   });
 });

@@ -173,7 +173,7 @@ AI consultant for small business: /ai-consultant-for-small-business
 - /privacy-policy, /terms-of-service — Legal
 
 ## FAQ
-Homepage: 4 quick FAQs — who this is for, coding, switching tools,
+Homepage shows 4 quick FAQ items — who this is for, coding, switching tools,
 ownership (https://thearmchairfuturist.com/#faq). Service and concept
 pages answer their own FAQs on-page (/ai-mentoring, /audit,
 /done-with-you, /custom-ai-provisioning, /services and spokes,
