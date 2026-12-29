@@ -37,8 +37,7 @@ class ErrorBoundary extends Component<Props, State> {
           <div className="text-center max-w-md">
             <h1 className="text-2xl font-bold mb-2">Something went wrong</h1>
             <p className="text-muted-foreground mb-6">
-              We encountered an unexpected error. Refreshing usually fixes it.
-              If it does not, the rest of the site still works.
+              Refresh. It usually fixes it. If not, the rest of the site still works.
             </p>
             {/* This boundary wraps the header and footer as well as the page,
                 so when it triggers the visitor has no navigation at all, and
