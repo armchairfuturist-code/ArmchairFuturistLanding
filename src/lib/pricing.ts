@@ -25,7 +25,7 @@ export const SERVICES_PRICING = {
     priceEUR: 417,
     currency: "USD" as const,
     description:
-      "A 90-minute working session that maps what to automate, buy, or build, scored against current-generation agents and tooling. Written report and video walkthrough, yours to keep.",
+      "90 minutes mapping what to automate, buy, or build, scored against current agents and tooling. Written report and video walkthrough, yours to keep.",
   },
   roadmapFirstFix: {
     name: "Agent Permission Audit + First Fix",
@@ -33,7 +33,7 @@ export const SERVICES_PRICING = {
     priceEUR: 849,
     currency: "USD" as const,
     description:
-      "Everything in the Agent Permission Audit, plus the first ranked workflow fixed live within 14 days. Full $999 credited toward the first month of Done-With-You Monthly or a Agent Department Provisioning build started within 30 days.",
+      "The full Agent Permission Audit, plus the first ranked workflow fixed live within 14 days. Full $999 credited toward the first month of Done-With-You Monthly or an Agent Department Provisioning build started within 30 days.",
   },
   selfSufficiency: {
     name: "AI Self-Sufficiency Program",
@@ -42,7 +42,7 @@ export const SERVICES_PRICING = {
     priceEUR: 2147,
     currency: "USD" as const,
     description:
-      "An 8-week build sprint where you ship a launched AI-powered service or brand, with 10–15 coaching sessions and async support throughout.",
+      "8-week build sprint. Ship a launched AI service or brand. 10–15 coaching sessions, async support throughout.",
   },
   digitalIdentity: {
     // Key name kept for the intake pipeline; offer redefined 2026-12-17.
@@ -58,7 +58,7 @@ export const SERVICES_PRICING = {
     maxPriceEUR: 1020,
     currency: "USD" as const,
     description:
-      "Anyone can AI-build a website now. Almost nobody gets found. Landing page and visibility layer built together: the page buyers land on, and the signals search engines and AI assistants use to cite you. Estimate by complexity via WhatsApp.",
+      "Anyone can AI-build a website. Almost nobody gets found. Landing page and visibility layer together: the page buyers land on, the signals search engines and AI assistants cite. Estimate by complexity via WhatsApp.",
   },
   customAiProvisioning: {
     name: "Agent Department Provisioning",
@@ -72,7 +72,7 @@ export const SERVICES_PRICING = {
     maxPriceEUR: 4250,
     currency: "USD" as const,
     description:
-      "Done-for-you private AI command center with API integrations, workflow automation, and secure infrastructure, owned by the client.",
+      "Done-for-you private AI command center: API integrations, workflow automation, secure infrastructure. Owned by you.",
   },
   doneWithYouCore: {
     name: "Done-With-You AI Implementation, Monthly (Core)",
@@ -80,7 +80,7 @@ export const SERVICES_PRICING = {
     priceEUR: 850,
     currency: "USD" as const,
     description:
-      "Monthly done-with-you AI consulting for established, owner-led businesses. Two 60-minute working sessions, WhatsApp async, one agent department, supervised by exception, workflow log and runbook. Month to month, cancel anytime.",
+      "Monthly done-with-you AI consulting for established, owner-led businesses. Two 60-minute sessions, WhatsApp async, one agent department, supervised by exception, log and runbook. Month to month, cancel anytime.",
   },
   doneWithYouPlus: {
     name: "Done-With-You AI Implementation, Monthly (Plus)",
@@ -88,20 +88,20 @@ export const SERVICES_PRICING = {
     priceEUR: 1275,
     currency: "USD" as const,
     description:
-      "Everything in Core, plus a build block between sessions where Alex builds the agreed piece on temporary keys, and priority async. Month to month, cancel anytime.",
+      "Core, plus a build block between sessions: Alex builds the agreed piece on temporary keys. Priority async. Month to month, cancel anytime.",
   },
-  speedToLead: { name: "Speed-to-Lead Reply System", priceUSD: 1000, maxPriceUSD: 1500, minPriceUSD: 1000, minPriceEUR: 850, maxPriceEUR: 1275, priceEUR: 850, currency: "USD" as const, description: "Enquiry replies drafted in your voice with a human approval step, one channel wired, runbook and training at handoff." },
-  intakeTriage: { name: "Intake Triage", priceUSD: 1000, maxPriceUSD: 2000, minPriceUSD: 1000, minPriceEUR: 850, maxPriceEUR: 1700, priceEUR: 850, currency: "USD" as const, description: "Intake classified, routed, and drafted where a draft helps, with checkpoints where a person decides." },
-  knowledgeSystem: { name: "Knowledge System From Your Documents", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "Answers from the business's own documents, with sources shown and gaps named instead of invented." },
-  customSkill: { name: "Custom Skill", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "One repeat routine turned into a skill file the team owns: inputs, checks, examples, and what done means." },
-  processRedesign: { name: "Process Redesign, Then Automation", priceUSD: 2000, maxPriceUSD: 4000, minPriceUSD: 2000, minPriceEUR: 1700, maxPriceEUR: 3400, priceEUR: 1700, currency: "USD" as const, description: "Map how work actually moves, cut steps that should not exist, and automate what survived until the first automation is live." },
-  websiteThatGetsSeen: { name: "Website That Gets Seen", priceUSD: 1000, priceEUR: 850, currency: "USD" as const, description: "A website that says what you do, in your voice, built to be found by people and cited by AI answers. Fixed quote after a fit call." },
-  fullProvisioning: { name: "Full Agent Department Provisioning", priceUSD: 3000, maxPriceUSD: 5000, minPriceUSD: 3000, minPriceEUR: 2550, maxPriceEUR: 4250, priceEUR: 2550, currency: "USD" as const, description: "Multiple systems and integrations, with agent installation when the process earns it. Larger builds are phased above $5,000." },
+  speedToLead: { name: "Speed-to-Lead Reply System", priceUSD: 1000, maxPriceUSD: 1500, minPriceUSD: 1000, minPriceEUR: 850, maxPriceEUR: 1275, priceEUR: 850, currency: "USD" as const, description: "Replies drafted in your voice, human-approved, one channel wired. Runbook and training at handoff." },
+  intakeTriage: { name: "Intake Triage", priceUSD: 1000, maxPriceUSD: 2000, minPriceUSD: 1000, minPriceEUR: 850, maxPriceEUR: 1700, priceEUR: 850, currency: "USD" as const, description: "Intake classified, routed, drafted where drafts help. Human checkpoints." },
+  knowledgeSystem: { name: "Knowledge System From Your Documents", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "Answers from your documents. Sources shown, gaps named, nothing invented." },
+  customSkill: { name: "Custom Skill", priceUSD: 1500, maxPriceUSD: 3000, minPriceUSD: 1500, minPriceEUR: 1275, maxPriceEUR: 2550, priceEUR: 1275, currency: "USD" as const, description: "One repeat routine as a skill file your team owns: inputs, checks, examples, what done means." },
+  processRedesign: { name: "Process Redesign, Then Automation", priceUSD: 2000, maxPriceUSD: 4000, minPriceUSD: 2000, minPriceEUR: 1700, maxPriceEUR: 3400, priceEUR: 1700, currency: "USD" as const, description: "Map how work moves, cut steps that should not exist, automate what survives. First automation live." },
+  websiteThatGetsSeen: { name: "Website That Gets Seen", priceUSD: 1000, priceEUR: 850, currency: "USD" as const, description: "A website that says what you do, in your voice. Found by people, cited by AI. Fixed quote after a fit call." },
+  fullProvisioning: { name: "Full Agent Department Provisioning", priceUSD: 3000, maxPriceUSD: 5000, minPriceUSD: 3000, minPriceEUR: 2550, maxPriceEUR: 4250, priceEUR: 2550, currency: "USD" as const, description: "Multiple systems and integrations, agent installation where earned. Larger builds phased above $5,000." },
   speakingFacilitation: {
     name: "Executive Roundtables & Workshops",
     currency: "USD" as const,
     description:
-      "Facilitated AI strategy sessions for leadership teams. Executive roundtables, team workshops, and strategy facilitation to move from AI discussions to AI decisions.",
+      "AI strategy sessions for leadership teams: roundtables, workshops, facilitation. From discussion to decisions.",
   },
 
 } as const;
@@ -139,12 +139,12 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 0,
     savingsUSD: 0,
     description:
-      "Bring the stuck task. Leave with it running and a summary you can repeat without me.",
+      "Bring the stuck task. Leave with it running, and a summary to repeat without me.",
     features: [
       'One 60-minute video session',
-      'Focused on your specific challenge or question',
-      'No commitment or package to manage',
-      'Session summary with key insights',
+      'Your challenge, your question',
+      'No commitment, no package',
+      'Session summary',
     ],
     popular: false,
   },
@@ -160,12 +160,12 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 25,
     savingsUSD: 30,
     description:
-      'A month of live work, one bottleneck at a time, until the tools stop feeling like weather.',
+      'A month of live work, one bottleneck at a time, until tools stop feeling like weather.',
     features: [
       'Judgment coaching on your live work',
       'Priority scheduling',
       'Progress tracking between sessions',
-      'Personalized learning roadmap',
+      'Learning roadmap, yours',
     ],
     popular: false,
   },
@@ -181,10 +181,10 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 100,
     savingsUSD: 100,
     description:
-      'Deeper work with async support between sessions. This is where owners stop asking what AI can do and start deciding what it should own.',
+      'Deeper work, async support between sessions. Owners stop asking what AI can do. They decide what it owns.',
     features: [
       'Everything in 5-Session Pack',
-      'Custom AI literacy curriculum',
+      'AI literacy curriculum, custom',
       'Between-session async support',
       'Quarterly progress review',
     ],
@@ -202,15 +202,15 @@ export const COACHING_PACKAGES: CoachingPackage[] = [
     savings: 300,
     savingsUSD: 400,
     description:
-      'A quarter of judgment transfer, as low as $100 a session. Supervise agent teams, set permissions, handle exceptions. Run it without me.',
+      'A quarter of judgment transfer, as low as $100 a session. Supervise agents, set permissions, handle exceptions. Run it without me.',
     features: [
       'Everything in 10-Session Pack',
-      'Between-session follow-up on session-related topics (WhatsApp)',
-      'Custom session planning',
+      'Between-session WhatsApp follow-up',
+      'Session planning, custom',
       'Priority scheduling & rescheduling',
     ],
     upgradeNote:
-      'If you want hands-on co-building, the 8-Week Build Sprint adds a structured playbook, async support, and a fixed deliverable by week 8. Amounts paid here credit toward the Program.',
+      'Want hands-on co-building? The 8-Week Build Sprint adds a playbook, async support, fixed deliverable by week 8. Amounts paid here credit toward the Program.',
     popular: true,
   },
 ];
