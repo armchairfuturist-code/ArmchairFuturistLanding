@@ -148,7 +148,7 @@ export default function ResearchPage() {
             </Button>
             <Button variant="outline" asChild>
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
-                Book Free Strategy Call <ExternalLink className="ml-2 h-4 w-4" />
+                Book 15min fit call <ExternalLink className="ml-2 h-4 w-4" />
               </a>
             </Button>
           </div>

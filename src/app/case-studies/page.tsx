@@ -191,7 +191,7 @@ export default function CaseStudiesPage() {
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
-                Book Free Strategy Call
+                Book 15min fit call
               </a>
             </Button>
           </BlurFade>

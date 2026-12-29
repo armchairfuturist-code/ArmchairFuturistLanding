@@ -30,7 +30,7 @@ export default function StickyMobileCta() {
         rel="noopener noreferrer"
         className="inline-flex min-h-[48px] flex-1 items-center justify-center rounded-hp-pill bg-lc-canvas px-4 py-3 text-center font-mono text-base text-lc-ink"
       >
-        Free 15-min teardown
+        Book 15min fit call
       </a>
       <a
         href={buildWhatsAppHref("Hi Alex, quick question about AI for my business:")}

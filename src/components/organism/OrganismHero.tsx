@@ -52,10 +52,10 @@ export function OrganismHero() {
         <p className="organism-deck">We audit broken ops first, cut what shouldn't exist, wire up the rest. Manny approves outreach by phone; Shannon got back 10 to 20 hrs. a week, saved $10k/year</p>
         <div className="organism-actions">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="organism-button organism-button--primary">
-            Book a free 15-minute teardown
+            Book 15min fit call
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
-          <a className="quick-link organism-services" href="/audit">Start with the $497 Agent Permission Audit <ArrowDown size={16} aria-hidden="true" /></a>
+          <a className="quick-link organism-services" href="/audit">Start the $497 audit <ArrowDown size={16} aria-hidden="true" /></a>
           <a className="quick-link organism-services" href={buildWhatsAppHref("Hi Alex, quick question about AI for my business:")} target="_blank" rel="noopener noreferrer">Text me on WhatsApp</a>
         </div>
       </div>

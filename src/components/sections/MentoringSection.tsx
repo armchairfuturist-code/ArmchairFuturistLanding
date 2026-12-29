@@ -199,7 +199,7 @@ export default function MentoringSection() {
             iconClassName="mr-1.5 h-4 w-4"
             location="guidance_clarity_call"
           >
-            Book Free Strategy Call
+            Book 15min fit call
           </BookCallButton>
         </div>
 

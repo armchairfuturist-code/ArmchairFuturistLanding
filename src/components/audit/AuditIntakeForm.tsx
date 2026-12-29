@@ -153,7 +153,7 @@ export default function AuditIntakeForm() {
             onClick={() => trackConversion("audit_booking_click")}
           >
             <Button size="lg" className="font-bold bg-sky-action text-ink hover:bg-sky-hover h-12 px-6">
-              Book the fit call
+              Book 15min fit call
               <CalendarDays className="ml-2 h-5 w-5" aria-hidden="true" />
             </Button>
           </a>
