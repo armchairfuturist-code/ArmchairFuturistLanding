@@ -21,7 +21,7 @@ export function ProofArticle({ client, headline, summary, excerpt }: ProofStory)
       <footer className="quick-proof-byline">
         <ClientAvatar client={client} size={40} />
         <span><strong className="quick-proof-name">{client.name}</strong>{client.title ? `, ${client.title}` : ""}</span>
-        <QuickLink href={`/testimonials#${client.slug}`}>Read the full review</QuickLink>
+        <QuickLink href={`/testimonials#${client.slug}`}>Full review</QuickLink>
       </footer>
     </article>
   );
