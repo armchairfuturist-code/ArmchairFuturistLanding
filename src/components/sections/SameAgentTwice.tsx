@@ -4,7 +4,7 @@ export default function SameAgentTwice() {
   return (
     <figure
       className="mt-12 max-w-3xl lc-card-frame p-6 md:p-7"
-      aria-label="Diagram: an ad-hoc attempt and a skilled workflow run the same task with different cost and outcome"
+      aria-label="Diagram: ad-hoc attempt vs skilled workflow, same task, different cost and outcome"
     >
       <div className="divide-y divide-hairline">
         {/* Lane 1: ad-hoc */}
@@ -20,7 +20,7 @@ export default function SameAgentTwice() {
           </div>
           <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-charcoal shrink-0" aria-hidden="true" />
           <div>
-            <p className="text-base text-ink">Looks fine, no major risks</p>
+            <p className="text-base text-ink">Looks fine. No major risks.</p>
             <p className="mt-1.5 rounded-hp-xs bg-hp-soft px-2.5 py-1 text-base text-hp-electric">
               two falls missed, again
             </p>
@@ -54,9 +54,9 @@ export default function SameAgentTwice() {
         Same task. Same data. Skill sets cost, proof and repeat runs.
       </p>
       <figcaption className="mt-2 text-base text-muted-foreground">
-        Costs show the pattern, not a quote. Frontier retries cost more
-        and drift. A cheap router, one strong plan and a saved recipe
-        repeat at low cost. Names changed.
+        Costs show pattern, not a quote. Frontier retries cost more,
+        drift. Router, one strong plan, saved recipe: repeat, low
+        cost. Names changed.
       </figcaption>
     </figure>
   );
