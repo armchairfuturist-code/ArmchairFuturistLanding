@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: ['/og-card.png'],
     title: 'Results Thinkers: The 5% Who Lead AI Change',
-    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Your highest-impact asset for change.',
+    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Highest-impact asset for change.',
     url: '/concepts/results-thinkers',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Results Thinkers: The 5% Who Lead AI Change',
-    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Your highest-impact asset for change.',
+    description: 'The top 5% who ask "What outcome do I need?" instead of "What can AI do?" Highest-impact asset for change.',
   },
 };
 
@@ -43,7 +43,7 @@ const relatedConcepts = [
 const keyPoints = [
   {
     title: 'The Definition',
-    content: 'Results Thinkers are the top 5% of any organization who naturally embrace uncertainty. They ask "What outcome do I need?" instead of "What can AI do?" They don\'t need training on AI tools; they need permission to use them, and they\'ll figure out the best applications themselves.'
+    content: 'Results Thinkers are the top 5% of any organization who embrace uncertainty. They ask "What outcome do I need?" instead of "What can AI do?" They don\'t need training on AI tools; they need permission to use them, and they\'ll figure out the best applications themselves.'
   },
   {
     title: 'The Pattern',
@@ -55,7 +55,7 @@ const keyPoints = [
   },
   {
     title: 'The Method',
-    content: 'Psychology-Led Adoption uses data-driven profiling to identify your Results Thinkers. They get put on change leadership teams, given early access to tools, and supported to experiment. Their peers see real results, not theoretical potential, and resistance drops on its own.'
+    content: 'Psychology-Led Adoption profiling identifies them. Change leadership teams, early tool access, room to experiment. Peers see real results, not theory, and resistance drops.'
   }
 ];
 
@@ -74,7 +74,7 @@ const faqItems = [
     "name": "Who are Results Thinkers?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Results Thinkers are the top 5% of AI adopters in an organization. They turn AI capability into business outcomes their team can measure. Finding them and giving them room to work is the highest-impact move in any rollout."
+      "text": "Results Thinkers are the top 5% of AI adopters in an organization. They turn AI capability into business outcomes their team can measure. Find them, give them room: highest-impact move in any rollout."
     }
   },
   {
@@ -82,7 +82,7 @@ const faqItems = [
     "name": "How do you find Results Thinkers in an organization?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Look for people who already chase measurable outcomes, experiment without being told, and share what works. The free AI readiness assessment surfaces them through ten diagnostic questions."
+      "text": "Look for people chasing measurable outcomes, experimenting unprompted, sharing what works. The free AI readiness assessment surfaces them through ten diagnostic questions."
     }
   }
 ];
@@ -120,7 +120,7 @@ export default function ResultsThinkersPage() {
               Results Thinkers
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
-              The top 5% of your organization who naturally embrace uncertainty.
+              The top 5% of your organization who embrace uncertainty.
               Your highest-impact asset for driving AI adoption, because they don't wait for permission.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -282,7 +282,7 @@ export default function ResultsThinkersPage() {
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-03-29",
             "dateModified": pageLastModified('/concepts/results-thinkers', '2026-03-29'),
-            "description": "Results Thinkers are the top 5% of any organization who naturally embrace uncertainty. They ask what outcome is needed before choosing AI tools, and lead change by showing working results.",
+            "description": "Results Thinkers are the top 5% of any organization who embrace uncertainty. They ask what outcome is needed before choosing AI tools, and lead change by showing working results.",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://thearmchairfuturist.com/concepts/results-thinkers"
