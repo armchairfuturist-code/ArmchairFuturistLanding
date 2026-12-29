@@ -39,7 +39,7 @@ export default function AuditPage() {
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
           90 minutes, no access needed. You get a permission map, a ranked roadmap, and
-          a written report. {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with first workflow fixed live, credited. Three ranked actions or you do not pay.
+          a written report. {AUDIT_PRICE_LABEL}, or {AUDIT_FIRST_FIX_LABEL} with first workflow fixed live, credited. Three ranked actions you agree are worth doing, or you do not pay.
         </p>
         <blockquote className="border-l-2 border-hairline-strong pl-4 mb-6">
           <p className="text-base text-charcoal font-sans leading-relaxed">
@@ -87,7 +87,7 @@ export default function AuditPage() {
           <li>Choose: run it yourselves, go monthly, or scope a fixed-price build. The roadmap is yours either way.</li>
         </ol>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-8">
-          No promised hours before I see your workflows. What I promise: three ranked actions or you do not pay, a fixed price
+          No promised hours before I see your workflows. What I promise: three ranked actions you agree are worth doing, or you do not pay. A fixed price
           before anything builds, and an exit we agree up front.
         </p>
 
@@ -156,7 +156,7 @@ export default function AuditPage() {
           },
           {
             name: 'Will you guarantee hours saved?',
-            acceptedAnswer: { text: 'No. Distrust anyone who does, sight unseen. Instead: three ranked actions or you do not pay, fixed prices before builds, exit criteria up front, keys you can revoke. Roadmap ranks by payback; judge the numbers yourself.' },
+            acceptedAnswer: { text: 'No. Distrust anyone who does, sight unseen. Instead: three ranked actions you agree are worth doing, or you do not pay. Fixed prices before builds, exit criteria up front, keys you can revoke. Roadmap ranks by payback; judge the numbers yourself.' },
           },
           {
             name: 'I already bought a training pack. Do I need an audit too?',
@@ -167,7 +167,7 @@ export default function AuditPage() {
             acceptedAnswer: { text: 'You keep the report, video, and roadmap. No retainer starts. No access given, nothing to revoke. If we shipped a first fix, it keeps running and your team owns it. Doing nothing is a legitimate outcome.' },
           },
           {
-            name: 'Do I have to give you the keys to my business?',
+            name: 'Do I have to give you the keys to my business for a build?',
             acceptedAnswer: {
               text: 'For a build, yes: temporary, only what the build needs. Named account, never a shared password, revocable anytime without breaking the system. At handover we remove my access and rotate keys, on a checklist you keep. Audit and mentoring need no access.',
             },

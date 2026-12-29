@@ -34,7 +34,7 @@ const FAQS = [
   {
     name: 'Is this just mentoring with a new name?',
     acceptedAnswer: {
-      text: 'No. Mentoring teaches judgment session by session. This builds an agent department: one in Core, two in Plus (or one plus the eval suite), with a permission list, a verifier, and supervision by exception. Systems and judgment stay yours.',
+      text: 'No. Mentoring teaches judgment session by session. This builds an agent department: one in Core, two in Plus (or one plus tests that prove it works), with a permission list, a checker, and supervision by exception. Systems and judgment stay yours.',
     },
   },
   {
@@ -95,7 +95,7 @@ export default function DoneWithYouPage() {
           One agent department, until the judgment is yours.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
-          Core: one agent department, {DONE_WITH_YOU_CORE_LABEL}/month. Plus: two, or one plus evals,
+          Core: one agent department, {DONE_WITH_YOU_CORE_LABEL}/month. Plus: two departments, or one plus tests that prove it works (evals),
           {DONE_WITH_YOU_PLUS_LABEL}/month. Two sessions a month. You approve exceptions, not everything.
         </p>
         <p className="mb-10">
@@ -122,7 +122,7 @@ export default function DoneWithYouPage() {
           </li>
         </ol>
         <p className={p}>
-          Audit and cut are 80% of the work. Building is 20%. We earn the right to build first.
+          Most of the work is audit and cut, not building. We earn the right to build first.
         </p>
 
         <h2 className={h2}>Who this is for</h2>
@@ -154,7 +154,7 @@ export default function DoneWithYouPage() {
         </p>
         <p className={p}>
           Week 3, session two (60 minutes): we harden what shipped, tune the verifier and
-          evals, train whoever supervises exceptions, and update the runbook.
+          the tests that prove the work, train whoever supervises exceptions, and update the runbook.
         </p>
         <p className={p}>
           Log stays current all month. One department supervised by exception
@@ -190,10 +190,7 @@ export default function DoneWithYouPage() {
           until your team runs it without me. Full testimonials: <Link href="/testimonials" className="underline">thearmchairfuturist.com/testimonials</Link>
         </p>
         <p className={p}>
-          I simplify AI for small business owners who don&apos;t have time to figure it out:{' '}
-          <Link href="/done-with-you" className="underline">
-            thearmchairfuturist.com/done-with-you
-          </Link>
+          I simplify AI for small business owners who don&apos;t have time to figure it out.
         </p>
 
         <h2 className={h2}>What is included</h2>

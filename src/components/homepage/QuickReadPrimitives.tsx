@@ -18,10 +18,10 @@ export function QuickDisclosure({ label, note, cue, children, id }: {
         <span className="quick-summary-copy">
           <span className="quick-summary-label">{label}</span>
           {note && <span className="quick-muted">{note}</span>}
-          {cue && <span className="quick-cue-label quick-cue-small">{cue}</span>}
+          {cue && <span className="quick-cue-label quick-cue-small" aria-hidden="true">{cue}</span>}
         </span>
         <span className="quick-cue">
-          {cue && <span className="quick-cue-label quick-cue-wide">{cue}</span>}
+          {cue && <span className="quick-cue-label quick-cue-wide" aria-hidden="true">{cue}</span>}
           <ChevronDown size={20} aria-hidden="true" />
         </span>
       </summary>

@@ -6,7 +6,7 @@
  * state homepage FAQs (public/llms.txt count, /llms-full.txt, /index.md).
  * Previously these lived inline in QuickReadSections.tsx while llms.txt and
  * llms-full.txt claimed/published 28 other items from faqs.ts that the
- * homepage never renders — a direct HTML-vs-machine-copy mismatch.
+ * homepage never renders: a direct HTML-vs-machine-copy mismatch.
  */
 export const HOME_QUICK_FAQ = [
   ["Who is this for?", "Small business owners, mostly. Executives and entrepreneurs who will touch the tools. Want a slide deck? I'm not your consultant."],
