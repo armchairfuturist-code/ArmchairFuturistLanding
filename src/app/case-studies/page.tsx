@@ -13,7 +13,7 @@ import { pageLastModified } from '@/lib/seo-dates';
 
 const pageTitle = 'AI Case Studies & Client Work | The Armchair Futurist';
 const pageDescription =
-  'Client workflow builds and verbatim reports from named clients: response routing, booking flows, meeting pipelines, and full client testimonials.';
+  'Client workflow builds and verbatim reports from named clients: response routing, booking flows, meeting pipelines, and client testimonials.';
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -86,14 +86,14 @@ export default function CaseStudiesPage() {
               Case Studies
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-4">
-              Three workflow builds and what named clients report in their own words. Every quote below is published verbatim on the{' '}
+              Three workflow builds. Named clients, in their own words. Every quote verbatim on the{' '}
               <Link href="/testimonials" className="text-primary font-semibold hover:underline">
                 testimonials page
               </Link>
               .
             </p>
             <p className="text-foreground/80 font-sans leading-relaxed mb-4 max-w-3xl">
-              No aggregate hour promises, no anonymous percentage lift claims. Client outcomes stay attached to the named person or the specific build they came from.
+              No aggregate hour promises, no anonymous percentage lift claims. Outcomes stay attached to the named person or build.
             </p>
             <LastUpdated date={pageLastModified('/case-studies', '2026-12-27')} />
           </BlurFade>
@@ -104,7 +104,7 @@ export default function CaseStudiesPage() {
       <section className="py-12 md:py-16">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
           <h2 className="font-heading text-3xl font-bold text-primary mb-8">
-            Workflow builds from client work
+            Workflow builds
           </h2>
           <div className="grid grid-cols-1 gap-8">
             {CASE_STUDIES.map((cs, index) => (
@@ -117,7 +117,7 @@ export default function CaseStudiesPage() {
                     </div>
                     <h3 className="font-heading text-2xl font-bold text-primary">{cs.title}</h3>
                     <p className="text-foreground/80 leading-relaxed">
-                      <strong className="text-foreground font-semibold">The bottleneck: </strong>
+                      <strong className="text-foreground font-semibold">Bottleneck: </strong>
                       {cs.problem}
                     </p>
                     <p className="text-foreground/80 leading-relaxed">
@@ -144,7 +144,7 @@ export default function CaseStudiesPage() {
             Named client reports, in their own words
           </h2>
           <p className="text-foreground/80 leading-relaxed mb-8 max-w-3xl">
-            Individual client experiences, not guaranteed or typical results. Full text and source context live on each client&apos;s review anchor.
+            Client experiences, not guaranteed or typical results. Full text and source on each client&apos;s review anchor.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {NAMED_PROOF.map((t, index) => (
@@ -187,8 +187,7 @@ export default function CaseStudiesPage() {
               Your Case Study Starts With a Call
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              Book a free 15-minute strategy call. Alex will look at where your AI work
-              loses value and what results are possible.
+              Free 15-minute strategy call. Alex looks at where your AI work loses value, and what is possible.
             </p>
             <Button asChild size="lg" className="font-bold">
               <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer">
@@ -232,7 +231,7 @@ export default function CaseStudiesPage() {
               className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
               <h4 className="font-heading font-bold text-foreground mb-1">Human Architect</h4>
-              <p className="text-sm text-muted-foreground">The role that bridges AI output and business outcome</p>
+              <p className="text-sm text-muted-foreground">Bridging AI output and business outcome</p>
             </Link>
             <Link
               href="/concepts/pilot-itis"
@@ -243,14 +242,14 @@ export default function CaseStudiesPage() {
             </Link>
           </div>
           <p className="mt-6 text-sm text-muted-foreground">
-            The research behind this work is on the{" "}
+            Research behind this work:{" "}
             <Link
               href="/research"
               className="mr-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
             >
               research page
             </Link>
-            , and more client words are on the{" "}
+            . More client words:{" "}
             <Link
               href="/testimonials"
               className="mr-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
