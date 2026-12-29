@@ -533,7 +533,7 @@ export const SERVICE_HUB_FAQS: readonly ServiceFaq[] = [
 export const SERVICE_HUB_HERO = {
   title: "Work I build with you. Systems you own.",
   lead:
-    "Bring one stuck workflow. Every build starts with the $497 audit. You keep the code, docs, and keys.",
+    "Bring one stuck workflow. Know the leak? We scope a fixed-price build. Not sure? The $497 audit ranks it first. You keep the code, docs, and keys.",
   support: "",
   assessmentCta: "Take the Free Assessment",
 } as const;
@@ -553,8 +553,8 @@ export const SERVICE_HUB_TRAINING = {
 
 export const SERVICE_HUB_STEPS = [
   {
-    title: "Agent Permission Audit",
-    description: "We map your workflows and rank each fix by payback.",
+    title: "Name the leak, or audit",
+    description: "Know it? The fit call scopes a fixed price. Not sure? The audit maps your workflows and ranks each fix by payback.",
   },
   {
     title: "One system live",
@@ -568,14 +568,14 @@ export const SERVICE_HUB_STEPS = [
 
 export const SERVICE_HUB_CTA = {
   title: "Map it before you build it",
-  description: "The Agent Permission Audit is {price}, or $999 (€849) with your first workflow fixed live and credited. Fewer than three ranked actions? You do not pay.",
+  description: "The Agent Permission Audit is {price}, or $999 (€849) with your first workflow fixed live and credited. Fewer than three ranked actions you agree are worth doing? You do not pay.",
 } as const;
 
 export const SERVICE_HUB_DESCRIPTION =
   "Work built with you, systems you own. Four build groups plus Agent Permission Audit and adoption training.";
 
 export const SERVICE_HUB_COLLECTION_DESCRIPTION =
-  "AI systems clients own outright: data groundwork, revenue operations, visibility, front-line help. Every build starts with the Agent Permission Audit. Training closes each handoff.";
+  "AI systems clients own outright: data groundwork, revenue operations, visibility, front-line help. Builds start with a named leak, or an Agent Permission Audit that ranks them. Training closes each handoff.";
 
 /** Compact discovery projection for crawler-facing files and tests. */
 export function getServiceSystemDiscoveryLines(): string[] {
@@ -623,7 +623,7 @@ function toOfferProjection(source: PricedOfferSource, pagePath: string, descript
     url,
   };
   if (typeof source.minPriceUSD === 'number' && typeof source.maxPriceUSD === 'number') {
-    // Range offers emit only PriceSpecification — a scalar price alongside a range
+    // Range offers emit only PriceSpecification: a scalar price alongside a range
     // states the range floor as a fixed price and contradicts visible price labels.
     return {
       ...base,

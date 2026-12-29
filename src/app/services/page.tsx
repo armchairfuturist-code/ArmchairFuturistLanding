@@ -21,13 +21,13 @@ import {
 
 export const metadata: Metadata = {
   title: "AI Systems That Pay Off | The Armchair Futurist",
-  description: `Systems you own: Agent Permission Audit, data groundwork, revenue ops, reporting, front-line agents. Starts with a ${AUDIT_PRICE_LABEL} audit.`,
+  description: `Systems you own: Agent Permission Audit, data groundwork, revenue ops, reporting, front-line agents. Name the leak, or start with a ${AUDIT_PRICE_LABEL} audit that ranks it.`,
   alternates: { canonical: "/services" },
   openGraph: {
     images: ['/og-card.png'],
     title: "AI Systems That Pay Off | The Armchair Futurist",
     description:
-      "Systems you own. Four build groups, one audit to start, full ownership at handoff.",
+      "Systems you own. Four build groups, full ownership at handoff. Name the leak, or audit first.",
     url: "/services",
     siteName: "The Armchair Futurist",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Systems That Pay Off | The Armchair Futurist",
-    description: "Systems you own. Starts with the Agent Permission Audit.",
+    description: "Systems you own. Name the leak, or start with the Agent Permission Audit.",
   },
 };
 
@@ -88,12 +88,12 @@ export default function ServicesHubPage() {
             <Link href="/ai-mentoring" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">1-on-1 AI Mentoring</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{SINGLE_SESSION_LABEL} single · {GUIDANCE_RANGE_LABEL} packs</p>
-              <p className="text-base text-charcoal">60 minutes on live work. Leave with judgment you keep.</p>
+              <p className="text-base text-charcoal">60 minutes on live work. Bring a stuck workflow. Leave knowing what to approve, what to cut, and what to ignore. Judgment you keep.</p>
             </Link>
             <Link href="/audit" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Permission Audit</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{AUDIT_PRICE_LABEL}</p>
-              <p className="text-base text-charcoal">90 minutes. Permission map, ranked roadmap, written report. Three ranked actions or you do not pay.</p>
+              <p className="text-base text-charcoal">90 minutes. Permission map, ranked roadmap, written report. Three ranked actions you agree are worth doing, or you do not pay.</p>
             </Link>
             <Link href="/#services" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">8-Week Build Sprint</h3>
@@ -103,7 +103,7 @@ export default function ServicesHubPage() {
             <Link href="/custom-ai-provisioning" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Department Provisioning</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{CUSTOM_PROVISIONING_RANGE_LABEL}</p>
-              <p className="text-base text-charcoal">Private agent department, yours in 1–2 weeks. Named permissions, verifier.</p>
+              <p className="text-base text-charcoal">A set of AI workers for one job, built in your accounts, yours in 1–2 weeks. Named permissions, a checker for the output.</p>
             </Link>
             <Link href="/intake/digital-identity" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
               <h3 className="font-heading text-xl font-normal text-ink mb-1">Landing Page + Visibility Package</h3>

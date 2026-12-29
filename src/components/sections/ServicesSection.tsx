@@ -58,7 +58,7 @@ export default function ServicesSection() {
                 Most owners tried ChatGPT or Claude, got a broken process
                 faster, stalled. Automating a mess gives the mess sooner. So:
                 process first, cut steps that shouldn&rsquo;t exist, what&rsquo;s left
-                becomes your agent department. About 80% is audit and cut.
+                becomes your agent department. Most of the work is audit and cut, not building.
               </p>
             </div>
           </div>
@@ -220,7 +220,7 @@ export default function ServicesSection() {
             <p className="text-base text-lc-ink/80 font-sans">
               Unsure where to start? The{" "}
               <Link href="/audit" className="font-mono text-lc-sky hover:underline">audit</Link>
-              {" "} ranks options before you build. Know the leak — data, revenue ops, visibility, front line? Browse the{" "}
+              {" "} ranks options before you build. Know the leak: data, revenue ops, visibility, front line? Browse the{" "}
               <Link href="/services" className="font-mono text-lc-sky hover:underline">
                 build catalog
               </Link>

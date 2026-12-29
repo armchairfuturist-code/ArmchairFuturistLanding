@@ -58,7 +58,7 @@ export function QuickServices() {
       <OpenOnHash id={SECTION_IDS.mentoring} />
       <div className="quick-list quick-offers">
         <QuickDisclosure label="AI isn't fitting anywhere yet" note={`Agent Permission Audit, ${AUDIT_PRICE_LABEL}.`} cue="Details">
-          <p>Ninety minutes together. A permission map, three ranked actions. Can't find three worth doing? You don't pay.</p>
+          <p>Ninety minutes together. A permission map, three ranked actions. Can't find three you agree are worth doing? You don't pay.</p>
           <QuickLink href="/audit">Agent Permission Audit</QuickLink>
         </QuickDisclosure>
         <QuickDisclosure label="Build it with me, monthly" note={`Done-With-You, from ${DONE_WITH_YOU_CORE_LABEL} a month.`} cue="Details">
@@ -78,7 +78,7 @@ export function QuickServices() {
           <QuickLink href="/intake/digital-identity">Landing Page + Visibility Package</QuickLink>
         </QuickDisclosure>
       </div>
-      <p>About 80% is audit and cut. Build after, when there's something worth building.</p>
+      <p>I simplify AI for small business owners who don't have time to figure it out. Most of the work is audit and cut. Build after, when there's something worth building.</p>
       <QuickLink href="/services">Services and prices</QuickLink>
     </QuickSection>
   );
