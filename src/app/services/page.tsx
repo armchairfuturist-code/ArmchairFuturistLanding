@@ -169,7 +169,11 @@ export default function ServicesHubPage() {
               {SERVICE_HUB_TRAINING.linkLabel}
             </Link>
             <p className="text-foreground/80 text-sm leading-relaxed mt-3">
-              Or go monthly, one department at a time:{' '}
+              Need a facilitated AI decision with your leadership team? See{' '}
+              <Link href="/speaking" className="font-semibold text-primary hover:underline">
+                executive roundtables and workshops
+              </Link>
+              . Or go monthly, one department at a time:{' '}
               <Link href="/done-with-you" className="font-semibold text-primary hover:underline">
                 Done-With-You, Monthly
               </Link>

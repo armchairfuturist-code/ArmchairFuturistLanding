@@ -15,7 +15,7 @@ import Sources from '@/components/concepts/Sources';
 export const metadata: Metadata = {
   title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
   description:
-    'Personal AI agents are available to everyone. What people lack: a mental model of the tool: its memory, its price tag, and what it should touch.',
+    'Last mile AI is the distance between an AI agent and a person with the mental model to direct it: memory, model cost, and permissions.',
   alternates: {
     canonical: '/concepts/the-last-mile',
   },

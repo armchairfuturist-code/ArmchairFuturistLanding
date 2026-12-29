@@ -35,7 +35,7 @@ export default function BlogPage() {
           <p className="text-charcoal leading-relaxed">
             Practical guide first: <Link className={linkClass} href="/blog/ai-consultant-vs-ai-agency">AI Consultant vs AI Agency</Link>.
             {' '}Behind the writing: the <Link className={linkClass} href="/research">research</Link>,
-            {' '}<Link className={linkClass} href="/concepts">concepts</Link>, and <Link className={linkClass} href="/case-studies">case studies</Link>.
+            {' '}<Link className={linkClass} href="/concepts">concepts</Link>, <Link className={linkClass} href="/case-studies">case studies</Link>, and <Link className={linkClass} href="/speaking">speaking and workshops</Link>.
           </p>
         </header>
         <section className="mt-10" aria-labelledby="projects-heading">
