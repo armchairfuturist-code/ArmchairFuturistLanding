@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/done-with-you' },
   openGraph: {
     title: 'Done-With-You AI Implementation | The Armchair Futurist',
-    description: 'Monthly done-with-you AI consulting for established, owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
+    description: 'Monthly done-with-you AI consulting for owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
     url: '/done-with-you',
     siteName: 'The Armchair Futurist',
     locale: 'en_US',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Done-With-You AI Implementation | The Armchair Futurist',
-    description: 'Monthly done-with-you AI consulting for established, owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
+    description: 'Monthly done-with-you AI consulting for owner-led businesses. One workflow fixed at a time. Temporary keys, permanent ownership.',
     images: ['/og-card.png'],
   },
 };
@@ -34,25 +34,25 @@ const FAQS = [
   {
     name: 'Is this just mentoring with a new name?',
     acceptedAnswer: {
-      text: 'No. Mentoring teaches judgment session by session. This builds you an agent department: one in Core, two in Plus (or one plus the eval suite), with a permission list, a verifier, and supervision by exception. The systems and the judgment end up yours.',
+      text: 'No. Mentoring teaches judgment session by session. This builds an agent department: one in Core, two in Plus (or one plus the eval suite), with a permission list, a verifier, and supervision by exception. Systems and judgment stay yours.',
     },
   },
   {
     name: 'Do I have to give you the keys to my business?',
     acceptedAnswer: {
-      text: 'Only what the workflow needs: named, least-privilege, reviewed monthly, revocable by you anytime. Never a shared password. At exit we remove my access and rotate keys together.',
+      text: 'Only what the workflow needs: named, least-privilege, reviewed monthly, revocable anytime. Never a shared password. At exit we remove my access and rotate keys together.',
     },
   },
   {
     name: 'Will I be dependent on you forever?',
     acceptedAnswer: {
-      text: 'That\'s the failure mode this practice is built against. Every workflow ships with a runbook, training, and keys in your hands. We agree exit criteria before we start. Renewing stays a choice.',
+      text: 'That failure mode is what this practice prevents. Every workflow ships with runbook, training, and keys in your hands. We agree exit criteria before we start. Renewing stays a choice.',
     },
   },
   {
     name: 'Where does my business data go?',
     acceptedAnswer: {
-      text: 'Only where you approve, tool by tool, named in the runbook before anything connects. I retain none of it after exit. If a tool can\'t explain where your data goes, it doesn\'t go in.',
+      text: 'Only where you approve, tool by tool, named in the runbook before anything connects. I retain none after exit. If a tool can\'t explain where your data goes, it doesn\'t go in.',
     },
   },
   {
@@ -64,13 +64,13 @@ const FAQS = [
   {
     name: 'How fast will this pay back?',
     acceptedAnswer: {
-      text: 'I won\'t invent a number for your business. The audit ranks workflows by payback before you commit monthly, and the log shows what each one replaced. If month one doesn\'t earn month two, cancel.',
+      text: 'I won\'t invent a number. The audit ranks workflows by payback before you commit monthly; the log shows what each replaced. If month one doesn\'t earn month two, cancel.',
     },
   },
   {
     name: 'What if we need a bigger build mid-month?',
     acceptedAnswer: {
-      text: 'We scope it as Agent Department Provisioning, fixed price before the build starts, and the monthly work continues around it. No surprise invoices hiding in a retainer.',
+      text: 'We scope it as Agent Department Provisioning, fixed price before building. Monthly work continues around it. No surprise invoices hiding in a retainer.',
     },
   },
   {
@@ -110,8 +110,7 @@ export default function DoneWithYouPage() {
         <ol className="list-decimal pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>
             <strong>Audit.</strong> We map the manual process on your screen. Where does work
-            wait? Where does it get copied? Where are you the bottleneck? I check what an
-            agent may touch too, because access you can&apos;t revoke isn&apos;t control.
+            wait? Where does it get copied? Where are you the bottleneck? I check what an agent may touch: access you can&apos;t revoke isn&apos;t control.
           </li>
           <li>
             <strong>Cut.</strong> We delete steps that shouldn&apos;t exist. Plenty survive only
@@ -119,8 +118,7 @@ export default function DoneWithYouPage() {
           </li>
           <li>
             <strong>Build.</strong> What&apos;s left becomes a skill your agent runs, with a
-            permission list and a verifier. You supervise by exception. Temporary keys while
-            we build, permanent ownership when we finish.
+            permission list and a verifier. You supervise by exception. Temporary keys, permanent ownership.
           </li>
         </ol>
         <p className={p}>
@@ -129,17 +127,17 @@ export default function DoneWithYouPage() {
 
         <h2 className={h2}>Who this is for</h2>
         <p className={p}>
-          Profitable business that predates the AI hype? You&apos;re who this works for.
+          Profitable, pre-hype business? This is for you.
         </p>
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>
-            Established, owner-led businesses and small teams. Good at the business, new to AI.
+            Owner-led businesses and small teams. Good at the business, new to AI.
             Non-technical owners welcome.
           </li>
           <li>
-            Owners who finished a training pack and want a department built, then a second one.
+            Owners who finished a training pack and want a department built, then a second.
           </li>
-          <li>Teams where the same work repeats weekly and still lives in one person&apos;s head.</li>
+          <li>Teams where work repeats weekly and lives in one person&apos;s head.</li>
         </ul>
         <p className={p}>
           Skip this if you want a tool list, a strategy deck, or someone to blame. Not a fit?
@@ -148,12 +146,10 @@ export default function DoneWithYouPage() {
 
         <h2 className={h2}>What a month looks like</h2>
         <p className={p}>
-          Week 1, session one (60 minutes): we pick the department, map how work actually
-          moves, and write the permission list before anything runs.
+          Week 1, session one (60 minutes): we pick the department, map how work moves, and write the permission list before anything runs.
         </p>
         <p className={p}>
-          Between sessions, you run the draft on live work and ping me on WhatsApp when
-          you&apos;re stuck. Plus tier: I build the agreed piece between sessions on
+          Between sessions, you run the draft on live work and ping me on WhatsApp when stuck. Plus tier: I build the piece between sessions on
           temporary keys, and you review it live.
         </p>
         <p className={p}>
@@ -161,21 +157,20 @@ export default function DoneWithYouPage() {
           evals, train whoever supervises exceptions, and update the runbook.
         </p>
         <p className={p}>
-          The department log stays current all month. One department supervised by exception
+          Log stays current all month. One department supervised by exception
           beats five pilots nobody checks.
         </p>
         <p className={p}>
-          We start where it pays: speed to lead, answers from your own documents, intake
+          We start where it pays: speed to lead, answers from your documents, intake
           triage. Agent last, not first.
         </p>
         <p className={p}>
-          Month one ends with a department running. It also ends with you approving
-          exceptions instead of doing the work. That second part is the product.
+          Month one ends with a department running and you approving exceptions, not doing the work. That second part is the product.
         </p>
 
         <h2 className={h2}>What a few sessions in can look like</h2>
         <p className={p}>
-          Manny Toribio started on a training package, like a lot of clients here:
+          Manny Toribio started on a training package, like many clients:
         </p>
         <blockquote className="border-l-2 border-hp-electric pl-4 my-6">
           <p className={p}>
@@ -191,7 +186,7 @@ export default function DoneWithYouPage() {
         </blockquote>
         <p className={p}>
           The system does the repetitive work. A human approves what leaves the building.
-          That&apos;s the design, and Done-With-You builds it one department at a time
+          Done-With-You builds it one department at a time
           until your team runs it without me. Full testimonials: <Link href="/testimonials" className="underline">thearmchairfuturist.com/testimonials</Link>
         </p>
         <p className={p}>
@@ -205,8 +200,8 @@ export default function DoneWithYouPage() {
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-4">
           <li>Two 60-minute working sessions a month, on your live work</li>
           <li>WhatsApp async between sessions, answered in plain language</li>
-          <li>One virtual agent department in Core: permission list, verifier, exception review</li>
-          <li>Workflow log and runbook entries for everything that ships</li>
+          <li>One agent department in Core: permission list, verifier, exception review</li>
+          <li>Log and runbook entries for everything shipped</li>
           <li>
             Training built in: your team watches it go in, runs it with me, then without me
           </li>
@@ -227,20 +222,16 @@ export default function DoneWithYouPage() {
           </li>
           <li>A help desk for every app you own. We fix workflows, not passwords.</li>
           <li>
-            Done-for-you in a cave. You see every connection go in, which is why it keeps
-            working after I leave.
+            Done-for-you in a cave. You see every connection go in. That&apos;s why it keeps working after I leave.
           </li>
         </ul>
 
         <h2 className={h2}>Temporary keys, permanent ownership</h2>
         <p className={p}>
-          Fixing a workflow inside your business means touching the systems it runs on. So
-          you lend me keys. Here&apos;s how.
+          Fixing a workflow means touching its systems. So you lend keys:
         </p>
         <p className={p}>
-          You invite a named account, never a shared password. I get only the tools that
-          workflow touches. We review access monthly, it ends when we end, and you can
-          revoke it anytime without breaking what we built. I keep no copy of your data
+          You invite a named account, never a shared password. I get only the tools it touches. Access reviewed monthly, ends when we end, revocable anytime without breaking what we built. I keep no copy of your data
           after exit.
         </p>
         <p className={p}>
@@ -256,8 +247,7 @@ export default function DoneWithYouPage() {
               Core: {DONE_WITH_YOU_CORE_LABEL}/month
             </h3>
             <p className="text-charcoal font-sans leading-relaxed">
-              One agent department, permission list and verifier included, supervised by
-              exception. Two sessions, WhatsApp between them, log and runbook throughout.
+              One agent department, permission list and verifier, supervised by exception. Two sessions, WhatsApp between them, log and runbook.
             </p>
           </section>
           <section className="lc-card-frame p-6">
@@ -265,14 +255,12 @@ export default function DoneWithYouPage() {
               Plus: {DONE_WITH_YOU_PLUS_LABEL}/month
             </h3>
             <p className="text-charcoal font-sans leading-relaxed">
-              Two departments, or one plus the eval suite that proves it works. Everything in
-              Core, plus a build block between sessions and priority async.
+              Two departments, or one plus the eval suite that proves it works. Core, plus a build block between sessions and priority async.
             </p>
           </section>
         </div>
         <p className={p}>
-          Month to month, no minimum term. Cancel anytime. The exit checklist runs either
-          way, and everything built stays yours.
+          Month to month, no minimum term. Cancel anytime. Exit checklist either way; what we built stays yours.
         </p>
         <p className={p}>
           Start with the free 15-minute call, or the{' '}
@@ -285,9 +273,8 @@ export default function DoneWithYouPage() {
 
         <h2 className={h2}>A retainer designed to end</h2>
         <p className={p}>
-          We agree what done looks like for each workflow before we start: what ships, who
-          runs it, what you own, what gets revoked when we stop. Leave after any month.
-          Honestly, leaving is the goal. When your team runs the workflows and judges new
+          We agree what done looks like before starting: what ships, who
+          runs it, what you own, what gets revoked when we stop. Leave after any month. Leaving is the goal. When your team runs the workflows and judges new
           tools without me, this has done its job. Maria, a client in Braga: &quot;taught us to run the tools ourselves. He is helping us not to depend on
           him in the future.&quot;
         </p>
