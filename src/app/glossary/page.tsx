@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     images: ['/og-card.png'],
     title: 'AI Adoption Glossary',
     description:
-      'Short definitions of the terms behind AI adoption work, written for people who have to make a decision with them.',
+      'Short definitions of the terms behind AI adoption work, for people deciding with them.',
     url: '/glossary',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AI Adoption Glossary | The Armchair Futurist',
     description:
-      'Short definitions of the terms behind AI adoption work, written for people who have to make a decision with them.',
+      'Short definitions of the terms behind AI adoption work, for people deciding with them.',
   },
 };
 
@@ -37,13 +37,13 @@ const SUPPLEMENTARY_TERMS = [
     slug: 'ai-technical-literacy',
     term: 'AI Technical Literacy',
     definition:
-      'The working knowledge of what an AI system is good at, where it reliably fails, and how to direct it. Held by the person doing the work, so it survives a change of vendor.',
+      'Knowing what an AI system is good at, where it reliably fails, and how to direct it. Held by the person doing the work; survives a vendor change.',
   },
   {
     slug: 'ai-agent',
     term: 'AI agent',
     definition:
-      'A model given a goal and the ability to act across tools and steps without a person driving each one. Installing one is a weekend task. Deciding what it owns is the work.',
+      'A model with a goal, acting across tools and steps without a person driving each one. Installing one is a weekend task. Deciding what it owns is the work.',
   },
 ];
 
@@ -75,9 +75,7 @@ export default function GlossaryPage() {
             AI adoption glossary
           </h1>
           <p className="text-xl text-foreground/80 leading-relaxed">
-            The terms I use when I audit AI work, defined in plain language and
-            in the way I mean them. Each definition is short enough to quote and
-            precise enough to check against your own organisation.
+            Terms I use auditing AI work, in plain language, as I mean them. Short enough to quote, precise enough to check against your organisation.
           </p>
         </div>
       </section>
@@ -97,7 +95,7 @@ export default function GlossaryPage() {
                       href={term.href}
                       className="inline-flex min-h-[44px] items-center mt-2 text-sm font-semibold text-primary underline underline-offset-2 hover:text-primary/80"
                     >
-                      Read the full definition
+                      Full definition
                     </Link>
                   )}
                 </dd>
@@ -106,10 +104,7 @@ export default function GlossaryPage() {
           </dl>
 
           <p className="mt-10 text-foreground/80 leading-relaxed">
-            A definition that survives contact with a real decision is the only
-            useful kind. If one of these reads differently inside your
-            organisation, that difference is usually the problem worth fixing
-            first.
+            A definition that survives contact with a decision is the only useful kind. If one reads differently in your organisation, that difference is the problem to fix first.
           </p>
         </div>
       </section>
