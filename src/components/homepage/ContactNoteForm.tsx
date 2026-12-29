@@ -26,7 +26,7 @@ function validateConnect(
   );
   if (emailError) errs.email = emailError;
   if (!data.message.trim())
-    errs.message = "Tell me what you need help with.";
+    errs.message = "Say what you need help with.";
   return Object.keys(errs).length > 0 ? errs : null;
 }
 
@@ -75,7 +75,7 @@ export function ContactNoteForm() {
   return (
     <form ref={formRef} onSubmit={submit} className="grid gap-4 text-left" noValidate>
       <div>
-        <label htmlFor="connect-name" className="block font-mono text-base text-lc-ink mb-1.5">Your name</label>
+        <label htmlFor="connect-name" className="block font-mono text-base text-lc-ink mb-1.5">Name</label>
         <Input
           id="connect-name"
           name="name"
@@ -95,7 +95,7 @@ export function ContactNoteForm() {
         )}
       </div>
       <div>
-        <label htmlFor="connect-email" className="block font-mono text-base text-lc-ink mb-1.5">Your email</label>
+        <label htmlFor="connect-email" className="block font-mono text-base text-lc-ink mb-1.5">Email</label>
         <Input
           id="connect-email"
           type="email"
@@ -139,7 +139,7 @@ export function ContactNoteForm() {
       {error && (
         <div role="alert" className="text-lc-sky text-base space-y-1">
           <p>{error}</p>
-          <p className="text-lc-ink/80 text-base">Your message is still here. Try again, or email me directly.</p>
+          <p className="text-lc-ink/80 text-base">Message saved here. Try again or email me.</p>
         </div>
       )}
       <Button
@@ -154,7 +154,7 @@ export function ContactNoteForm() {
             Sending…
           </>
         ) : (
-          "Send message"
+          "Send"
         )}
       </Button>
     </form>
