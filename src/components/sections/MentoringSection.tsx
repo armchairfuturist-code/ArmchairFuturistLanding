@@ -87,7 +87,7 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
               href="#services"
               className="font-mono text-hp-electric underline underline-offset-2 hover:text-hp-deep"
             >
-              See done-with-you departments →
+              Done-with-you departments →
             </Link>
           </p>
         )}
@@ -99,7 +99,7 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
           location={`guidance_${pkg.id}`}
           value={usd.total}
           trackOnClick={false}
-          message={`Hi Alex, I'm interested in the ${pkg.name} (${pkg.sessions} ${pkg.sessions === 1 ? "session" : "sessions"}). I saw it on your site.`}
+          message={`Hi Alex, I'm interested in the ${pkg.name} (${pkg.sessions} ${pkg.sessions === 1 ? "session" : "sessions"}).`}
           onClick={() => trackConversion(`guidance_${pkg.id}`, usd.total, "USD")}
         >
           Ask about this pack
@@ -118,10 +118,9 @@ export default function MentoringSection() {
             Judgment you own beats judgment you rent.
           </h2>
           <p className="text-charcoal text-base md:text-lg max-w-2xl leading-relaxed">
-            Most training hands you tools and leaves the room. This is a
-            partnership: we build the mental models and test them on your live
-            work. You leave with judgment you keep, and a bigger idea of what
-            the business could become.
+            Most training hands you tools, leaves. Here we build mental
+            models, test them on live work. Judgment you keep; bigger idea
+            of what the business could become.
           </p>
         </div>
 
@@ -167,9 +166,8 @@ export default function MentoringSection() {
                 Pick your speed to independence
               </h3>
               <p className="text-charcoal mt-3 max-w-md">
-                Sessions run 60 minutes over video, and you can start wherever
-                you are. If you want systems built alongside the
-                guidance, start with the{" "}
+                60-minute video sessions. Start where you are. Want systems
+                built too? Start with the{" "}
                 <Link href="#services" className="font-mono text-hp-electric underline underline-offset-4 hover:text-hp-deep transition-colors">
                   agent department
                 </Link>
@@ -193,7 +191,7 @@ export default function MentoringSection() {
 
         <div className="mb-10">
           <p className="max-w-prose text-base text-charcoal mb-4">
-            Stop whenever the work stops being useful. If you would rather talk it through first, book a free strategy call and we will pick the size together.
+            Stop when it stops helping. Rather talk first? Book a free strategy call; we&rsquo;ll pick size together.
           </p>
           <BookCallButton
             size="default"
@@ -210,7 +208,7 @@ export default function MentoringSection() {
             <summary className="cursor-pointer list-none flex items-center justify-between gap-4 px-6 py-5 transition-colors duration-150 hover:bg-hp-soft/40">
               <div>
                 <p className="text-base font-display font-normal text-ink">
-                  Side-by-side feature comparison
+                  Feature comparison
                 </p>
               </div>
               <span className="text-base font-mono text-hp-electric group-open:hidden">
@@ -260,25 +258,25 @@ export default function MentoringSection() {
                         twenty: "~20–40 hrs",
                       },
                       {
-                        label: "Practical exercises",
-                        single: "Solve your current bottleneck",
-                        five: "Build 1 automation from scratch",
+                        label: "Exercises",
+                        single: "Solve current bottleneck",
+                        five: "Build 1 automation",
                         ten: "Design a multi-step workflow",
-                        twenty: "Design your first AI-powered offering",
+                        twenty: "Design first AI offering",
                       },
                       {
-                        label: "Personalized feedback",
-                        single: "In-session guidance",
+                        label: "Feedback",
+                        single: "In-session",
                         five: "In-session + summary",
                         ten: "Session + mid-pack review",
-                        twenty: "Personalized 1:1 + between-session follow-up",
+                        twenty: "1:1 + between-session follow-up",
                       },
                       {
                         label: "Frameworks & templates",
                         single: "Session notes + 3 action items",
                         five: "Prompts + mini-playbook",
                         ten: "Full toolkit + checklists",
-                        twenty: "Core frameworks + deployable playbook templates",
+                        twenty: "Frameworks + playbook templates",
                       },
                       {
                         label: "Post-package resources",
@@ -290,8 +288,8 @@ export default function MentoringSection() {
                       {
                         label: "Skill compounding",
                         single: "Solve one problem",
-                        five: "Foundational literacy",
-                        ten: "Noticeable independence",
+                        five: "Literacy",
+                        ten: "Independence",
                         twenty: "Independent AI judgment",
                       },
                     ] as const
