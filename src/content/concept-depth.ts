@@ -35,19 +35,19 @@ export interface ConceptDepth {
 const AI_INDEX: DepthSource = {
   title: 'AI Index',
   href: 'https://hai.stanford.edu/ai-index',
-  note: 'Stanford HAI. The capability and adoption figures behind the numbers on this page.',
+  note: 'Stanford HAI. Capability and adoption figures behind this page.',
 };
 
 const NIST_RMF: DepthSource = {
   title: 'AI Risk Management Framework',
   href: 'https://www.nist.gov/itl/ai-risk-management-framework',
-  note: 'NIST. Treats governance as named roles and documented responsibility, which is the structural form of the argument here.',
+  note: 'NIST. Governance as named roles and documented responsibility: the argument here, in structural form.',
 };
 
 const WORKLAB: DepthSource = {
   title: 'Work Trend Index',
   href: 'https://www.microsoft.com/en-us/worklab/work-trend-index',
-  note: 'Microsoft. Survey work on how people adopt AI inside organisations, including where the change stalls.',
+  note: 'Microsoft. How people adopt AI in organisations, and where change stalls.',
 };
 
 const LOST_MIDDLE: DepthSource = {
@@ -59,7 +59,7 @@ const LOST_MIDDLE: DepthSource = {
 const SYCOPHANCY: DepthSource = {
   title: 'Towards Understanding Sycophancy in Language Models',
   href: 'https://arxiv.org/abs/2310.13548',
-  note: 'Sharma et al., 2023. Models tend to agree with a premise stated in the prompt, so a wrong assumption comes back confirmed.',
+  note: 'Sharma et al., 2023. Models agree with premises in the prompt. Wrong assumptions come back confirmed.',
 };
 
 export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
@@ -67,9 +67,9 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     worked: {
       heading: 'The summary that landed in an inbox nobody opened',
       paragraphs: [
-        'An operations lead at a 90-person distributor installed an agent to summarise support tickets every Friday. The summaries were accurate. They arrived in a shared inbox. By the third week nobody opened them, and the team was back to asking the same three questions in a group chat.',
-        'The fix took one line in a job description. A named person, the support lead, had to bring one decision to Monday standup that the summary had changed. A price to adjust, a help article to rewrite, a customer to call. Once the summary had a decision attached, people read it.',
-        'The agent never changed. The ownership did. Activity looked identical in both months, which is why the gap stayed invisible on a dashboard.',
+        'An operations lead at a 90-person distributor installed an agent to summarise support tickets each Friday. The summaries were accurate. They landed in a shared inbox. By week three nobody opened them. The team was back to the same three questions in a group chat.',
+        'The fix took one line in a job description. The support lead had to bring one decision to Monday standup that the summary had changed: a price, a help article, a customer call. Once a decision hung on it, people read it.',
+        'The agent never changed. Ownership did. Activity looked identical both months. That is why dashboards missed the gap.',
       ],
     },
     table: {
@@ -87,9 +87,9 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     method: {
       heading: 'How I check for it',
       paragraphs: [
-        'Three questions do most of the diagnostic. Who reads this output, and on what day. What decision did they make with it last week. Who gets asked why it did not work.',
-        'If the first answer is a team rather than a person, the gap is open. Shared ownership reads as ownership in a meeting and as nobody in practice. If the third answer is a vendor, the gap is open too, because the person who can change the process is not the person who owns the result.',
-        'I run this before any rebuild. It takes twenty minutes and usually saves a quarter of the work.',
+        'Three questions do the diagnostic. Who reads this, and on what day? What decision did it change last week? Who gets asked why it failed?',
+        'If the first answer is a team, not a person, the gap is open. Shared ownership reads as ownership in meetings and as nobody in practice. If the third answer is a vendor, the gap is open too: who can change the process does not own the result.',
+        'I run this before any rebuild. Twenty minutes. It usually saves a quarter of the work.',
       ],
     },
     sources: [NIST_RMF, AI_INDEX, WORKLAB],
@@ -99,10 +99,10 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     worked: {
       heading: 'The analyst who was already doing the job',
       paragraphs: [
-        'A logistics firm spent two months looking for a Human Architect. The brief described a senior hire with an AI background and budget authority. The role stayed open, and the gap it was meant to close stayed open with it.',
-        'The person already doing the work was a senior analyst in operations. She had built the weekly exception report by hand for four years, knew which discrepancies mattered, and was the one who rang the warehouse when the numbers looked wrong. She had no AI in her title.',
-        'The appointment took a conversation and a change to her objectives. Her remit became the exceptions the model surfaced and what happened to each one. Within a month she was the reason two recurring errors stopped recurring.',
-        'The firm was searching for credentials. It needed someone who already owned the outcome, and that person was two desks away.',
+        'A logistics firm spent two months hunting a Human Architect: senior, AI background, budget authority. The role stayed open. So did the gap.',
+        'A senior analyst in operations already did the work. She had built the weekly exception report by hand for four years. She knew which discrepancies mattered. She rang the warehouse when numbers looked wrong. No AI in her title.',
+        'The appointment took a conversation and new objectives: the exceptions the model surfaced, and what happened to each. Within a month, two recurring errors stopped.',
+        'The firm searched for credentials. It needed an owner. She sat two desks away.',
       ],
     },
     table: {
@@ -119,9 +119,9 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     method: {
       heading: 'How to test a candidate in one meeting',
       paragraphs: [
-        'Ask them to describe a number they do not trust, and what they did about it. Anyone who owns an outcome has one. They will tell you which report lies, who fixes it, and how long it takes.',
-        'Then ask what they would stop doing if the model turned out to be right. A real owner names a process they would retire. A tool enthusiast names a tool they would add.',
-        'The role is usually filled from inside, which is why the search takes longer than the appointment.',
+        'Ask for a number they do not trust, and what they did about it. Owners have one. They will name the lying report, who fixes it, and how long it takes.',
+        'Then ask what they would stop if the model proved right. Owners name a process to retire. Enthusiasts name a tool to add.',
+        'The role usually sits inside already. That is why searches outlast appointments.',
       ],
     },
     sources: [NIST_RMF, WORKLAB, AI_INDEX],
@@ -131,10 +131,10 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     worked: {
       heading: 'The pilot that won the demo and lost the budget',
       paragraphs: [
-        'A professional services firm ran a six-week pilot on proposal drafting. Volunteers joined, the tool was optional, and success meant the draft was faster than the manual version. It was. The demo went well and everyone agreed to continue.',
-        'Nothing continued. The volunteers went back to their own templates, the tool lapsed, and eighteen months later a different team ran the same pilot with a different vendor.',
-        'The pilot had been designed to prove the tool worked. Nobody had designed the week after it. No process changed, no owner was named, and no manager had a reason to enforce anything once the novelty wore off.',
-        'The second attempt at the same firm started from the opposite end. One team, one owner, one process rewritten before the tool arrived, and a number that had to move by a named date. It was less impressive in the demo and it survived contact with a normal quarter.',
+        'A professional services firm piloted proposal drafting for six weeks. Volunteers. Optional tool. Success meant faster drafts. Drafts were faster. The demo went well. Everyone agreed to continue.',
+        'Nothing continued. Volunteers returned to their templates. The tool lapsed. Eighteen months later another team ran the same pilot with another vendor.',
+        'The pilot proved the tool worked. Nobody designed the week after. No process changed. No owner was named. No manager had reason to enforce anything once novelty wore off.',
+        'The second attempt started at the other end. One team, one owner, one process rewritten before the tool arrived, one number due by a named date. Worse demo. It survived a normal quarter.',
       ],
     },
     table: {
@@ -151,9 +151,9 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     method: {
       heading: 'Three questions before any pilot starts',
       paragraphs: [
-        'Who owns the number this is meant to move, and will they be in the room at the end. Which process changes if this works, and who has agreed to that change. What happens on the Monday after the pilot closes.',
-        'If the third answer is vague, the pilot is a demo with a longer calendar. The pattern repeats because the demo is genuinely convincing and the week after is genuinely nobody\'s job.',
-        'I ask these before the vendor is chosen. They cost less than the pilot.',
+        'Who owns the number, and will they be in the room at the end? Which process changes if this works, and who agreed? What happens the Monday after the pilot closes?',
+        'Vague third answer? The pilot is a demo with a longer calendar. Demos convince. The week after is nobody\'s job.',
+        'I ask before any vendor is chosen. Cheaper than the pilot.',
       ],
     },
     sources: [AI_INDEX, WORKLAB, NIST_RMF],
@@ -163,10 +163,10 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     worked: {
       heading: 'The training session where everyone agreed',
       paragraphs: [
-        'A hospital trust ran four AI workshops. Attendance was high, questions were polite, and the feedback said the sessions were useful. Six weeks later, two of the forty attendees used anything they had learned.',
+        'A hospital trust ran four AI workshops. High attendance. Polite questions. Useful, said the feedback. Six weeks later, two of forty attendees used anything.',
         'The workshop had taught prompts. The thing stopping people was not knowing how to write one. A senior nurse explained it in one sentence: if she used AI to draft a care note and it was wrong, her registration carried the consequence, not the tool\'s.',
-        'That is a fear about accountability, not a skills gap. No amount of prompting practice touches it. What changed behaviour was a written rule about who reviews what, agreed by the clinical lead, and a named person to escalate a bad output to.',
-        'The second round of workshops kept the same content and added that rule. Usage held. The training had never been the problem.',
+        'That is fear of accountability, not a skills gap. Prompting practice cannot touch it. Behaviour changed with a written review rule, agreed by the clinical lead, and a named person for bad outputs.',
+        'Round two kept the content and added the rule. Usage held. Training was never the problem.',
       ],
     },
     table: {
@@ -183,9 +183,9 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     method: {
       heading: 'How I find the real barrier',
       paragraphs: [
-        'I ask what would have to be true for them to use this on a real piece of work tomorrow. The answer is almost never about the tool. It is about permission, review, consequence, or time.',
-        'Then I ask what happened the last time the organisation tried something new. The answer predicts this rollout better than any survey, because whatever the last change cost people is what they are protecting against now.',
-        'Neither question is about technology, which is why a technology-led rollout keeps missing.',
+        'I ask what would have to be true to use this on real work tomorrow. The answer is rarely the tool. It is permission, review, consequence, or time.',
+        'Then: what happened last time the organisation tried something new? That predicts this rollout better than any survey. People protect against what the last change cost them.',
+        'Neither question is about technology. That is why technology-led rollouts miss.',
       ],
     },
     sources: [WORKLAB, AI_INDEX],
@@ -195,10 +195,10 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     worked: {
       heading: 'The finance manager who built her own',
       paragraphs: [
-        'A finance manager at a manufacturer asked for a tool to reconcile three exports before the monthly close. It was not in the roadmap. She built it herself over two evenings, checked the output against two closed months by hand, and then told her director it existed.',
-        'She was not an early adopter. She had never used a chat assistant before that quarter. She had a recurring task, a number she did not trust, and permission to stop doing the manual version.',
-        'Her director gave her the one thing the rollout had not: an hour a week and the right to call it official. Two other managers copied the approach within a month, unprompted.',
-        'The organisation had spent a year trying to train the 95%. It got further with one person who already had a problem to solve.',
+        'A finance manager asked for a tool to reconcile three exports before monthly close. Not on the roadmap. She built it in two evenings, checked it against two closed months by hand, then told her director.',
+        'No early adopter: she had never used a chat assistant before that quarter. She had a recurring task, a number she distrusted, and permission to drop the manual version.',
+        'Her director gave what the rollout had not: an hour a week and the right to call it official. Two managers copied her within a month. Unprompted.',
+        'A year training the 95% got less than one person with a problem to solve.',
       ],
     },
     table: {
@@ -215,8 +215,8 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     method: {
       heading: 'How to find them in a week',
       paragraphs: [
-        'Ask managers one question: who already automated something without being asked. The list is short and it is accurate, because nobody builds a workaround for a problem they do not care about.',
-        'Then check what happened to that person. In most organisations they were told to stop, or the workaround was absorbed with no recognition. Both answers tell you how the next one will be treated.',
+        'Ask managers: who automated something unasked? The list is short and accurate. Nobody builds workarounds for problems they do not care about.',
+        'Then check what happened to them. Told to stop, usually, or absorbed without recognition. Either answer predicts the next one.',
         'The intervention is not training. It is an hour a week, a named task, and the right to make it official.',
       ],
     },
@@ -227,10 +227,10 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     worked: {
       heading: 'The agent that ran for six weeks',
       paragraphs: [
-        'A founder installed a work agent in an afternoon. It read email, drafted replies, and filed summaries into a folder. For six weeks it ran every weekday and produced a steady stream of tidy output.',
-        'Nobody read the summaries. The drafts were rewritten from scratch, because approving them took as long as writing them. The agent was working, and nothing it produced changed a decision.',
-        'The fix was to give it one task with a measurable end. Draft the four supplier follow-ups each Monday, against a list he already maintained by hand, and leave them in drafts. That was all it did for a month. It saved about ninety minutes a week, which was the point.',
-        'The first version was more capable and worth less. Installing was never the difficulty, which is why the trap closes quietly after the agent starts running.',
+        'A founder installed a work agent in an afternoon. It read email, drafted replies, filed summaries. Six weeks of tidy output, every weekday.',
+        'Nobody read the summaries. Drafts were rewritten from scratch; approving took as long as writing. The agent worked. Nothing changed a decision.',
+        'The fix: one task, measurable end. Draft four supplier follow-ups each Monday from his hand-kept list. Leave them in drafts. A month of that saved ninety minutes a week. That was the point.',
+        'Version one did more and was worth less. Installing was never hard. The trap closes after the agent starts.',
       ],
     },
     table: {
@@ -247,9 +247,9 @@ export const CONCEPT_DEPTH: Record<string, ConceptDepth> = {
     method: {
       heading: 'What to define before you install',
       paragraphs: [
-        'Four things, on one page. The task, the person who reads the output, what they do differently because of it, and the number that should move. If the fourth is blank, the install is a hobby.',
-        'Then decide what gets retired. An agent added to an existing process doubles the work for as long as both versions run, which is the most common reason a working agent gets switched off.',
-        'Long instructions make this harder rather than easier. A prompt that lists nine responsibilities gets partly followed, so the task has to be small enough to survive the model\'s attention.',
+        'Four things, one page: the task, who reads the output, what they do differently, the number that moves. Fourth blank? It is a hobby.',
+        'Then decide what retires. An agent added to an old process doubles work while both run. That is why working agents get switched off.',
+        'Long instructions hurt. Nine responsibilities get partly followed. Keep the task small enough to survive the model\'s attention.',
       ],
     },
     sources: [LOST_MIDDLE, AI_INDEX, WORKLAB],
