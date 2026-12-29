@@ -49,7 +49,7 @@ import { CASE_STUDIES } from "@/content/case-studies";
     expect(container.querySelector("#testimonials")).not.toBeNull();
     expect(container.querySelector("#stats")).not.toBeNull();
     expect(
-      screen.getByText(/they do not describe the named clients above/),
+      screen.getByText(/Not the named clients above/),
     ).toBeInTheDocument();
     CASE_STUDIES.forEach((study) => expect(screen.getByText(study.title)).toBeInTheDocument());
     expect(container.querySelector('a[href="/assessment"]')).toBeNull();

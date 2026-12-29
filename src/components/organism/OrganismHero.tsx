@@ -49,14 +49,14 @@ export function OrganismHero() {
       <div className="organism-hero__copy">
         <p className="organism-eyebrow">AI expert · Futurist · Open Source contributor</p>
         <h1>Turn stalled AI experiments into agent workflows you own.</h1>
-        <p className="organism-deck">We audit broken ops first, cut what should not exist, and wire up the rest. Manny approves HubSpot outreach by phone; Shannon got 10 to 20 hours a week back, saved $10,000 a year</p>
+        <p className="organism-deck">We audit broken ops first, cut what shouldn't exist, wire up the rest. Manny approves outreach by phone; Shannon got back 10 to 20 hrs. a week, saved $10k/year</p>
         <div className="organism-actions">
           <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" className="organism-button organism-button--primary">
             Book a free 15-minute teardown
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
-          <a className="quick-link organism-services" href="/audit">Or start with the $497 Agent Permission Audit <ArrowDown size={16} aria-hidden="true" /></a>
-          <a className="quick-link organism-services" href={buildWhatsAppHref("Hi Alex, quick question about AI for my business:")} target="_blank" rel="noopener noreferrer">Text me a question on WhatsApp</a>
+          <a className="quick-link organism-services" href="/audit">Start with the $497 Agent Permission Audit <ArrowDown size={16} aria-hidden="true" /></a>
+          <a className="quick-link organism-services" href={buildWhatsAppHref("Hi Alex, quick question about AI for my business:")} target="_blank" rel="noopener noreferrer">Text me on WhatsApp</a>
         </div>
       </div>
     </motion.section>

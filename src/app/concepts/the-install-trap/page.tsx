@@ -17,7 +17,7 @@ import { CONCEPT_DEPTH } from '@/content/concept-depth';
 export const metadata: Metadata = {
   title: 'The Install Trap: Why Running an Agent Is Not the Win',
   description:
-    'The Install Trap is the belief that value arrives when an agent runs. Deciding what the agent owns and whether it pays off is still the work.',
+    'The Install Trap is the belief that value arrives when an agent runs. Deciding what it owns and whether it pays off is the work.',
   alternates: {
     canonical: '/concepts/the-install-trap',
   },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     images: ['/og-card.png'],
     title: 'The Install Trap: Why Running an Agent Is Not the Win',
     description:
-      'Work-automation agents made installation a weekend task. Deciding what they own, how they are structured, and whether they pay off is still the work.',
+      'Work-automation agents made installation a weekend task. Deciding what they own, how they are structured, whether they pay off: that is the work.',
     url: '/concepts/the-install-trap',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -48,17 +48,17 @@ const keyPoints = [
   {
     title: 'The Definition',
     content:
-      "The Install Trap is the belief that value arrives when an agent runs. Work-automation agents like Hermes, Grok, and OpenClaw made installation a weekend task: connect your accounts, write a system prompt, schedule a cron job. The agent runs on Monday. The trap closes quietly after that, because running was never the hard part. Value comes from the workflow around the agent, not from the agent itself.",
+      "The Install Trap is the belief that value arrives when an agent runs. Work-automation agents like Hermes, Grok, and OpenClaw made installation a weekend task: connect your accounts, write a system prompt, schedule a cron job. The agent runs on Monday. The trap closes quietly. Running was never the hard part. Value comes from the workflow around the agent, not from the agent itself.",
   },
   {
     title: 'The Symptoms',
     content:
-      "You installed an agent, and it produces output nobody asked for. Its tasks duplicate work a human already owns, or chase work no one values. You check its logs more often than its results. The time it saves is smaller than the time you spend supervising it. Weeks later you cannot name one decision it improved. The agent works. Nothing changes.",
+      "You installed an agent. It produces output nobody asked for, duplicates work a human owns, chases work no one values. You check logs more than results. It saves less time than supervising it costs. Weeks later you cannot name one decision it improved. The agent works. Nothing changes.",
   },
   {
     title: 'The Root Cause',
     content:
-      "Installation answers a tooling question: how do I get this running? Adoption answers three different questions: what should this agent own, what workflow does it live inside, and who measures whether it returns time worth having. Skip those three and you have automated a guess. Coding agents came with a natural spec: the code either runs or it doesn't. Work agents need you to define done before they can hit it.",
+      "Installation answers a tooling question: how do I get this running? Adoption answers three questions: what should this agent own, what workflow it lives in, who measures whether it returns time. Skip those three and you have automated a guess. Coding agents came with a natural spec: the code either runs or it doesn't. Work agents need you to define done before they can hit it.",
   },
   {
     title: 'The Cure',
@@ -82,7 +82,7 @@ const faqItems = [
     "name": "Why does installing an AI agent not create value?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Because an installed agent without a redesigned workflow produces output nobody consumes. The agent runs, the process stays the same, and the time saved evaporates into review overhead."
+      "text": "An installed agent without a redesigned workflow produces output nobody consumes. Agent runs, process unchanged, saved time evaporates into review."
     }
   }
 ];

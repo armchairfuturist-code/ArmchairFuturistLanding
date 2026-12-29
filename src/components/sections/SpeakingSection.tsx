@@ -12,13 +12,13 @@ import { SPEAKING_FORM_URL } from "@/lib/constants";
 const eventPhotos = [
   {
     src: "/marketing3.jpeg",
-    alt: "Alex Myers presenting at Sunsetpreneurs on AI strategy",
+    alt: "Alex Myers at Sunsetpreneurs, on AI strategy",
     label: "Sunsetpreneurs",
     objectPos: "object-[60%_35%]",
   },
   {
     src: "/marketing4.jpeg",
-    alt: "Alex Myers leading a session at Startup Braga on AI adoption",
+    alt: "Alex Myers at Startup Braga, on AI adoption",
     label: "Startup Braga",
     objectPos: "object-[50%_30%]",
   },
@@ -55,8 +55,8 @@ export default function SpeakingSection({
               </Heading>
             </div>
             <p className="text-charcoal text-base md:text-lg max-w-md md:text-right leading-snug">
-              Roundtables, workshops, and strategy sessions: structured
-              conversations that end in a decision, not a keynote with slides.
+              Roundtables, workshops, strategy sessions. End in a decision,
+              not slides.
             </p>
           </div>
         </BlurFade>
@@ -93,8 +93,7 @@ export default function SpeakingSection({
 
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border border-lc-stroke bg-cloud rounded-hp-xl px-5 py-5 md:px-8 md:py-6">
           <p className="text-sm md:text-base text-charcoal max-w-xl leading-relaxed">
-            If your leadership team needs someone to lead the AI discussion,
-            bring a real decision into the room.
+            Leadership team needs an AI discussion led? Bring a real decision.
           </p>
           <Button asChild className="shrink-0">
             <a
@@ -125,11 +124,10 @@ export function HostBio({ className = "" }: { className?: string }) {
         For podcast &amp; event hosts
       </p>
       <p className="text-charcoal text-sm md:text-base leading-relaxed max-w-xl">
-        Alex Myers is a consultant in AI Technical Literacy and Workflow
-        Strategy, and the founder of The Armchair Futurist. He builds
-        AI systems clients own, and helps professionals build AI skills
-        they own instead of rent. Most clients are self-sufficient in 8
-        to 10 weeks.
+        Alex Myers consults on AI Technical Literacy and Workflow
+        Strategy; founder, The Armchair Futurist. He builds AI systems
+        clients own, helps professionals own AI skills, not rent them.
+        Most clients self-sufficient in 8 to 10 weeks.
       </p>
       <ul className="mt-4 space-y-1.5 text-sm text-charcoal">
         <li>
@@ -146,8 +144,7 @@ export function HostBio({ className = "" }: { className?: string }) {
         </li>
       </ul>
       <p className="mt-4 text-xs text-charcoal font-mono">
-        Copy this bio and these links verbatim for show notes, programs,
-        and event pages.
+        Copy verbatim for show notes, programs, event pages.
       </p>
     </div>
   );

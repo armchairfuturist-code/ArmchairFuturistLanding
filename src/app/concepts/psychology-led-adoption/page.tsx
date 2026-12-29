@@ -16,7 +16,7 @@ import LastUpdated from '@/components/ui/last-updated';
 
 export const metadata: Metadata = {
   title: 'Psychology-Led AI Adoption: The Human Barrier Strategy',
-  description: 'Psychology-Led Adoption addresses the human barriers to AI adoption through data-driven profiling. It finds the 5% of staff wired for uncertainty.',
+  description: 'Psychology-Led Adoption addresses human barriers first, through data-driven profiling. It finds the 5% wired for uncertainty.',
   alternates: {
     canonical: '/concepts/psychology-led-adoption',
   },
@@ -43,15 +43,15 @@ const relatedConcepts = [
 const keyPoints = [
   {
     title: 'The Principle',
-    content: 'Most AI adoption efforts start with the technology. The real blockers are human: fear of obsolescence, loss of status, uncertainty about new roles, and an organization that resists change. Psychology-Led Adoption flips the order and addresses the human barriers first.'
+    content: 'Most adoption efforts start with technology. The blockers are human: fear of obsolescence, loss of status, uncertainty about new roles, an organization that resists change. Psychology-Led Adoption flips the order: human barriers first.'
   },
   {
     title: 'The Method',
-    content: 'Data-driven profiling segments your organization by psychological traits, not job titles. It identifies who embraces uncertainty (Results Thinkers), who resists it (Process Guardians), and who needs structured support. Then you deploy change through the 5% who are naturally wired for it.'
+    content: 'Data-driven profiling segments your organization by psychological traits, not job titles. It identifies who embraces uncertainty (Results Thinkers), who resists it (Process Guardians), and who needs structured support. Then deploy change through the 5% wired for it.'
   },
   {
     title: 'The Finding',
-    content: 'Workflow redesign matters, but the underlying cause of stall is people, not process. The people who struggle most are those who derive identity and security from predictable, repeatable processes. They need different support than the change enthusiasts.'
+    content: 'Workflow redesign matters; stall is people, not process. Those who struggle most draw identity and security from predictable processes. They need different support than enthusiasts.'
   },
   {
     title: 'The Outcome',
@@ -87,7 +87,7 @@ const faqItems = [
     "name": "What is Psychology-Led AI Adoption?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Psychology-Led Adoption addresses human barriers before technical ones. Technology adoption stalls on fear, identity, and habit far more often than on capability, so the sequence matters: psychology first, tooling second."
+      "text": "Psychology-Led Adoption addresses human barriers before technical ones. Adoption stalls on fear, identity, and habit more than capability. Sequence matters: psychology first, tooling second."
     }
   },
   {
@@ -95,7 +95,7 @@ const faqItems = [
     "name": "Why do most AI training programs fail?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Most AI training hands people tools without addressing the beliefs that stop them from using the tools. Stalled AI projects hit workflow and adoption barriers, not just technical ones. Training that skips psychology produces prompts, not judgment."
+      "text": "Most training hands people tools, beliefs untouched. Stalled projects hit workflow and adoption barriers, not just technical ones. Skip psychology, get prompts, not judgment."
     }
   }
 ];

@@ -3,7 +3,7 @@ import { ArrowLeft, Home, Brain, BookOpen, Mail } from "lucide-react";
 
 export const metadata = {
   title: "Page Not Found",
-  description: "We couldn't find the page you were looking for. Try the free AI assessment or explore other resources.",
+  description: "Page not found. Try the free AI assessment.",
 };
 
 export default function NotFound() {
@@ -17,8 +17,7 @@ export default function NotFound() {
           Page Not Found
         </h1>
         <p className="text-lg text-foreground/70 font-sans leading-relaxed mb-10 max-w-xl mx-auto">
-          We couldn&apos;t find this page. It may have been moved or the link
-          you followed might be incomplete.
+          This page moved, or the link is incomplete.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
@@ -63,7 +62,7 @@ export default function NotFound() {
                 <BookOpen className="h-5 w-5 text-primary shrink-0" />
                 <div>
                   <div className="font-medium text-foreground">Case Studies</div>
-                  <div className="text-xs text-muted-foreground">Real client outcomes</div>
+                  <div className="text-xs text-muted-foreground">Client outcomes</div>
                 </div>
               </Link>
             </li>
@@ -88,7 +87,7 @@ export default function NotFound() {
             className="text-muted-foreground hover:text-foreground text-sm inline-flex items-center gap-1 transition-colors"
           >
             <ArrowLeft size={14} />
-            Or browse the homepage
+            Browse the homepage
           </Link>
         </div>
       </div>

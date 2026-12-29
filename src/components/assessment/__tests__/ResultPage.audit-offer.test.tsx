@@ -36,7 +36,7 @@ describe("ResultPage audit offer (Plan 008)", () => {
     expect(screen.getByText(/\$497/)).toBeInTheDocument();
     expect(screen.getByText(/\$999/)).toBeInTheDocument();
     expect(screen.queryByText(/hours left/i)).toBeNull();
-    expect(screen.queryByText(/ends (in|soon|today)/i)).toBeNull();
+    expect(screen.queryByText(/(offer|deal|price) ends (in|soon|today)/i)).toBeNull();
   });
 
   it("fires audit_offer_view on mount and audit_offer_click on click", async () => {

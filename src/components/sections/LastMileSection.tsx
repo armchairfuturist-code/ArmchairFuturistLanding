@@ -13,15 +13,15 @@ import SameAgentTwice from "./SameAgentTwice";
 const LAST_MILE_STEPS = [
   {
     title: "Plan on the strong model.",
-    body: "Pay once for the hard thinking: the task, the inputs, what good looks like.",
+    body: "Pay once for hard thinking: task, inputs, what good looks like.",
   },
   {
     title: "Route execution to cheap models.",
-    body: "Iterate until the workflow holds. Cut the steps that need you.",
+    body: "Iterate till it holds. Cut steps that need you.",
   },
   {
     title: "Put it on a schedule.",
-    body: "It runs on a trigger while you sleep. Every run costs less.",
+    body: "Runs on a trigger while you sleep. Each run costs less.",
   },
 ] as const;
 
@@ -139,28 +139,26 @@ export default function LastMileSection() {
 
           <div className="max-w-2xl space-y-4 text-base md:text-lg leading-relaxed text-charcoal">
             <p>
-              Anyone with a credit card can get a capable agent. That was supposed
-              to be the hard part. It is not.
+              Anyone with a credit card gets a capable agent. That was meant
+              to be the hard part. It isn’t.
             </p>
             <p>
-              The last mile is a skill problem. Most people pay for the
-              expensive model and use it badly.{" "}
+              The last mile is skill. Most pay for the expensive model, use
+              it badly.{" "}
               <strong className="font-medium text-ink">
                 A strong model on a bad process burns money.
               </strong>
             </p>
             <p>
-              Fancy models cover for weak prompts. So most people type a
-              request, retry twice, and trust the first good answer. Results
-              vary week to week.{" "}
-              <Wash>Nothing is ever automated.</Wash>
+              Fancy models hide weak prompts. Type, retry twice, trust the
+              first good answer. Results vary weekly.{" "}
+              <Wash>Nothing gets automated.</Wash>
             </p>
             <p>
-              Skilled users save the recipe and step back:{" "}
-              <em>what here can run without me?</em>{"\u00A0"}They plan on the strong
-              model, route execution to cheap ones, and iterate until the
-              workflow holds. Then it runs on a schedule, while they sleep or
-              see friends. Every run costs less.
+              Skilled users save the recipe, step back:{" "}
+              <em>what can run without me?</em>{"\u00A0"}Plan strong, route
+              execution cheap, iterate till it holds. Then it runs on
+              schedule, while they sleep or see friends. Each run costs less.
             </p>
             <p className="text-ink font-medium">
               The answer is literacy, and no tool ships with it.
@@ -194,7 +192,7 @@ export default function LastMileSection() {
               href="/concepts/the-last-mile"
               className="-my-3 inline-flex min-h-[44px] items-center gap-2 py-3 font-mono text-base text-hp-electric hover:underline transition-colors duration-150"
             >
-              Read the full argument
+              Full argument
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>

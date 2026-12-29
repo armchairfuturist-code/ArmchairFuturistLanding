@@ -14,10 +14,10 @@ import { useLeadCapture } from "@/lib/hooks/useLeadCapture";
 import { validateEmailField } from "@/lib/lead-capture";
 
 const AI_MATURITY_OPTIONS = [
-  { value: "chat", label: "Mostly chat, I ask, copy, paste" },
-  { value: "automations", label: "Automations, scheduled workflows run without me" },
-  { value: "agents", label: "Agents, tools that take a goal and come back with finished work" },
-  { value: "unsure", label: "I honestly can't tell what's real yet" },
+  { value: "chat", label: "Chat: ask, copy, paste" },
+  { value: "automations", label: "Automations run without me" },
+  { value: "agents", label: "Agents take a goal and return finished work" },
+  { value: "unsure", label: "I can't tell what's real yet" },
 ] as const;
 
 interface FormValues extends Record<string, string> {
@@ -118,7 +118,7 @@ export default function AuditIntakeForm() {
         if (!v.name.trim()) errs.name = "Name is required";
         const emailError = validateEmailField(v.email);
         if (emailError) errs.email = emailError;
-        if (!v.weekEaters.trim()) errs.weekEaters = "This is the raw material of your roadmap";
+        if (!v.weekEaters.trim()) errs.weekEaters = "Your roadmap starts here";
         return Object.keys(errs).length ? errs : null;
       },
       buildBody: (v) => ({
@@ -144,8 +144,7 @@ export default function AuditIntakeForm() {
             You&apos;re in the queue.
           </h2>
           <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
-            Your briefing is on its way to your inbox. Book the 15-minute fit
-            call now while the calendar is open:
+            Your briefing is headed to your inbox. Book the 15-minute fit call:
           </p>
           <a
             href={AUDIT_BOOKING_URL}
@@ -159,8 +158,8 @@ export default function AuditIntakeForm() {
             </Button>
           </a>
           <p className="text-sm text-charcoal font-sans leading-relaxed mt-6">
-            On the call we answer your biggest question, check the audit is the
-            right move, and if it is, you get the payment link there.{" "}
+            On the call we answer your biggest question and check the fit. If
+            it fits, you get the payment link there.{" "}
             {AUDIT_PRICE_LABEL} for the roadmap, or {AUDIT_FIRST_FIX_LABEL} with first fix credited, if we proceed. The blueprint is yours either way.
           </p>
           <p className="text-xs text-charcoal font-sans mt-4">
@@ -184,7 +183,7 @@ export default function AuditIntakeForm() {
     >
       {archetypeName && (
         <p className="text-xs font-mono  text-hp-electric">
-          Continuing from your assessment profile
+          From your assessment
         </p>
       )}
 
@@ -213,7 +212,7 @@ export default function AuditIntakeForm() {
             autoComplete="name"
           />
         </Field>
-        <Field label="Email" helper="Where the confirmation goes" htmlFor="audit-email" error={errors.email}>
+        <Field label="Email" helper="For the confirmation" htmlFor="audit-email" error={errors.email}>
           <Input
             id="audit-email"
             name="email"
@@ -246,11 +245,11 @@ export default function AuditIntakeForm() {
       </Field>
 
       <details className="rounded-hp-lg border border-hairline p-4">
-        <summary className="min-h-[44px] cursor-pointer font-mono text-base text-ink">Add context if you want (optional, 2 minutes)</summary>
+        <summary className="min-h-[44px] cursor-pointer font-mono text-base text-ink">Add context (optional, 2 minutes)</summary>
         <div className="mt-6 space-y-6">
       <Field
         label="What do you do, and who do you serve?"
-        helper="One or two sentences. The roadmap is specific to your work, so this matters."
+        helper="One or two sentences. The roadmap depends on it."
         htmlFor="audit-role"
         error={errors.role}
       >
@@ -268,7 +267,7 @@ export default function AuditIntakeForm() {
 
       <Field
         label="Is this audit for you or your organization?"
-        helper="The roadmap is structured differently for each."
+        helper="The roadmap differs for each."
         htmlFor="audit-scope"
         error={errors.scope}
       >
@@ -305,8 +304,8 @@ export default function AuditIntakeForm() {
       </Field>
 
       <Field
-        label="Where does AI sit in your work right now?"
-        helper="Closest answer wins. This decides what the roadmap builds on."
+        label="Where does AI sit in your work?"
+        helper="Closest answer wins."
         htmlFor="audit-aiMaturity"
         error={errors.aiMaturity}
       >
@@ -340,7 +339,7 @@ export default function AuditIntakeForm() {
       </Field>
 
       <Field
-        label="What are you already paying for?"
+        label="What do you pay for?"
         helper="Tools, subscriptions, consultants. Rough is fine."
         htmlFor="audit-paidTools"
         error={errors.paidTools}
@@ -389,8 +388,8 @@ export default function AuditIntakeForm() {
       </Field>
 
       <Field
-        label="What's your biggest AI question right now?"
-        helper="Alex answers this first, with the current state of the field."
+        label="What's your biggest AI question?"
+        helper="Alex answers this first."
         htmlFor="audit-biggestQuestion"
         error={errors.biggestQuestion}
       >
@@ -405,8 +404,8 @@ export default function AuditIntakeForm() {
       </Field>
 
       <Field
-        label="Which audit door are you leaning toward?"
-        helper="Not sure is a fine answer. The fit call decides."
+        label="Which audit door?"
+        helper="Not sure is fine. The fit call decides."
         htmlFor="audit-auditTier"
       >
         <div className="space-y-2">
@@ -439,7 +438,7 @@ export default function AuditIntakeForm() {
 
       <Field
         label="When can you do a 15-minute fit call?"
-        helper="Timezone plus rough windows. Mornings, afternoons, whatever's true."
+        helper="Timezone and rough windows."
         htmlFor="audit-availability"
         error={errors.availability}
       >

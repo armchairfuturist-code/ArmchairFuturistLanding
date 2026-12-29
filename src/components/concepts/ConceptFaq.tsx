@@ -15,7 +15,7 @@ interface ConceptFaqProps {
  * Answer engines read rendered text, and structured data must match what a
  * reader can see, so the same array renders the disclosure list and the block.
  */
-export default function ConceptFaq({ items, heading = "Frequently asked questions" }: ConceptFaqProps) {
+export default function ConceptFaq({ items, heading = "Questions" }: ConceptFaqProps) {
   return (
     <section className="bg-cloud py-12 md:py-16" aria-labelledby="concept-faq-heading">
       <div className="container mx-auto max-w-2xl px-4 md:px-6">

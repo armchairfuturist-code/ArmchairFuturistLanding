@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
   images: ['/og-card.png'],
   title: 'Core Concepts',
-    description: 'Key concepts in AI adoption and organizational change. Understand the frameworks that drive successful AI implementation.',
+    description: 'Frameworks behind AI adoption and organizational change.',
     url: '/concepts',
     siteName: 'The Armchair Futurist',
     type: 'website',
@@ -72,16 +72,14 @@ export default function ConceptsIndexPage() {
               Core Concepts
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
-              Key frameworks and mental models for understanding AI adoption in organizations. 
-              These concepts form the foundation of Alex Myers' advisory approach.
+              Frameworks and mental models for AI adoption in organizations. The foundation of Alex Myers' advisory work.
             </p>
             <p className="text-base text-foreground/70 font-sans leading-relaxed">
-              Each term also has a one-sentence definition in the
+              One-sentence definitions in the
               <Link href="/glossary" className="mx-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary">
                 AI adoption glossary
               </Link>
-              if you need the short version first. The research behind these
-              frameworks is on the{" "}
+              . Research behind them: the{" "}
               <Link
                 href="/research"
                 className="mr-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
@@ -143,7 +141,7 @@ export default function ConceptsIndexPage() {
               Put These Concepts to Work
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
-              See how these frameworks show up in each service.
+              How they show up in each service.
             </p>
             <Link
               href="/#services"

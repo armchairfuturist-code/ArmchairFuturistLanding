@@ -13,13 +13,13 @@ const siteUrl = 'https://thearmchairfuturist.com';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'About Alex Myers | AI Consultant & Instructor',
-  description: 'Alex Myers is an AI consultant in Portugal who teaches small business owners to run AI systems themselves. 6 certifications. Remote worldwide.',
+  description: 'AI consultant in Portugal. Alex Myers teaches small business owners to run AI systems themselves. 6 certifications, remote worldwide.',
   alternates: {
     canonical: '/about',
   },
   openGraph: {
     title: 'About Alex Myers - AI Guide',
-    description: 'I\'m Alex Myers, a Certified Futurist and AI guide. I teach owners to build AI-powered services they own outright and run themselves.',
+    description: 'I\'m Alex Myers, a Certified Futurist and AI guide. I teach owners to build AI-powered services they own and run themselves.',
     url: '/about',
     siteName: 'The Armchair Futurist',
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'About Alex Myers',
-    description: 'AI guide in Portugal. I teach small business owners to build AI services they can actually run without me.',
+    description: 'AI guide in Portugal. I teach small business owners to build AI services they can run without me.',
     images: ['/alexheadshot-nobg.png'],
   },
 };
@@ -45,12 +45,12 @@ const certifications = [
   {
     name: "Certified Futurist & Long-Term Analyst (FLTA)",
     issuer: "Futures Institute",
-    description: "Futures thinking, scenario planning, and long-term strategic analysis",
+    description: "Futures thinking, scenario planning, long-term analysis",
   },
   {
     name: "Certified Change Management Professional (CCMP)",
     issuer: "ACMP",
-    description: "Organizational change management methodology and implementation",
+    description: "Organizational change management and implementation",
   },
   {
     name: "GenAI Academy Expert",
@@ -65,7 +65,7 @@ const certifications = [
   {
     name: "Professional Scrum Master (PSM)",
     issuer: "Scrum.org",
-    description: "Agile methodology and Scrum framework expertise",
+    description: "Agile and Scrum framework",
   },
   {
     name: "Professional Agile Leadership (PAL)",
@@ -93,7 +93,7 @@ const inTheRoom = [
   {
     src: "/session-table.jpg",
     alt: "Alex working through a build session with a client at a table",
-    caption: "1-on-1 build session: turning a stuck workflow into a working system",
+    caption: "1-on-1 build session: stuck workflow, working system",
   },
   {
     src: "/session-room.jpg",
@@ -149,10 +149,10 @@ export default function AboutPage() {
                   AI Guide
                 </h1>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-6">
-                  I&apos;m Alex Myers, the kind of consultant who designs his own exit. Temporary keys while we build, permanent ownership when we finish, runbook your team can run on a Tuesday. Certifications below, they matter less than that.
+                  I&apos;m Alex Myers. I design my own exit. Temporary keys, permanent ownership, a runbook your team can run on a Tuesday. Certifications below; they matter less.
                 </p>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-8">
-                  Based in <strong className="text-primary">Portugal</strong>, serving clients <strong className="text-primary">worldwide</strong> who own the systems we build.
+                  In <strong className="text-primary">Portugal</strong>, serving clients <strong className="text-primary">worldwide</strong>. They own the systems we build.
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <BookCallButton
@@ -207,7 +207,7 @@ export default function AboutPage() {
                 Professional Certifications
               </h2>
               <p className="text-lg text-foreground/80 font-sans max-w-2xl mx-auto">
-                Six of them, covering futures thinking and change management on one side and generative AI on the other. The cards say which is which.
+                Six: futures thinking and change management on one side, generative AI on the other.
               </p>
             </div>
           </BlurFade>
@@ -264,7 +264,7 @@ export default function AboutPage() {
               </h2>
             </div>
             <p className="text-charcoal md:col-span-5 md:text-right">
-              Most of my work happens in rooms like these. Workshops, mostly. Sometimes it&apos;s one client, one table, and a workflow that&apos;s been stuck for months.
+              Most work happens in rooms like these. Workshops, mostly. Sometimes one client, one table, a workflow stuck for months.
             </p>
           </div>
 
@@ -284,12 +284,7 @@ export default function AboutPage() {
                   The certifications, briefly.
                 </h2>
                 <p className="mt-5 text-base leading-relaxed text-charcoal md:text-lg">
-                  I hold six certifications. The ones that matter most here are
-                  Certified Futurist (FLTA) and Change Management Professional
-                  (CCMP); GenAI Academy Expert is the third I lean on weekly.
-                  AI systems have gone into production since I opened the
-                  practice in 2024, and the rule hasn&apos;t changed: you leave
-                  able to do the work without me.
+                  Six certifications. The ones that matter here: Certified Futurist (FLTA), Change Management Professional (CCMP), and GenAI Academy Expert, which I lean on weekly. AI systems in production since I opened the practice in 2024. The rule hasn&apos;t changed: you leave able to do the work without me.
                 </p>
               </div>
 
@@ -310,8 +305,7 @@ export default function AboutPage() {
                       />
                     </span>
                     <span className="mt-1 block text-sm leading-relaxed text-charcoal">
-                      What clients are actually doing with this stuff, posted
-                      while it&apos;s still messy.
+                      What clients are doing with this stuff, posted while it&apos;s messy.
                     </span>
                   </span>
                 </a>
@@ -349,17 +343,15 @@ export default function AboutPage() {
                 Bring Your AI Adoption Questions
               </h2>
               <p className="text-lg text-foreground/80 font-sans mb-8 max-w-2xl mx-auto">
-                A free 15-minute call about where AI fits in your work.
+                Free 15-minute call on where AI fits your work.
               </p>
               <p className="text-sm text-charcoal mb-6 max-w-xl mx-auto">
                 Or read first: <a href="/speaking" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">how I run executive roundtables</a>.
-                There&apos;s a <a href="/glossary" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">glossary</a> if
-                the terms get in the way, and <a href="/case-studies" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">what the work shipped</a> if
-                you&apos;d rather see outcomes, or weigh{' '}
+                A <a href="/glossary" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">glossary</a> for the terms, <a href="/case-studies" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">what the work shipped</a>,{' '}
                 <a href="/blog/ai-consultant-vs-ai-agency" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">AI consultant vs AI agency</a>{' '}
-                scope and prices. Or read what an{' '}
+                scope and prices, or what an{' '}
                 <a href="/ai-consultant-for-small-business" className="underline decoration-primary/30 underline-offset-4 hover:decoration-primary">AI consultant for a small business</a>{' '}
-                does, what it costs, and how to choose one.
+                does, costs, and how to choose one.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <BookCallButton

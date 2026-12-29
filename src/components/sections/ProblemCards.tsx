@@ -27,35 +27,35 @@ interface ProblemCard {
 const CARDS: readonly ProblemCard[] = [
   {
     id: "memory",
-    message: "Hi Alex, my AI keeps forgetting my rules and project. Can I show you what I asked?",
+    message: "Hi Alex, my AI forgets my rules and project. Can I show you what I asked?",
     problem: "It worked yesterday. Today it forgets your rules.",
-    approach: "Your rules get ignored, your context mixes with old projects, and simple tasks burn time while you re-explain the basics. We set up one rules file and one memory folder, loaded at session start, so you stop re-explaining.",
+    approach: "Rules ignored, context mixed with old projects, basics re-explained. We set one rules file, one memory folder, loaded at session start. You stop re-explaining.",
     client: byName("Manny Toribio"),
     excerpt:
       "We set up Claude with history from ALL my other chatbots, connected cloud storage, and skills that handle repetitive work for me.",
   },
   {
     id: "unchecked",
-    message: "Hi Alex, my AI does work I never asked for and says it is done before checking. Can you help me add checks?",
+    message: "Hi Alex, my AI does unasked work, says done before checking. Help me add checks?",
     problem: "It says done. Nobody checked the work.",
-    approach: "You lose hours reversing changes you never approved, and irreversible actions run without a dry-run. Checking everything yourself slows the work down. We narrow the task, require a dry-run where deletion is possible, and add a visible checkpoint, so you keep control.",
+    approach: "Hours lost reversing unapproved changes. Irreversible actions run with no dry-run. Checking all yourself slows work. We narrow the task, require dry-runs where deletion is possible, add a visible checkpoint. You keep control.",
     client: byName("Maria Fonseca"),
     excerpt:
       "Alex kept us focused on what we really needed and taught us to run the tools ourselves. He is helping us not to depend on him in the future.",
   },
   {
     id: "usage",
-    message: "Hi Alex, I’m paying for several AI tools and my usage limits burn in days. Can you help me compare them?",
+    message: "Hi Alex, several AI tools, usage limits burn in days. Help me compare them?",
     problem: "You pay for the biggest model. Limits burn in days.",
-    approach: "Usage limits hit in days, not weeks. Spawned subagents multiply cache reads unchecked, and every routine job pays frontier prices. We cap subagents, plan once on the strong model, and route routine steps to cheaper models. Then cancel the overlap you no longer need.",
+    approach: "Limits hit in days. Subagents multiply cache reads; routine jobs pay frontier prices. We cap subagents, plan once strong, route routine steps cheap. Cancel overlap you no longer need.",
     client: byName("Shannon Myers"),
     excerpt: "He has saved me over $10,000 a year. I save 10 to 20 hours a week now.",
   },
   {
     id: "fit",
-    message: "Hi Alex, I got an AI answer that sounds fine but doesn’t fit my business. Can I show you what I asked?",
+    message: "Hi Alex, AI answer sounds fine, doesn’t fit my business. Can I show you what I asked?",
     problem: "The answer sounds fine. It just doesn’t fit my business.",
-    approach: "Generic chat knows none of your patterns. Your voice, files, calendar, and routines stay outside it, so every answer needs translation before use. We build on your live work: add the missing context, test the answer, and keep only what earns its place.",
+    approach: "Generic chat knows none of your patterns. Voice, files, calendar, routines sit outside it; each answer needs translation. We build on live work: add missing context, test, keep what earns its place.",
     client: byName("Brenda Fonseca"),
     excerpt:
       "When I first reached out to him, I wasn't even sure what type of training to ask for. … Now I have a foundational understanding of what AI actually is and how I can use it.",

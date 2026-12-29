@@ -49,17 +49,16 @@ export default function ServicesSection() {
             </div>
             <div className="md:col-span-5 md:text-right">
               <p className="text-base md:text-lg text-lc-ink/85 font-sans leading-relaxed">
-                I simplify AI for small business owners who don&rsquo;t have time to figure it out. In practice that means agent teams working inside your business, on a permission list you approved, with checks on the output and guardrails that hold when I&rsquo;m not in the room, all handed over so you run them yourself. Plenty of your competitors already have some version of this running.
+                I simplify AI for small business owners who don&rsquo;t have time to figure it out. Agent teams in your business, on permissions you approved, output checked, guardrails holding when I&rsquo;m out. Handed over: you run them. Competitors already run some version.
               </p>
               <p className="mt-2 text-sm text-lc-ink/60 font-sans leading-relaxed">
                 Process first, then judgment about what the output means. Autonomy comes last, if it earns it.
               </p>
               <p className="mt-4 text-base text-lc-ink/85 font-sans leading-relaxed">
-                Most owners I meet tried ChatGPT or Claude, got a faster version of a broken
-                process, and stalled there (automating a mess just gives you the mess sooner).
-                So we look at the process before any building starts, cut the steps that
-                shouldn&rsquo;t exist, and what&rsquo;s left becomes an agent department you
-                own. About 80% of the work is that auditing and cutting.
+                Most owners tried ChatGPT or Claude, got a broken process
+                faster, stalled. Automating a mess gives the mess sooner. So:
+                process first, cut steps that shouldn&rsquo;t exist, what&rsquo;s left
+                becomes your agent department. About 80% is audit and cut.
               </p>
             </div>
           </div>
@@ -154,7 +153,7 @@ export default function ServicesSection() {
                           </a>
                         </Button>
                         {tier.priceKey === "customAiProvisioning" && (
-                          <p className="mt-3 text-center text-sm"><Link href="/custom-ai-provisioning" className="font-mono text-lc-sky hover:underline">See how access and handover work</Link></p>
+                          <p className="mt-3 text-center text-sm"><Link href="/custom-ai-provisioning" className="font-mono text-lc-sky hover:underline">Access and handover</Link></p>
                         )}
                       </CardFooter>
                     </motion.div>
@@ -168,7 +167,7 @@ export default function ServicesSection() {
                 <BlurFade inView>
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
             <h3 className="font-display text-2xl font-light text-lc-light mb-2">Extra builds, priced up front</h3>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-6">Pick one leak. We agree a fixed price on a fit call before anything starts, I work with temporary keys, and ownership stays with you.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-6">Pick one leak. Fixed price agreed on a fit call before work starts. Temporary keys; ownership yours.</p>
             <ul className="space-y-2 mb-6">
               {EXPANSION_MENU.map((item) => (
                 <li key={item.name} className="flex flex-wrap justify-between gap-x-6 text-base text-lc-ink/90 font-sans border-b border-lc-stroke/20 pb-2">
@@ -177,8 +176,8 @@ export default function ServicesSection() {
               ))}
             </ul>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
-              <Link href="/services#expansion-menu" className="text-lc-sky hover:underline">See the full menu</Link>
-              <Link href="/audit" className="text-lc-sky hover:underline">Not sure which is first? The permission audit ranks it</Link>
+              <Link href="/services#expansion-menu" className="text-lc-sky hover:underline">Full menu</Link>
+              <Link href="/audit" className="text-lc-sky hover:underline">Unsure what&rsquo;s first? Audit ranks it</Link>
             </p>
           </div>
         </BlurFade>
@@ -186,9 +185,9 @@ export default function ServicesSection() {
 <BlurFade inView>
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
             <h3 className="font-display text-2xl font-light text-lc-light mb-4">Temporary keys, permanent ownership.</h3>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Fixing a workflow means getting inside the systems it runs on, and I&rsquo;d rather say that plainly than bury it under a sales page. You give me a named account (never a shared password), scoped to the least access the job needs, time-boxed, and revocable by you at any moment without breaking what I built. I keep no copy of your data after handover. When we finish, we remove my access and rotate the keys together.</p>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Everything stays on your side of the fence: the repo, the configs, the keys, a runbook your team can actually follow. The judgment transfers too, because that&rsquo;s the part that still works when this month&rsquo;s tool gets replaced.</p>
-            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">I won&rsquo;t guarantee outcomes I don&rsquo;t control. What I can fix in advance is the scope, the price, and what &ldquo;done&rdquo; means, and if the free 15-minute call shows we&rsquo;re a bad fit, you&rsquo;ll hear that before any money moves.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Fixing a workflow means entering its systems. Plainly: named account, never shared password; least access needed; time-boxed; revocable anytime without breaking the build. No copy of your data kept after handover. At the end we remove my access, rotate keys together.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">All yours: repo, configs, keys, runbook your team can follow. Judgment transfers too. That still works when this month&rsquo;s tool is replaced.</p>
+            <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">No guarantees on outcomes I don&rsquo;t control. Scope, price, and &ldquo;done&rdquo; fixed in advance. Bad fit on the free 15-minute call? You&rsquo;ll hear it before money moves.</p>
             <p className="text-sm text-lc-ink/75 font-sans mb-6">Maria, a client in Braga: &quot;taught us to run the tools ourselves. He is helping us not to depend on him in the future.&quot;</p>
             <p className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
               <Link href="/custom-ai-provisioning" className="text-lc-sky hover:underline">How a build runs</Link>
@@ -200,9 +199,8 @@ export default function ServicesSection() {
         <BlurFade inView>
           <div className="mt-16 flex flex-col md:flex-row md:items-center md:justify-between gap-6 lc-dark-frame px-6 py-8 md:px-10 text-left">
             <p className="text-base md:text-lg text-lc-light font-display font-light max-w-xl leading-snug">
-              Tell me the problem you&apos;re stuck on and I&apos;ll tell you
-              whether I&apos;m the right fit. If I&apos;m not, I&apos;ll point you
-              to someone who is.
+              Tell me where you&apos;re stuck. I&apos;ll say if I&apos;m the fit.
+              If not, I&apos;ll point you to who is.
             </p>
             <WhatsAppButton
               location="what_this_is_not"
@@ -220,16 +218,16 @@ export default function ServicesSection() {
         <BlurFade inView>
           <div className="mx-auto mt-14 max-w-2xl space-y-4 text-center">
             <p className="text-base text-lc-ink/80 font-sans">
-              Not sure where to start? Start with the{" "}
+              Unsure where to start? The{" "}
               <Link href="/audit" className="font-mono text-lc-sky hover:underline">audit</Link>
-              {" "}, it ranks the options before you commit to building anything. Or browse the{" "}
+              {" "} ranks options before you build. Know the leak — data, revenue ops, visibility, front line? Browse the{" "}
               <Link href="/services" className="font-mono text-lc-sky hover:underline">
                 build catalog
               </Link>
-               if you already know the leak is in your data, your revenue ops, your visibility, or the front line.
+              .
             </p>
             <p className="text-base text-lc-ink/80 font-sans">
-              I also run roundtables and strategy sessions, for teams who want the argument in the room rather than in a deck.{" "}
+              I run roundtables and strategy sessions: argument in the room, not a deck.{" "}
               <a
                 href="/speaking"
                 className="font-mono text-lc-sky hover:underline underline-offset-4"

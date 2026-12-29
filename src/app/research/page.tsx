@@ -10,7 +10,7 @@ import { ExternalLink, ArrowRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'AI Adoption Field Notes | The Armchair Futurist',
   description:
-    'Field notes on why AI pilots stall, what owners actually need, and named client outcomes: Manny, Shannon, and Brenda.',
+    'Field notes on why AI pilots stall, what owners need, and named client outcomes: Manny, Shannon, and Brenda.',
   alternates: {
     canonical: '/research',
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const benchmarks = [
   {
     metric: 'Pilots stall before production',
-    finding: 'Pilots succeed in isolation, then die at the handoff because no single owner holds authority. Name the owner before the pilot starts.',
+    finding: 'Pilots succeed in isolation, then die at the handoff: no owner holds authority. Name the owner before the pilot starts.',
     source: '/concepts/pilot-itis',
   },
   {
@@ -82,7 +82,7 @@ export default function ResearchPage() {
             Quick Summary
           </p>
           <p className="text-ink text-base md:text-lg leading-relaxed">
-            Most pilots I see never reach production, and the reason is boring: nobody owns the outcome. I simplify AI for small business owners who don&apos;t have time to figure it out, with temporary keys while we build and permanent ownership when I leave. Manny approves outreach by phone. Shannon reports 10–20 hours a week back. Brenda builds her own tools.
+            Most pilots never reach production. Boring reason: nobody owns the outcome. I simplify AI for small business owners who don&apos;t have time to figure it out, with temporary keys while we build and permanent ownership when I leave. Manny approves outreach by phone. Shannon reports 10–20 hours a week back. Brenda builds her own tools.
           </p>
         </section>
 
@@ -100,7 +100,7 @@ export default function ResearchPage() {
               <thead className="bg-surface text-ink">
                 <tr>
                   <th className="p-3 font-medium">Pattern</th>
-                  <th className="p-3 font-medium">Observed Pattern</th>
+                  <th className="p-3 font-medium">Finding</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-border text-charcoal">
@@ -124,13 +124,10 @@ export default function ResearchPage() {
             How I read this
           </h2>
           <p>
-            No aggregate percentages here. Earlier versions of this page carried numbers I could not source cleanly, so they are gone. What stays is what named clients report and the patterns I keep seeing in owner-led businesses.
+            No aggregate percentages. Earlier versions carried numbers I could not source cleanly; gone. What stays: named client reports, patterns in owner-led businesses.
           </p>
           <p>
-            Just as early factories bolted electric motors onto steam-era floor plans for decades
-            before redesigning the factory floor, most teams bolt frontier LLMs onto broken
-            approval chains and messy folders. The limiting factor for enterprise AI is rarely model
-            intelligence: it is authority, clean data, and outcome ownership.
+            Early factories bolted electric motors onto steam-era floor plans for decades before redesigning the floor. Most teams bolt frontier LLMs onto broken approval chains and messy folders. The limit is rarely model intelligence. It is authority, clean data, outcome ownership.
           </p>
         </section>
 

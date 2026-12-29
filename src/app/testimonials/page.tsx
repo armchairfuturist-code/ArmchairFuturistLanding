@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'Client Testimonials | Alex Myers | The Armchair Futurist',
   description:
-    'What clients say about working with Alex Myers. AI coaching, build sprints, and websites: in their own words, at full length.',
+    'What clients say about Alex Myers. AI coaching, build sprints, and websites: in their own words, at full length.',
   alternates: { canonical: '/testimonials' },
   openGraph: {
     title: 'Client Testimonials | The Armchair Futurist',
@@ -61,9 +61,7 @@ export default function TestimonialsPage() {
             What clients report, at full length.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-lc-ink/80 md:text-lg">
-            Short quotes fit on a homepage. These do not. Every word below came
-            from a client, unedited except for length. Alex Myers is an AI
-            consultant and futurist based in Braga, Portugal, working 1-on-1 and
+            Short quotes fit on a homepage. These do not. Every word came from a client, unedited except for length. Alex Myers is an AI consultant and futurist in Braga, Portugal, working 1-on-1 and
             with small teams worldwide. Mentoring:{' '}
             <a href="/ai-mentoring" className="underline">/ai-mentoring</a>. Builds:{' '}
             <a href="/custom-ai-provisioning" className="underline">/custom-ai-provisioning</a>.

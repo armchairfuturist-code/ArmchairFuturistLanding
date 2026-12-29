@@ -15,22 +15,22 @@ export const FEATURED_EXAMPLES = [
   {
     client: byName("Brenda Fonseca"),
     path: "Build with me",
-    title: "From unsure where to start to building her own AI tools",
-    description: "Brenda came to the sessions unsure what training to ask for. Now she uses AI for work and personal tasks and builds her own productivity tools.",
+    title: "Unsure where to start. Now builds her own AI tools",
+    description: "Brenda didn't know what training to ask for. Now: AI for work and personal tasks, tools she builds herself.",
     excerpt: "Now I have a foundational understanding of what AI actually is and how I can use it as a tool in my daily productivity for both work and personal - even using it to do my own coding to create customized productivity skills.",
   },
   {
     client: byName("Shannon Myers"),
     path: "Built for you",
     title: "Over $10k saved and 10–20 hours back each week",
-    description: "Shannon reports more than $10,000 a year saved and 10–20 hours a week returned. Alex found what was actually blocking her, updated her technology training, and built a website that gets seen. These are her reported results.",
+    description: "Shannon reports $10,000+ a year saved, 10–20 hours a week back. Alex found the block, updated her training, built a site that gets seen. Her reported results.",
     excerpt: "He found what was blocking me, got me the technology training I was missing, and built a website that gets seen. He has saved me over $10,000 a year.",
   },
   {
     client: byName("Manny Toribio"),
     path: "Build with me",
-    title: "Hundreds of companies into HubSpot, outreach approved from his phone",
-    description: "Manny had chatted with AI for over a year. A few sessions in, his Claude setup, cloud storage, and skills were handling repetitive work, and his HubSpot outreach ran in his own voice.",
+    title: "Hundreds of companies in HubSpot. Outreach approved by phone",
+    description: "Manny chatted with AI a year. Sessions in, Claude, cloud storage and skills handled repetitive work; HubSpot outreach ran in his voice.",
     excerpt: "The best part: Alex teaches you to run and understand the tools yourself instead of depending on him. Worth every penny.",
   },
 ];
@@ -77,10 +77,10 @@ export default function ProofSection() {
               </figure>
             ))}
           </div>
-          <p className="mt-4 max-w-prose text-base text-lc-ink/75">Excerpts from client reviews. Individual results and timelines vary.</p>
+          <p className="mt-4 max-w-prose text-base text-lc-ink/75">Client review excerpts. Results and timelines vary.</p>
           <OpenOnHash id="full-testimonials" />
           <details id="full-testimonials" className="mt-4 scroll-mt-20 border-b border-lc-stroke/25 pb-2">
-            <summary className={disclosureClass}>Read more client reviews ({TESTIMONIALS.length} full reviews)</summary>
+            <summary className={disclosureClass}>More reviews ({TESTIMONIALS.length} full)</summary>
             <div className="grid gap-x-12 gap-y-8 py-6 md:grid-cols-2">
               {TESTIMONIALS.map((client) => (
                 <figure key={client.name} className="m-0 border-t border-lc-stroke/25 pt-6">
@@ -98,19 +98,19 @@ export default function ProofSection() {
             <div>
               <dt className="text-base text-lc-ink/85">Ownership</dt>
               <dd className="mt-2 font-display text-5xl leading-none font-light tabular-nums text-lc-light">Yours</dd>
-              <dd className="mt-3 text-base leading-relaxed text-lc-ink/80">Temporary keys while we build. You keep the system, the docs, and the keys when I leave.</dd>
+              <dd className="mt-3 text-base leading-relaxed text-lc-ink/80">Temporary keys while we build. System, docs, keys stay yours when I leave.</dd>
             </div>
             <div>
               <dt className="text-base text-lc-ink/85">Time to self-sufficiency</dt>
               <dd className="mt-2 font-display text-5xl leading-none font-light tabular-nums text-lc-light">8–10 weeks</dd>
-              <dd className="mt-3 text-base leading-relaxed text-lc-ink/80">Typical guided program timeline; individual engagements can take longer.</dd>
+              <dd className="mt-3 text-base leading-relaxed text-lc-ink/80">Typical timeline. Some engagements take longer.</dd>
             </div>
           </dl>
         </div>
 
         <details className="mt-8 border-b border-lc-stroke/25 pb-2">
-          <summary className={disclosureClass}>See implementation examples</summary>
-          <p className="max-w-prose py-4 text-base leading-relaxed text-lc-ink/75">Anonymized and composited from several engagements, so they do not describe the named clients above.</p>
+          <summary className={disclosureClass}>Implementation examples</summary>
+          <p className="max-w-prose py-4 text-base leading-relaxed text-lc-ink/75">Anonymized composites from several engagements. Not the named clients above.</p>
           <div className="divide-y divide-lc-stroke/25">
             {CASE_STUDIES.map((study) => (
               <article key={study.index} className="grid gap-4 py-6 md:grid-cols-3 md:gap-8">
@@ -128,7 +128,7 @@ export default function ProofSection() {
           </div>
         </details>
         <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-hp-md font-mono text-base text-lc-sky underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lc-sky focus-visible:ring-offset-4">
-          Browse the working projects on GitHub
+          Working projects on GitHub
           <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
         </a>
       </div>

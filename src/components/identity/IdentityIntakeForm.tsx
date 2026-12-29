@@ -54,7 +54,7 @@ export default function IdentityIntakeForm() {
         if (!v.scope) errs.scope = "Pick one";
         if (!v.linkedinUrl.trim()) errs.linkedinUrl = "Your LinkedIn profile URL";
         else if (!/^https?:\/\//.test(v.linkedinUrl.trim())) errs.linkedinUrl = "Full URL, including https://";
-        if (!v.resumeUrl.trim()) errs.resumeUrl = "A link to your resume (Drive, Dropbox, personal site)";
+        if (!v.resumeUrl.trim()) errs.resumeUrl = "Link to your resume (Drive, Dropbox, site)";
         else if (!/^https?:\/\//.test(v.resumeUrl.trim())) errs.resumeUrl = "Full URL, including https://";
         if (!v.headline.trim()) errs.headline = "What should the page say you do?";
         return Object.keys(errs).length ? errs : null;
@@ -79,10 +79,10 @@ export default function IdentityIntakeForm() {
         <div className="space-y-3 text-base text-charcoal font-sans leading-relaxed mb-6">
           <p><span className="font-bold text-ink">1.</span> Alex reviews your links and confirms the fit (usually same day).</p>
           <p><span className="font-bold text-ink">2.</span> You get a payment request. {PRICE}, one-time. No subscription.</p>
-          <p><span className="font-bold text-ink">3.</span> Your page is built and delivered in 2–4 days with a handoff doc. You own the code and content.</p>
+          <p><span className="font-bold text-ink">3.</span> Your page arrives in 2–4 days with a handoff doc. You own the code and content.</p>
         </div>
         <p className="text-sm text-charcoal font-sans">
-          Questions in the meantime?{" "}
+          Questions?{" "}
           <Link href="/#connect" className="text-hp-electric underline underline-offset-4">
             Ask directly
           </Link>
@@ -186,7 +186,7 @@ export default function IdentityIntakeForm() {
 
       <div>
         <label htmlFor="di-resume" className="block text-sm font-medium text-ink mb-1">Resume link</label>
-        <p className="text-xs text-charcoal font-sans mb-2">A shareable link, Google Docs, Drive, Dropbox, or your site.</p>
+        <p className="text-xs text-charcoal font-sans mb-2">Google Docs, Drive, Dropbox, or your site.</p>
         <input
           id="di-resume"
           name="resumeUrl"
@@ -215,7 +215,7 @@ export default function IdentityIntakeForm() {
 
       <div>
         <label htmlFor="di-headline" className="block text-sm font-medium text-ink mb-1">What should the page say you do?</label>
-        <p className="text-xs text-charcoal font-sans mb-2">One line. The headline of the page and the pitch.</p>
+        <p className="text-xs text-charcoal font-sans mb-2">One line: the headline and pitch.</p>
         <input
           id="di-headline"
           name="headline"
@@ -230,7 +230,7 @@ export default function IdentityIntakeForm() {
 
       <div>
         <label htmlFor="di-notes" className="block text-sm font-medium text-ink mb-1">Anything else?</label>
-        <p className="text-xs text-charcoal font-sans mb-2">Optional. Color preferences, examples you like, deadlines.</p>
+        <p className="text-xs text-charcoal font-sans mb-2">Optional. Colors, examples, deadlines.</p>
         <textarea id="di-notes" name="notes" rows={3} value={values.notes} onChange={(e) => setField("notes", e.target.value)} className={inputCls} />
       </div>
 

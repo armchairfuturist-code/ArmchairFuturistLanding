@@ -32,12 +32,12 @@ export default function SubstackSection({ initialPosts = [] }: { initialPosts?: 
         ) : (
           <>
             <p className="quick-feed-state" role="status">
-              {state === "loading" ? "Checking for recent issues…" : state === "failed" ? "The feed didn’t load. Read the archive or try again." : "No recent issues yet. Read the archive instead."}
+              {state === "loading" ? "Checking…" : state === "failed" ? "Feed didn’t load. Try again or read the archive." : "No recent issues. Read the archive."}
             </p>
-            <button type="button" className="quick-link quick-retry" disabled={state === "loading"} onClick={refresh}>Refresh recent issues</button>
+            <button type="button" className="quick-link quick-retry" disabled={state === "loading"} onClick={refresh}>Refresh</button>
           </>
         )}
-        <QuickLink href="/blog">Browse the writing archive</QuickLink>
+        <QuickLink href="/blog">Writing archive</QuickLink>
       </QuickDisclosure>
       <QuickLink href={`${SUBSTACK_URL}/subscribe`}>Subscribe on Substack</QuickLink>
     </QuickSection>

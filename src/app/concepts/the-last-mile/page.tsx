@@ -15,7 +15,7 @@ import Sources from '@/components/concepts/Sources';
 export const metadata: Metadata = {
   title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
   description:
-    'Personal AI agents are available to everyone. What people lack is a mental model of the tool: its memory, its price tag, and what it should touch.',
+    'Personal AI agents are available to everyone. What people lack: a mental model of the tool: its memory, its price tag, and what it should touch.',
   alternates: {
     canonical: '/concepts/the-last-mile',
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     images: ['/og-card.png'],
     title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
     description:
-      'The agents arrived, but most people still can\'t picture what the tool is doing. That\'s why capable people get so little from AI.',
+      'The agents arrived. Most people still can\'t picture what the tool does. That\'s why capable people get so little from AI.',
     url: '/concepts/the-last-mile',
     siteName: 'The Armchair Futurist',
     type: 'article',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
     description:
-      'Getting access to AI is easy now. Directing it well is where people get stuck.',
+      'Access is easy now. Directing it well is where people get stuck.',
   },
 };
 
@@ -78,7 +78,7 @@ const assumptions = [
   {
     assume: 'The chat remembers everything',
     truth:
-      'Context is finite and degrades as it fills. Across 18 models, accuracy fell as inputs grew, and needle-in-haystack tests overstate what long context really does.',
+      'Context is finite, degrades as it fills. Across 18 models, accuracy fell as inputs grew. Needle-in-haystack tests overstate long context.',
     action: 'Restate your constraints near the end, and split anything that won\'t fit.',
   },
   {
@@ -91,7 +91,7 @@ const assumptions = [
     assume: 'More thinking is always better',
     truth:
       '16,000 reasoning tokens cost 32x more than 500. Stopping near 6,000 cut compute by half for about 6% accuracy loss.',
-    action: 'Match reasoning effort to the task. You learn the sizing by watching where it wastes time.',
+    action: 'Match reasoning effort to the task. Learn sizing by watching where it wastes time.',
   },
   {
     assume: 'More agents, more throughput',
@@ -197,7 +197,7 @@ const faqItems = [
     "name": "What is last mile AI?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Last mile AI is about the distance between a tool that can do almost anything and the person directing it. You need a working picture of what it does and what it costs, and you need to decide what it's allowed to touch. Access to a model is the easy part now."
+      "text": "Last mile AI is about the distance between a tool that can do almost anything and the person directing it. You need a picture of what it does, what it costs, what it's allowed to touch. Access is the easy part now."
     }
   },
   {
@@ -205,7 +205,7 @@ const faqItems = [
     "name": "Why do capable people get so little from AI tools?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The interface hides the work, so people guess. They don't know context is finite. They don't know model prices differ by more than 30,000 times, or that a desktop harness can touch files a web chat can't see. So they rewrite the same request, get output that sounds right and isn't, and conclude the tool doesn't work for them. Workday found a third of users lose at least half their time savings to rework."
+      "text": "The interface hides the work, so people guess. Context is finite; they don't know. Prices differ 30,000-fold; a desktop harness touches files web chat can't see. So they rewrite the same request, get output that sounds right and isn't, conclude the tool doesn't work. Workday found a third of users lose at least half their time savings to rework."
     }
   },
   {
@@ -507,7 +507,7 @@ export default function TheLastMilePage() {
             datePublished: '2026-10-10',
             dateModified: pageLastModified('/concepts/the-last-mile', '2026-10-10'),
             description:
-              'The last mile is the distance between an AI agent that can do almost anything and a person who knows what to ask it for. Access was solved in 2026. The judgment was not.',
+              'The last mile is the distance between an AI agent that can do almost anything and a person who knows what to ask it for. Access was solved in 2026. Judgment was not.',
             mainEntityOfPage: {
               '@type': 'WebPage',
               '@id': 'https://thearmchairfuturist.com/concepts/the-last-mile',

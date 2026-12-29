@@ -43,19 +43,19 @@ const relatedConcepts = [
 const keyPoints = [
   {
     title: 'The Definition',
-    content: 'A Human Architect is the person assigned to turn AI output into a business result. They are not the AI user, the AI builder, or the AI buyer. Their job is to make sure what the AI produces gets used: it reaches a decision, drives an action, and connects to a measurable result. Without this role, the Accountability Gap stays open.'
+    content: 'A Human Architect turns AI output into a business result. Not the user, builder, or buyer. The job: what AI produces gets used. It reaches a decision, drives an action, connects to a measurable result. Without this role, the Accountability Gap stays open.'
   },
   {
     title: 'Why the Role Exists',
-    content: 'The Human Architect closes the gap between AI output and business outcome. Most companies deploy AI tools and assume usage equals value. It does not. AI output arrives in a dashboard, a Slack thread, or an email. Someone must own what happens next: review, route, decide, act, and close the loop. When no one owns that path, the output stalls. The Human Architect owns the path.'
+    content: 'The Human Architect closes the gap between AI output and business outcome. Most companies deploy AI and assume usage equals value. It does not. Output lands in a dashboard, Slack thread, or email. Someone must own what happens next: review, route, decide, act, close the loop. Nobody owns that path, output stalls. The Human Architect owns it.'
   },
   {
     title: 'Where to Find Them',
-    content: 'The best Human Architects are usually existing operators who already sit between teams, tools, and decisions, often mid-level people who translate between functions (product to sales, ops to finance, customer to engineering). Psychology-Led Adoption profiles identify them through behavior, not job title.'
+    content: 'The best are usually existing operators sitting between teams, tools, and decisions, often mid-level translators between functions (product to sales, ops to finance, customer to engineering). Psychology-Led Adoption profiles identify them through behavior, not job title.'
   },
   {
     title: 'How to Set Them Up',
-    content: 'Three conditions make a Human Architect effective: clear ownership over a business outcome (not just an AI tool), protected time (typically 15–25% of their role for the first six months), and executive air cover (someone senior who defends the work when teams push back). Skip any one of these and the role becomes ceremonial.'
+    content: 'Three conditions: clear ownership of a business outcome (not just a tool), protected time (15–25% of the role, first six months), executive air cover when teams push back. Skip one, the role turns ceremonial.'
   }
 ];
 
@@ -82,7 +82,7 @@ const faqItems = [
     "name": "Is the Human Architect the person who built the AI workflow?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Builders tend to defend the tool rather than close the loop. The Human Architect must evaluate outcomes dispassionately."
+      "text": "No. Builders defend the tool. The Human Architect evaluates outcomes, dispassionately."
     }
   },
   {
@@ -106,7 +106,7 @@ const faqItems = [
     "name": "Does every AI deployment need a Human Architect?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Any deployment expected to change a business outcome does. Without an owner connecting output to decisions, AI activity stays activity. Without a named owner, output stays activity instead of a business result."
+      "text": "Any deployment meant to change a business outcome. Without a named owner connecting output to decisions, activity stays activity."
     }
   }
 ];
@@ -253,7 +253,7 @@ export default function HumanArchitectPage() {
             "publisher": { "@id": "https://thearmchairfuturist.com/#organization" },
             "datePublished": "2026-06-14",
             "dateModified": pageLastModified('/concepts/human-architect', '2026-06-14'),
-            "description": "The Human Architect is the role that bridges AI output and business outcome. Without it, AI investments stall in the Accountability Gap. Found through Psychology-Led Adoption profiling, set up with clear ownership, 15–25% protected time, and executive air cover.",
+            "description": "The Human Architect is the role that bridges AI output and business outcome. Without it, AI investments stall in the Accountability Gap. Found through Psychology-Led Adoption profiling, clear ownership, 15–25% protected time, executive air cover.",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://thearmchairfuturist.com/concepts/human-architect"

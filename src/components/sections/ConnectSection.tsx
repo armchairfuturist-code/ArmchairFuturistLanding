@@ -22,14 +22,12 @@ export default function ConnectSection() {
       >
         <BlurFade inView>
           <h2 className="font-display text-display font-light text-lc-sky mb-6 max-w-3xl mx-auto">
-            One honest conversation. You leave with a next step either way.
+            One conversation. A next step either way.
           </h2>
         </BlurFade>
         <BlurFade inView delay={0.08}>
           <p className="max-w-2xl mx-auto text-lg text-lc-ink/90 mb-10 font-sans">
-            You don&apos;t need it all figured out. You need one honest
-            conversation about your next step, with someone who&apos;s been
-            here before.
+            Bring the stuck point. We&apos;ll find the next step.
           </p>
         </BlurFade>
         <BlurFade inView delay={0.12}>
@@ -49,12 +47,12 @@ export default function ConnectSection() {
             </WhatsAppButton>
           </motion.div>
           <p className="mt-5 text-base text-lc-ink/80 max-w-xl mx-auto">
-            I answer these myself, usually within hours. No pitch. Most
-            clients are self-sufficient in eight to ten weeks, so this call is a first step,
-            or a pointer somewhere else.
+            I answer myself, usually within hours. No pitch. Most clients
+            run solo in eight to ten weeks. This call is step one, or a
+            pointer elsewhere.
           </p>
           <p className="mt-4 text-base text-lc-ink/80">
-            If you are not sure yet,{" "}
+            Not sure yet,{" "}
             <BookCallButton
               location="connect_book_call"
               bare
@@ -64,14 +62,13 @@ export default function ConnectSection() {
             >
               book a free strategy call
             </BookCallButton>{" "}
-            and we&apos;ll work out what that step is before you commit to
-            anything.
+            and we&apos;ll work out the step before you commit.
           </p>
         </BlurFade>
 
         <details className="mt-10 w-full max-w-lg mx-auto group">
           <summary className="cursor-pointer list-none inline-flex items-center gap-2 px-2 font-mono text-base text-lc-sky underline underline-offset-4 hover:text-lc-light transition-colors justify-center min-h-[44px] [&::-webkit-details-marker]:hidden">
-            Prefer writing? Send a note instead
+            Prefer writing? Send a note
             <span className="text-base font-mono text-lc-ink/80 group-open:hidden">Expand</span>
             <span className="text-base font-mono text-lc-ink/80 hidden group-open:inline">Collapse</span>
           </summary>

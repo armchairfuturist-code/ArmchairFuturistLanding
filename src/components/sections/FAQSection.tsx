@@ -28,12 +28,11 @@ export default function FAQSection() {
           <div className="mb-12 grid md:grid-cols-12 gap-6 items-end">
             <div className="md:col-span-7">
               <h2 className="font-display text-display font-light text-lc-light">
-                Real questions people ask me
+                Questions people ask
               </h2>
             </div>
             <p className="md:col-span-5 text-lc-ink/80 text-base md:text-lg md:text-right max-w-sm md:ml-auto">
-              Straight answers about working together, pricing, and what to
-              expect.
+              Straight answers on working together, pricing, what to expect.
             </p>
           </div>
         </BlurFade>
