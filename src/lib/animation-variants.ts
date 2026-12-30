@@ -5,16 +5,16 @@ import { EASE_OUT, EASE_IN_OUT } from "@/lib/easing";
 export const staggerContainer: Variants = {
   hidden: {},
   visible: {
-    transition: { staggerChildren: 0.08, delayChildren: 0.1 },
+    transition: { staggerChildren: 0.05, delayChildren: 0.04 },
   },
 };
 
 export const staggerItem: Variants = {
-  hidden: { opacity: 1, y: 12 },
+  hidden: { opacity: 1, y: 8 },
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.4, ease: EASE_OUT },
+    transition: { duration: 0.24, ease: EASE_OUT },
   },
 };
 
@@ -27,4 +27,4 @@ export const diagonalWipe: Variants = {
 };
 
 // Spring-driven stagger, weightier, premium feel on card grids
-export const springStaggerItem: Variants = { hidden: { opacity: 1, y: 16 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 18, mass: 0.8 }, }, };
+export const springStaggerItem: Variants = { hidden: { opacity: 1, y: 10 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 170, damping: 24, mass: 0.8 }, }, };

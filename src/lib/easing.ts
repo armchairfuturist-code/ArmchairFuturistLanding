@@ -17,10 +17,19 @@ export const EASE_OUT: [number, number, number, number] = [0.23, 1, 0.32, 1];
 export const EASE_IN_OUT: [number, number, number, number] = [0.77, 0, 0.175, 1];
 
 /** Duration for an element that answers a click. Never longer. */
-export const DURATION_PRESS = 0.15;
+export const DURATION_PRESS = 0.14;
 
 /** Duration for dropdowns, popovers, tooltips, small reveals. */
 export const DURATION_SMALL = 0.2;
 
 /** Duration for modals, drawers, cards entering a viewport. */
 export const DURATION_MEDIUM = 0.35;
+
+/** Slight overshoot for press release and card settle. CSS: --ease-spring. */
+export const EASE_SPRING: [number, number, number, number] = [0.34, 1.32, 0.64, 1];
+
+/** Hover lift and border or shadow settle. */
+export const DURATION_HOVER = 0.18;
+
+/** Once-only reveal and disclosure open. The ceiling for UI motion here. */
+export const DURATION_REVEAL = 0.24;
