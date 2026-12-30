@@ -36,13 +36,13 @@ const AccordionTrigger = React.forwardRef<
     <AccordionPrimitive.Trigger
       ref={ref}
       className={cn(
-        "flex flex-1 items-center justify-between py-4 text-left font-medium transition-[transform] hover:underline [&[data-state=open]>svg]:rotate-180",
+        "flex flex-1 items-center justify-between py-4 text-left font-medium transition-[color] duration-[180ms] [transition-timing-function:var(--ease-out)] hover:underline [&[data-state=open]>svg]:rotate-180",
         className
       )}
       {...props}
     >
       {children}
-      <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200" />
+      <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-[200ms] [transition-timing-function:var(--ease-spring)]" />
     </AccordionPrimitive.Trigger>
   </AccordionPrimitive.Header>
 ))
@@ -61,7 +61,7 @@ const AccordionContent = React.forwardRef<
        and exposes --radix-accordion-content-height, and the open/close state
        is announced to assistive tech. A scaleY replacement would break both.
        The keyframes remain defined in tailwind.config.ts, just unused here. */
-    className="overflow-hidden text-sm transition-[height] duration-200 ease-out data-[state=closed]:h-0 data-[state=open]:h-[var(--radix-accordion-content-height)]"
+    className="overflow-hidden text-sm transition-[height,opacity] [transition-timing-function:var(--ease-in-out)] data-[state=closed]:duration-[180ms] data-[state=closed]:opacity-0 data-[state=open]:duration-[240ms] data-[state=open]:opacity-100 data-[state=closed]:h-0 data-[state=open]:h-[var(--radix-accordion-content-height)]"
   >
     <div className={cn("pb-4 pt-0", className)}>{children}</div>
   </AccordionPrimitive.Content>
