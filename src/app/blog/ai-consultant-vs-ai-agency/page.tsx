@@ -10,16 +10,16 @@ import { pageLastModified } from '@/lib/seo-dates';
 import { ExternalLink, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'AI Consultant vs AI Agency: Which to Hire in 2026',
+  title: 'AI Consultant vs AI Agency, Engineer & Implementation',
   description:
-    `Hire an AI consultant when your team should own the workflows, or an agency for outsourced engineering. Compare prices from ${AUDIT_PRICE_LABEL}, timelines and fit.`,
+    `Compare AI consultant vs AI agency, AI engineer, and implementation specialist: cost from ${AUDIT_PRICE_LABEL}, ownership, retainers, when to hire.`,
   alternates: {
     canonical: '/blog/ai-consultant-vs-ai-agency',
   },
   openGraph: {
-    title: 'AI Consultant vs AI Agency: Which to Hire in 2026',
+    title: 'AI Consultant vs AI Agency, Engineer & Implementation',
     description:
-      'A practical 2026 comparison for founders and small teams: what each costs, who owns what, and where retainers creep in.',
+      `Compare AI consultant vs AI agency, AI engineer, and implementation specialist: cost from ${AUDIT_PRICE_LABEL}, ownership, retainers, when to hire.`,
     url: '/blog/ai-consultant-vs-ai-agency',
     siteName: 'The Armchair Futurist',
     images: ['/og-card.png'],
@@ -147,8 +147,8 @@ export default function AiConsultantVsAgencyPage() {
             Quick Answer
           </p>
           <p className="text-ink text-base md:text-lg leading-relaxed">
-            <strong>Hire an AI consultant</strong> if your team should own the workflows after. Software and token waste usually falls too. No retainer keeping the lights on.{' '}
-            <strong>Hire an AI agency</strong> if you know the exact spec and want external engineers to build and maintain a custom product, monthly.
+            <strong>Hire an AI consultant</strong> if your team should own the workflows after, rather than paying an AI automation agency or software vendor on a monthly retainer. An <strong>AI engineer</strong> or <strong>AI implementation specialist</strong> builds a fixed spec well; a consultant decides which workflows are worth changing first so software and token waste drops.{' '}
+            <strong>Hire an AI agency</strong> if you already have the spec and want external developers to build and maintain a custom product.
           </p>
         </section>
 
@@ -205,6 +205,16 @@ export default function AiConsultantVsAgencyPage() {
                   <td className="p-3 font-medium text-ink">Best For</td>
                   <td className="p-3">Owner-led small teams (2–20), founders who run the tools themselves.</td>
                   <td className="p-3">Funded companies outsourcing a dedicated engineering pod.</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-medium text-ink">vs AI Engineer / Developer</td>
+                  <td className="p-3">Decides what is worth building and transfers team ownership.</td>
+                  <td className="p-3">Writes custom code or wires APIs against an existing spec.</td>
+                </tr>
+                <tr>
+                  <td className="p-3 font-medium text-ink">vs AI Automation Agency / Vendor</td>
+                  <td className="p-3">Runs in your accounts with temporary keys and zero lock-in.</td>
+                  <td className="p-3">Sells platform licenses or hosted automations tied to a retainer.</td>
                 </tr>
               </tbody>
             </table>
@@ -283,6 +293,12 @@ export default function AiConsultantVsAgencyPage() {
           <p>
             An engineer builds what you specified, well. My job comes earlier: what&apos;s worth building, whether your team can run it once I&apos;m gone. Clear spec? Hire the engineer. Fuzzy workflow? Start with the{' '}
             <Link href="/audit" className="underline">roadmap</Link>.
+          </p>
+          <h3 className="font-heading text-xl font-medium text-ink">
+            AI consultant vs Head of AI
+          </h3>
+          <p>
+            A full-time Head of AI is an executive hire for an organization with multiple engineering teams, dedicated budget, and an internal roadmap to manage year-round. An external AI consultant is for an owner-led team (2–20) that needs the right workflows chosen, audited, and handed over in weeks without adding executive payroll.
           </p>
           <h3 className="font-heading text-xl font-medium text-ink">
             What about an AI marketing agency?

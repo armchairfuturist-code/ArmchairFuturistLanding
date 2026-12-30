@@ -79,7 +79,9 @@ export default function HowIWorkPage() {
           here. Fewer moving parts, more shipped work.
         </p>
         <p>
-          Most consultants talk about AI as a tool you pick up. I run mine like an organization: job descriptions, scoped permissions, shared memory, rules for what needs my signature.
+          Most consultants talk about AI as a tool you pick up. I run mine like an organization: job descriptions, scoped permissions, shared memory, rules for what needs my signature. If you are weighing when to keep ownership in-house versus outsourcing builds, see the{' '}
+          <a href="/blog/ai-consultant-vs-ai-agency" className="text-hp-electric underline">AI consultant vs AI agency</a>{' '}
+          breakdown.
         </p>
       </div>
 
