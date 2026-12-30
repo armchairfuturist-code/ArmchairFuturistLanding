@@ -256,6 +256,13 @@ export default function CaseStudiesPage() {
             >
               testimonials page
             </Link>
+            . Comparing advisory vs outsourced builds:{" "}
+            <Link
+              href="/blog/ai-consultant-vs-ai-agency"
+              className="mr-1 underline decoration-primary/30 underline-offset-4 hover:decoration-primary"
+            >
+              AI consultant vs AI engineer
+            </Link>
             .
           </p>
         </div>

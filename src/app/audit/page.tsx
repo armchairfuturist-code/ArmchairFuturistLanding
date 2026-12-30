@@ -117,7 +117,9 @@ export default function AuditPage() {
         <p className="text-sm text-charcoal font-sans mt-10 text-center">
           Not sure? The 15-minute call is free. Still comparing? Read what an{' '}
           <a href="/ai-consultant-for-small-business" className="underline">AI consultant for a small business</a>{' '}
-          does and costs.
+          does and costs, or compare{' '}
+          <a href="/blog/ai-consultant-vs-ai-agency" className="underline">AI consulting vs AI implementation</a>{' '}
+          before you scope a build.
         </p>
       </div>
       <ConceptFaq
