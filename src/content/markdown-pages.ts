@@ -227,6 +227,7 @@ const CURATED: Curated[] = [
   { slug: 'ai-consultant-for-small-business', title: 'AI Consultant for Small Business', description: 'AI consultant for small business: prices, hiring, how I work, who this is not for.' },
   { slug: 'about', title: 'About Alex Myers', description: 'Alex Myers, AI Consultant & Instructor. Six certifications. Clients own what we build. Portugal, serving worldwide.' },
   { slug: 'assessment', title: 'AI Readiness Assessment', description: 'Free 10-question AI readiness assessment. Know where you stand before buying tools or hiring help.' },
+  { slug: 'doom-is-easy', title: 'Doom is Easy. Abundance is Work.', description: 'Extremely optimistic about AI. Pragmatically. Mentoring and coaching for AI anxiety about kids, identity, and purpose.' },
   { slug: 'audit', title: 'Agent Permission Audit', description: '90 minutes mapping what to automate, buy, or build, ranked by payback.' },
   { slug: 'concepts', title: 'Core Concepts', description: 'Accountability Gap, Psychology-Led Adoption, Results Thinkers, and related AI adoption concepts.' },
   ...CONCEPTS.map((c) => ({

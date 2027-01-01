@@ -13,6 +13,7 @@ const ONBOARDING_FILES = [
   "src/components/homepage/QuickReadPrimitives.tsx",
   "src/components/sections/ServicesSection.tsx",
   "src/app/audit/page.tsx",
+  "src/app/doom-is-easy/page.tsx",
   "src/app/services/page.tsx",
   "src/app/done-with-you/page.tsx",
   "src/app/ai-mentoring/page.tsx",

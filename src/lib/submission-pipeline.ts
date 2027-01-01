@@ -38,6 +38,7 @@ export interface AuditIntakeInput {
   win90d: string;
   triedFailed: string;
   biggestQuestion: string;
+  aiAnxiety?: string;
   availability: string;
   /** Assessment context, optional: present when arriving from the result page. */
   archetype?: { slug: string; name: string };

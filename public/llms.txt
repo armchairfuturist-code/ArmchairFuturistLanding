@@ -34,6 +34,7 @@
 - [The Human Architect](/concepts/human-architect) — Turns AI output into business outcomes.
 - [Pilot-itis](/concepts/pilot-itis) — Pilots succeed alone, die before production. Design for production day one.
 - [The Install Trap](/concepts/the-install-trap) — Installing an agent is easy; deciding what it owns is the work.
+- [Doom is Easy. Abundance is Work.](/doom-is-easy) — Extremely optimistic about AI, pragmatically. Mentoring and coaching for AI anxiety about kids, identity, and purpose.
 - [The Last Mile](/concepts/the-last-mile) — Capable agents are available; judgment and mental models are the remaining barrier.
 - Human-First Execution — Human workflows and decisions before AI tools.
 

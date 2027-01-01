@@ -31,6 +31,7 @@ interface FormValues extends Record<string, string> {
   win90d: string;
   triedFailed: string;
   biggestQuestion: string;
+  aiAnxiety: string;
   availability: string;
   auditTier: string;
 }
@@ -46,6 +47,7 @@ const INITIAL: FormValues = {
   win90d: "",
   triedFailed: "",
   biggestQuestion: "",
+  aiAnxiety: "",
   availability: "",
   auditTier: "unsure",
 };
@@ -57,6 +59,7 @@ const MAX_LENGTHS: Partial<Record<keyof FormValues, number>> = {
   win90d: 500,
   triedFailed: 1000,
   biggestQuestion: 500,
+  aiAnxiety: 500,
   availability: 300,
 };
 
@@ -240,6 +243,25 @@ export default function AuditIntakeForm() {
           value={values.weekEaters}
           onChange={(e) => setField("weekEaters", e.target.value)}
           aria-invalid={!!errors.weekEaters}
+          className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
+        />
+      </Field>
+
+      <Field
+        label="What about AI keeps you up at night, for you or your kids?"
+        optional
+        helper="One or two sentences is plenty. It helps me not pitch you tools when the real blocker is something else."
+        htmlFor="audit-aiAnxiety"
+        error={errors.aiAnxiety}
+      >
+        <textarea
+          id="audit-aiAnxiety"
+          name="aiAnxiety"
+          rows={2}
+          maxLength={MAX_LENGTHS.aiAnxiety}
+          value={values.aiAnxiety}
+          onChange={(e) => setField("aiAnxiety", e.target.value)}
+          aria-invalid={!!errors.aiAnxiety}
           className="flex w-full rounded-hp-md border border-input bg-transparent px-3 py-2 text-base shadow-xs placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-hp-electric md:text-sm"
         />
       </Field>
