@@ -50,6 +50,7 @@ const MAP = {
   '/research': page('research'),
   '/assessment': [...page('assessment'), 'src/lib/assessment/archetypes.ts'],
   '/audit': [...page('audit'), 'src/lib/pricing.ts', FAQ_COMPONENT],
+  '/doom-is-easy': page('doom-is-easy'),
   '/privacy-policy': page('privacy-policy'),
   '/terms-of-service': page('terms-of-service'),
   '/concepts': ['src/app/concepts/page.tsx', 'src/content/concepts.ts'],

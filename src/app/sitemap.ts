@@ -42,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Assessment funnel
     page('/assessment', '2026-03-04', 'monthly', 0.8),
     page('/audit', '2026-08-21', 'monthly', 0.7),
+    page('/doom-is-easy', '2027-01-01', 'monthly', 0.7),
 
     // Concepts
     page('/concepts', '2026-06-19', 'monthly', 0.7),

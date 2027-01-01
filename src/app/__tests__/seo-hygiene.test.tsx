@@ -17,7 +17,7 @@ describe('sitemap and lastmod coverage', () => {
   it('contains no personalized /assessment/result URLs and every entry has lastModified', () => {
     expect(entries.some((e) => e.url.includes('/assessment/result/'))).toBe(false);
     const archiveEntries = writing.filter((entry) => entry.kind === 'article').length;
-    expect(entries.length).toBe(archiveEntries + 32); // 32 static routes; archive rows come from the index.
+    expect(entries.length).toBe(archiveEntries + 33); // 33 static routes; archive rows come from the index.
     for (const e of entries) expect(e.lastModified).toBeDefined();
   });
 

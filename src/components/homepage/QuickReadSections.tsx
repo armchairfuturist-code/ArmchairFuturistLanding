@@ -113,6 +113,7 @@ export function QuickMethod() {
           <li><strong>Then you run it without me,</strong> from setup and notes I leave. We test that before calling it done.</li>
         </ol>
         <QuickLink href="/concepts/the-last-mile">The last mile</QuickLink>
+        <p>Worried about your kids, your identity, or what purpose looks like after AI? Read <a href="/doom-is-easy" className="underline underline-offset-4">Doom is Easy. Abundance is Work.</a> Extremely optimistic. Pragmatically.</p>
       </div>
     </QuickSection>
   );

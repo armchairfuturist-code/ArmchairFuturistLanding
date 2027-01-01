@@ -29,6 +29,7 @@ export interface AuditIntake {
   win90d: string;
   triedFailed: string;
   biggestQuestion: string;
+  aiAnxiety?: string;
   availability: string;
 }
 

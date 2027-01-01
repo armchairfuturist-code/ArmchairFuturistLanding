@@ -27,6 +27,7 @@ export const POST = createSubmissionRoute<AuditIntakeInput>({
       win90d: typeof b.win90d === 'string' ? b.win90d : '',
       triedFailed: typeof b.triedFailed === 'string' ? b.triedFailed : '',
       biggestQuestion: typeof b.biggestQuestion === 'string' ? b.biggestQuestion : '',
+      aiAnxiety: typeof b.aiAnxiety === 'string' ? b.aiAnxiety : '',
       availability: typeof b.availability === 'string' ? b.availability : '',
       archetype:
         b.archetype && typeof b.archetype === 'object'

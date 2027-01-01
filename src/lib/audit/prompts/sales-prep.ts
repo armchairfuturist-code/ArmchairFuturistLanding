@@ -27,6 +27,7 @@ export function buildSalesPrepPrompt(c: AuditCaseShape): string {
 - What a 90-day win looks like to them: ${i.win90d}
 - What they tried that didn't stick: ${i.triedFailed}
 - Their biggest AI question right now: ${i.biggestQuestion}
+- What about AI keeps them up at night, for them or their kids: ${i.aiAnxiety || '(not shared)'}
 - Availability: ${i.availability}
 
 ## Produce

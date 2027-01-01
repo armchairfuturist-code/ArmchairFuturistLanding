@@ -86,6 +86,7 @@ export interface AuditCaseShape {
     win90d: string;
     triedFailed: string;
     biggestQuestion: string;
+    aiAnxiety?: string;
     availability: string;
   };
   booking?: { scheduledAt?: string; url?: string };
