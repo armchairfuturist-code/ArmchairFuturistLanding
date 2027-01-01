@@ -47,7 +47,7 @@ export default function ConsentBanner({ enabled = true }: { enabled?: boolean })
     <div
       role="region"
       aria-label="Cookie consent"
-      className="fixed inset-x-4 bottom-4 z-[90] mx-auto w-auto max-w-md rounded-hp-xl bg-lc-light p-5 text-lc-canvas shadow-2xl sm:left-auto sm:right-6 sm:mx-0"
+      className="fixed inset-x-4 bottom-4 z-[90] mx-auto w-auto max-w-md rounded-hp-xl bg-lc-light p-5 text-lc-canvas shadow-hp-overlay sm:left-auto sm:right-6 sm:mx-0"
     >
       <p className="text-base leading-relaxed">
         We use analytics only with your permission. Decline keeps analytics off.{" "}

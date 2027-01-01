@@ -27,7 +27,7 @@ export default function Header() {
     <header className="glass-header sticky top-0 z-50 w-full bg-lc-canvas/55 backdrop-blur-[24px] backdrop-saturate-150 [text-shadow:0_1px_8px_rgba(3,7,16,0.55)] shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_8px_32px_rgba(0,0,0,0.25)] text-lc-ink lc-dark">
       <div className="border-b border-lc-stroke/20">
         <div className="container max-w-screen-2xl mx-auto px-4 h-[72px] flex items-center justify-between gap-3">
-          <Link href="/" aria-label="The Armchair Futurist" className="flex min-h-[44px] min-w-[44px] items-center gap-2.5">
+          <Link href="/" aria-label="The Armchair Futurist" className="flex min-h-[44px] min-w-[44px] items-center gap-2">
             <Image
               src="/img-64.webp"
               alt="Alex Myers, The Armchair Futurist"
@@ -45,7 +45,7 @@ export default function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="inline-flex min-h-[44px] items-center font-mono text-base text-white hover:text-white transition-colors duration-150 underline-animate"
+                className="inline-flex min-h-[44px] items-center font-mono text-base text-white hover:text-white transition-colors duration-[140ms] underline-animate"
               >
                 {item.label}
               </Link>
@@ -84,7 +84,7 @@ export default function Header() {
                 </SheetHeader>
                 <div className="flex flex-col gap-4 p-4">
                   <Link href="/" className="flex items-center mb-4">
-                    <div className="flex items-center gap-2.5">
+                    <div className="flex items-center gap-2">
                       <Image
                         src="/img-64.webp"
                         alt="Alex Myers, The Armchair Futurist"

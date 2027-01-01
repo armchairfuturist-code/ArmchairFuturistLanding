@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 const buttonVariants = cva(
 	// Controls: JetBrains Mono. Three CTA grammars only — pill primary,
 	// 16px quiet (secondary/outline/ghost), underline text link.
-	"inline-flex items-center justify-center gap-2 font-mono text-base font-normal ring-offset-background transition-[background-color,color,border-color,box-shadow,transform] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:not-disabled:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 btn-hp-smooth",
+	"inline-flex items-center justify-center gap-2 font-mono text-base font-normal ring-offset-background transition-[background-color,color,border-color,box-shadow,transform] duration-[140ms] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:not-disabled:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 btn-hp-smooth",
 	{
 		variants: {
 			variant: {
@@ -20,9 +20,9 @@ const buttonVariants = cva(
 				link: "text-hp-electric underline-offset-4 hover:underline",
 			},
 			size: {
-				default: "h-12 px-6 py-2.5 text-base",
+				default: "h-12 px-6 py-3 text-base",
 				sm: "h-11 px-4 py-2 text-base",
-				lg: "h-[54px] px-7 py-3 text-base",
+				lg: "h-14 px-7 py-3 text-base",
 				icon: "h-11 w-11",
 			},
 		},

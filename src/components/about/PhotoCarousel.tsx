@@ -135,7 +135,7 @@ export default function PhotoCarousel({ photos }: { photos: CarouselPhoto[] }) {
             >
               <span
                 aria-hidden="true"
-                className={`block h-1.5 rounded-full transition-all duration-300 ease-out ${
+                className={`block h-1.5 rounded-full transition-[width,background-color] duration-[240ms] ease-out ${
                   i === index ? "w-8 bg-hp-electric" : "w-1.5 bg-charcoal/30 group-hover:bg-charcoal/50"
                 }`}
               />

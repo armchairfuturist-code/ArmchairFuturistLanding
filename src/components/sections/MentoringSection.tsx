@@ -40,13 +40,13 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
   return (
     <motion.div
       variants={staggerItem}
-      className="type-card lc-card-frame relative transition-colors duration-150 ease-out hover:border-hp-electric flex flex-col"
+      className="type-card lc-card-frame relative transition-colors duration-[140ms] ease-out hover:border-hp-electric flex flex-col"
       data-highlighted={pkg.popular ? "true" : "false"}
     >
       <div className="p-7 flex flex-col flex-1">
         <h4 className="text-ink mb-3">{pkg.name}</h4>
 
-        <div className="flex flex-wrap items-baseline gap-1.5 mb-1">
+        <div className="flex flex-wrap items-baseline gap-2 mb-1">
           <span className="type-value text-ink tabular-nums">
             ${usd.total.toLocaleString()}
           </span>
@@ -94,7 +94,7 @@ function PricingCard({ pkg }: { pkg: (typeof COACHING_PACKAGES)[number] }) {
 
         <WhatsAppButton
           size="default"
-          iconClassName="mr-1.5 h-4 w-4"
+          iconClassName="mr-2 h-4 w-4"
           className="w-full"
           location={`guidance_${pkg.id}`}
           value={usd.total}
@@ -114,7 +114,7 @@ export default function MentoringSection() {
     <section className="scroll-mt-20 bg-canvas text-ink py-20 md:py-28">
       <div className="container max-w-5xl mx-auto px-4">
         <div className="mb-16 border-b border-hairline pb-12">
-          <h2 className="font-display text-display-lg font-light text-ink max-w-[18ch] mb-6">
+          <h2 className="text-ink max-w-[18ch] mb-6">
             Judgment you own beats judgment you rent.
           </h2>
           <p className="text-charcoal text-base md:text-lg max-w-2xl leading-relaxed">
@@ -148,7 +148,7 @@ export default function MentoringSection() {
                     <pillar.icon className="h-5 w-5" aria-hidden="true" />
                   </span>
                 </div>
-                <h3 className="text-xl font-display font-normal text-ink mb-2 leading-snug">
+                <h3 className="text-ink mb-2">
                   {pillar.title}
                 </h3>
                 <p className="text-charcoal text-base leading-relaxed">
@@ -162,7 +162,7 @@ export default function MentoringSection() {
         <BlurFade inView>
           <div className="mb-8 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
             <div>
-              <h3 className="font-display text-3xl font-light text-ink mb-2 leading-tight">
+              <h3 className="text-ink mb-2">
                 Pick your speed to independence
               </h3>
               <p className="text-charcoal mt-3 max-w-md">
@@ -196,7 +196,7 @@ export default function MentoringSection() {
           <BookCallButton
             size="default"
             icon="calendar-days"
-            iconClassName="mr-1.5 h-4 w-4"
+            iconClassName="mr-2 h-4 w-4"
             location="guidance_clarity_call"
           >
             Book 15min fit call
@@ -205,7 +205,7 @@ export default function MentoringSection() {
 
         <BlurFade inView delay={0.2}>
           <details className="group mt-2 lc-card-frame overflow-hidden">
-            <summary className="cursor-pointer list-none flex items-center justify-between gap-4 px-6 py-5 transition-colors duration-150 hover:bg-hp-soft/40">
+            <summary className="cursor-pointer list-none flex items-center justify-between gap-4 px-6 py-5 transition-colors duration-[140ms] hover:bg-hp-soft/40">
               <div>
                 <p className="text-base font-display font-normal text-ink">
                   Feature comparison

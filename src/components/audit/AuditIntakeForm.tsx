@@ -140,7 +140,7 @@ export default function AuditIntakeForm() {
           <div className="inline-flex items-center justify-center w-14 h-14 rounded-hp-xl bg-hp-electric/10 mb-6">
             <CheckCircle2 className="w-6 h-6 text-hp-electric" />
           </div>
-          <h2 className="font-heading text-2xl md:text-3xl font-medium text-ink mb-3">
+          <h2 className="text-ink mb-3">
             You&apos;re in the queue.
           </h2>
           <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
@@ -325,7 +325,7 @@ export default function AuditIntakeForm() {
                 value={opt.value}
                 checked={values.aiMaturity === opt.value}
                 onChange={() => setField("aiMaturity", opt.value)}
-                className="mt-0.5 accent-hp-electric"
+                className="mt-1 accent-hp-electric"
               />
               <span className="text-sm text-charcoal font-sans">{opt.label}</span>
             </label>
@@ -428,7 +428,7 @@ export default function AuditIntakeForm() {
                 value={opt.value}
                 checked={values.auditTier === opt.value}
                 onChange={() => setField("auditTier", opt.value)}
-                className="mt-0.5 accent-hp-electric"
+                className="mt-1 accent-hp-electric"
               />
               <span className="text-sm text-charcoal font-sans">{opt.label}</span>
             </label>

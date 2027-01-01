@@ -126,7 +126,7 @@ export default function AiConsultantVsAgencyPage() {
           <p className="font-mono text-sm  text-hp-electric mb-3">
             Buyer guide, 2026
           </p>
-          <h1 className="font-heading text-display font-medium text-ink mb-4">
+          <h1 className="text-ink mb-4">
             AI Consultant vs AI Agency: Which Should a Small Business Hire?
           </h1>
           <LastUpdated date={pageLastModified('/blog/ai-consultant-vs-ai-agency', '2026-12-26')} />
@@ -153,7 +153,7 @@ export default function AiConsultantVsAgencyPage() {
         </section>
 
         <section className="mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink mb-4">
+          <h2 className="text-ink mb-4">
             The 10-Second Comparison
           </h2>
           <div
@@ -222,7 +222,7 @@ export default function AiConsultantVsAgencyPage() {
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             How much does an AI consultant cost?
           </h2>
           <p>
@@ -271,7 +271,7 @@ export default function AiConsultantVsAgencyPage() {
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             What&apos;s the difference between AI consulting and AI implementation?
           </h2>
           <p>
@@ -287,20 +287,20 @@ export default function AiConsultantVsAgencyPage() {
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             AI consultant vs AI engineer
           </h2>
           <p>
             An engineer builds what you specified, well. My job comes earlier: what&apos;s worth building, whether your team can run it once I&apos;m gone. Clear spec? Hire the engineer. Fuzzy workflow? Start with the{' '}
             <Link href="/audit" className="underline">roadmap</Link>.
           </p>
-          <h3 className="font-heading text-xl font-medium text-ink">
+          <h3 className="text-ink">
             AI consultant vs Head of AI
           </h3>
           <p>
             A full-time Head of AI is an executive hire for an organization with multiple engineering teams, dedicated budget, and an internal roadmap to manage year-round. An external AI consultant is for an owner-led team (2–20) that needs the right workflows chosen, audited, and handed over in weeks without adding executive payroll.
           </p>
-          <h3 className="font-heading text-xl font-medium text-ink">
+          <h3 className="text-ink">
             What about an AI marketing agency?
           </h3>
           <p>
@@ -309,7 +309,7 @@ export default function AiConsultantVsAgencyPage() {
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             Who is this for, and who is it not for?
           </h2>
           <p>
@@ -321,7 +321,7 @@ export default function AiConsultantVsAgencyPage() {
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             Why Execution Is Cheap, and Premise Is Expensive
           </h2>
           <p>
@@ -335,7 +335,7 @@ export default function AiConsultantVsAgencyPage() {
         </section>
 
         <section className="mb-12" aria-labelledby="faq-heading">
-          <h2 id="faq-heading" className="font-heading text-2xl font-medium text-ink mb-4">
+          <h2 id="faq-heading" className="text-ink mb-4">
             Frequently asked questions
           </h2>
           <div className="border-t border-border divide-y divide-border">
@@ -353,7 +353,7 @@ export default function AiConsultantVsAgencyPage() {
 
         <section className="rounded-hp-xl border border-border bg-surface p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
-            <h2 className="font-heading text-xl font-medium text-ink mb-1">
+            <h2 className="text-ink mb-1">
               Want systems you own without a retainer?
             </h2>
             <p className="text-sm text-charcoal">

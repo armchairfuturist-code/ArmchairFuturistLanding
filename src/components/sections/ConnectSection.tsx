@@ -21,7 +21,7 @@ export default function ConnectSection() {
         transition={{ duration: 0.28, ease: EASE_OUT }}
       >
         <BlurFade inView>
-          <h2 className="font-display text-display font-light text-lc-sky mb-6 max-w-3xl mx-auto">
+          <h2 className="text-lc-sky mb-6 max-w-3xl mx-auto">
             One conversation. A next step either way.
           </h2>
         </BlurFade>

@@ -133,7 +133,7 @@ export default function LastMileSection() {
       </div>
       <div className="relative container mx-auto px-4 md:px-6 max-w-4xl">
         <BlurFade inView>
-          <h2 className="font-display text-display font-light text-ink mb-6 max-w-[20ch]">
+          <h2 className="text-ink mb-6 max-w-[20ch]">
             Access to AI was never the hard part.
           </h2>
 
@@ -175,7 +175,7 @@ export default function LastMileSection() {
                   <span className="font-mono text-base tabular-nums text-hp-electric">
                     Step {i + 1}
                   </span>
-                  <h3 className="mt-2 text-xl font-normal text-ink">
+                  <h3 className="mt-2 text-ink">
                     {step.title}
                   </h3>
                   <p className="mt-2 text-ink-soft">{step.body}</p>
@@ -190,7 +190,7 @@ export default function LastMileSection() {
           <div className="mt-8">
             <Link
               href="/concepts/the-last-mile"
-              className="-my-3 inline-flex min-h-[44px] items-center gap-2 py-3 font-mono text-base text-hp-electric hover:underline transition-colors duration-150"
+              className="-my-3 inline-flex min-h-[44px] items-center gap-2 py-3 font-mono text-base text-hp-electric hover:underline transition-colors duration-[140ms]"
             >
               Full argument
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

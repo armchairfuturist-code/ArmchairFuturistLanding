@@ -57,7 +57,7 @@ export default function TestimonialsPage() {
           <p className="mb-3 font-mono text-sm text-lc-sky">
             In their words
           </p>
-          <h1 className="max-w-[24ch] font-display text-4xl font-medium text-lc-light md:text-5xl">
+          <h1 className="max-w-[24ch] text-lc-light">
             What clients report, at full length.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-lc-ink/80 md:text-lg">
@@ -73,7 +73,7 @@ export default function TestimonialsPage() {
         <div className="container mx-auto max-w-5xl px-4 md:px-6 space-y-16">
           {GROUPS.map((group) => (
             <div key={group.category}>
-              <h2 className="mb-8 font-display text-3xl font-medium text-ink">{group.heading}</h2>
+              <h2 className="mb-8 text-ink">{group.heading}</h2>
               <div className="grid gap-6 md:grid-cols-2">
                 {TESTIMONIALS.filter((c) => c.category === group.category).map((client, i) => (
                   <BlurFade inView key={client.name} delay={(i % 2) * 0.08}>

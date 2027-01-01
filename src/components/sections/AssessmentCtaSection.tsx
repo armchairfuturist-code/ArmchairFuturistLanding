@@ -12,7 +12,7 @@ export default function AssessmentCtaSection() {
       <BlurFade inView className="container mx-auto px-4 md:px-6 max-w-5xl">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8 border border-lc-stroke/40 bg-lc-canvas/60 rounded-hp-xl px-6 py-8 md:px-10 md:py-12">
           <div className="max-w-xl">
-            <h2 className="font-display text-display font-light text-lc-sky mb-3">
+            <h2 className="text-lc-sky mb-3">
               Not sure where to start?
             </h2>
             <p className="text-lc-ink/90 text-base md:text-lg leading-relaxed">

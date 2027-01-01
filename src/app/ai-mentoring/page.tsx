@@ -64,7 +64,7 @@ export default function AiMentoringPage() {
     <main id="main-content" className="min-h-[100dvh] bg-canvas">
       <div className="max-w-3xl mx-auto px-4 md:px-6 py-16 md:py-24">
         <p className="font-mono text-sm text-hp-electric mb-4">1-on-1 AI Mentoring</p>
-        <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
+        <h1 className="text-ink mb-6">
           How much does 1-on-1 AI mentoring cost?
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
@@ -82,7 +82,7 @@ export default function AiMentoringPage() {
         <div className="space-y-4 mb-10">
           {COACHING_PACKAGES.map((pkg) => (
             <section key={pkg.id} className="lc-card-frame p-6">
-              <h2 className="font-display text-xl font-medium text-ink mb-1">
+              <h2 className="text-ink mb-1">
                 {pkg.name} · {packLabel(pkg.id)}
               </h2>
               <p className="text-charcoal font-sans leading-relaxed mb-3">{pkg.description}</p>

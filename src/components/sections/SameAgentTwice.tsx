@@ -11,20 +11,20 @@ export default function SameAgentTwice() {
         <div className="pb-5 grid gap-4 sm:grid-cols-[1fr_auto_1fr_auto_1.15fr] sm:items-start">
           <div>
             <p className="text-base text-ink">Paste CSV, type a prompt, retry five times.</p>
-            <p className="mt-1.5 font-mono text-base text-charcoal">ad-hoc, unlogged</p>
+            <p className="mt-2 font-mono text-base text-charcoal">ad-hoc, unlogged</p>
           </div>
           <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-charcoal shrink-0" aria-hidden="true" />
           <div>
             <p className="text-base text-ink">Frontier only</p>
-            <p className="mt-1.5 font-mono text-base text-charcoal">full price, no route</p>
+            <p className="mt-2 font-mono text-base text-charcoal">full price, no route</p>
           </div>
           <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-charcoal shrink-0" aria-hidden="true" />
           <div>
             <p className="text-base text-ink">Looks fine. No major risks.</p>
-            <p className="mt-1.5 rounded-hp-xs bg-hp-soft px-2.5 py-1 text-base text-hp-electric">
+            <p className="mt-2 rounded-hp-xs bg-hp-soft px-3 py-1 text-base text-hp-electric">
               two falls missed, again
             </p>
-            <p className="mt-1.5 font-mono text-base tabular-nums text-charcoal">$0.42, 45 min, varies</p>
+            <p className="mt-2 font-mono text-base tabular-nums text-charcoal">$0.42, 45 min, varies</p>
           </div>
         </div>
 
@@ -32,20 +32,20 @@ export default function SameAgentTwice() {
         <div className="pt-5 grid gap-4 sm:grid-cols-[1fr_auto_1fr_auto_1.15fr] sm:items-start">
           <div>
             <p className="text-base text-ink">CSV lands, trigger fires. Saved recipe runs.</p>
-            <p className="mt-1.5 font-mono text-base text-hp-electric">scheduled, logged</p>
+            <p className="mt-2 font-mono text-base text-hp-electric">scheduled, logged</p>
           </div>
           <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-hp-electric shrink-0" aria-hidden="true" />
           <div>
             <p className="text-base text-ink">Router → Plan once → Cheap workers</p>
-            <p className="mt-1.5 font-mono text-base text-hp-electric">saved route</p>
+            <p className="mt-2 font-mono text-base text-hp-electric">saved route</p>
           </div>
           <ArrowRight className="hidden sm:block h-4 w-4 mt-1 text-hp-electric shrink-0" aria-hidden="true" />
           <div>
             <p className="text-base text-ink">Q3 summary, risks ranked</p>
-            <p className="mt-1.5 rounded-hp-xs bg-hp-soft px-2.5 py-1 text-base text-hp-electric">
+            <p className="mt-2 rounded-hp-xs bg-hp-soft px-3 py-1 text-base text-hp-electric">
               1. Meridian Foods (-38%)
             </p>
-            <p className="mt-1.5 font-mono text-base tabular-nums text-hp-electric">$0.05, 4 min, repeats</p>
+            <p className="mt-2 font-mono text-base tabular-nums text-hp-electric">$0.05, 4 min, repeats</p>
           </div>
         </div>
       </div>

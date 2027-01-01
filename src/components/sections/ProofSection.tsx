@@ -53,14 +53,14 @@ export default function ProofSection() {
   return (
     <section aria-labelledby="proof-heading" className="bg-lc-canvas text-lc-ink py-20 md:py-28 lc-dark">
       <div className="container mx-auto max-w-6xl px-4 md:px-6">
-        <h2 id="proof-heading" className="max-w-3xl font-display text-display-lg font-light text-lc-light">
+        <h2 id="proof-heading" className="max-w-3xl text-lc-light">
           What clients build and get back
         </h2>
 
         <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-8">
           {FEATURED_EXAMPLES.map((example) => (
             <article key={example.client.name} className="border-t border-lc-stroke/30 pt-6">
-              <h3 className="font-display leading-tight font-light text-lc-sky">{example.title}</h3>
+              <h3 className="text-lc-sky">{example.title}</h3>
               <p className="mt-4 max-w-prose text-base leading-relaxed text-lc-ink/85">{example.description}</p>
             </article>
           ))}
@@ -93,7 +93,7 @@ export default function ProofSection() {
         </div>
 
         <div id="stats" className="mt-12 scroll-mt-20 rounded-hp-xl bg-lc-slate border border-lc-stroke/40 p-7 text-lc-light md:p-10">
-          <h3 className="font-display text-2xl leading-tight font-light text-lc-sky">Across the work</h3>
+          <h3 className="text-lc-sky">Across the work</h3>
           <dl className="mt-6 grid gap-6 md:grid-cols-2 md:gap-8">
             <div>
               <dt className="text-base text-lc-ink/85">Ownership</dt>
@@ -115,7 +115,7 @@ export default function ProofSection() {
             {CASE_STUDIES.map((study) => (
               <article key={study.index} className="grid gap-4 py-6 md:grid-cols-3 md:gap-8">
                 <div>
-                  <h3 className="font-display text-2xl leading-tight font-light text-lc-sky">{study.title}</h3>
+                  <h3 className="text-lc-sky">{study.title}</h3>
                   <p className="mt-2 text-base text-lc-ink/75">{study.client}, {study.timeline}</p>
                 </div>
                 <div className="max-w-2xl space-y-4 text-base leading-relaxed text-lc-ink/90 md:col-span-2">

@@ -34,7 +34,7 @@ export default function AuditPage() {
         <p className="font-mono text-sm  text-hp-electric mb-4">
           Agent Permission Audit
         </p>
-        <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
+        <h1 className="text-ink mb-6">
           Find what your agents can touch. Fix what pays first.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
@@ -59,14 +59,14 @@ export default function AuditPage() {
         </p>
         <div className="grid md:grid-cols-2 gap-4 mb-8">
           <section className="rounded-hp-xl border border-hairline-strong p-6">
-            <h2 className="font-display text-xl font-medium text-ink mb-2">Agent Permission Audit: {AUDIT_PRICE_LABEL}</h2>
+            <h2 className="text-ink mb-2">Agent Permission Audit: {AUDIT_PRICE_LABEL}</h2>
             <p className="text-base text-charcoal font-sans leading-relaxed">
               90 minutes on live workflows. You leave with a permission map (access,
               revocability, logging, damage points), ranked roadmap, report, and video. At least three actions, ranked by payback.
             </p>
           </section>
           <section className="rounded-hp-xl border border-hairline-strong p-6">
-            <h2 className="font-display text-xl font-medium text-ink mb-2">Permission Audit + First Fix: {AUDIT_FIRST_FIX_LABEL}</h2>
+            <h2 className="text-ink mb-2">Permission Audit + First Fix: {AUDIT_FIRST_FIX_LABEL}</h2>
             <p className="text-base text-charcoal font-sans leading-relaxed">
               The full audit, then we fix workflow #1 live within 14 days. Start Done-With-You
               or an Agent Department Provisioning build within 30 days and the full $999
@@ -78,7 +78,7 @@ export default function AuditPage() {
           No access for the audit. For a first fix, only that workflow&apos;s keys: named, least-privilege, time-boxed, yours to revoke.
           Temporary keys, permanent ownership.
         </p>
-        <h2 className="font-display text-2xl font-medium text-ink mb-4">What happens next</h2>
+        <h2 className="text-ink mb-4">What happens next</h2>
         <ol className="list-decimal pl-5 text-charcoal font-sans leading-relaxed space-y-2 mb-8">
           <li>Free 15-minute fit call. One problem, honest answer on fit.</li>
           <li>Audit session, 90 minutes, on your live workflows. No keys, no installs.</li>

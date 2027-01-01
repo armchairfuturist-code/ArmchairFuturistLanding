@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Eyebrow } from "@/components/ui/container";
 import Link from 'next/link';
 import Breadcrumbs from '@/components/ui/breadcrumbs';
 import AuthorByline from '@/components/concepts/AuthorByline';
@@ -68,10 +69,10 @@ export default function GlossaryPage() {
 
       <section className="bg-secondary py-12 md:py-16">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <span className="text-xs text-muted-foreground font-mono ">
+          <Eyebrow>
             Reference
-          </span>
-          <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-6 mt-2">
+          </Eyebrow>
+          <h1 className="text-primary mb-6 mt-2">
             AI adoption glossary
           </h1>
           <p className="text-xl text-foreground/80 leading-relaxed">

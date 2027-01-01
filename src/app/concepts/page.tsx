@@ -1,4 +1,5 @@
 import { ArrowLeft } from 'lucide-react'
+import { Eyebrow } from "@/components/ui/container";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ViewTransitionLink } from '@/components/ui/ViewTransitionLink';
@@ -64,11 +65,11 @@ export default function ConceptsIndexPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-muted-foreground font-mono ">
+              <Eyebrow>
                 Knowledge Base
-              </span>
+              </Eyebrow>
             </div>
-            <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-6">
+            <h1 className="text-primary mb-6">
               Core Concepts
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
@@ -102,7 +103,7 @@ export default function ConceptsIndexPage() {
                 <BlurFade inView key={concept.href} delay={index * 0.1}>
                   <ViewTransitionLink
                     href={concept.href}
-                    className="type-card group block p-6 rounded-hp-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-lg transition-[border-color,box-shadow] h-full"
+                    className="type-card group block p-6 rounded-hp-xl border border-border/60 bg-card hover:border-primary/30 hover:shadow-hp-card transition-[border-color,box-shadow] h-full"
                     style={{ viewTransitionName: `concept-${concept.slug}` }}
                   >
                     <div className="flex items-start gap-4 mb-4">
@@ -137,7 +138,7 @@ export default function ConceptsIndexPage() {
       <section className="py-16 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
-            <h2 className="font-heading text-3xl font-bold text-primary mb-4">
+            <h2 className="text-primary mb-4">
               Put These Concepts to Work
             </h2>
             <p className="text-lg text-foreground/80 mb-8">

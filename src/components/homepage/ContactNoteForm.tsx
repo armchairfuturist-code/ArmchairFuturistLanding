@@ -75,7 +75,7 @@ export function ContactNoteForm() {
   return (
     <form ref={formRef} onSubmit={submit} className="grid gap-4 text-left" noValidate>
       <div>
-        <label htmlFor="connect-name" className="block font-mono text-base text-lc-ink mb-1.5">Name</label>
+        <label htmlFor="connect-name" className="block font-mono text-base text-lc-ink mb-2">Name</label>
         <Input
           id="connect-name"
           name="name"
@@ -88,14 +88,14 @@ export function ContactNoteForm() {
           className={`min-h-11 !text-base bg-lc-canvas border-lc-stroke/60 text-lc-light ${fieldErrors.name ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
         />
         {fieldErrors.name && (
-          <p id="connect-name-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
+          <p id="connect-name-error" role="alert" className="mt-2 text-base text-lc-sky flex items-center gap-2">
             <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
             {fieldErrors.name}
           </p>
         )}
       </div>
       <div>
-        <label htmlFor="connect-email" className="block font-mono text-base text-lc-ink mb-1.5">Email</label>
+        <label htmlFor="connect-email" className="block font-mono text-base text-lc-ink mb-2">Email</label>
         <Input
           id="connect-email"
           type="email"
@@ -109,14 +109,14 @@ export function ContactNoteForm() {
           className={`min-h-11 !text-base bg-lc-canvas border-lc-stroke/60 text-lc-light ${fieldErrors.email ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
         />
         {fieldErrors.email && (
-          <p id="connect-email-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
+          <p id="connect-email-error" role="alert" className="mt-2 text-base text-lc-sky flex items-center gap-2">
             <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
             {fieldErrors.email}
           </p>
         )}
       </div>
       <div>
-        <label htmlFor="connect-message" className="block font-mono text-base text-lc-ink mb-1.5">What are you working on?</label>
+        <label htmlFor="connect-message" className="block font-mono text-base text-lc-ink mb-2">What are you working on?</label>
         <Textarea
           id="connect-message"
           name="message"
@@ -130,7 +130,7 @@ export function ContactNoteForm() {
           className={`min-h-11 !text-base bg-lc-canvas border-lc-stroke/60 text-lc-light resize-none ${fieldErrors.message ? "ring-2 ring-lc-sky focus-visible:ring-lc-sky" : ""}`}
         />
         {fieldErrors.message && (
-          <p id="connect-message-error" role="alert" className="mt-1.5 text-base text-lc-sky flex items-center gap-1.5">
+          <p id="connect-message-error" role="alert" className="mt-2 text-base text-lc-sky flex items-center gap-2">
             <TriangleAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
             {fieldErrors.message}
           </p>

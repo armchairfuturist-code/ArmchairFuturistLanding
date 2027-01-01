@@ -19,7 +19,7 @@ export default function ConceptFaq({ items, heading = "Questions" }: ConceptFaqP
   return (
     <section className="bg-cloud py-12 md:py-16" aria-labelledby="concept-faq-heading">
       <div className="container mx-auto max-w-2xl px-4 md:px-6">
-        <h2 id="concept-faq-heading" className="font-display text-2xl md:text-3xl font-medium text-ink mb-6">
+        <h2 id="concept-faq-heading" className="text-ink mb-6">
           {heading}
         </h2>
         <div className="border-t border-ink/15 divide-y divide-ink/15">
@@ -27,7 +27,7 @@ export default function ConceptFaq({ items, heading = "Questions" }: ConceptFaqP
             <details key={item.name} className="group py-4">
               <summary className="cursor-pointer list-none flex items-start justify-between gap-4 font-display text-lg font-medium text-ink [&::-webkit-details-marker]:hidden">
                 {item.name}
-                <span aria-hidden="true" className="mt-0.5 shrink-0 font-mono text-hp-electric transition-transform duration-200 group-open:rotate-45">+</span>
+                <span aria-hidden="true" className="mt-1 shrink-0 font-mono text-hp-electric transition-transform duration-200 group-open:rotate-45">+</span>
               </summary>
               <p className="mt-3 text-charcoal leading-relaxed">{item.acceptedAnswer.text}</p>
             </details>

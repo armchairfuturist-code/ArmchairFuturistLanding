@@ -47,7 +47,7 @@ export default async function ArchivedArticle({ params }: Props) {
       <article className="max-w-2xl mx-auto px-5">
         <Breadcrumbs items={[{ label: 'Blog', href: '/blog' }, { label: title, href }]} />
         <header className="my-10">
-          <h1 className="font-display text-display text-ink">{title}</h1>
+          <h1 className="text-ink">{title}</h1>
           <p className="mt-4 text-muted-foreground">Alex Myers, <time dateTime={date}>{date.slice(0, 10)}</time></p>
         </header>
         {/* Only reviewed, allowlisted markup stored in Git, never a live platform response. */}

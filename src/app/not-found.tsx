@@ -13,7 +13,7 @@ export default function NotFound() {
         <p className="font-mono text-xs  text-muted-foreground mb-4">
           404 Error
         </p>
-        <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-5">
+        <h1 className="text-primary mb-5">
           Page Not Found
         </h1>
         <p className="text-lg text-foreground/70 font-sans leading-relaxed mb-10 max-w-xl mx-auto">

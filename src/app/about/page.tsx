@@ -131,7 +131,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <BlurFade inView>
               <div className="relative">
-                <div className="relative w-full max-w-md mx-auto aspect-square rounded-hp-xl overflow-hidden shadow-2xl border border-primary/20">
+                <div className="relative w-full max-w-md mx-auto aspect-square rounded-hp-xl overflow-hidden shadow-hp-overlay border border-primary/20">
                   <Image
                     src="/alexheadshot-nobg.png"
                     alt="Alex Myers - AI Guide"
@@ -145,7 +145,7 @@ export default function AboutPage() {
 
             <BlurFade inView delay={0.2}>
               <div>
-                <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-6">
+                <h1 className="text-primary mb-6">
                   AI Guide
                 </h1>
                 <p className="text-lg text-foreground/80 font-sans leading-relaxed mb-6">
@@ -203,7 +203,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-6xl">
           <BlurFade inView>
             <div className="text-center mb-12">
-              <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary mb-4">
+              <h2 className="text-primary mb-4">
                 Professional Certifications
               </h2>
               <p className="text-lg text-foreground/80 font-sans max-w-2xl mx-auto">
@@ -218,7 +218,7 @@ export default function AboutPage() {
                 <Card className="border-border/60 hover:border-primary/30 transition-colors">
                   <CardContent className="p-6">
                     <div>
-                      <h3 className="font-heading font-bold text-foreground mb-1">{cert.name}</h3>
+                      <h3 className="text-foreground mb-1">{cert.name}</h3>
                       <p className="text-xs text-muted-foreground font-mono mb-2">{cert.issuer}</p>
                       <p className="text-sm text-foreground/80">{cert.description}</p>
                     </div>
@@ -235,7 +235,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-6xl">
           <BlurFade inView>
             <div className="text-center mb-12">
-              <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary mb-4">
+              <h2 className="text-primary mb-4">
                 Areas of Expertise
               </h2>
             </div>
@@ -259,7 +259,7 @@ export default function AboutPage() {
         <div className="container mx-auto max-w-5xl px-4 md:px-6">
           <div className="mb-8 grid items-end gap-6 md:grid-cols-12">
             <div className="md:col-span-7">
-              <h2 className="font-display text-3xl font-medium text-ink md:text-4xl">
+              <h2 className="text-ink">
                 In the room
               </h2>
             </div>
@@ -280,7 +280,7 @@ export default function AboutPage() {
           <BlurFade inView>
             <div className="grid items-start gap-10 md:grid-cols-12">
               <div className="md:col-span-6">
-                <h2 className="font-display text-3xl font-medium text-ink md:text-4xl">
+                <h2 className="text-ink">
                   The certifications, briefly.
                 </h2>
                 <p className="mt-5 text-base leading-relaxed text-charcoal md:text-lg">
@@ -295,9 +295,9 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="group flex items-start gap-4 rounded-hp-xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
                 >
-                  <LinkedinGlyph className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
+                  <LinkedinGlyph className="mt-1 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
                   <span>
-                    <span className="flex items-center gap-1.5 font-display text-lg font-medium text-ink">
+                    <span className="flex items-center gap-2 font-display text-lg font-medium text-ink">
                       Connect on LinkedIn
                       <ArrowUpRight
                         className="h-4 w-4 text-charcoal transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
@@ -314,9 +314,9 @@ export default function AboutPage() {
                   href="/testimonials"
                   className="group flex items-start gap-4 rounded-hp-xl border border-border/60 bg-card p-6 transition-colors duration-200 hover:border-hp-electric/50"
                 >
-                  <MessageSquareQuote className="mt-0.5 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
+                  <MessageSquareQuote className="mt-1 h-5 w-5 shrink-0 text-hp-electric" aria-hidden="true" />
                   <span>
-                    <span className="flex items-center gap-1.5 font-display text-lg font-medium text-ink">
+                    <span className="flex items-center gap-2 font-display text-lg font-medium text-ink">
                       Read what clients wrote
                       <ArrowRight
                         className="h-4 w-4 text-charcoal transition-transform duration-200 group-hover:translate-x-0.5"
@@ -339,7 +339,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 md:px-6">
           <BlurFade inView>
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="about-cta-title font-heading text-3xl md:text-4xl font-bold text-primary mb-6">
+              <h2 className="about-cta-title text-primary mb-6">
                 Bring Your AI Adoption Questions
               </h2>
               <p className="text-lg text-foreground/80 font-sans mb-8 max-w-2xl mx-auto">

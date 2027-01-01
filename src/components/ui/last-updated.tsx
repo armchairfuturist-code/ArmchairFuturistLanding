@@ -27,7 +27,7 @@ export default function LastUpdated({ date, showIcon = true, className = '' }: L
   // JSON-LD Article (synced to sitemap lastmod) — duplicating itemProp here
   // with hardcoded props created conflicting dates for parsers.
   return (
-    <div className={`text-xs text-muted-foreground flex items-center gap-1.5 ${className}`}>
+    <div className={`text-xs text-muted-foreground flex items-center gap-2 ${className}`}>
       {showIcon && <RefreshCw className="w-3 h-3" />}
       <span>
         Last updated: {formattedDate}

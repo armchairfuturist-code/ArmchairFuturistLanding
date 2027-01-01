@@ -68,7 +68,7 @@ export default function ResearchPage() {
           <p className="font-mono text-sm  text-hp-electric mb-3">
             Field notes, named proof
           </p>
-          <h1 className="font-heading text-display font-medium text-ink mb-4">
+          <h1 className="text-ink mb-4">
             Why AI Pilots Stall, and What Named Clients Got Instead
           </h1>
           <LastUpdated date="2026-11-18" />
@@ -87,7 +87,7 @@ export default function ResearchPage() {
         </section>
 
         <section className="mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink mb-4">
+          <h2 className="text-ink mb-4">
             Patterns and named outcomes
           </h2>
           <div
@@ -120,7 +120,7 @@ export default function ResearchPage() {
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             How I read this
           </h2>
           <p>
@@ -133,7 +133,7 @@ export default function ResearchPage() {
 
         <section className="rounded-hp-xl border border-border bg-surface p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
-            <h2 className="font-heading text-xl font-medium text-ink mb-1">
+            <h2 className="text-ink mb-1">
               Benchmark your team&apos;s readiness
             </h2>
             <p className="text-sm text-charcoal">

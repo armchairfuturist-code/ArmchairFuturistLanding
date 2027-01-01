@@ -82,7 +82,7 @@ export default function CaseStudiesPage() {
       <section className="py-12 md:py-16 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <BlurFade inView>
-            <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-6">
+            <h1 className="text-primary mb-6">
               Case Studies
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-4">
@@ -103,7 +103,7 @@ export default function CaseStudiesPage() {
       {/* Real delivery cases from src/content/case-studies.ts */}
       <section className="py-12 md:py-16">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-          <h2 className="font-heading text-3xl font-bold text-primary mb-8">
+          <h2 className="text-primary mb-8">
             Workflow builds
           </h2>
           <div className="grid grid-cols-1 gap-8">
@@ -115,7 +115,7 @@ export default function CaseStudiesPage() {
                       <span className="text-xs text-muted-foreground font-mono uppercase tracking-wider">{cs.client}</span>
                       <span className="text-xs bg-muted text-foreground px-3 py-1 rounded-hp-md font-medium">{cs.timeline}</span>
                     </div>
-                    <h3 className="font-heading text-2xl font-bold text-primary">{cs.title}</h3>
+                    <h3 className="text-primary">{cs.title}</h3>
                     <p className="text-foreground/80 leading-relaxed">
                       <strong className="text-foreground font-semibold">Bottleneck: </strong>
                       {cs.problem}
@@ -124,7 +124,7 @@ export default function CaseStudiesPage() {
                       <strong className="text-foreground font-semibold">What we shipped: </strong>
                       {cs.solution}
                     </p>
-                    <ul className="list-disc pl-5 space-y-1.5 text-sm text-foreground/85">
+                    <ul className="list-disc pl-5 space-y-2 text-sm text-foreground/85">
                       {cs.patterns.map((pattern) => (
                         <li key={pattern}>{pattern}</li>
                       ))}
@@ -140,7 +140,7 @@ export default function CaseStudiesPage() {
       {/* Named verbatim client reports from TESTIMONIALS / verified KB cards */}
       <section className="py-12 md:py-16 bg-secondary" aria-labelledby="named-proof-heading">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-          <h2 id="named-proof-heading" className="font-heading text-3xl font-bold text-primary mb-4">
+          <h2 id="named-proof-heading" className="text-primary mb-4">
             Named client reports, in their own words
           </h2>
           <p className="text-foreground/80 leading-relaxed mb-8 max-w-3xl">
@@ -152,7 +152,7 @@ export default function CaseStudiesPage() {
                 <Card id={t.slug} className="border-border/60 h-full">
                   <CardContent className="p-6 md:p-8 flex flex-col h-full space-y-4">
                     <div>
-                      <h3 className="font-heading text-xl font-bold text-primary">{t.name}</h3>
+                      <h3 className="text-primary">{t.name}</h3>
                       {t.title ? <p className="text-sm text-muted-foreground mt-1">{t.title}</p> : null}
                     </div>
                     <blockquote className="text-foreground/90 leading-relaxed border-l-4 border-primary/30 pl-4">
@@ -183,7 +183,7 @@ export default function CaseStudiesPage() {
       <section className="py-16 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
-            <h2 className="font-heading text-3xl font-bold text-primary mb-4">
+            <h2 className="text-primary mb-4">
               Your Case Study Starts With a Call
             </h2>
             <p className="text-lg text-foreground/80 mb-8">
@@ -201,7 +201,7 @@ export default function CaseStudiesPage() {
       {/* Related Concepts */}
       <section className="py-12 bg-background">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <h3 className="font-heading text-xl font-bold text-primary mb-6">
+          <h3 className="text-primary mb-6">
             Related Concepts
           </h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -209,35 +209,35 @@ export default function CaseStudiesPage() {
               href="/concepts/accountability-gap"
               className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
-              <h4 className="font-heading font-bold text-foreground mb-1">Accountability Gap</h4>
+              <h4 className="text-foreground mb-1">Accountability Gap</h4>
               <p className="text-sm text-muted-foreground">Where AI outputs fail to become business results</p>
             </Link>
             <Link
               href="/concepts/psychology-led-adoption"
               className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
-              <h4 className="font-heading font-bold text-foreground mb-1">Psychology-Led Adoption</h4>
+              <h4 className="text-foreground mb-1">Psychology-Led Adoption</h4>
               <p className="text-sm text-muted-foreground">Address human barriers before technical ones</p>
             </Link>
             <Link
               href="/concepts/results-thinkers"
               className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
-              <h4 className="font-heading font-bold text-foreground mb-1">Results Thinkers</h4>
+              <h4 className="text-foreground mb-1">Results Thinkers</h4>
               <p className="text-sm text-muted-foreground">The 5% who drive disproportionate success</p>
             </Link>
             <Link
               href="/concepts/human-architect"
               className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
-              <h4 className="font-heading font-bold text-foreground mb-1">Human Architect</h4>
+              <h4 className="text-foreground mb-1">Human Architect</h4>
               <p className="text-sm text-muted-foreground">Bridging AI output and business outcome</p>
             </Link>
             <Link
               href="/concepts/pilot-itis"
               className="p-4 rounded-hp-xl border border-border/60 hover:border-primary/50 transition-colors"
             >
-              <h4 className="font-heading font-bold text-foreground mb-1">Pilot-itis</h4>
+              <h4 className="text-foreground mb-1">Pilot-itis</h4>
               <p className="text-sm text-muted-foreground">Why AI pilots never scale to production</p>
             </Link>
           </div>

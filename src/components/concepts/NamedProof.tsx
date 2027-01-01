@@ -24,7 +24,7 @@ export default function NamedProof() {
   return (
     <section className="py-12 bg-background" aria-label="Named client proof">
       <div className="container mx-auto px-4 md:px-6 max-w-3xl">
-        <h2 className="font-heading text-2xl font-bold text-primary mb-3">
+        <h2 className="text-primary mb-3">
           Named people, not percentages
         </h2>
         <p className="text-foreground/80 leading-relaxed mb-6">
