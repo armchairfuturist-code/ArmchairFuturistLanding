@@ -29,6 +29,14 @@ export default {
         DEFAULT: "cubic-bezier(0.23, 1, 0.32, 1)",
         "out-expo": "cubic-bezier(0.23, 1, 0.32, 1)",
         "in-out-expo": "cubic-bezier(0.77, 0, 0.175, 1)",
+        // ease-out utility = house curve, not Tailwind's symmetric default.
+        out: "cubic-bezier(0.23, 1, 0.32, 1)",
+      },
+      // Elevation: two steps only. Values are Tailwind lg/2xl verbatim, so
+      // renaming shadow-lg/shadow-2xl to these changed no rendering.
+      boxShadow: {
+        "hp-card": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "hp-overlay": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
       },
       fontFamily: {
         display: ["var(--lc-font-sans)"],

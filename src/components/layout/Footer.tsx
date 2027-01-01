@@ -5,6 +5,7 @@ import { Mail } from "lucide-react";
 import LinkedinGlyph from "@/components/ui/LinkedinGlyph";
 import { SUBSTACK_URL, WHATSAPP_URL } from "@/lib/constants";
 import WhatsAppGlyph from "@/components/ui/WhatsAppGlyph";
+import { Container } from "@/components/ui/container";
 import { OPEN_CONSENT_EVENT } from "@/components/analytics/ConsentBanner";
 
 export default function Footer() {
@@ -15,7 +16,7 @@ export default function Footer() {
       <div className="relative">
         <div className="h-px bg-lc-stroke/25" />
       </div>
-      <div className="container mx-auto px-4 md:px-6 max-w-screen-2xl">
+      <Container measure="full">
         <div className="flex flex-col items-center justify-between gap-8 py-14 md:flex-row md:py-16">
           <div className="flex flex-col items-center gap-4 md:items-start">
             <p className="text-center text-base text-lc-ink/80 md:text-left font-sans">
@@ -25,67 +26,67 @@ export default function Footer() {
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-base">
               <Link
                 href="/about"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 About
               </Link>
               <Link
                 href="/services"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 Services &amp; pricing
               </Link>
               <Link
                 href="/concepts"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 Concepts
               </Link>
               <Link
                 href="/glossary"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 Glossary
               </Link>
               <Link
                 href="/case-studies"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 Case studies
               </Link>
               <Link
                 href="/how-i-work"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 How I work
               </Link>
               <Link
                 href="/assessment"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 Assessment
               </Link>
               <Link
                 href="/speaking"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 Speaking
               </Link>
               <Link
                 href="/blog"
-                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-150 underline-animate"
+                className="text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms] underline-animate"
               >
                 Blog
               </Link>
               <Link
                 href="/privacy-policy"
-                className="text-lc-ink/75 hover:text-lc-sky transition-colors duration-150"
+                className="text-lc-ink/75 hover:text-lc-sky transition-colors duration-[140ms]"
               >
                 Privacy
               </Link>
               <Link
                 href="/terms-of-service"
-                className="text-lc-ink/75 hover:text-lc-sky transition-colors duration-150"
+                className="text-lc-ink/75 hover:text-lc-sky transition-colors duration-[140ms]"
               >
                 Terms
               </Link>
@@ -95,7 +96,7 @@ export default function Footer() {
                   onClick={() =>
                     window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))
                   }
-                  className="inline-flex min-h-[44px] items-center text-lc-ink/75 hover:text-lc-sky transition-colors duration-150"
+                  className="inline-flex min-h-[44px] items-center text-lc-ink/75 hover:text-lc-sky transition-colors duration-[140ms]"
                 >
                   Cookie settings
                 </button>
@@ -109,14 +110,14 @@ export default function Footer() {
               bare
               icon="calendar"
               iconClassName="h-4 w-4"
-              className="inline-flex items-center gap-2 min-h-[44px] px-2 font-mono text-base text-lc-sky hover:text-lc-light transition-colors duration-150"
+              className="inline-flex items-center gap-2 min-h-[44px] px-2 font-mono text-base text-lc-sky hover:text-lc-light transition-colors duration-[140ms]"
             >
               Book a call
             </BookCallButton>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <a
                 href="mailto:armchairfuturist@gmail.com"
-                className="inline-flex items-center gap-1.5 min-h-[44px] px-2 font-mono text-base text-lc-ink/80 hover:text-lc-sky transition-colors duration-150"
+                className="inline-flex items-center gap-2 min-h-[44px] px-2 font-mono text-base text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms]"
               >
                 <Mail className="h-4 w-4" />
                 Email
@@ -125,7 +126,7 @@ export default function Footer() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="whatsapp-link inline-flex items-center gap-1.5 min-h-[44px] px-2 font-mono text-base text-lc-ink/80 hover:text-lc-sky transition-colors duration-150"
+                className="whatsapp-link inline-flex items-center gap-2 min-h-[44px] px-2 font-mono text-base text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms]"
               >
                 <WhatsAppGlyph className="h-4 w-4" />
                 WhatsApp
@@ -136,7 +137,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/in/alex-myers-34572a10/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-lc-ink/80 hover:text-lc-sky transition-colors duration-150"
+                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms]"
                 aria-label="LinkedIn Profile"
               >
                 <LinkedinGlyph className="h-5 w-5" aria-hidden="true" />
@@ -145,7 +146,7 @@ export default function Footer() {
                 href={SUBSTACK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-lc-ink/80 hover:text-lc-sky transition-colors duration-150"
+                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-hp-lg -m-2 p-2 text-lc-ink/80 hover:text-lc-sky transition-colors duration-[140ms]"
                 aria-label="Substack Profile"
               >
                 <svg
@@ -161,7 +162,7 @@ export default function Footer() {
             </div>
           </div>
         </div>
-      </div>
+      </Container>
     </footer>
   );
 }

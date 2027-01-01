@@ -65,7 +65,7 @@ export default function VisibilityPackagePage() {
         <p className="font-mono text-sm text-hp-electric mb-4">
           I simplify AI for small business owners who don&apos;t have time to figure it out.
         </p>
-        <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
+        <h1 className="text-ink mb-6">
           Anyone can AI-build a website now. Almost nobody is operable by an agent.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-4">
@@ -78,7 +78,7 @@ export default function VisibilityPackagePage() {
           me after.
         </p>
 
-        <h2 className="font-heading text-2xl text-ink mb-4">Agents are becoming the buyer</h2>
+        <h2 className="text-ink mb-4">Agents are becoming the buyer</h2>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
           Buyers ask an assistant who to hire. Soon it books the call and fills in your intake form. If an agent can&apos;t crawl your site or transact there, you don&apos;t come up. What I check:
         </p>
@@ -90,7 +90,7 @@ export default function VisibilityPackagePage() {
           ))}
         </ul>
 
-        <h2 className="font-heading text-2xl text-ink mb-4">What the price depends on</h2>
+        <h2 className="text-ink mb-4">What the price depends on</h2>
         <div className="space-y-6 mb-10">
           {TIERS.map((tier) => (
             <div key={tier.label}>
@@ -100,7 +100,7 @@ export default function VisibilityPackagePage() {
           ))}
         </div>
 
-        <h2 className="font-heading text-2xl text-ink mb-4">Get an estimate</h2>
+        <h2 className="text-ink mb-4">Get an estimate</h2>
         <p className="text-base text-charcoal font-sans leading-relaxed mb-6">
           Message me on WhatsApp and tell me what you sell and who buys it.
           Bring whatever proof you have. I can&apos;t quote honestly without seeing it, and if you need the audit first,

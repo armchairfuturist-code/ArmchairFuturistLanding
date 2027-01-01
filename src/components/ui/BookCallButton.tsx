@@ -50,7 +50,7 @@ export interface BookCallButtonProps
   icon?: BookCallIcon;
   /**
    * Size class for the leading icon. Default "h-4 w-4" works inside a
-   * `default` or `lg` button. Pass smaller classes (e.g. "h-3.5 w-3.5")
+   * `default` or `lg` button. Pass smaller classes (e.g. "h-4 w-4")
    * when rendering in tight contexts like the footer.
    */
   iconClassName?: string;

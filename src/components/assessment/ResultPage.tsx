@@ -54,7 +54,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
       {/* Score visualization */}
       <BlurFade inView delay={0.2}>
         <div className="bg-canvas rounded-hp-xl border border-hairline-strong p-6 md:p-8 mb-8">
-          <h2 className="font-heading text-lg font-bold text-ink mb-5">
+          <h2 className="text-ink mb-5">
             Your scores
           </h2>
           <ScoreChart
@@ -75,7 +75,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
           consistent promise of what the call is. */}
       <BlurFade inView delay={0.3}>
         <div className="bg-lc-navy text-lc-ink border border-lc-stroke/40 rounded-hp-xl lc-dark p-6 md:p-8 mb-10">
-          <h2 className="font-heading text-xl md:text-2xl font-bold mb-2">
+          <h2 className="mb-2">
             Your next step
           </h2>
           {/* text-lc-ink/90, not /80: at 80% white on HP electric the copy
@@ -158,7 +158,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
                   bare
                   location="assessment_result"
                   className="font-bold text-white underline underline-offset-4 hover:text-white/80"
-                  iconClassName="mr-1.5 h-3.5 w-3.5"
+                  iconClassName="mr-2 h-4 w-4"
                 >
                   Prefer to talk it through? Book a free 15-minute call
                 </BookCallButton>
@@ -185,7 +185,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
               <p className="font-mono text-sm text-hp-electric mb-2">
                 Go deeper
               </p>
-              <h2 className="roadmap-title font-heading text-lg sm:text-xl md:text-2xl font-bold text-ink mb-2">
+              <h2 className="roadmap-title text-ink mb-2">
                 The AI Roadmap Audit
               </h2>
               <p className="text-base text-charcoal font-sans leading-relaxed mb-4">
@@ -219,7 +219,7 @@ export default function ResultPage({ archetype, scores }: ResultPageProps) {
       {/* Diagnosis, moved below the CTA so depth is opt-in, not a gate. */}
       <BlurFade inView delay={0.4}>
         <div className="space-y-5 mb-10">
-          <h2 className="font-heading text-xl md:text-2xl font-bold text-ink">
+          <h2 className="text-ink">
             What this means
           </h2>
           {archetype.diagnosis.map((paragraph, idx) => (

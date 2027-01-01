@@ -23,10 +23,10 @@ export default function CommunityAnchor() {
 
       <div className="relative container mx-auto px-4 md:px-6 py-16 md:py-20 max-w-4xl">
         <p className="inline-flex items-center gap-2 font-mono text-sm  text-lc-sky mb-3">
-          <Users className="h-3.5 w-3.5" aria-hidden="true" />
+          <Users className="h-4 w-4" aria-hidden="true" />
           In the room
         </p>
-        <h2 className="font-display text-display font-medium mb-4">
+        <h2 className="mb-4">
           I host Braga AI Builders
         </h2>
         <p className="text-lc-ink/90 text-base md:text-lg leading-relaxed max-w-2xl mb-8 font-sans">

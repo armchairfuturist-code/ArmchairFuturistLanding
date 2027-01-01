@@ -62,7 +62,7 @@ export default function HowIWorkPage() {
           }),
         }}
       />
-      <h1 className="text-4xl font-bold mb-2">How I Work</h1>
+      <h1 className="mb-2">How I Work</h1>
       <p className="text-lg text-muted-foreground mb-6">The agent infrastructure behind thearmchairfuturist.com</p>
 
       <div className="mb-16">
@@ -87,7 +87,7 @@ export default function HowIWorkPage() {
 
       {/* STACK */}
       <section className="mb-16">
-        <h2 className="text-2xl font-semibold mb-4">The Stack</h2>
+        <h2 className="mb-4">The Stack</h2>
         <p className="mb-4">
           All of it runs on a Linux machine in my office, awake like a server. OpenBot coordinates agents and schedules. Every harness reads the same policy file and plain-text brain, so switching tools never means starting over.
         </p>
@@ -106,7 +106,7 @@ export default function HowIWorkPage() {
 
       {/* WHAT RUNS */}
       <section className="mb-16">
-        <h2 className="text-2xl font-semibold mb-4">What Runs on Autopilot</h2>
+        <h2 className="mb-4">What Runs on Autopilot</h2>
         <ul className="space-y-6">
           <li><strong>Morning Brief</strong> on weekdays at 08:00 (Europe/Lisbon). The Chief of Staff agent reads my signed-in calendar and mail tabs, turning meetings, commitments and waiting replies into a scannable brief. It never sends mail or moves a meeting without my yes.</li>
           <li><strong>Daily AI Digest</strong> 12:00 daily on OpenBot, migrated from the retired cron daemon. Scans AI news and research feeds, ranks signal over noise, and writes a long-form brief in my voice. It publishes to the blog; Substack and LinkedIn editions switch on once browser sign-in is connected. Past issues live on <a href="https://armchairfuturist.substack.com/" className="text-hp-electric underline">Substack</a> and <a href="/blog" className="text-hp-electric underline">the blog</a>.</li>
@@ -119,7 +119,7 @@ export default function HowIWorkPage() {
 
       {/* GUARDRAILS */}
       <section className="mb-16">
-        <h2 className="text-2xl font-semibold mb-4">Guardrails</h2>
+        <h2 className="mb-4">Guardrails</h2>
         <p className="mb-4">
           Every harness reads AGENTS.md before it touches anything, and every
           correction gets a date in the brain folder. Most rules started as mistakes. When an agent screws up, the fix becomes a permanent, versioned rule, not a suggestion in a chat window.
@@ -134,7 +134,7 @@ export default function HowIWorkPage() {
 
       {/* SHIPPED */}
       <section className="mb-16">
-        <h2 className="text-2xl font-semibold mb-4">Shipped</h2>
+        <h2 className="mb-4">Shipped</h2>
         <ul className="space-y-6">
           <li><strong>Daily AI Digest</strong> pipeline, migrated from a self-hosted cron daemon to OpenBot routines. Published archive on <a href="https://armchairfuturist.substack.com/" className="text-hp-electric underline">Substack</a> and <a href="/blog" className="text-hp-electric underline">the blog</a>.</li>
           <li><strong>Public harnesses</strong> on <a href="https://github.com/armchairfuturist-code" className="text-hp-electric underline">GitHub</a>, including <a href="https://github.com/armchairfuturist-code/novel-writer-harness" className="text-hp-electric underline">novel-writer-harness</a>: an autonomous pipeline that routes planning, prose and scoring to different models.</li>
@@ -146,7 +146,7 @@ export default function HowIWorkPage() {
 
       {/* FAQ */}
       <section className="mb-16">
-        <h2 className="text-2xl font-semibold mb-4">FAQ</h2>
+        <h2 className="mb-4">FAQ</h2>
         <div className="space-y-8">
           <div>
             <strong>Does the agent hallucinate?</strong>

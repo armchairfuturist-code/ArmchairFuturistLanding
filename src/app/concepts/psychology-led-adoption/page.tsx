@@ -1,5 +1,6 @@
 export const revalidate = 3600; // Edge cache: serve stale while revalidating from origin
 import type { Metadata } from 'next';
+import { Eyebrow } from "@/components/ui/container";
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { BlurFade } from '@/components/ui/blur-fade';
@@ -125,11 +126,11 @@ export default function PsychologyLedAdoptionPage() {
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
             <div className="mb-4">
-              <span className="text-xs text-muted-foreground font-mono ">
+              <Eyebrow>
                 Core Concept
-              </span>
+              </Eyebrow>
             </div>
-            <h1 className="font-heading text-4xl md:text-5xl font-bold text-primary mb-6" style={{ viewTransitionName: "concept-psychology-led-adoption" }}>
+            <h1 className="text-primary mb-6" style={{ viewTransitionName: "concept-psychology-led-adoption" }}>
               Psychology-Led Adoption
             </h1>
             <p className="text-xl text-foreground/80 font-sans leading-relaxed mb-8">
@@ -153,7 +154,7 @@ export default function PsychologyLedAdoptionPage() {
       <section className="py-8 bg-background">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <BlurFade inView>
-            <h2 className="font-heading text-2xl font-bold text-primary mb-6">
+            <h2 className="text-primary mb-6">
               Psychological Profiles in AI Adoption
             </h2>
             <div
@@ -194,7 +195,7 @@ export default function PsychologyLedAdoptionPage() {
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
                 <article className="p-6 rounded-hp-xl border border-border/60 bg-card">
-                  <h2 className="font-heading text-xl font-bold text-primary mb-3">
+                  <h2 className="text-primary mb-3">
                     {point.title}
                   </h2>
                   <p className="text-foreground/80 leading-relaxed">
@@ -208,7 +209,7 @@ export default function PsychologyLedAdoptionPage() {
           {/* What It's Not */}
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-xl border border-primary/20 bg-primary/5">
-              <h3 className="font-heading text-lg font-bold text-primary mb-3">
+              <h3 className="text-primary mb-3">
                 What it is not
               </h3>
               <ul className="list-disc space-y-2 pl-5 text-foreground/80 marker:text-muted-foreground">
@@ -224,7 +225,7 @@ export default function PsychologyLedAdoptionPage() {
 
           {/* Related Concepts */}
           <div className="mt-16">
-            <h3 className="font-heading text-2xl font-bold text-primary mb-6">
+            <h3 className="text-primary mb-6">
               Related Concepts
             </h3>
             <div className="grid gap-4 md:grid-cols-2">
@@ -236,7 +237,7 @@ export default function PsychologyLedAdoptionPage() {
                 >
                   <div className="flex items-center justify-between">
                     <div>
-                      <h4 className="font-heading font-bold text-foreground group-hover:text-primary transition-colors">
+                      <h4 className="text-foreground group-hover:text-primary transition-colors">
                         {concept.title}
                       </h4>
                       <p className="text-sm text-muted-foreground">{concept.description}</p>
@@ -254,7 +255,7 @@ export default function PsychologyLedAdoptionPage() {
       <section className="py-16 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
-            <h2 className="font-heading text-3xl font-bold text-primary mb-4">
+            <h2 className="text-primary mb-4">
               Ready to Find Your Results Thinkers?
             </h2>
             <p className="text-lg text-foreground/80 mb-8">

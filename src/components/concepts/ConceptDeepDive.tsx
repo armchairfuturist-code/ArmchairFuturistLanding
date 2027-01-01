@@ -19,7 +19,7 @@ export default function ConceptDeepDive({ depth }: ConceptDeepDiveProps) {
           <span className="text-xs text-muted-foreground font-mono ">
             Worked example
           </span>
-          <h2 className="font-heading text-2xl font-bold text-primary mb-5 mt-2">
+          <h2 className="text-primary mb-5 mt-2">
             {depth.worked.heading}
           </h2>
           {depth.worked.paragraphs.map((paragraph) => (
@@ -32,7 +32,7 @@ export default function ConceptDeepDive({ depth }: ConceptDeepDiveProps) {
 
       {depth.table && (
         <div className="mt-12">
-          <h2 className="font-heading text-2xl font-bold text-primary mb-2">
+          <h2 className="text-primary mb-2">
             {depth.table.heading}
           </h2>
           {depth.table.intro && (
@@ -70,7 +70,7 @@ export default function ConceptDeepDive({ depth }: ConceptDeepDiveProps) {
 
       {depth.method && (
         <div className="mt-12 rounded-hp-xl border border-border/60 bg-card p-6 md:p-8">
-          <h2 className="font-heading text-2xl font-bold text-primary mb-5">
+          <h2 className="text-primary mb-5">
             {depth.method.heading}
           </h2>
           {depth.method.paragraphs.map((paragraph) => (
@@ -82,7 +82,7 @@ export default function ConceptDeepDive({ depth }: ConceptDeepDiveProps) {
       )}
 
       <section className="mt-12" aria-labelledby="sources-heading">
-        <h2 id="sources-heading" className="font-heading text-xl font-bold text-primary mb-4">
+        <h2 id="sources-heading" className="text-primary mb-4">
           Sources
         </h2>
         <ol className="space-y-3">

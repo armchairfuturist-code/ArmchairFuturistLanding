@@ -25,7 +25,7 @@ export default function ScoreChart({ clarity, readiness, urgency }: ScoreChartPr
     <div className="space-y-4 w-full">
       {dimensions.map((dim, idx) => (
         <div key={dim.key}>
-          <div className="flex items-center justify-between mb-1.5">
+          <div className="flex items-center justify-between mb-2">
             <span className="text-sm font-medium text-charcoal font-sans">
               {dim.label}
             </span>

@@ -114,7 +114,7 @@ export default function TheInstallTrapPage() {
                 Core Concept
               </span>
             </div>
-            <h1 className="font-display text-4xl md:text-5xl font-medium text-hp-electric mb-6" style={{ viewTransitionName: "concept-the-install-trap" }}>
+            <h1 className="text-hp-electric mb-6" style={{ viewTransitionName: "concept-the-install-trap" }}>
               The Install Trap
             </h1>
             <p className="text-xl text-charcoal font-body leading-relaxed mb-8">
@@ -142,7 +142,7 @@ export default function TheInstallTrapPage() {
             {keyPoints.map((point, index) => (
               <BlurFade inView key={point.title} delay={index * 0.1}>
                 <article className="p-6 rounded-hp-lg border border-hairline bg-canvas">
-                  <h2 className="font-display text-xl font-medium text-hp-electric mb-3">
+                  <h2 className="text-hp-electric mb-3">
                     {point.title}
                   </h2>
                   <p className="text-charcoal leading-relaxed">
@@ -156,7 +156,7 @@ export default function TheInstallTrapPage() {
           {/* What It's NOT */}
           <BlurFade inView className="mt-8">
             <div className="p-6 rounded-hp-lg border border-hp-electric/20 bg-hp-electric/5">
-              <h3 className="font-display text-lg font-medium text-hp-electric mb-3">
+              <h3 className="text-hp-electric mb-3">
                 What it is not
               </h3>
               <ul className="space-y-2 text-charcoal">
@@ -172,7 +172,7 @@ export default function TheInstallTrapPage() {
 
           {/* Related Concepts */}
           <div className="mt-16">
-            <h3 className="font-display text-2xl font-medium text-hp-electric mb-6">
+            <h3 className="text-hp-electric mb-6">
               Related Concepts
             </h3>
             <div className="grid gap-4 md:grid-cols-2">
@@ -184,7 +184,7 @@ export default function TheInstallTrapPage() {
                 >
                   <div className="flex items-center justify-between">
                     <div>
-                      <h4 className="font-display font-medium text-ink group-hover:text-hp-electric transition-colors">
+                      <h4 className="text-ink group-hover:text-hp-electric transition-colors">
                         {concept.title}
                       </h4>
                       <p className="text-sm text-charcoal">{concept.description}</p>
@@ -202,7 +202,7 @@ export default function TheInstallTrapPage() {
       <section className="py-16 bg-cloud">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
-            <h2 className="font-display text-3xl font-medium text-hp-electric mb-4">
+            <h2 className="text-hp-electric mb-4">
               Have an Agent That Runs But Pays Nothing Back?
             </h2>
             <p className="text-lg text-charcoal mb-8">

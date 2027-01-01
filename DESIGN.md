@@ -345,6 +345,8 @@ components:
 ---
 # Design System — The Armchair Futurist (HP Edition)
 
+> **Normative scale: `STYLEBOOK.md`** (2027-01-01 audit). This file is detail and history; its HP-era radius, colour and button values were superseded in code during 2026-12 and must not be re-applied.
+>
 > **Shipped-truth note (2026-12-15).** Where HP-era prose below conflicts with code, code wins. Fonts: Albert Sans (200–600, display/prose) and JetBrains Mono (400–500, controls/buttons) load via `next/font/local` in `src/app/site-font.ts` (`--font-sans-display`, `--font-ui-mono`); Tailwind maps display/sans/heading/body to `--lc-font-sans` and ui/mono to `--lc-font-mono` (`tailwind.config.ts`). Buttons render `font-mono text-base` at normal weight (`src/components/ui/button.tsx`) — any “Albert Sans button” wording below is superseded. Colour tokens: `lc-*` in `tailwind.config.ts` and `src/app/globals.css`. Homepage order seam: `src/lib/homepage-sections.tsx`.
 
 

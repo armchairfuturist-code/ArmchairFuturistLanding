@@ -28,18 +28,18 @@ export default function BlogPage() {
     <main id="main-content" className="bg-canvas px-4 py-16 md:px-6 md:py-24">
       <div className="mx-auto max-w-2xl text-ink">
         <header className="max-w-xl space-y-4">
-          <h1 className="font-heading text-display font-medium">Writing by Alex Myers</h1>
+          <h1 className="">Writing by Alex Myers</h1>
           <p className="text-charcoal text-lg leading-relaxed">
             Essays, dispatches, and notes on what changes when people put technology to work.
           </p>
           <p className="text-charcoal leading-relaxed">
             Practical guide first: <Link className={linkClass} href="/blog/ai-consultant-vs-ai-agency">AI Consultant vs AI Agency</Link>.
             {' '}Behind the writing: the <Link className={linkClass} href="/research">research</Link>,
-            {' '}<Link className={linkClass} href="/concepts">concepts</Link>, <Link className={linkClass} href="/case-studies">case studies</Link>, and <Link className={linkClass} href="/speaking">speaking and workshops</Link>.
+            {' '}<Link className={linkClass} href="/concepts">concepts</Link>, and <Link className={linkClass} href="/case-studies">case studies</Link>.
           </p>
         </header>
         <section className="mt-10" aria-labelledby="projects-heading">
-          <h2 id="projects-heading" className="font-heading text-2xl font-medium">Selected public projects</h2>
+          <h2 id="projects-heading" className="">Selected public projects</h2>
           <ul className="mt-3 space-y-2 text-charcoal">
             <li><a className={linkClass} href="https://github.com/armchairfuturist-code/novel-writer-harness">StoryForge</a>: a novel-writing system that starts with one premise.</li>
             <li><a className={linkClass} href="https://github.com/armchairfuturist-code/github-fingerprint">GitHub Fingerprint</a>: a skill profile built from public contributions.</li>
@@ -48,7 +48,7 @@ export default function BlogPage() {
           </ul>
         </section>
         <section className="mt-12" aria-labelledby="archive-heading">
-          <h2 id="archive-heading" className="font-heading text-3xl font-medium">Browse the archive</h2>
+          <h2 id="archive-heading" className="">Browse the archive</h2>
           <p className="mt-3 max-w-xl text-charcoal leading-relaxed">
             Open a month. “Read here”: local copy. “Original only”: publisher’s page, may need a subscription.
           </p>

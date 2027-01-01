@@ -113,7 +113,7 @@ export default function CustomAiProvisioningPage() {
     <main id="main-content" className="min-h-[100dvh] bg-canvas">
       <div className="max-w-3xl mx-auto px-4 md:px-6 py-16 md:py-24">
         <p className="font-mono text-sm text-hp-electric mb-4">Agent Department Provisioning</p>
-        <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
+        <h1 className="text-ink mb-6">
           Get an agent department you own.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
@@ -127,14 +127,14 @@ export default function CustomAiProvisioningPage() {
           </a>
         </p>
 
-        <h2 className="font-display text-2xl font-medium text-ink mb-4">What is included</h2>
+        <h2 className="text-ink mb-4">What is included</h2>
         <ul className="list-disc pl-5 text-charcoal font-sans space-y-2 mb-8">
           {INCLUDED.map((item) => (
             <li key={item}>{item}</li>
           ))}
         </ul>
 
-        <h2 className="font-display text-2xl font-medium text-ink mb-4">The boring leaks first</h2>
+        <h2 className="text-ink mb-4">The boring leaks first</h2>
         <p className="text-charcoal font-sans leading-relaxed mb-4">
           Start with the work that pays first:
         </p>
@@ -157,7 +157,7 @@ export default function CustomAiProvisioningPage() {
           process and data under it.
         </p>
 
-        <h2 className="font-display text-2xl font-medium text-ink mb-4">How it runs</h2>
+        <h2 className="text-ink mb-4">How it runs</h2>
         <p className="text-charcoal font-sans leading-relaxed mb-8">
           30-minute fit call. Scope and price set, then build in 1–2 weeks. Most builds
           start on the{' '}
@@ -199,7 +199,7 @@ export default function CustomAiProvisioningPage() {
         </p>
 
 
-        <h2 className="font-display text-2xl font-medium text-ink mb-4">
+        <h2 className="text-ink mb-4">
           Temporary keys, permanent ownership
         </h2>
         <p className="text-charcoal font-sans leading-relaxed mb-4">

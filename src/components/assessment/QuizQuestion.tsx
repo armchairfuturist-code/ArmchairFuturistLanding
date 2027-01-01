@@ -57,7 +57,7 @@ export default function QuizQuestion({
         <h2
           ref={focusOnMount}
           tabIndex={-1}
-          className="font-heading text-xl md:text-2xl font-bold text-ink mb-8 text-center leading-snug focus:outline-none"
+          className="text-ink mb-8 text-center focus:outline-none"
         >
           {question.text}
         </h2>
@@ -66,7 +66,7 @@ export default function QuizQuestion({
           {!isFirstQuestion && onBack && (
             <button
               onClick={onBack}
-              className="text-xs text-charcoal hover:text-ink transition-[color,transform] duration-150 active:scale-[0.97] mb-2 flex items-center gap-1 min-h-11 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric/40 focus-visible:rounded px-1"
+              className="text-xs text-charcoal hover:text-ink transition-[color,transform] duration-[140ms] active:scale-[0.97] mb-2 flex items-center gap-1 min-h-11 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric/40 focus-visible:rounded px-1"
               aria-label="Previous question"
             >
               <svg
@@ -90,13 +90,13 @@ export default function QuizQuestion({
             <motion.button
               key={idx}
               onClick={() => onAnswer(idx)}
-              className="w-full text-left p-4 md:p-5 rounded-hp-md border border-hairline-strong bg-canvas hover:border-hp-electric/40 hover:bg-hp-electric/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric/40 transition-[background-color,border-color,transform] duration-150 active:scale-[0.96] cursor-pointer group"
+              className="w-full text-left p-4 md:p-5 rounded-hp-md border border-hairline-strong bg-canvas hover:border-hp-electric/40 hover:bg-hp-electric/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hp-electric/40 transition-[background-color,border-color,transform] duration-[140ms] active:scale-[0.96] cursor-pointer group"
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3, delay: idx * 0.06, ease: EASE_OUT }}
             >
               <div className="flex items-start gap-3">
-                <span className="flex-shrink-0 w-7 h-7 rounded-hp-md bg-hp-electric/10 text-hp-electric text-xs font-mono font-bold flex items-center justify-center mt-0.5 group-hover:bg-hp-electric group-hover:text-white transition-colors">
+                <span className="flex-shrink-0 w-7 h-7 rounded-hp-md bg-hp-electric/10 text-hp-electric text-xs font-mono font-bold flex items-center justify-center mt-1 group-hover:bg-hp-electric group-hover:text-white transition-colors">
                   {String.fromCharCode(97 + idx)}
                 </span>
                 <span className="text-sm md:text-base text-charcoal leading-relaxed font-sans">

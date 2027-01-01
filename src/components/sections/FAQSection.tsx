@@ -27,7 +27,7 @@ export default function FAQSection() {
         <BlurFade inView>
           <div className="mb-12 grid md:grid-cols-12 gap-6 items-end">
             <div className="md:col-span-7">
-              <h2 className="font-display text-display font-light text-lc-light">
+              <h2 className="text-lc-light">
                 Questions people ask
               </h2>
             </div>
@@ -47,7 +47,7 @@ export default function FAQSection() {
               >
                 <AccordionTrigger
                   headingClassName="text-xl font-display font-light text-lc-light"
-                  className="py-5 px-2 text-left font-display font-light text-lc-light hover:no-underline hover:text-lc-sky transition-colors duration-150"
+                  className="py-5 px-2 text-left font-display font-light text-lc-light hover:no-underline hover:text-lc-sky transition-colors duration-[140ms]"
                 >
                   {item.question}
                 </AccordionTrigger>

@@ -29,7 +29,7 @@ export default function PermissionChecklist() {
   }
   return (
     <section className="mb-8 rounded-hp-xl border border-hairline-strong p-6">
-      <h2 className="font-display text-xl font-medium text-ink mb-2">
+      <h2 className="text-ink mb-2">
         Not ready? Take the 5-point permission checklist.
       </h2>
       <p className="text-base text-charcoal font-sans leading-relaxed mb-4">

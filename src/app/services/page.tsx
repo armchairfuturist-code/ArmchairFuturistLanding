@@ -49,7 +49,7 @@ export default function ServicesHubPage() {
       <section className="py-16 md:py-20 bg-lc-canvas text-lc-ink lc-dark">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <BlurFade inView>
-            <h1 className="font-heading text-4xl md:text-5xl font-light text-lc-light mb-6">
+            <h1 className="text-lc-light mb-6">
               {SERVICE_HUB_HERO.title}
             </h1>
             <p className="text-xl text-lc-ink/90 font-sans leading-relaxed mb-4">
@@ -83,42 +83,42 @@ export default function ServicesHubPage() {
 
       <section className="py-12 md:py-16 bg-canvas">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-          <h2 className="font-heading text-3xl font-light text-ink mb-6">Services &amp; Pricing</h2>
+          <h2 className="text-ink mb-6">Services &amp; Pricing</h2>
           <div className="grid gap-4 md:grid-cols-2 mb-14">
             <Link href="/ai-mentoring" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
-              <h3 className="font-heading text-xl font-normal text-ink mb-1">1-on-1 AI Mentoring</h3>
+              <h3 className="text-ink mb-1">1-on-1 AI Mentoring</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{SINGLE_SESSION_LABEL} single · {GUIDANCE_RANGE_LABEL} packs</p>
               <p className="text-base text-charcoal">60 minutes on live work. Bring a stuck workflow. Leave knowing what to approve, what to cut, and what to ignore. Judgment you keep.</p>
             </Link>
             <Link href="/audit" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
-              <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Permission Audit</h3>
+              <h3 className="text-ink mb-1">Agent Permission Audit</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{AUDIT_PRICE_LABEL}</p>
               <p className="text-base text-charcoal">90 minutes. Permission map, ranked roadmap, written report. Three ranked actions you agree are worth doing, or you do not pay.</p>
             </Link>
             <Link href="/#services" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
-              <h3 className="font-heading text-xl font-normal text-ink mb-1">8-Week Build Sprint</h3>
+              <h3 className="text-ink mb-1">8-Week Build Sprint</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{PROGRAM_PRICE_LABEL}</p>
               <p className="text-base text-charcoal">Ship an AI-powered service or brand in eight weeks. Async support.</p>
             </Link>
             <Link href="/custom-ai-provisioning" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
-              <h3 className="font-heading text-xl font-normal text-ink mb-1">Agent Department Provisioning</h3>
+              <h3 className="text-ink mb-1">Agent Department Provisioning</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{CUSTOM_PROVISIONING_RANGE_LABEL}</p>
               <p className="text-base text-charcoal">A set of AI workers for one job, built in your accounts, yours in 1–2 weeks. Named permissions, a checker for the output.</p>
             </Link>
             <Link href="/intake/digital-identity" className="lc-card-frame p-6 hover:border-hp-electric transition-colors">
-              <h3 className="font-heading text-xl font-normal text-ink mb-1">Landing Page + Visibility Package</h3>
+              <h3 className="text-ink mb-1">Landing Page + Visibility Package</h3>
               <p className="font-mono text-base text-hp-electric mb-2">{DIGITAL_IDENTITY_LABEL}</p>
               <p className="text-base text-charcoal">Landing page buyers and AI assistants find, plus visibility so they cite you.</p>
             </Link>
           </div>
           <section id="expansion-menu" className="scroll-mt-24 mb-14">
-            <h2 className="font-heading text-3xl font-light text-ink mb-2">The expansion menu</h2>
+            <h2 className="text-ink mb-2">The expansion menu</h2>
             <p className="text-base text-charcoal mb-4">Plain names, plain ranges. Pick the leak.</p>
             <p className="text-base text-charcoal leading-relaxed mb-4">Most businesses don&apos;t need an AI transformation. They need one leak fixed live, then the next. That&apos;s this menu, in buying order. Fixed price after a fit call, built done-with-you, handed over with repo, configs, keys, and runbook.</p>
             <div className="grid gap-6 md:grid-cols-2">
               {EXPANSION_MENU.map((item) => (
                 <article key={item.name} className="lc-card-frame p-6">
-                  <h3 className="font-heading text-xl font-normal text-ink mb-1">{item.name}</h3>
+                  <h3 className="text-ink mb-1">{item.name}</h3>
                   <p className="font-mono text-base text-hp-electric mb-3">{item.priceLabel}</p>
                   <p className="text-base text-charcoal leading-relaxed mb-3">{item.description}</p>
                   <p className="text-sm text-charcoal leading-relaxed mb-3">{item.ships}</p>
@@ -134,7 +134,7 @@ export default function ServicesHubPage() {
               <Link href="/ai-consultant-for-small-business" className="text-primary hover:underline">AI consultant for small business</Link>
             </p>
           </section>
-          <h2 className="font-heading text-3xl font-light text-ink mb-6">Build groups</h2>
+          <h2 className="text-ink mb-6">Build groups</h2>
           <div className="grid gap-6 md:grid-cols-2">
             {SERVICE_SYSTEMS.map((system) => (
               <div key={system.href}>
@@ -169,11 +169,7 @@ export default function ServicesHubPage() {
               {SERVICE_HUB_TRAINING.linkLabel}
             </Link>
             <p className="text-foreground/80 text-sm leading-relaxed mt-3">
-              Need a facilitated AI decision with your leadership team? See{' '}
-              <Link href="/speaking" className="font-semibold text-primary hover:underline">
-                executive roundtables and workshops
-              </Link>
-              . Or go monthly, one department at a time:{' '}
+              Or go monthly, one department at a time:{' '}
               <Link href="/done-with-you" className="font-semibold text-primary hover:underline">
                 Done-With-You, Monthly
               </Link>
@@ -185,11 +181,11 @@ export default function ServicesHubPage() {
 
       <section className="py-12 md:py-16">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-          <h2 className="font-heading text-2xl font-bold text-foreground mb-6">How we start</h2>
+          <h2 className="text-foreground mb-6">How we start</h2>
           <ol className="grid gap-4 md:grid-cols-3">
             {SERVICE_HUB_STEPS.map((step) => (
               <li key={step.title} className="type-card p-5 rounded-hp-xl border border-border/60 bg-card">
-                <h3 className="font-heading font-bold text-foreground mb-1">{step.title}</h3>
+                <h3 className="text-foreground mb-1">{step.title}</h3>
                 <p className="text-sm text-foreground/80 leading-relaxed">{step.description}</p>
               </li>
             ))}
@@ -200,7 +196,7 @@ export default function ServicesHubPage() {
       <section className="py-16 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <div>
-            <h2 className="font-heading text-3xl font-bold text-foreground mb-4">{SERVICE_HUB_CTA.title}</h2>
+            <h2 className="text-foreground mb-4">{SERVICE_HUB_CTA.title}</h2>
             <p className="text-lg text-foreground/80 mb-8">
               {SERVICE_HUB_CTA.description.replace("{price}", AUDIT_PRICE_LABEL)}
             </p>

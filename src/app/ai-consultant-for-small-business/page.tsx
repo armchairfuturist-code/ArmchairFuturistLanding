@@ -190,7 +190,7 @@ export default function AiConsultantForSmallBusinessPage() {
 
         <header className="mt-6 mb-10">
           <p className="font-mono text-sm text-hp-electric mb-3">AI consultant for small business</p>
-          <h1 className="font-heading text-display font-medium text-ink mb-4">
+          <h1 className="text-ink mb-4">
             AI consultant for small business owners who don&apos;t have time to figure it out.
           </h1>
           <LastUpdated date={pageLastModified(PATH, '2026-12-28')} />
@@ -217,7 +217,7 @@ export default function AiConsultantForSmallBusinessPage() {
         </section>
 
         <section className="space-y-6 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             What does an AI consultant for a small business do?
           </h2>
           <p>
@@ -237,7 +237,7 @@ export default function AiConsultantForSmallBusinessPage() {
         </section>
 
         <section className="space-y-6 mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             How much does an AI consultant for small business cost?
           </h2>
           <p className="text-charcoal leading-relaxed">
@@ -281,7 +281,7 @@ export default function AiConsultantForSmallBusinessPage() {
         </section>
 
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             Should you hire an AI consultant for your small business?
           </h2>
           <p>No one needs a consultant to use AI. You need one when a bottleneck survives every tool you try.</p>
@@ -300,7 +300,7 @@ export default function AiConsultantForSmallBusinessPage() {
         </section>
 
         <section className="space-y-6 mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             AI consultant, AI agency, course or doing it yourself?
           </h2>
           <div
@@ -359,7 +359,7 @@ export default function AiConsultantForSmallBusinessPage() {
         </section>
 
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">
+          <h2 className="text-ink">
             How do I choose an AI consultant for my small business?
           </h2>
           <p>Ask every consultant these six questions. Clear answers matter more than credentials.</p>
@@ -381,7 +381,7 @@ export default function AiConsultantForSmallBusinessPage() {
         </section>
 
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">What do you build first?</h2>
+          <h2 className="text-ink">What do you build first?</h2>
           <p>
             One of four: reply to enquiries while warm, sort intake and inbox before it eats the morning, answer from your documents with source shown, or clean the data those three depend on.
           </p>
@@ -393,7 +393,7 @@ export default function AiConsultantForSmallBusinessPage() {
         </section>
 
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">Can you train my team instead?</h2>
+          <h2 className="text-ink">Can you train my team instead?</h2>
           <p>
             Yes. 1-on-1 mentoring is {MENTORING_AS_LOW_AS_LABEL} a session in a 20-pack, or{' '}
             {SINGLE_SESSION_LABEL} single, on live work. Leadership teams: executive roundtables, hands-on workshops.
@@ -434,7 +434,7 @@ export default function AiConsultantForSmallBusinessPage() {
         />
 
         <section className="space-y-4 text-charcoal leading-relaxed mb-12">
-          <h2 className="font-heading text-2xl font-medium text-ink">Where should I start?</h2>
+          <h2 className="text-ink">Where should I start?</h2>
           <p>
             Book a free 15-minute call. I&apos;ll say plainly if I&apos;m not the right help.
           </p>

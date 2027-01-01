@@ -35,7 +35,7 @@ const sheetVariants = cva(
   // wants to go somewhere, a high-frequency action that does not deserve
   // 500ms. Asymmetric: enter settles at 240ms, exit snaps at 180ms, because
   // a dismissal the reader already asked for should feel instant.
-  "fixed z-50 gap-4 bg-background p-6 shadow-lg transition [animation-timing-function:var(--ease-out)] data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:duration-[180ms] data-[state=open]:duration-[240ms]",
+  "fixed z-50 gap-4 bg-background p-6 shadow-hp-card transition [animation-timing-function:var(--ease-out)] data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:duration-[180ms] data-[state=open]:duration-[240ms]",
   {
     variants: {
       side: {

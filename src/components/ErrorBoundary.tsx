@@ -35,7 +35,7 @@ class ErrorBoundary extends Component<Props, State> {
       return (
         <div className="min-h-[100dvh] flex items-center justify-center bg-canvas text-foreground p-8">
           <div className="text-center max-w-md">
-            <h1 className="text-2xl font-bold mb-2">Something went wrong</h1>
+            <h1 className="mb-2">Something went wrong</h1>
             <p className="text-muted-foreground mb-6">
               Refresh. It usually fixes it. If not, the rest of the site still works.
             </p>
@@ -48,13 +48,13 @@ class ErrorBoundary extends Component<Props, State> {
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <button
                 onClick={() => window.location.reload()}
-                className="bg-hp-electric hover:bg-hp-deep active:scale-[0.97] text-white px-6 py-3 rounded-hp-md font-medium transition-[background-color,transform] duration-150"
+                className="bg-hp-electric hover:bg-hp-deep active:scale-[0.97] text-white px-6 py-3 rounded-hp-md font-medium transition-[background-color,transform] duration-[140ms]"
               >
                 Refresh Page
               </button>
               <a
                 href="/"
-                className="inline-flex items-center justify-center border border-ink/20 hover:bg-ink/5 active:scale-[0.97] text-ink px-6 py-3 rounded-hp-md font-medium transition-[background-color,transform] duration-150"
+                className="inline-flex items-center justify-center border border-ink/20 hover:bg-ink/5 active:scale-[0.97] text-ink px-6 py-3 rounded-hp-md font-medium transition-[background-color,transform] duration-[140ms]"
               >
                 Return Home
               </a>

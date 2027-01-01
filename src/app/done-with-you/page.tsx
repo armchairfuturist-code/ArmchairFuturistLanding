@@ -91,7 +91,7 @@ export default function DoneWithYouPage() {
         <p className="font-mono text-sm text-hp-electric mb-4">
           Done-With-You AI Implementation, Monthly
         </p>
-        <h1 className="font-display text-[clamp(2.25rem,5vw,3.25rem)] font-medium leading-[1.02] text-ink mb-6">
+        <h1 className="text-ink mb-6">
           One agent department, until the judgment is yours.
         </h1>
         <p className="text-lg text-charcoal font-sans leading-relaxed mb-6">
@@ -240,7 +240,7 @@ export default function DoneWithYouPage() {
         <h2 className={h2}>Pricing</h2>
         <div className="space-y-4 mb-6">
           <section className="lc-card-frame p-6">
-            <h3 className="font-display text-xl font-medium text-ink mb-1">
+            <h3 className="text-ink mb-1">
               Core: {DONE_WITH_YOU_CORE_LABEL}/month
             </h3>
             <p className="text-charcoal font-sans leading-relaxed">
@@ -248,7 +248,7 @@ export default function DoneWithYouPage() {
             </p>
           </section>
           <section className="lc-card-frame p-6">
-            <h3 className="font-display text-xl font-medium text-ink mb-1">
+            <h3 className="text-ink mb-1">
               Plus: {DONE_WITH_YOU_PLUS_LABEL}/month
             </h3>
             <p className="text-charcoal font-sans leading-relaxed">

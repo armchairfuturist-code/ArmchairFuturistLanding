@@ -18,7 +18,7 @@ interface SourcesProps {
 export default function Sources({ items }: SourcesProps) {
   return (
     <section className="mt-12" aria-labelledby="sources-heading">
-      <h3 id="sources-heading" className="font-heading text-xl font-bold text-primary mb-4">
+      <h3 id="sources-heading" className="text-primary mb-4">
         Sources
       </h3>
       <ol className="space-y-3">

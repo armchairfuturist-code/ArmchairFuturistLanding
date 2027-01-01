@@ -44,7 +44,7 @@ export default function SpeakingSection({
           <div className="mb-8 md:mb-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
             <div>
               <p className="inline-flex items-center gap-2 font-mono text-sm  text-hp-electric mb-3">
-                <Mic className="h-3.5 w-3.5" aria-hidden="true" />
+                <Mic className="h-4 w-4" aria-hidden="true" />
                 On stage
               </p>
               <Heading className="font-display text-display font-medium text-ink max-w-[26ch]">
@@ -79,7 +79,7 @@ export default function SpeakingSection({
                 src={photo.src}
                 alt={photo.alt}
                 fill
-                className={`h-full w-full object-cover ${photo.objectPos} transition-transform duration-250 ease-out group-hover:scale-[1.03]`}
+                className={`h-full w-full object-cover ${photo.objectPos} transition-transform duration-[240ms] ease-out group-hover:scale-[1.03]`}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <figcaption className="absolute bottom-0 inset-x-0 z-10 p-4 md:p-5 bg-lc-canvas/85">
@@ -129,7 +129,7 @@ export function HostBio({ className = "" }: { className?: string }) {
         clients own, helps professionals own AI skills, not rent them.
         Most clients self-sufficient in 8 to 10 weeks.
       </p>
-      <ul className="mt-4 space-y-1.5 text-sm text-charcoal">
+      <ul className="mt-4 space-y-2 text-sm text-charcoal">
         <li>
           <span className="font-medium text-ink">Website:</span>{" "}
           <a href="https://thearmchairfuturist.com" className="text-hp-electric hover:underline underline-offset-4">thearmchairfuturist.com</a>

@@ -43,7 +43,7 @@ export default function ServicesSection() {
         <BlurFade inView>
           <div className="mb-16 grid md:grid-cols-12 gap-6 items-end">
             <div className="md:col-span-7">
-              <h2 className="font-display text-display-lg font-light text-lc-light">
+              <h2 className="text-lc-light">
                 Ready for whatever replaces this month&rsquo;s tool.
               </h2>
             </div>
@@ -71,7 +71,7 @@ export default function ServicesSection() {
                 <div className="mb-8 flex flex-col md:flex-row md:items-end md:justify-between gap-4 border-b border-lc-stroke/25 pb-6">
                   <div>
                     <p className="font-mono text-sm text-lc-sky/80 mb-2">{path.kicker}</p>
-                    <h3 className="font-heading text-2xl md:text-3xl font-light text-lc-sky">
+                    <h3 className="text-lc-sky">
                       {path.title}
                     </h3>
                   </div>
@@ -98,7 +98,7 @@ export default function ServicesSection() {
                     <motion.div
                       key={tier.name}
                       variants={springStaggerItem}
-                      className={`type-card relative flex flex-col rounded-hp-xl overflow-hidden transition-colors duration-150 ease-out ${
+                      className={`type-card relative flex flex-col rounded-hp-xl overflow-hidden transition-colors duration-[140ms] ease-out ${
                         tier.highlighted
                           ? 'bg-lc-slate border border-lc-sky/60'
                           : 'bg-lc-navy border border-lc-stroke/35 hover:border-lc-sky/60'
@@ -106,7 +106,7 @@ export default function ServicesSection() {
                       data-highlighted={tier.highlighted ? "true" : "false"}
                     >
                       <CardHeader className="pt-7 pb-4">
-                        <h4 className="flex items-center gap-2.5 font-heading text-xl font-normal text-lc-light mb-2">
+                        <h4 className="flex items-center gap-2 text-lc-light mb-2">
                           <Icon className="w-5 h-5 shrink-0 text-lc-sky" aria-hidden="true" />
                           <span>{tier.name}</span>
                         </h4>
@@ -126,9 +126,9 @@ export default function ServicesSection() {
                             {tier.note}
                           </p>
                         )}
-                        <ul className="space-y-2.5">
+                        <ul className="space-y-3">
                           {tier.features.map((feature) => (
-                            <li key={feature} className="flex items-start gap-2.5 text-base text-lc-ink/90">
+                            <li key={feature} className="flex items-start gap-2 text-base text-lc-ink/90">
                               <CheckCircle2 className="w-4 h-4 mt-1 shrink-0 text-lc-sky" aria-hidden="true" />
                               <span>{feature}</span>
                             </li>
@@ -166,7 +166,7 @@ export default function ServicesSection() {
 
                 <BlurFade inView>
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
-            <h3 className="font-display text-2xl font-light text-lc-light mb-2">Extra builds, priced up front</h3>
+            <h3 className="text-lc-light mb-2">Extra builds, priced up front</h3>
             <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-6">Pick one leak. Fixed price agreed on a fit call before work starts. Temporary keys; ownership yours.</p>
             <ul className="space-y-2 mb-6">
               {EXPANSION_MENU.map((item) => (
@@ -184,7 +184,7 @@ export default function ServicesSection() {
 
 <BlurFade inView>
           <div className="mt-16 lc-dark-frame px-6 py-8 md:px-10 text-left">
-            <h3 className="font-display text-2xl font-light text-lc-light mb-4">Temporary keys, permanent ownership.</h3>
+            <h3 className="text-lc-light mb-4">Temporary keys, permanent ownership.</h3>
             <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">Fixing a workflow means entering its systems. Plainly: named account, never shared password; least access needed; time-boxed; revocable anytime without breaking the build. No copy of your data kept after handover. At the end we remove my access, rotate keys together.</p>
             <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">All yours: repo, configs, keys, runbook your team can follow. Judgment transfers too. That still works when this month&rsquo;s tool is replaced.</p>
             <p className="text-base text-lc-ink/85 font-sans leading-relaxed mb-4">No guarantees on outcomes I don&rsquo;t control. Scope, price, and &ldquo;done&rdquo; fixed in advance. Bad fit on the free 15-minute call? You&rsquo;ll hear it before money moves.</p>

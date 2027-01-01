@@ -83,7 +83,7 @@ export default function ProblemCards() {
         <BlurFade inView>
           <h2
             id="problems-heading"
-            className="max-w-3xl font-display text-display font-light text-ink"
+            className="max-w-3xl text-ink"
           >
             Does this happen to you?
           </h2>
@@ -96,7 +96,7 @@ export default function ProblemCards() {
                 <p aria-hidden="true" className="font-mono text-sm text-charcoal">
                   0{index + 1}
                 </p>
-                <h3 className="mt-3 font-display text-2xl font-normal leading-snug text-ink">
+                <h3 className="mt-3 text-ink">
                   {card.problem}
                 </h3>
 

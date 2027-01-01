@@ -15,7 +15,7 @@ import Sources from '@/components/concepts/Sources';
 export const metadata: Metadata = {
   title: 'The Last Mile: Why Access to AI Was Never the Hard Part',
   description:
-    'Last mile AI is the distance between an AI agent and a person with the mental model to direct it: memory, model cost, and permissions.',
+    'Personal AI agents are available to everyone. What people lack: a mental model of the tool: its memory, its price tag, and what it should touch.',
   alternates: {
     canonical: '/concepts/the-last-mile',
   },
@@ -245,7 +245,7 @@ export default function TheLastMilePage() {
         <div className="container mx-auto px-4 md:px-6 max-w-3xl">
           <div className="flex flex-col md:flex-row md:items-start gap-10">
             <BlurFade inView className="flex-1">
-              <h1 className="font-heading text-5xl md:text-7xl font-bold text-primary mb-6" style={{ viewTransitionName: "concept-the-last-mile" }}>
+              <h1 className="text-primary mb-6" style={{ viewTransitionName: "concept-the-last-mile" }}>
                 The Last Mile
               </h1>
               <p className="text-xl md:text-2xl text-foreground/80 font-sans leading-relaxed mb-8 max-w-2xl">
@@ -307,7 +307,7 @@ export default function TheLastMilePage() {
               front of you is actually doing when you ask it for something.
             </p>
 
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
+            <h2 className="text-primary mt-10 mb-4">
               The gap is mental models
             </h2>
             <p>
@@ -334,7 +334,7 @@ export default function TheLastMilePage() {
               picture. Mostly, people just stop delegating.
             </p>
 
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
+            <h2 className="text-primary mt-10 mb-4">
               Last mile difficulties for AI adoption
             </h2>
             <p>
@@ -347,7 +347,7 @@ export default function TheLastMilePage() {
               at all. Better prompts fix none of that.
             </p>
 
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
+            <h2 className="text-primary mt-10 mb-4">
               Six assumptions I keep correcting
             </h2>
             <p>
@@ -393,7 +393,7 @@ export default function TheLastMilePage() {
               </div>
             </BlurFade>
 
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mt-10 mb-4">
+            <h2 className="text-primary mt-10 mb-4">
               What changes when the models are right
             </h2>
             <p>
@@ -426,7 +426,7 @@ export default function TheLastMilePage() {
 
           {/* Related Concepts */}
           <div className="mt-16">
-            <h3 className="font-heading text-2xl font-bold text-primary mb-6">
+            <h3 className="text-primary mb-6">
               Related Concepts
             </h3>
             <div className="grid gap-4 md:grid-cols-2">
@@ -438,7 +438,7 @@ export default function TheLastMilePage() {
                 >
                   <div className="flex items-center justify-between">
                     <div>
-                      <h4 className="font-heading font-bold text-foreground group-hover:text-primary transition-colors">
+                      <h4 className="text-foreground group-hover:text-primary transition-colors">
                         {concept.title}
                       </h4>
                       <p className="text-sm text-muted-foreground">
@@ -458,7 +458,7 @@ export default function TheLastMilePage() {
       <section className="py-16 bg-secondary">
         <div className="container mx-auto px-4 md:px-6 max-w-3xl text-center">
           <BlurFade inView>
-            <h2 className="font-heading text-3xl font-bold text-primary mb-4">
+            <h2 className="text-primary mb-4">
               Stuck at the last mile?
             </h2>
             <p className="text-lg text-foreground/80 mb-4">

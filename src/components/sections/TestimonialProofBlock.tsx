@@ -20,7 +20,7 @@ export default function TestimonialProofBlock({
 }) {
   return (
     <section aria-label={heading} className="mb-10">
-      <h2 className="font-display text-2xl font-medium text-ink mb-3">{heading}</h2>
+      <h2 className="text-ink mb-3">{heading}</h2>
       <p className="text-charcoal font-sans leading-relaxed mb-6">
         {context}{' '}
         <Link href="/testimonials" className="underline">
